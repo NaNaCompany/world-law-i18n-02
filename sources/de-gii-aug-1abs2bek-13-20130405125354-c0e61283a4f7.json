@@ -1,0 +1,407 @@
+{
+  "document": {
+    "id": "de-gii-aug-1abs2bek-13-20130405125354-c0e61283a4f7",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Dreizehnte Bekanntmachung über die Feststellung der Gegenseitigkeit gemäß\n§ 1 Abs. 2 des Auslandsunterhaltsgesetzes",
+    "inventoryTitle": "Dreizehnte Bekanntmachung über die Feststellung der Gegenseitigkeit gemäß § 1 Abs. 2 des Auslandsunterhaltsgesetzes",
+    "kind": "official-notice",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR009910992",
+    "sourceSlug": "aug_1abs2bek_13",
+    "revisionIdentifier": "BJNR009910992_20130405125354_c0e61283a4f7",
+    "sourcePage": "https://www.gesetze-im-internet.de/aug_1abs2bek_13/",
+    "sourceData": "https://www.gesetze-im-internet.de/aug_1abs2bek_13/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "c0e61283a4f7861705823c2b9f4a79b2104a7034cb9d3c8b41ef437f639e1a3c",
+    "archiveSha256": "afa8a905d0c43b88fa51c09c1bb4b44a6d9ed29212f8e0620719dae49229e41f",
+    "retrievedAt": "2026-12-13T12:19:59.382901+00:00",
+    "scopeAsOf": "2026-12-13T12:19:59.382901+00:00",
+    "originalExecutionDate": "1992-05-11",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20130405125354",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20130405125354; retrieved 2026-12-13T12:19:59.382901+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "c0e61283a4f7861705823c2b9f4a79b2104a7034cb9d3c8b41ef437f639e1a3c",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/aug_1abs2bek_13/",
+        "sourceNode": 13,
+        "subtreeSha256": "e20976b076a096dcb7208f6860a66b0f0f07b47020daec1d47b3fbeaf22f1c59"
+      },
+      {
+        "type": "table",
+        "position": "/dokumente/children/2/children/1/children/0/children/0/children/0/children/9",
+        "scope": "Entire official table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: table omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/aug_1abs2bek_13/",
+        "sourceNode": 46,
+        "subtreeSha256": "60be7ab1ce64c0a2e4304747c8498642fe0f8f32534c591711e15c6381cd4745"
+      },
+      {
+        "type": "table",
+        "position": "/dokumente/children/2/children/1/children/0/children/0/children/0/children/12",
+        "scope": "Entire official table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: table omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/aug_1abs2bek_13/",
+        "sourceNode": 113,
+        "subtreeSha256": "6b22276e0ba3786af38bb6107b856cd0f856ec17b2abd33c289d3f9a1684101b"
+      }
+    ],
+    "textSha256": "61149ec9f6b4851fa99d3df372c266a33abdba6a38e921449ffefc69fc896a03",
+    "characters": 1003,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "c1834b913e26be8f42da221d8a110416135202b3e1cfd05b3ce923709b3b4cd2",
+      "sourceLeafSequenceSha256": "674c7f49bfba2b4117893f455b2dad03d91f92a111f87f014474c2abbc82697d",
+      "retainedLeafSequenceSha256": "c15c9b8f73b852cc5de78e1fb551c30532a4d3a4d00af1a20120a7e63b6ba145",
+      "sourceTreeSha256": "118223007d5243215f61c106da03e762c7eb371ffddba0337153ce5f6620fee7",
+      "textSha256": "61149ec9f6b4851fa99d3df372c266a33abdba6a38e921449ffefc69fc896a03",
+      "characters": 1003,
+      "sourceLeafCount": 64,
+      "retainedLeafCount": 23,
+      "sourceNodeCount": 128,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 2,
+        "metadaten": 2,
+        "jurabk": 2,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 2,
+        "text": 2,
+        "Content": 3,
+        "P": 3,
+        "fussnoten": 1,
+        "enbez": 1,
+        "DL": 7,
+        "DT": 7,
+        "DD": 7,
+        "LA": 7,
+        "BR": 5,
+        "table": 2,
+        "tgroup": 2,
+        "colspec": 4,
+        "tbody": 2,
+        "row": 20,
+        "entry": 40,
+        "SP": 1
+      }
+    },
+    "localPath": "world-laws/de-gii-aug-1abs2bek-13-20130405125354-c0e61283a4f7.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-aug-1abs2bek-13-20130405125354-c0e61283a4f7.html",
+    "editionIntent": "new-law",
+    "norms": 2,
+    "projection": {
+      "retainedLeaves": 23,
+      "retainedNodes": 55,
+      "outermostOmissions": 3,
+      "sourceLeaves": 64,
+      "sourceNodes": 128
+    },
+    "sourceLawTypeReview": {
+      "method": "Reviewed statutory/ordinance/official-notice title and official XML body; not an API legal-type enumeration",
+      "title": "Dreizehnte Bekanntmachung über die Feststellung der Gegenseitigkeit gemäß\n§ 1 Abs. 2 des Auslandsunterhaltsgesetzes",
+      "sourceSha256": "c0e61283a4f7861705823c2b9f4a79b2104a7034cb9d3c8b41ef437f639e1a3c"
+    },
+    "retainedStatutoryBodyCharacters": 825,
+    "officialSourceExcerpt": false,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 713,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-aug-1abs2bek-13-20130405125354-c0e61283a4f7.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b",
+  "sourceHtmlSha256": "3a8cd0c161f8b95c2bdf3d6fe31bdb601db073c2936817fa9b4dbc856e7019c4",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">official-notice</p><h1>Dreizehnte Bekanntmachung über die Feststellung der Gegenseitigkeit gemäß&#10;§ 1 Abs. 2 des Auslandsunterhaltsgesetzes</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20130405125354; retrieved 2026-12-13T12:19:59.382901+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/aug_1abs2bek_13/\">Official source</a></dd><dt>Edition</dt><dd>BJNR009910992_20130405125354_c0e61283a4f7</dd><dt>XML build date</dt><dd>20130405125354</dd><dt>Retrieved</dt><dd>2026-12-13T12:19:59.382901+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1992-05-11</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>c0e61283a4f7861705823c2b9f4a79b2104a7034cb9d3c8b41ef437f639e1a3c</dd><dt>Retained text SHA-256</dt><dd>61149ec9f6b4851fa99d3df372c266a33abdba6a38e921449ffefc69fc896a03</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20130405125354&quot;,&quot;doknr&quot;:&quot;BJNR009910992&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405125354&quot;,&quot;doknr&quot;:&quot;BJNR009910992&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20130405125354&quot;,&quot;doknr&quot;:&quot;BJNR009910992&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405125354&quot;,&quot;doknr&quot;:&quot;BJNR009910992&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">AUG§1Abs2Bek 13</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1992-05-11</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1992, 991</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Dreizehnte Bekanntmachung über die Feststellung der Gegenseitigkeit gemäß&#10;§ 1 Abs. 2 des Auslandsunterhaltsgesetzes</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/aug_1abs2bek_13/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20130405125354&quot;,&quot;doknr&quot;:&quot;BJNR009910992BJNE000100314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405125354&quot;,&quot;doknr&quot;:&quot;BJNR009910992BJNE000100314&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">AUG§1Abs2Bek 13</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">(XXXX)</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des § 1 Abs. 2 des Auslandsunterhaltsgesetzes vom 19. Dezember 1986 (BGBl. I S. 2563) wird bekanntgemacht, daß die Gegenseitigkeit im Sinne dieses Gesetzes nunmehr auch im Verhältnis zu dem US-Bundesstaat </span><div data-dn=\"DL:24\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:25\" data-da=\"{}\"></div><div data-dn=\"DD:26\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:27\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><div data-dn=\"DL:28\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:29\" data-da=\"{}\"></div><div data-dn=\"DD:30\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:31\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"10\">Delaware</span></div></div></div></div></div></div><span data-dl=\"11\">verbürgt ist. Ferner wird bekanntgemacht, daß im Verhältnis zu dem US-Bundesstaat </span><div data-dn=\"DL:32\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:33\" data-da=\"{}\"></div><div data-dn=\"DD:34\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:35\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><div data-dn=\"DL:36\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:37\" data-da=\"{}\"></div><div data-dn=\"DD:38\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:39\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"12\">Wisconsin</span></div></div></div></div></div></div><span data-dl=\"13\">die Gegenseitigkeit nicht mehr auf Kindesunterhalt beschränkt ist (BGBl. 1989 I S. 372), sondern nunmehr auch für Ehegattenunterhalt besteht. </span><div data-dn=\"BR:40\" data-da=\"{}\"></div><span data-dl=\"14\">Damit ist die Gegenseitigkeit im Sinne des Auslandsunterhaltsgesetzes insgesamt im Verhältnis zu folgenden Staaten verbürgt: </span><div data-dn=\"DL:41\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:42\" data-da=\"{}\"><span data-dl=\"15\">1.</span></div><div data-dn=\"DD:43\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:44\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"16\">in den Vereinigten Staaten von Amerika im Verhältnis zu</span></div></div></div><div data-dn=\"BR:45\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"46\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/0/children/0/children/0/children/9</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/aug_1abs2bek_13/\">Official source</a></aside><div data-dn=\"DL:108\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:109\" data-da=\"{}\"><span data-dl=\"55\">2.</span></div><div data-dn=\"DD:110\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:111\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"56\">in Kanada im Verhältnis zu</span></div></div></div><div data-dn=\"BR:112\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"113\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/0/children/0/children/0/children/12</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/aug_1abs2bek_13/\">Official source</a></aside><div data-dn=\"DL:121\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:122\" data-da=\"{}\"><span data-dl=\"59\">3.</span></div><div data-dn=\"DD:123\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:124\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"60\">im Verhältnis zu Südafrika.</span></div></div></div><span data-dl=\"61\">Diese Bekanntmachung ergeht im Anschluß an die Bekanntmachung vom 7. Oktober 1991 (BGBl. I S. 2000). </span><div data-dn=\"BR:125\" data-da=\"{}\"></div><div data-dn=\"BR:126\" data-da=\"{}\"></div><span data-dn=\"SP:127\" data-da=\"{}\"><span data-dl=\"62\">Der Bundesminister der Justiz</span></span></div></div></div></div></div><span data-dl=\"63\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20130405125354&quot;,&quot;doknr&quot;:&quot;BJNR009910992&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405125354&quot;,&quot;doknr&quot;:&quot;BJNR009910992&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20130405125354&quot;,&quot;doknr&quot;:&quot;BJNR009910992&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405125354&quot;,&quot;doknr&quot;:&quot;BJNR009910992&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">AUG§1Abs2Bek 13</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1992-05-11</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1992, 991</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Dreizehnte Bekanntmachung über die Feststellung der Gegenseitigkeit gemäß&#10;§ 1 Abs. 2 des Auslandsunterhaltsgesetzes</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/aug_1abs2bek_13/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20130405125354&quot;,&quot;doknr&quot;:&quot;BJNR009910992BJNE000100314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405125354&quot;,&quot;doknr&quot;:&quot;BJNR009910992BJNE000100314&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">AUG§1Abs2Bek 13</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">(XXXX)</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des § 1 Abs. 2 des Auslandsunterhaltsgesetzes vom 19. Dezember 1986 (BGBl. I S. 2563) wird bekanntgemacht, daß die Gegenseitigkeit im Sinne dieses Gesetzes nunmehr auch im Verhältnis zu dem US-Bundesstaat </span><div data-dn=\"DL:24\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:25\" data-da=\"{}\"></div><div data-dn=\"DD:26\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:27\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><div data-dn=\"DL:28\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:29\" data-da=\"{}\"></div><div data-dn=\"DD:30\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:31\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"10\">Delaware</span></div></div></div></div></div></div><span data-dl=\"11\">verbürgt ist. Ferner wird bekanntgemacht, daß im Verhältnis zu dem US-Bundesstaat </span><div data-dn=\"DL:32\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:33\" data-da=\"{}\"></div><div data-dn=\"DD:34\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:35\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><div data-dn=\"DL:36\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:37\" data-da=\"{}\"></div><div data-dn=\"DD:38\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:39\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"12\">Wisconsin</span></div></div></div></div></div></div><span data-dl=\"13\">die Gegenseitigkeit nicht mehr auf Kindesunterhalt beschränkt ist (BGBl. 1989 I S. 372), sondern nunmehr auch für Ehegattenunterhalt besteht. </span><div data-dn=\"BR:40\" data-da=\"{}\"></div><span data-dl=\"14\">Damit ist die Gegenseitigkeit im Sinne des Auslandsunterhaltsgesetzes insgesamt im Verhältnis zu folgenden Staaten verbürgt: </span><div data-dn=\"DL:41\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:42\" data-da=\"{}\"><span data-dl=\"15\">1.</span></div><div data-dn=\"DD:43\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:44\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"16\">in den Vereinigten Staaten von Amerika im Verhältnis zu</span></div></div></div><div data-dn=\"BR:45\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"46\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/0/children/0/children/0/children/9</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/aug_1abs2bek_13/\">Official source</a></aside><div data-dn=\"DL:108\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:109\" data-da=\"{}\"><span data-dl=\"55\">2.</span></div><div data-dn=\"DD:110\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:111\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"56\">in Kanada im Verhältnis zu</span></div></div></div><div data-dn=\"BR:112\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"113\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/0/children/0/children/0/children/12</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/aug_1abs2bek_13/\">Official source</a></aside><div data-dn=\"DL:121\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:122\" data-da=\"{}\"><span data-dl=\"59\">3.</span></div><div data-dn=\"DD:123\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:124\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"60\">im Verhältnis zu Südafrika.</span></div></div></div><span data-dl=\"61\">Diese Bekanntmachung ergeht im Anschluß an die Bekanntmachung vom 7. Oktober 1991 (BGBl. I S. 2000). </span><div data-dn=\"BR:125\" data-da=\"{}\"></div><div data-dn=\"BR:126\" data-da=\"{}\"></div><span data-dn=\"SP:127\" data-da=\"{}\"><span data-dl=\"62\">Der Bundesminister der Justiz</span></span></div></div></div></div></div><span data-dl=\"63\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20130405125354&quot;,&quot;doknr&quot;:&quot;BJNR009910992&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405125354&quot;,&quot;doknr&quot;:&quot;BJNR009910992&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20130405125354&quot;,&quot;doknr&quot;:&quot;BJNR009910992&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405125354&quot;,&quot;doknr&quot;:&quot;BJNR009910992&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">AUG§1Abs2Bek 13</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1992-05-11</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1992, 991</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Dreizehnte Bekanntmachung über die Feststellung der Gegenseitigkeit gemäß&#10;§ 1 Abs. 2 des Auslandsunterhaltsgesetzes</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/aug_1abs2bek_13/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20130405125354&quot;,&quot;doknr&quot;:&quot;BJNR009910992BJNE000100314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405125354&quot;,&quot;doknr&quot;:&quot;BJNR009910992BJNE000100314&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">AUG§1Abs2Bek 13</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">(XXXX)</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des § 1 Abs. 2 des Auslandsunterhaltsgesetzes vom 19. Dezember 1986 (BGBl. I S. 2563) wird bekanntgemacht, daß die Gegenseitigkeit im Sinne dieses Gesetzes nunmehr auch im Verhältnis zu dem US-Bundesstaat </span><div data-dn=\"DL:24\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:25\" data-da=\"{}\"></div><div data-dn=\"DD:26\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:27\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><div data-dn=\"DL:28\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:29\" data-da=\"{}\"></div><div data-dn=\"DD:30\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:31\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"10\">Delaware</span></div></div></div></div></div></div><span data-dl=\"11\">verbürgt ist. Ferner wird bekanntgemacht, daß im Verhältnis zu dem US-Bundesstaat </span><div data-dn=\"DL:32\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:33\" data-da=\"{}\"></div><div data-dn=\"DD:34\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:35\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><div data-dn=\"DL:36\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:37\" data-da=\"{}\"></div><div data-dn=\"DD:38\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:39\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"12\">Wisconsin</span></div></div></div></div></div></div><span data-dl=\"13\">die Gegenseitigkeit nicht mehr auf Kindesunterhalt beschränkt ist (BGBl. 1989 I S. 372), sondern nunmehr auch für Ehegattenunterhalt besteht. </span><div data-dn=\"BR:40\" data-da=\"{}\"></div><span data-dl=\"14\">Damit ist die Gegenseitigkeit im Sinne des Auslandsunterhaltsgesetzes insgesamt im Verhältnis zu folgenden Staaten verbürgt: </span><div data-dn=\"DL:41\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:42\" data-da=\"{}\"><span data-dl=\"15\">1.</span></div><div data-dn=\"DD:43\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:44\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"16\">in den Vereinigten Staaten von Amerika im Verhältnis zu</span></div></div></div><div data-dn=\"BR:45\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"46\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/0/children/0/children/0/children/9</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/aug_1abs2bek_13/\">Official source</a></aside><div data-dn=\"DL:108\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:109\" data-da=\"{}\"><span data-dl=\"55\">2.</span></div><div data-dn=\"DD:110\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:111\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"56\">in Kanada im Verhältnis zu</span></div></div></div><div data-dn=\"BR:112\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"113\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/0/children/0/children/0/children/12</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/aug_1abs2bek_13/\">Official source</a></aside><div data-dn=\"DL:121\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:122\" data-da=\"{}\"><span data-dl=\"59\">3.</span></div><div data-dn=\"DD:123\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:124\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"60\">im Verhältnis zu Südafrika.</span></div></div></div><span data-dl=\"61\">Diese Bekanntmachung ergeht im Anschluß an die Bekanntmachung vom 7. Oktober 1991 (BGBl. I S. 2000). </span><div data-dn=\"BR:125\" data-da=\"{}\"></div><div data-dn=\"BR:126\" data-da=\"{}\"></div><span data-dn=\"SP:127\" data-da=\"{}\"><span data-dl=\"62\">Der Bundesminister der Justiz</span></span></div></div></div></div></div><span data-dl=\"63\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "AUG§1Abs2Bek 13",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1992-05-11",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1992, 991",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Dreizehnte Bekanntmachung über die Feststellung der Gegenseitigkeit gemäß\n§ 1 Abs. 2 des Auslandsunterhaltsgesetzes",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 7,
+      "text": "AUG§1Abs2Bek 13",
+      "sourceParentNode": "jurabk:18",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 8,
+      "text": "(XXXX)",
+      "sourceParentNode": "enbez:19",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "Auf Grund des § 1 Abs. 2 des Auslandsunterhaltsgesetzes vom 19. Dezember 1986 (BGBl. I S. 2563) wird bekanntgemacht, daß die Gegenseitigkeit im Sinne dieses Gesetzes nunmehr auch im Verhältnis zu dem US-Bundesstaat ",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "Delaware",
+      "sourceParentNode": "LA:31",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "verbürgt ist. Ferner wird bekanntgemacht, daß im Verhältnis zu dem US-Bundesstaat ",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "Wisconsin",
+      "sourceParentNode": "LA:39",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "die Gegenseitigkeit nicht mehr auf Kindesunterhalt beschränkt ist (BGBl. 1989 I S. 372), sondern nunmehr auch für Ehegattenunterhalt besteht. ",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "Damit ist die Gegenseitigkeit im Sinne des Auslandsunterhaltsgesetzes insgesamt im Verhältnis zu folgenden Staaten verbürgt: ",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "1.",
+      "sourceParentNode": "DT:42",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "in den Vereinigten Staaten von Amerika im Verhältnis zu",
+      "sourceParentNode": "LA:44",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 55,
+      "text": "2.",
+      "sourceParentNode": "DT:109",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 56,
+      "text": "in Kanada im Verhältnis zu",
+      "sourceParentNode": "LA:111",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 59,
+      "text": "3.",
+      "sourceParentNode": "DT:122",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 60,
+      "text": "im Verhältnis zu Südafrika.",
+      "sourceParentNode": "LA:124",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 61,
+      "text": "Diese Bekanntmachung ergeht im Anschluß an die Bekanntmachung vom 7. Oktober 1991 (BGBl. I S. 2000). ",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 62,
+      "text": "Der Bundesminister der Justiz",
+      "sourceParentNode": "SP:127",
+      "sourceParentTag": "SP",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 63,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "c0e61283a4f7861705823c2b9f4a79b2104a7034cb9d3c8b41ef437f639e1a3c",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-aug-1abs2bek-13-20130405125354-c0e61283a4f7.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "c1834b913e26be8f42da221d8a110416135202b3e1cfd05b3ce923709b3b4cd2",
+    "rawSourceXmlSha256": "c0e61283a4f7861705823c2b9f4a79b2104a7034cb9d3c8b41ef437f639e1a3c",
+    "sourceTreeSha256": "118223007d5243215f61c106da03e762c7eb371ffddba0337153ce5f6620fee7",
+    "retainedLeafSequenceSha256": "c15c9b8f73b852cc5de78e1fb551c30532a4d3a4d00af1a20120a7e63b6ba145",
+    "retainedTextSha256": "61149ec9f6b4851fa99d3df372c266a33abdba6a38e921449ffefc69fc896a03",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch161-private-de-gii-aug-1abs2bek-13-20130405125354-c0e61283a4f7/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 16
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-aug-1abs2bek-13-20130405125354-c0e61283a4f7.html",
+    "httpStatus": 200,
+    "entitySha256": "81431bee13ec83ab1d99a8d8df88e62f3c264850807a5188571e92f4679c243b",
+    "originEquivalentSha256": "3a8cd0c161f8b95c2bdf3d6fe31bdb601db073c2936817fa9b4dbc856e7019c4",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-15T16:08:12.741248+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

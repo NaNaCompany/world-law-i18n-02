@@ -1,0 +1,477 @@
+{
+  "document": {
+    "id": "de-gii-bmjgerernano-20231127213502-db2318160fef",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Anordnung über die Ernennung und Entlassung der Bundesbeamtinnen und Bundesbeamten bei den obersten Gerichten des Bundes im Geschäftsbereich des Bundesministeriums der Justiz",
+    "inventoryTitle": "Anordnung über die Ernennung und Entlassung der Bundesbeamtinnen und Bundesbeamten bei den obersten Gerichten des Bundes im Geschäftsbereich des Bundesministeriums der Justiz",
+    "kind": "official-decree",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR041400008",
+    "sourceSlug": "bmjgerernano",
+    "revisionIdentifier": "BJNR041400008_20231127213502_db2318160fef",
+    "sourcePage": "https://www.gesetze-im-internet.de/bmjgerernano/",
+    "sourceData": "https://www.gesetze-im-internet.de/bmjgerernano/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "db2318160fef8d52fc53458fa971790948d3fd6b3f540efd009d022fc038f44c",
+    "archiveSha256": "aa2425dfc971863942cc4e78ee0994db4eb4e25c1359c78080075ef66f7b0899",
+    "retrievedAt": "2026-12-13T13:46:38.762625+00:00",
+    "scopeAsOf": "2026-12-13T13:46:38.762625+00:00",
+    "originalExecutionDate": "2008-03-09",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20231127213502",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20231127213502; retrieved 2026-12-13T13:46:38.762625+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "db2318160fef8d52fc53458fa971790948d3fd6b3f540efd009d022fc038f44c",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gg/art_40.html",
+          "sha256": "1338063a7a75ce4fd8487c84e927ab0c4c2ace7ce7a595eb3df371cf7f1c2afd",
+          "retrievedAt": "2026-12-13T13:53:08.463842+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gg/art_52.html",
+          "sha256": "60730ae4768676c8978acc64c198469aecac62d823c3e85c6bcf54265844c972",
+          "retrievedAt": "2026-12-13T13:53:09.305328+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/bverfgg/__1.html",
+          "sha256": "56cbecd5e926acd93a033a70a2e1e391326da4e7395164a4e910e995b5560e0e",
+          "retrievedAt": "2026-12-13T13:53:10.159789+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/btgo_2025/",
+          "sha256": "9f7539aae0664ef886d5135dfae2c45b70a9b215b2384941f20bb82005a3757e",
+          "retrievedAt": "2026-12-13T13:53:11.031384+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T13:53:11.890388+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T13:53:12.747040+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/bmjgerernano/",
+        "sourceNode": 10,
+        "subtreeSha256": "fa138d5c260c175f51ddcfcf765b3ea6a6a87c1418273329106e1766d630a1d6"
+      }
+    ],
+    "textSha256": "5f1bc32aed8099bc0d7ec0e1fe7154630eb5cb4b4b8f09e56c03a991436fdebf",
+    "characters": 1114,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "e6479106e6a57cb86110478fdaeb4084abacf901fbc6cd3bde8a49fd3eca065e",
+      "sourceLeafSequenceSha256": "45df1cf4b5d30e620a0bc69aaaeb77592a8c7396728d7542a39f7cbe0cd89d8c",
+      "retainedLeafSequenceSha256": "9e869ac4bd550b20558c7ac39826ac218d8715a7f4ca51c6c27df5601a37b076",
+      "sourceTreeSha256": "ceae2eb47df89745836466b3cb134aea5691bf48149aa4f6e2d477bc77e80e1e",
+      "textSha256": "5f1bc32aed8099bc0d7ec0e1fe7154630eb5cb4b4b8f09e56c03a991436fdebf",
+      "characters": 1114,
+      "sourceLeafCount": 30,
+      "retainedLeafCount": 24,
+      "sourceNodeCount": 57,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 4,
+        "metadaten": 4,
+        "jurabk": 4,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 4,
+        "fussnoten": 1,
+        "Content": 4,
+        "P": 4,
+        "BR": 8,
+        "pre": 1,
+        "enbez": 3,
+        "text": 3,
+        "DL": 1,
+        "DT": 3,
+        "DD": 3,
+        "LA": 3,
+        "SP": 1
+      }
+    },
+    "localPath": "world-laws/de-gii-bmjgerernano-20231127213502-db2318160fef.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bmjgerernano-20231127213502-db2318160fef.html",
+    "editionIntent": "new-law",
+    "norms": 4,
+    "projection": {
+      "retainedLeaves": 24,
+      "retainedNodes": 45,
+      "outermostOmissions": 1,
+      "sourceLeaves": 30,
+      "sourceNodes": 57
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "bmjgerernano",
+      "title": "Anordnung über die Ernennung und Entlassung der Bundesbeamtinnen und Bundesbeamten bei den obersten Gerichten des Bundes im Geschäftsbereich des Bundesministeriums der Justiz",
+      "sourceSha256": "db2318160fef8d52fc53458fa971790948d3fd6b3f540efd009d022fc038f44c",
+      "kind": "official-decree",
+      "method": "Reviewed actual instrument title, official promulgation citation, operative/adopting wording and constitutional/statutory authority where needed; not an API legal-type enumeration. Bibliographic-only exceptions cannot be promoted to normative full text.",
+      "evidence": [
+        {
+          "sourceSlug": "bmjgerernano",
+          "sourceSha256": "db2318160fef8d52fc53458fa971790948d3fd6b3f540efd009d022fc038f44c",
+          "normIdentifier": "BJNR041400008BJNE000100000",
+          "normLabel": "I.",
+          "exactMarker": "wird",
+          "normTextSha256": "bb260547bbee8e7bff5c3284fb023923039682148ee705dddd4e8c1208b91fda"
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "2008, 414"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 845,
+    "officialSourceExcerpt": false,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 738,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "retainedStatutoryBodySha256": "b739833a294ce8b1b9757f472899b6a85bb9969e7df7a6b9b328dcf664eac26c",
+    "html": "world-laws/de-gii-bmjgerernano-20231127213502-db2318160fef.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "b9974edccd706e093effda0f9c98e960c4ee6b4e",
+  "sourceHtmlSha256": "34c4eebc3dd5bcdcef632608cef1c900a8bf13736c5d71e09dc85393aa191547",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">official-decree</p><h1>Anordnung über die Ernennung und Entlassung der Bundesbeamtinnen und Bundesbeamten bei den obersten Gerichten des Bundes im Geschäftsbereich des Bundesministeriums der Justiz</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20231127213502; retrieved 2026-12-13T13:46:38.762625+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/bmjgerernano/\">Official source</a></dd><dt>Edition</dt><dd>BJNR041400008_20231127213502_db2318160fef</dd><dt>XML build date</dt><dd>20231127213502</dd><dt>Retrieved</dt><dd>2026-12-13T13:46:38.762625+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2008-03-09</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>db2318160fef8d52fc53458fa971790948d3fd6b3f540efd009d022fc038f44c</dd><dt>Retained text SHA-256</dt><dd>5f1bc32aed8099bc0d7ec0e1fe7154630eb5cb4b4b8f09e56c03a991436fdebf</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BMJGerErnAnO</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2008-03-09</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2008, 414</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Anordnung über die Ernennung und Entlassung der Bundesbeamtinnen und Bundesbeamten bei den obersten Gerichten des Bundes im Geschäftsbereich des Bundesministeriums der Justiz</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bmjgerernano/\">Official source</a></aside></div></div><span data-dl=\"11\">&#10;</span><div data-dn=\"norm:22\" data-da=\"{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008BJNE000100000&quot;}</small><div data-dn=\"metadaten:23\" data-da=\"{}\"><div data-dn=\"jurabk:24\" data-da=\"{}\"><span data-dl=\"12\">BMJGerErnAnO</span></div><div data-dn=\"enbez:25\" data-da=\"{}\"><span data-dl=\"13\">I.</span></div></div><div data-dn=\"textdaten:26\" data-da=\"{}\"><div data-dn=\"text:27\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:28\" data-da=\"{}\"><div data-dn=\"P:29\" data-da=\"{}\"><span data-dl=\"14\">Auf Grund des Artikels 1 Abs. 1 der Anordnung des Bundespräsidenten über die Ernennung und Entlassung der Beamtinnen, Beamten, Richterinnen und Richter des Bundes vom 23. Juni 2004 (BGBl. I S. 1286) wird die Ausübung des Rechtes zur Ernennung und Entlassung der Bundesbeamtinnen und Bundesbeamten der Besoldungsgruppen A 13 (höherer Dienst) bis A 15 der Bundesbesoldungsordnung A (Anlage I des Bundesbesoldungsgesetzes) jeweils für ihren oder seinen Geschäftsbereich widerruflich übertragen auf: </span><div data-dn=\"DL:30\" data-da=\"{&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:31\" data-da=\"{}\"><span data-dl=\"15\">1.</span></div><div data-dn=\"DD:32\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:33\" data-da=\"{}\"><span data-dl=\"16\">die Präsidentin oder den Präsidenten des Bundesgerichtshofs,</span></div></div><div data-dn=\"DT:34\" data-da=\"{}\"><span data-dl=\"17\">2.</span></div><div data-dn=\"DD:35\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:36\" data-da=\"{}\"><span data-dl=\"18\">die Präsidentin oder den Präsidenten des Bundesverwaltungsgerichts,</span></div></div><div data-dn=\"DT:37\" data-da=\"{}\"><span data-dl=\"19\">3.</span></div><div data-dn=\"DD:38\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:39\" data-da=\"{}\"><span data-dl=\"20\">die Präsidentin oder den Präsidenten des Bundesfinanzhofs.</span></div></div></div></div></div></div></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008BJNE000200000&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"22\">BMJGerErnAnO</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"23\">II.</span></div></div><div data-dn=\"textdaten:44\" data-da=\"{}\"><div data-dn=\"text:45\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:46\" data-da=\"{}\"><div data-dn=\"P:47\" data-da=\"{}\"><span data-dl=\"24\">Diese Anordnung tritt am ersten Tag des ersten auf die Veröffentlichung im Bundesgesetzblatt folgenden Kalendermonats in Kraft.</span></div></div></div></div></div><span data-dl=\"25\">&#10;</span><div data-dn=\"norm:48\" data-da=\"{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008BJNE000300000&quot;}</small><div data-dn=\"metadaten:49\" data-da=\"{}\"><div data-dn=\"jurabk:50\" data-da=\"{}\"><span data-dl=\"26\">BMJGerErnAnO</span></div><div data-dn=\"enbez:51\" data-da=\"{}\"><span data-dl=\"27\">Schlussformel</span></div></div><div data-dn=\"textdaten:52\" data-da=\"{}\"><div data-dn=\"text:53\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:54\" data-da=\"{}\"><div data-dn=\"P:55\" data-da=\"{}\"><span data-dn=\"SP:56\" data-da=\"{}\"><span data-dl=\"28\">Die Bundesministerin der Justiz</span></span></div></div></div></div></div><span data-dl=\"29\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BMJGerErnAnO</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2008-03-09</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2008, 414</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Anordnung über die Ernennung und Entlassung der Bundesbeamtinnen und Bundesbeamten bei den obersten Gerichten des Bundes im Geschäftsbereich des Bundesministeriums der Justiz</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bmjgerernano/\">Official source</a></aside></div></div><span data-dl=\"11\">&#10;</span><div data-dn=\"norm:22\" data-da=\"{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008BJNE000100000&quot;}</small><div data-dn=\"metadaten:23\" data-da=\"{}\"><div data-dn=\"jurabk:24\" data-da=\"{}\"><span data-dl=\"12\">BMJGerErnAnO</span></div><div data-dn=\"enbez:25\" data-da=\"{}\"><span data-dl=\"13\">I.</span></div></div><div data-dn=\"textdaten:26\" data-da=\"{}\"><div data-dn=\"text:27\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:28\" data-da=\"{}\"><div data-dn=\"P:29\" data-da=\"{}\"><span data-dl=\"14\">Auf Grund des Artikels 1 Abs. 1 der Anordnung des Bundespräsidenten über die Ernennung und Entlassung der Beamtinnen, Beamten, Richterinnen und Richter des Bundes vom 23. Juni 2004 (BGBl. I S. 1286) wird die Ausübung des Rechtes zur Ernennung und Entlassung der Bundesbeamtinnen und Bundesbeamten der Besoldungsgruppen A 13 (höherer Dienst) bis A 15 der Bundesbesoldungsordnung A (Anlage I des Bundesbesoldungsgesetzes) jeweils für ihren oder seinen Geschäftsbereich widerruflich übertragen auf: </span><div data-dn=\"DL:30\" data-da=\"{&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:31\" data-da=\"{}\"><span data-dl=\"15\">1.</span></div><div data-dn=\"DD:32\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:33\" data-da=\"{}\"><span data-dl=\"16\">die Präsidentin oder den Präsidenten des Bundesgerichtshofs,</span></div></div><div data-dn=\"DT:34\" data-da=\"{}\"><span data-dl=\"17\">2.</span></div><div data-dn=\"DD:35\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:36\" data-da=\"{}\"><span data-dl=\"18\">die Präsidentin oder den Präsidenten des Bundesverwaltungsgerichts,</span></div></div><div data-dn=\"DT:37\" data-da=\"{}\"><span data-dl=\"19\">3.</span></div><div data-dn=\"DD:38\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:39\" data-da=\"{}\"><span data-dl=\"20\">die Präsidentin oder den Präsidenten des Bundesfinanzhofs.</span></div></div></div></div></div></div></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008BJNE000200000&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"22\">BMJGerErnAnO</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"23\">II.</span></div></div><div data-dn=\"textdaten:44\" data-da=\"{}\"><div data-dn=\"text:45\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:46\" data-da=\"{}\"><div data-dn=\"P:47\" data-da=\"{}\"><span data-dl=\"24\">Diese Anordnung tritt am ersten Tag des ersten auf die Veröffentlichung im Bundesgesetzblatt folgenden Kalendermonats in Kraft.</span></div></div></div></div></div><span data-dl=\"25\">&#10;</span><div data-dn=\"norm:48\" data-da=\"{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008BJNE000300000&quot;}</small><div data-dn=\"metadaten:49\" data-da=\"{}\"><div data-dn=\"jurabk:50\" data-da=\"{}\"><span data-dl=\"26\">BMJGerErnAnO</span></div><div data-dn=\"enbez:51\" data-da=\"{}\"><span data-dl=\"27\">Schlussformel</span></div></div><div data-dn=\"textdaten:52\" data-da=\"{}\"><div data-dn=\"text:53\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:54\" data-da=\"{}\"><div data-dn=\"P:55\" data-da=\"{}\"><span data-dn=\"SP:56\" data-da=\"{}\"><span data-dl=\"28\">Die Bundesministerin der Justiz</span></span></div></div></div></div></div><span data-dl=\"29\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BMJGerErnAnO</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2008-03-09</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2008, 414</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Anordnung über die Ernennung und Entlassung der Bundesbeamtinnen und Bundesbeamten bei den obersten Gerichten des Bundes im Geschäftsbereich des Bundesministeriums der Justiz</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bmjgerernano/\">Official source</a></aside></div></div><span data-dl=\"11\">&#10;</span><div data-dn=\"norm:22\" data-da=\"{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008BJNE000100000&quot;}</small><div data-dn=\"metadaten:23\" data-da=\"{}\"><div data-dn=\"jurabk:24\" data-da=\"{}\"><span data-dl=\"12\">BMJGerErnAnO</span></div><div data-dn=\"enbez:25\" data-da=\"{}\"><span data-dl=\"13\">I.</span></div></div><div data-dn=\"textdaten:26\" data-da=\"{}\"><div data-dn=\"text:27\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:28\" data-da=\"{}\"><div data-dn=\"P:29\" data-da=\"{}\"><span data-dl=\"14\">Auf Grund des Artikels 1 Abs. 1 der Anordnung des Bundespräsidenten über die Ernennung und Entlassung der Beamtinnen, Beamten, Richterinnen und Richter des Bundes vom 23. Juni 2004 (BGBl. I S. 1286) wird die Ausübung des Rechtes zur Ernennung und Entlassung der Bundesbeamtinnen und Bundesbeamten der Besoldungsgruppen A 13 (höherer Dienst) bis A 15 der Bundesbesoldungsordnung A (Anlage I des Bundesbesoldungsgesetzes) jeweils für ihren oder seinen Geschäftsbereich widerruflich übertragen auf: </span><div data-dn=\"DL:30\" data-da=\"{&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:31\" data-da=\"{}\"><span data-dl=\"15\">1.</span></div><div data-dn=\"DD:32\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:33\" data-da=\"{}\"><span data-dl=\"16\">die Präsidentin oder den Präsidenten des Bundesgerichtshofs,</span></div></div><div data-dn=\"DT:34\" data-da=\"{}\"><span data-dl=\"17\">2.</span></div><div data-dn=\"DD:35\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:36\" data-da=\"{}\"><span data-dl=\"18\">die Präsidentin oder den Präsidenten des Bundesverwaltungsgerichts,</span></div></div><div data-dn=\"DT:37\" data-da=\"{}\"><span data-dl=\"19\">3.</span></div><div data-dn=\"DD:38\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:39\" data-da=\"{}\"><span data-dl=\"20\">die Präsidentin oder den Präsidenten des Bundesfinanzhofs.</span></div></div></div></div></div></div></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008BJNE000200000&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"22\">BMJGerErnAnO</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"23\">II.</span></div></div><div data-dn=\"textdaten:44\" data-da=\"{}\"><div data-dn=\"text:45\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:46\" data-da=\"{}\"><div data-dn=\"P:47\" data-da=\"{}\"><span data-dl=\"24\">Diese Anordnung tritt am ersten Tag des ersten auf die Veröffentlichung im Bundesgesetzblatt folgenden Kalendermonats in Kraft.</span></div></div></div></div></div><span data-dl=\"25\">&#10;</span><div data-dn=\"norm:48\" data-da=\"{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20231127213502&quot;,&quot;doknr&quot;:&quot;BJNR041400008BJNE000300000&quot;}</small><div data-dn=\"metadaten:49\" data-da=\"{}\"><div data-dn=\"jurabk:50\" data-da=\"{}\"><span data-dl=\"26\">BMJGerErnAnO</span></div><div data-dn=\"enbez:51\" data-da=\"{}\"><span data-dl=\"27\">Schlussformel</span></div></div><div data-dn=\"textdaten:52\" data-da=\"{}\"><div data-dn=\"text:53\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:54\" data-da=\"{}\"><div data-dn=\"P:55\" data-da=\"{}\"><span data-dn=\"SP:56\" data-da=\"{}\"><span data-dl=\"28\">Die Bundesministerin der Justiz</span></span></div></div></div></div></div><span data-dl=\"29\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "BMJGerErnAnO",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "2008-03-09",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "2008, 414",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Anordnung über die Ernennung und Entlassung der Bundesbeamtinnen und Bundesbeamten bei den obersten Gerichten des Bundes im Geschäftsbereich des Bundesministeriums der Justiz",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 12,
+      "text": "BMJGerErnAnO",
+      "sourceParentNode": "jurabk:24",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 13,
+      "text": "I.",
+      "sourceParentNode": "enbez:25",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "Auf Grund des Artikels 1 Abs. 1 der Anordnung des Bundespräsidenten über die Ernennung und Entlassung der Beamtinnen, Beamten, Richterinnen und Richter des Bundes vom 23. Juni 2004 (BGBl. I S. 1286) wird die Ausübung des Rechtes zur Ernennung und Entlassung der Bundesbeamtinnen und Bundesbeamten der Besoldungsgruppen A 13 (höherer Dienst) bis A 15 der Bundesbesoldungsordnung A (Anlage I des Bundesbesoldungsgesetzes) jeweils für ihren oder seinen Geschäftsbereich widerruflich übertragen auf: ",
+      "sourceParentNode": "P:29",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "1.",
+      "sourceParentNode": "DT:31",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "die Präsidentin oder den Präsidenten des Bundesgerichtshofs,",
+      "sourceParentNode": "LA:33",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "2.",
+      "sourceParentNode": "DT:34",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "die Präsidentin oder den Präsidenten des Bundesverwaltungsgerichts,",
+      "sourceParentNode": "LA:36",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "3.",
+      "sourceParentNode": "DT:37",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "die Präsidentin oder den Präsidenten des Bundesfinanzhofs.",
+      "sourceParentNode": "LA:39",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 22,
+      "text": "BMJGerErnAnO",
+      "sourceParentNode": "jurabk:42",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 23,
+      "text": "II.",
+      "sourceParentNode": "enbez:43",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "Diese Anordnung tritt am ersten Tag des ersten auf die Veröffentlichung im Bundesgesetzblatt folgenden Kalendermonats in Kraft.",
+      "sourceParentNode": "P:47",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 26,
+      "text": "BMJGerErnAnO",
+      "sourceParentNode": "jurabk:50",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 27,
+      "text": "Schlussformel",
+      "sourceParentNode": "enbez:51",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 28,
+      "text": "Die Bundesministerin der Justiz",
+      "sourceParentNode": "SP:56",
+      "sourceParentTag": "SP",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 29,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "db2318160fef8d52fc53458fa971790948d3fd6b3f540efd009d022fc038f44c",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_40.html",
+        "sha256": "1338063a7a75ce4fd8487c84e927ab0c4c2ace7ce7a595eb3df371cf7f1c2afd",
+        "retrievedAt": "2026-12-13T13:53:08.463842+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_52.html",
+        "sha256": "60730ae4768676c8978acc64c198469aecac62d823c3e85c6bcf54265844c972",
+        "retrievedAt": "2026-12-13T13:53:09.305328+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/bverfgg/__1.html",
+        "sha256": "56cbecd5e926acd93a033a70a2e1e391326da4e7395164a4e910e995b5560e0e",
+        "retrievedAt": "2026-12-13T13:53:10.159789+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/btgo_2025/",
+        "sha256": "9f7539aae0664ef886d5135dfae2c45b70a9b215b2384941f20bb82005a3757e",
+        "retrievedAt": "2026-12-13T13:53:11.031384+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T13:53:11.890388+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T13:53:12.747040+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-bmjgerernano-20231127213502-db2318160fef.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "e6479106e6a57cb86110478fdaeb4084abacf901fbc6cd3bde8a49fd3eca065e",
+    "rawSourceXmlSha256": "db2318160fef8d52fc53458fa971790948d3fd6b3f540efd009d022fc038f44c",
+    "sourceTreeSha256": "ceae2eb47df89745836466b3cb134aea5691bf48149aa4f6e2d477bc77e80e1e",
+    "retainedLeafSequenceSha256": "9e869ac4bd550b20558c7ac39826ac218d8715a7f4ca51c6c27df5601a37b076",
+    "retainedTextSha256": "5f1bc32aed8099bc0d7ec0e1fe7154630eb5cb4b4b8f09e56c03a991436fdebf",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch161-private-de-gii-bmjgerernano-20231127213502-db2318160fef/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 13
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-bmjgerernano-20231127213502-db2318160fef.html",
+    "httpStatus": 200,
+    "entitySha256": "c47e2324990ff9dd779926ddab90d0f0b1af2a265ae6fa0f3351f132b63b0711",
+    "originEquivalentSha256": "34c4eebc3dd5bcdcef632608cef1c900a8bf13736c5d71e09dc85393aa191547",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-15T16:08:40.066068+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

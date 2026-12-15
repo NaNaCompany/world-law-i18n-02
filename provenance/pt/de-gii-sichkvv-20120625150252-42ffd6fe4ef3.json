@@ -1,0 +1,151 @@
+{
+  "sourceId": "de-gii-sichkvv-20120625150252-42ffd6fe4ef3",
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "bc0a837f58ba03a2bdae9111a3abcee389f7fb33",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-sichkvv-20120625150252-42ffd6fe4ef3.html",
+  "sourceHtmlSha256": "d1a228db58d1ac967e2205b4cc4e76084389c0a47a3ffc791886e2273096a1b0",
+  "sourceSha256": "42ffd6fe4ef32679adb2e11c9f76b9e79d9b36a7764be2b7bad5b3a1fb3bff6b",
+  "sourceTextSha256": "8e7f68b46a285836bfb95d0696f2e7dabbd4ac21bab630021f2f268c3ae165eb",
+  "sourceLanguage": "de",
+  "targetLanguage": "pt",
+  "revisionIdentifier": "BJNR117100006_20120625150252_42ffd6fe4ef3",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625150252; retrieved 2026-12-13T19:49:58.202842+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "2006-05-11",
+  "sourceXmlBuildDate": "20120625150252",
+  "sourceRetrievalAt": "2026-12-13T19:49:58.202842+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "42ffd6fe4ef32679adb2e11c9f76b9e79d9b36a7764be2b7bad5b3a1fb3bff6b",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated legislative/ordinance/governmental order/decision/notice wording under UrhG section5(1) and factual identifiers. Official non-authentic portal XML snapshot; editorial prose, external documents, referenced private standards and all figures/tables/formulas excluded. Individual pre layouts source-bound separately. Execution/build/retrieval dates do not certify commencement or present force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T19:56:21.554921+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T19:56:22.398956+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-sichkvv-20120625150252-42ffd6fe4ef3.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "f38c5a891af1994920ea0e0b6974426893399e49fc218c24c2d8af712d22a0dd",
+  "sourceLeafCount": 22,
+  "translatedLeafCount": 22,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-15T18:05:49.333057+00:00",
+  "verifiedAt": "2026-12-15T19:25:47.608907+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 22,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 5,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 5,
+      "en": 5,
+      "ja": 5,
+      "zh": 5,
+      "es": 5,
+      "fr": 5,
+      "ru": 5,
+      "pt": 5
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "sourceStructuralMarkersNotLexicalTranslation": 0,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "preservedStandaloneHistoricalAddressContactFactsNotLexicalTranslation": 0,
+    "preservedStandaloneNumericAmountFragmentsNotLexicalTranslation": 0,
+    "preservedOfficialAbbreviationFragmentsNotLexicalTranslation": 0,
+    "translatedStructuralLabelsNotLexicalTranslation": 4,
+    "actualPrivateDraftVerificationAt": "2026-12-15T18:02:18.416624+00:00",
+    "reviewScope": "Complete retained statutory text of 24 independently captured immutable published German instruments in exactly eight non-German language families. Official source/tree/node/leaf/attribute hashes, original identity, fixed published commit, source canonical, original execution/build/retrieval dates, retained statutory scope and omission positions remain bound. Scoped UrhG5(1) permits the official normative wording, not underlying private agreements, school or taxpayer records, charitable statutes, certificates, treaty documents, project drawings or private works. These are unofficial machine-unreviewed translations; no authenticity, current-force, human-review or legal-advice certification.\n\nSource0 is the historical thirteenth foreign-maintenance reciprocity notice. Delaware is newly included; Wisconsin is no longer limited to child maintenance and now includes spousal maintenance. The omitted US/Canadian tables remain omitted, South Africa remains a separate listed relation, and the prior October1991 notice is a distinct reference. Exactly eight unchanged state-name occurrences in English/Spanish/French/Portuguese are proper-name facts, not newly translated wording or present reciprocity certification.\n\nSource1 establishes an additional EUR0.37 per statutory-health-insurance member alongside the separately printed statutory EUR1.50 for calendar2026, payable by the National Association of Statutory Health Insurance Funds to the Society for Telematics. No replacement amount or unprinted combined total is invented. Enabling section316(1) sentence2, the1988 BookFive origin,2025 amendment, next-day commencement and December31,2026 expiry remain distinct. The French per-member qualifier is explicit. Source19 instead delegates statutory insurance-guarantee-fund tasks to MedicatorAG only for the section124(1) undertakings; charter changes must be submitted to Finance for approval, with Food/Agriculture/ConsumerProtection agreement. This is not the statutory-health funding grant and does not copy the company's actual charter.\n\nSource2 transfers the Unification Special Tasks Agency President's property-allocation competences to the Berlin Regional Finance Directorate's Chief Finance President with effect from July1,1999, separately from the ordinance's next-day commencement. Property Allocation and Allocation Supplement Acts,1993/1994/1998 citations, repeated section and article numbers and original institutional names remain. No property ownership or actual allocation record is certified. Source5 assigns the three precisely identified withholding/assessment procedures to the Federal Central Tax Office only where the underlying remuneration is received after December31,2013. Liability/additional-demand notices and enforcement remain. Two separate first-application rules retain the same strict after-date and the2009 version of section50a(3)/(5); no unprinted entry clause or present tax advice is added.\n\nSource3 is the twelfth historical traffic exception, not current driving guidance. Registered motorhomes over3.5 and up to7.5 tonnes may travel100km/h only on the identified motorways330.1 and motor-traffic roads331.1. Foreign registration documents must clearly show the permitted total mass not exceeding7.5 tonnes. Consultation of supreme Land authorities is not consent. Source4 consents to the1956 Geneva CMR convention and same-date signature protocol. The additional court is the district of taking over the goods OR the designated delivery place, not exclusive jurisdiction or actual delivery. Conditional Berlin application, next-day Act commencement and separately announced German convention/protocol commencement remain. Source9 authenticates only the specified federal-authority/direct-federal-public-law documents under the1975 German-Belgian agreement, with1980 enabling Act and conditional historical Berlin statutory reference. No document contents or missing treaty text are reproduced.\n\nSource6 announces the Federal Railway Assets head-office move from FrankfurtamMain to Bonn with effect from December6,1999. The1994 Berlin/Bonn Act,1997 amendment and July1999 Chancellor notice remain distinct. Exactly four standalone address/contact facts per language, including the original split '(at)' email fragment, remain as printed historical data, not current contact certification or newly translated prose. Telephone/fax/email labels, office names and PO-box label are actually translated. No user input or contact action is performed.\n\nSource7 makes the Economic Affairs and Export Control Office the administrative-offence authority for both specifically cited electricity-price-brake and natural-gas/heat-price-brake cases, under their respective applicable versions. Enabling48(1)1a versus operative43(4)3 and38(4),2022 Act dates/pages and2023 insertion retain their separate references. These are administrative offences, not criminal prosecutions or all energy matters. Source8 revocably delegates civil-service appointment/dismissal powers at the three named highest federal courts, each within its own portfolio, only for A13 higher service through A15. It does not delegate judicial appointments or permanent powers. Entry is the first day of the first calendar month after FederalLawGazette publication.\n\nSource10 consents to the1988 Strasbourg CLNI convention expressly on the condition that its provisions are not directly applicable domestically. Justice/ConsumerProtection may implement conventionArticle20 amendments to liability limits and the unit of account by ordinance. Act commencement and treatyArticle17 German commencement remain separate. Source12 concerns the distinct1966 Austrian border roads along WalchenAche/Pittenbach and to Bächen/Riß valleys, not the Roßfeld road. It denies turnover-tax refunds for the stated road-maintenance/traffic-safety exports, retains conditional Berlin application and next-day Act commencement, and cites treatyArticle38(2), not RoßfeldArticle27(2). Missing convention/treaty text remains absent.\n\nSource11 preserves the historical Reich institutions and the family-entail foundation tax rule. Only income distributed to entitled family members subject to unlimited income-tax liability is disregarded for the foundation's corporation-tax assessment. Mediatised princely-house property, family entail, fief or ancestral estate conversion under dissolution law remains the prerequisite. The first applicable tax period under the1925 Act is not an invented calendar commencement date. Source14 identifies the disability-workshop qualification examination authority as the supreme Land authority responsible for workshop integration-assistance benefits OR its designated authority in the Land of examination. Hearing the Standing Committee and agreement with Education/Research differ; Bundesrat consent and first-day-of-next-month commencement remain.\n\nSource15 delegates to the Vocational Education Institute Secretary-General four distinct disciplinary powers: pay reduction up to the maximum, disciplinary court action, objection decisions only where he was competent for the contested decision, and powers over retired officials. Repeated section34 references, enabling versus operative subsections/sentences, the '(XXXX)' marker and May1,2002 date remain. Source16 separately delegates ForeignOffice travel-cost objection decisions and administrative-court representation to the Federal Office of Administration. Objection competence requires its own issued act OR refusal to issue an act; ForeignOffice reserves individual decisions and individual representation separately. It has effect from July1,2012; no general employment-litigation transfer is inferred.\n\nSource17 establishes the annex's objectives/principles as a federal spatial plan for flood protection across Land borders, retains all seven agreeing ministries in their historical names and September1,2021 commencement, and reproduces no omitted annex/table/note content. Exactly two original standalone comma SUP markers per language are preserved as source punctuation, never claimed as translated prose, numeric labels or newly supplied planning content. Source18 consents to the2008 Copenhagen Denmark fixed-Fehmarnbelt treaty. The German railway-authorisation exemption is conditional on Danish authorisation for the exact section6(1)sentence1no3 activities of an Article6 company. Both repeated section6 references, next-day Act commencement and treatyArticle23(2) announcement remain. No actual project contract, drawing or licence is copied.\n\nSources13/22/23 are distinct2019/2020/2021 farmer contribution/subsidy notices. General/accession monthly euro pairs are253/234,261/244 and258/245 respectively; subsidy tables are omitted, not calculated. The2019 enabling references have no letterb;2020/2021 retain both printed letterb references. The2017 section114 amendment for2019/2020 differs from the2020 amendment for2021. Source20 transfers only the Lühe waterway section from the Au-Mühle tailwater km0.00 to the Marschdamm Bridge north edge km0.26 in Horneburg to all four named recipients. Loss of federal general-traffic inland-waterway status, Aue associationnumber15 and two different named dyke associations remain; blank section2 stays blank, no missing repeal provision is invented.\n\nSource21 exempts only allowances paid under the applicable EuropeanSchools teaching-staff statute to directors/teachers at foreign schools established under the1962 protocol. It does not confer general personal immunity or exempt other income. The1947 UN convention,1954 Act,1980 recast,1969 Gazette reference and January1,1995 effect remain separate. No school statute or personal records are reproduced.\n\nEvery target preserves numbers, money/currency/frequency, boundaries, alternatives, negations, permissions, duties, exclusions, source roles/order, original omission positions and edition notices. Exact unchanged facts are separately classified from translated prose and structural labels. Initial failed numeric/wording bindings and superseded private drafts are preserved, while their final precise references/ordinals are separately selected; no published body changes occur. Full source-bound meaning inversions and structural/numeric/rights corruption checks must pass before admission. Publisher integrations, early local-host guard, shared stable banner, self-canonical/original/peer links and localized small gray LLM/unofficial notices remain mandatory."
+  },
+  "sourceOmissionCount": 1,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {},
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "7": "structural-whitespace",
+    "8": "source-identifier",
+    "11": "structural-whitespace",
+    "12": "source-identifier",
+    "15": "structural-whitespace",
+    "16": "source-identifier",
+    "19": "structural-whitespace",
+    "20": "source-identifier",
+    "23": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 9,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "Omissão do original",
+    "types": {
+      "fussnoten": "Notas editoriais",
+      "kommentar": "Notas editoriais",
+      "preformatted table": "Tabela ASCII ou formulário em caixa com várias células"
+    },
+    "body": "A parte original aqui identificada é omitida na íntegra, incluindo o seu texto. O texto original adjacente fora dessa parte é conservado. Este aviso não faz parte do texto normativo.",
+    "officialSourceLabel": "Original oficial"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-02/pt/de-gii-sichkvv-20120625150252-42ffd6fe4ef3.html",
+  "html": "pt/de-gii-sichkvv-20120625150252-42ffd6fe4ef3.html",
+  "sourceBoundNewShardNonlexicalLeaves": {},
+  "sourceBoundNewShardScopeChecks": {
+    "editionDateFields": 3,
+    "actualTranslatedLexicalLeafOccurrences": 5,
+    "sourceBoundMonetaryValueAndCurrencyChecks": 0,
+    "sourceBoundMonthlyPaymentNotAnnualChecks": 0,
+    "sourceBoundDecimalNotMagnitudeChanges": 0,
+    "sourceBoundPermissibleWeightBoundaryChecks": 0,
+    "sourceBoundExactTrafficSignIdentifierChecks": 0,
+    "sourceBoundWaterwayDistanceBoundaryChecks": 0,
+    "preservedHistoricalAddressContactFactsNotTranslatedProse": 0,
+    "preservedOriginalFootnoteCommaMarkersNotTranslatedProse": 0,
+    "sourceBoundLegalMeaningChecks": 1,
+    "preservedTerritorialProperNamesNotNewlyTranslated": 0,
+    "sourceBoundNonlexicalPreservationOccurrences": 0
+  },
+  "actualTranslatedLexicalLeafCount": 5,
+  "htmlSha256": "b74437d8f9b8539af4b6738f2f330d8468dabe8135204a59c0a0a2303ebf7539"
+}

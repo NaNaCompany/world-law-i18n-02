@@ -1,0 +1,376 @@
+{
+  "document": {
+    "id": "de-gii-besitzbek-20260506175755-ca559cbed32e",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Bekanntmachung über den Sitz des Bundeseisenbahnvermögens",
+    "inventoryTitle": "Bekanntmachung über den Sitz des Bundeseisenbahnvermögens",
+    "kind": "official-notice",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR228400999",
+    "sourceSlug": "besitzbek",
+    "revisionIdentifier": "BJNR228400999_20260506175755_ca559cbed32e",
+    "sourcePage": "https://www.gesetze-im-internet.de/besitzbek/",
+    "sourceData": "https://www.gesetze-im-internet.de/besitzbek/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "ca559cbed32e02c6438ab2012e630eb5ffaaf2a0d708d916c9a28da5cd002412",
+    "archiveSha256": "344f17d0b1378606c3e82c6463b229f69e07799443642946e80afabbf8183d8c",
+    "retrievedAt": "2026-12-13T13:05:04.279028+00:00",
+    "scopeAsOf": "2026-12-13T13:05:04.279028+00:00",
+    "originalExecutionDate": "1999-11-16",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175755",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175755; retrieved 2026-12-13T13:05:04.279028+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "ca559cbed32e02c6438ab2012e630eb5ffaaf2a0d708d916c9a28da5cd002412",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/besitzbek/",
+        "sourceNode": 13,
+        "subtreeSha256": "69d942abeac48adddf15149093a55648b31a08b0d858ee33c13931436363bc3d"
+      }
+    ],
+    "textSha256": "99c00795ce9830b40bfded8d48cfe2f4f3647a828ddfb5402570d7dc33106ec8",
+    "characters": 956,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "6970fec02e4bc9457a120c7f7872dda9ff0e8a4a0b835efaac7c175645bbe1c4",
+      "sourceLeafSequenceSha256": "162158e8eebc4400e652ff6bd482aadb6067f963fb2d14b64b4bf55268f51264",
+      "retainedLeafSequenceSha256": "48f1c74b37bc140b9157f2219fe43d4ec952f717063c5bcb78ab2380b3b47461",
+      "sourceTreeSha256": "d399d14b8b47702c3c2c1a412e1f9da20884352def3288318434b3f9efb8c789",
+      "textSha256": "99c00795ce9830b40bfded8d48cfe2f4f3647a828ddfb5402570d7dc33106ec8",
+      "characters": 956,
+      "sourceLeafCount": 23,
+      "retainedLeafCount": 22,
+      "sourceNodeCount": 39,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 2,
+        "metadaten": 2,
+        "jurabk": 2,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 2,
+        "text": 2,
+        "Content": 3,
+        "P": 3,
+        "fussnoten": 1,
+        "enbez": 1,
+        "BR": 2,
+        "DL": 1,
+        "DT": 1,
+        "DD": 1,
+        "LA": 9,
+        "ABWFORMAT": 1
+      }
+    },
+    "localPath": "world-laws/de-gii-besitzbek-20260506175755-ca559cbed32e.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-besitzbek-20260506175755-ca559cbed32e.html",
+    "editionIntent": "new-law",
+    "norms": 2,
+    "projection": {
+      "retainedLeaves": 22,
+      "retainedNodes": 36,
+      "outermostOmissions": 1,
+      "sourceLeaves": 23,
+      "sourceNodes": 39
+    },
+    "sourceLawTypeReview": {
+      "method": "Reviewed statutory/ordinance/official-notice title and official XML body; not an API legal-type enumeration",
+      "title": "Bekanntmachung über den Sitz des Bundeseisenbahnvermögens",
+      "sourceSha256": "ca559cbed32e02c6438ab2012e630eb5ffaaf2a0d708d916c9a28da5cd002412"
+    },
+    "retainedStatutoryBodyCharacters": 847,
+    "officialSourceExcerpt": false,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 733,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "retainedStatutoryBodySha256": "f78e7f481128b21ffdf74c5e40444773156569c868ceb22c3dae7e98c2efedc9",
+    "html": "world-laws/de-gii-besitzbek-20260506175755-ca559cbed32e.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+  "sourceHtmlSha256": "bbfd8de99ff589451841736e85392c7834b3489a948a8112169feaa36e1b18b3",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">official-notice</p><h1>Bekanntmachung über den Sitz des Bundeseisenbahnvermögens</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175755; retrieved 2026-12-13T13:05:04.279028+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/besitzbek/\">Official source</a></dd><dt>Edition</dt><dd>BJNR228400999_20260506175755_ca559cbed32e</dd><dt>XML build date</dt><dd>20260506175755</dd><dt>Retrieved</dt><dd>2026-12-13T13:05:04.279028+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1999-11-16</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>ca559cbed32e02c6438ab2012e630eb5ffaaf2a0d708d916c9a28da5cd002412</dd><dt>Retained text SHA-256</dt><dd>99c00795ce9830b40bfded8d48cfe2f4f3647a828ddfb5402570d7dc33106ec8</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175755&quot;,&quot;doknr&quot;:&quot;BJNR228400999&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175755&quot;,&quot;doknr&quot;:&quot;BJNR228400999&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175755&quot;,&quot;doknr&quot;:&quot;BJNR228400999&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175755&quot;,&quot;doknr&quot;:&quot;BJNR228400999&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BESitzBek</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1999-11-16</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1999, 2284</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Bekanntmachung über den Sitz des Bundeseisenbahnvermögens</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/besitzbek/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506175755&quot;,&quot;doknr&quot;:&quot;BJNR228400999BJNE000100310&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175755&quot;,&quot;doknr&quot;:&quot;BJNR228400999BJNE000100310&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">BESitzBek</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">(XXXX)</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Das Bundesministerium für Verkehr, Bau- und Wohnungswesen gibt gemäß § 9 Nr. 3 und § 7 Abs. 2 des Berlin/Bonn-Gesetzes vom 26. April 1994 (BGBl. I S. 918), von denen § 9 Nr. 3 durch Artikel 1 der Verordnung vom 21. September 1997 (BGBl. I S. 2390) geändert worden ist, in Verbindung mit der Bekanntmachung des Bundeskanzlers über die Sitzentscheidung der Bundesregierung vom 22. Juli 1999 (BGBl. I S. 1725) bekannt: </span><div data-dn=\"BR:24\" data-da=\"{}\"></div><span data-dl=\"10\">Die Hauptverwaltung des Bundeseisenbahnvermögens (BEV) wird mit Wirkung vom 6. Dezember 1999 ihren Sitz von Frankfurt am Main nach Bonn verlegen.</span><div data-dn=\"BR:25\" data-da=\"{}\"></div><span data-dl=\"11\">Nach dem Umzug gelten folgende Haus- und Postanschriften sowie Telefon-, Fax- und E-Mail-Verbindungen: </span><div data-dn=\"DL:26\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:27\" data-da=\"{}\"></div><div data-dn=\"DD:28\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:29\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"12\">Bundeseisenbahnvermögen</span></div><div data-dn=\"LA:30\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"13\">Hauptverwaltung</span></div><div data-dn=\"LA:31\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"14\">Kurt-Georg-Kiesinger Allee 2</span></div><div data-dn=\"LA:32\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"15\">53175 Bonn</span></div><div data-dn=\"LA:33\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"16\">Postfach 20 02 35</span></div><div data-dn=\"LA:34\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"17\">53132 Bonn</span></div><div data-dn=\"LA:35\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"18\">Telefon: 0228/3077-0</span></div><div data-dn=\"LA:36\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"19\">Telefax: 0228/3077-160</span></div><div data-dn=\"LA:37\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"20\">E-Mail: Poststelle.Bonn</span><div data-dn=\"ABWFORMAT:38\" data-da=\"{&quot;typ&quot;:&quot;A&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;A&quot;}</small></div><span data-dl=\"21\">(at)bev.bund.de</span></div></div></div></div></div></div></div></div><span data-dl=\"22\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175755&quot;,&quot;doknr&quot;:&quot;BJNR228400999&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175755&quot;,&quot;doknr&quot;:&quot;BJNR228400999&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175755&quot;,&quot;doknr&quot;:&quot;BJNR228400999&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175755&quot;,&quot;doknr&quot;:&quot;BJNR228400999&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BESitzBek</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1999-11-16</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1999, 2284</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Bekanntmachung über den Sitz des Bundeseisenbahnvermögens</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/besitzbek/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506175755&quot;,&quot;doknr&quot;:&quot;BJNR228400999BJNE000100310&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175755&quot;,&quot;doknr&quot;:&quot;BJNR228400999BJNE000100310&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">BESitzBek</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">(XXXX)</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Das Bundesministerium für Verkehr, Bau- und Wohnungswesen gibt gemäß § 9 Nr. 3 und § 7 Abs. 2 des Berlin/Bonn-Gesetzes vom 26. April 1994 (BGBl. I S. 918), von denen § 9 Nr. 3 durch Artikel 1 der Verordnung vom 21. September 1997 (BGBl. I S. 2390) geändert worden ist, in Verbindung mit der Bekanntmachung des Bundeskanzlers über die Sitzentscheidung der Bundesregierung vom 22. Juli 1999 (BGBl. I S. 1725) bekannt: </span><div data-dn=\"BR:24\" data-da=\"{}\"></div><span data-dl=\"10\">Die Hauptverwaltung des Bundeseisenbahnvermögens (BEV) wird mit Wirkung vom 6. Dezember 1999 ihren Sitz von Frankfurt am Main nach Bonn verlegen.</span><div data-dn=\"BR:25\" data-da=\"{}\"></div><span data-dl=\"11\">Nach dem Umzug gelten folgende Haus- und Postanschriften sowie Telefon-, Fax- und E-Mail-Verbindungen: </span><div data-dn=\"DL:26\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:27\" data-da=\"{}\"></div><div data-dn=\"DD:28\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:29\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"12\">Bundeseisenbahnvermögen</span></div><div data-dn=\"LA:30\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"13\">Hauptverwaltung</span></div><div data-dn=\"LA:31\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"14\">Kurt-Georg-Kiesinger Allee 2</span></div><div data-dn=\"LA:32\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"15\">53175 Bonn</span></div><div data-dn=\"LA:33\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"16\">Postfach 20 02 35</span></div><div data-dn=\"LA:34\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"17\">53132 Bonn</span></div><div data-dn=\"LA:35\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"18\">Telefon: 0228/3077-0</span></div><div data-dn=\"LA:36\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"19\">Telefax: 0228/3077-160</span></div><div data-dn=\"LA:37\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"20\">E-Mail: Poststelle.Bonn</span><div data-dn=\"ABWFORMAT:38\" data-da=\"{&quot;typ&quot;:&quot;A&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;A&quot;}</small></div><span data-dl=\"21\">(at)bev.bund.de</span></div></div></div></div></div></div></div></div><span data-dl=\"22\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175755&quot;,&quot;doknr&quot;:&quot;BJNR228400999&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175755&quot;,&quot;doknr&quot;:&quot;BJNR228400999&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175755&quot;,&quot;doknr&quot;:&quot;BJNR228400999&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175755&quot;,&quot;doknr&quot;:&quot;BJNR228400999&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BESitzBek</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1999-11-16</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1999, 2284</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Bekanntmachung über den Sitz des Bundeseisenbahnvermögens</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/besitzbek/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506175755&quot;,&quot;doknr&quot;:&quot;BJNR228400999BJNE000100310&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175755&quot;,&quot;doknr&quot;:&quot;BJNR228400999BJNE000100310&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">BESitzBek</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">(XXXX)</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Das Bundesministerium für Verkehr, Bau- und Wohnungswesen gibt gemäß § 9 Nr. 3 und § 7 Abs. 2 des Berlin/Bonn-Gesetzes vom 26. April 1994 (BGBl. I S. 918), von denen § 9 Nr. 3 durch Artikel 1 der Verordnung vom 21. September 1997 (BGBl. I S. 2390) geändert worden ist, in Verbindung mit der Bekanntmachung des Bundeskanzlers über die Sitzentscheidung der Bundesregierung vom 22. Juli 1999 (BGBl. I S. 1725) bekannt: </span><div data-dn=\"BR:24\" data-da=\"{}\"></div><span data-dl=\"10\">Die Hauptverwaltung des Bundeseisenbahnvermögens (BEV) wird mit Wirkung vom 6. Dezember 1999 ihren Sitz von Frankfurt am Main nach Bonn verlegen.</span><div data-dn=\"BR:25\" data-da=\"{}\"></div><span data-dl=\"11\">Nach dem Umzug gelten folgende Haus- und Postanschriften sowie Telefon-, Fax- und E-Mail-Verbindungen: </span><div data-dn=\"DL:26\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:27\" data-da=\"{}\"></div><div data-dn=\"DD:28\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:29\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"12\">Bundeseisenbahnvermögen</span></div><div data-dn=\"LA:30\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"13\">Hauptverwaltung</span></div><div data-dn=\"LA:31\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"14\">Kurt-Georg-Kiesinger Allee 2</span></div><div data-dn=\"LA:32\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"15\">53175 Bonn</span></div><div data-dn=\"LA:33\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"16\">Postfach 20 02 35</span></div><div data-dn=\"LA:34\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"17\">53132 Bonn</span></div><div data-dn=\"LA:35\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"18\">Telefon: 0228/3077-0</span></div><div data-dn=\"LA:36\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"19\">Telefax: 0228/3077-160</span></div><div data-dn=\"LA:37\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"20\">E-Mail: Poststelle.Bonn</span><div data-dn=\"ABWFORMAT:38\" data-da=\"{&quot;typ&quot;:&quot;A&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;A&quot;}</small></div><span data-dl=\"21\">(at)bev.bund.de</span></div></div></div></div></div></div></div></div><span data-dl=\"22\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "BESitzBek",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1999-11-16",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1999, 2284",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Bekanntmachung über den Sitz des Bundeseisenbahnvermögens",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 7,
+      "text": "BESitzBek",
+      "sourceParentNode": "jurabk:18",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 8,
+      "text": "(XXXX)",
+      "sourceParentNode": "enbez:19",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "Das Bundesministerium für Verkehr, Bau- und Wohnungswesen gibt gemäß § 9 Nr. 3 und § 7 Abs. 2 des Berlin/Bonn-Gesetzes vom 26. April 1994 (BGBl. I S. 918), von denen § 9 Nr. 3 durch Artikel 1 der Verordnung vom 21. September 1997 (BGBl. I S. 2390) geändert worden ist, in Verbindung mit der Bekanntmachung des Bundeskanzlers über die Sitzentscheidung der Bundesregierung vom 22. Juli 1999 (BGBl. I S. 1725) bekannt: ",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "Die Hauptverwaltung des Bundeseisenbahnvermögens (BEV) wird mit Wirkung vom 6. Dezember 1999 ihren Sitz von Frankfurt am Main nach Bonn verlegen.",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "Nach dem Umzug gelten folgende Haus- und Postanschriften sowie Telefon-, Fax- und E-Mail-Verbindungen: ",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "Bundeseisenbahnvermögen",
+      "sourceParentNode": "LA:29",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "Hauptverwaltung",
+      "sourceParentNode": "LA:30",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "Kurt-Georg-Kiesinger Allee 2",
+      "sourceParentNode": "LA:31",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "53175 Bonn",
+      "sourceParentNode": "LA:32",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "Postfach 20 02 35",
+      "sourceParentNode": "LA:33",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "53132 Bonn",
+      "sourceParentNode": "LA:34",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "Telefon: 0228/3077-0",
+      "sourceParentNode": "LA:35",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "Telefax: 0228/3077-160",
+      "sourceParentNode": "LA:36",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "E-Mail: Poststelle.Bonn",
+      "sourceParentNode": "LA:37",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "(at)bev.bund.de",
+      "sourceParentNode": "LA:37",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "ca559cbed32e02c6438ab2012e630eb5ffaaf2a0d708d916c9a28da5cd002412",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-besitzbek-20260506175755-ca559cbed32e.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "6970fec02e4bc9457a120c7f7872dda9ff0e8a4a0b835efaac7c175645bbe1c4",
+    "rawSourceXmlSha256": "ca559cbed32e02c6438ab2012e630eb5ffaaf2a0d708d916c9a28da5cd002412",
+    "sourceTreeSha256": "d399d14b8b47702c3c2c1a412e1f9da20884352def3288318434b3f9efb8c789",
+    "retainedLeafSequenceSha256": "48f1c74b37bc140b9157f2219fe43d4ec952f717063c5bcb78ab2380b3b47461",
+    "retainedTextSha256": "99c00795ce9830b40bfded8d48cfe2f4f3647a828ddfb5402570d7dc33106ec8",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch161-private-de-gii-besitzbek-20260506175755-ca559cbed32e/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 15
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-besitzbek-20260506175755-ca559cbed32e.html",
+    "httpStatus": 200,
+    "entitySha256": "773608ab67010b686fe26d313ee8f47177efd884634f3d277587efa9c64593fe",
+    "originEquivalentSha256": "bbfd8de99ff589451841736e85392c7834b3489a948a8112169feaa36e1b18b3",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-15T16:08:32.718979+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

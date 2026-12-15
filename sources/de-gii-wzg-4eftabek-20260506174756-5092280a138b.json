@@ -1,0 +1,495 @@
+{
+  "document": {
+    "id": "de-gii-wzg-4eftabek-20260506174756-5092280a138b",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-03",
+    "documentLanguage": "de",
+    "title": "Bekanntmachung zu § 4 des Warenzeichengesetzes",
+    "inventoryTitle": "Bekanntmachung zu § 4 des Warenzeichengesetzes",
+    "kind": "official-notice",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR004780968",
+    "sourceSlug": "wzg_4eftabek",
+    "revisionIdentifier": "BJNR004780968_20260506174756_5092280a138b",
+    "sourcePage": "https://www.gesetze-im-internet.de/wzg_4eftabek/",
+    "sourceData": "https://www.gesetze-im-internet.de/wzg_4eftabek/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "5092280a138b80e044693fa079ac03a3b3dcfc20031bb3ca69a0c034ff39f994",
+    "archiveSha256": "67e04dcdb8305571be1366ccda169035ab93303a478b9febefaa31ade80122c3",
+    "retrievedAt": "2026-12-13T22:58:17.412371+00:00",
+    "scopeAsOf": "2026-12-13T22:58:17.412371+00:00",
+    "originalExecutionDate": "1968-05-16",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506174756",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506174756; retrieved 2026-12-13T22:58:17.412371+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "5092280a138b80e044693fa079ac03a3b3dcfc20031bb3ca69a0c034ff39f994",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only own officially promulgated governmental law,ordinance,decree,decision/notice and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation. Execution,signature,governmental consent,source XML build/retrieval and commencement are distinct facts;present force not certified. Editorial annotations,external files,referenced private standards,figures,tables,formulas and reviewed compound pre layouts excluded at their source positions.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T22:57:43.157342+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T22:57:43.993160+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-version-note",
+        "position": "/dokumente/children/0/children/0/children/4",
+        "scope": "Entire official standangabe subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: standangabe omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/wzg_4eftabek/",
+        "sourceNode": 9,
+        "subtreeSha256": "ccdc9ccac64eff2bdd7683e6fd58cc2614edfd819a34ed389084c2fd67d9fbab"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/wzg_4eftabek/",
+        "sourceNode": 13,
+        "subtreeSha256": "7896106604077f266bacf289fcde3e31a9df8eab9dd46a46d92bf3f989e3e29d"
+      },
+      {
+        "type": "source-annotation",
+        "position": "/dokumente/children/6/children/1/children/0/children/0/children/0/children/0",
+        "scope": "Entire official noindex subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: noindex omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/wzg_4eftabek/",
+        "sourceNode": 41,
+        "subtreeSha256": "019c08250f073e7042ebb38ea93d751562c856f9239da5af33fe8e62769fdf03"
+      },
+      {
+        "type": "table",
+        "position": "/dokumente/children/6/children/1/children/0/children/0/children/0/children/2",
+        "scope": "Entire official table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: table omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/wzg_4eftabek/",
+        "sourceNode": 45,
+        "subtreeSha256": "f669e7712faf68f1444a952b9d24a073b3acef113565ae495a48ee93c11c44b3"
+      },
+      {
+        "type": "source-annotation",
+        "position": "/dokumente/children/6/children/1/children/0/children/0/children/0/children/4",
+        "scope": "Entire official noindex subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: noindex omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/wzg_4eftabek/",
+        "sourceNode": 123,
+        "subtreeSha256": "70c2a6ea590617907da3b65cc7c618ea4bd069069b1bbb78ac0c095795990890"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/6/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/wzg_4eftabek/",
+        "sourceNode": 133,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "be6f5108d3b1c6dd05936eb0876bc62bd9865b14c083210f07ccafb35b34e9aa",
+    "characters": 1185,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "19d21868b98551b5209e538e23a60372b1aad426817f0d86cc99f1396dc1fa5e",
+      "sourceLeafSequenceSha256": "afbe6ff9afe42b31915bbcb45d039c5de97bc7d561fcb9c6ef471d4c700c2458",
+      "retainedLeafSequenceSha256": "e2883f094c7bcf06d03f1f0917afd51f366acc1bf9da640c561b95d6e79b2351",
+      "sourceTreeSha256": "a2d35d894f5397e7c9c2f7f95d0ea5d12485e46d31c1014895138d0170916088",
+      "textSha256": "be6f5108d3b1c6dd05936eb0876bc62bd9865b14c083210f07ccafb35b34e9aa",
+      "characters": 1185,
+      "sourceLeafCount": 68,
+      "retainedLeafCount": 24,
+      "sourceNodeCount": 134,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 4,
+        "metadaten": 4,
+        "jurabk": 4,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "standangabe": 1,
+        "standtyp": 1,
+        "standkommentar": 1,
+        "textdaten": 4,
+        "fussnoten": 2,
+        "Content": 4,
+        "P": 5,
+        "enbez": 3,
+        "text": 3,
+        "noindex": 2,
+        "kommentar": 3,
+        "BR": 10,
+        "table": 1,
+        "tgroup": 1,
+        "colspec": 4,
+        "tbody": 1,
+        "row": 24,
+        "entry": 37,
+        "B": 9
+      }
+    },
+    "localPath": "world-laws/de-gii-wzg-4eftabek-20260506174756-5092280a138b.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-wzg-4eftabek-20260506174756-5092280a138b.html",
+    "editionIntent": "new-law",
+    "norms": 4,
+    "projection": {
+      "retainedLeaves": 24,
+      "retainedNodes": 43,
+      "outermostOmissions": 6,
+      "sourceLeaves": 68,
+      "sourceNodes": 134
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "wzg_4eftabek",
+      "title": "Bekanntmachung zu § 4 des Warenzeichengesetzes",
+      "sourceSha256": "5092280a138b80e044693fa079ac03a3b3dcfc20031bb3ca69a0c034ff39f994",
+      "kind": "official-notice",
+      "method": "Actual own official form/promulgation and source-bound operative issuing/dated consent/approval/publication for each exception.",
+      "evidence": [
+        {
+          "sourceSlug": "wzg_4eftabek",
+          "sourceSha256": "5092280a138b80e044693fa079ac03a3b3dcfc20031bb3ca69a0c034ff39f994",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Bekanntmachung zu § 4 des Warenzeichengesetzes",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "1968, 478"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual own promulgation,not a merely cited parent instrument. Body independently projected;missing or policy-excluded bodies differentiated separately."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "1968, 478"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only own officially promulgated governmental law,ordinance,decree,decision/notice and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation. Execution,signature,governmental consent,source XML build/retrieval and commencement are distinct facts;present force not certified. Editorial annotations,external files,referenced private standards,figures,tables,formulas and reviewed compound pre layouts excluded at their source positions.",
+      "factualHeadingNotice": null,
+      "partialHistoricalSourceNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1037,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 881,
+    "retainedStatutoryBodySha256": "a649784e0e7df2acf26fbcba23bfda934b62fe9deb73556afdd01f5d0df9bb7e",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-wzg-4eftabek-20260506174756-5092280a138b.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "43de64a9e4f6c80ffb1b5b23f28e98bb0af055ee",
+  "sourceHtmlSha256": "66ba01ffe133ab542ac6d2b65af844c125225f169bed4ca973eff20c93a64fc6",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">official-notice</p><h1>Bekanntmachung zu § 4 des Warenzeichengesetzes</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506174756; retrieved 2026-12-13T22:58:17.412371+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/wzg_4eftabek/\">Official source</a></dd><dt>Edition</dt><dd>BJNR004780968_20260506174756_5092280a138b</dd><dt>XML build date</dt><dd>20260506174756</dd><dt>Retrieved</dt><dd>2026-12-13T22:58:17.412371+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1968-05-16</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>5092280a138b80e044693fa079ac03a3b3dcfc20031bb3ca69a0c034ff39f994</dd><dt>Retained text SHA-256</dt><dd>be6f5108d3b1c6dd05936eb0876bc62bd9865b14c083210f07ccafb35b34e9aa</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">WZG§4EFTABek</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1968-05-16</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1968, 478</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Bekanntmachung zu § 4 des Warenzeichengesetzes</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4eftabek/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4eftabek/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968BJNE000100303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968BJNE000100303&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"9\">WZG§4EFTABek</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"10\">(XXXX)</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"11\">(1) Auf Grund des § 4 Abs. 2 Nr. 3a des Warenzeichengesetzes in der Fassung vom 2. Januar 1968 (Bundesgesetzbl. I S. 1, 29) wird bekanntgemacht, daß die in der Anlage wiedergegebenen Bezeichnungen und Kennzeichen der Europäischen Freihandelsassoziation sowie der Assoziation zwischen den Mitgliedstaaten der Europäischen Freihandelsassoziation und der Republik Finnland von der Eintragung als Warenzeichen ausgeschlossen sind.</span></div><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"12\">(2) Die Bekanntmachung ergeht im Anschluß an die Bekanntmachung vom 8. März 1968 (Bundesgesetzblatt I S. 212).</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:25\" data-da=\"{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968BJNE000900303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968BJNE000900303&quot;}</small><div data-dn=\"metadaten:26\" data-da=\"{}\"><div data-dn=\"jurabk:27\" data-da=\"{}\"><span data-dl=\"14\">WZG§4EFTABek</span></div><div data-dn=\"enbez:28\" data-da=\"{}\"><span data-dl=\"15\">Schlussformel</span></div></div><div data-dn=\"textdaten:29\" data-da=\"{}\"><div data-dn=\"text:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:31\" data-da=\"{}\"><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"16\">Der Bundesminister der Justiz</span></div></div></div></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968BJNE000201306&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968BJNE000201306&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"18\">WZG§4EFTABek</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"19\">Anlage</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"41\"><strong>Portal omission — noindex</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/0/children/0/children/0/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4eftabek/\">Official source</a></aside><div data-dn=\"BR:44\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"45\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/0/children/0/children/0/children/2</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4eftabek/\">Official source</a></aside><div data-dn=\"BR:122\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"123\"><strong>Portal omission — noindex</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/0/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4eftabek/\">Official source</a></aside><div data-dn=\"BR:127\" data-da=\"{}\"></div><span data-dl=\"61\">Die Bezeichnung Nr. 1 wird schwarz-weiß oder mit den Flaggen in den Nationalfarben benutzt.</span><div data-dn=\"BR:128\" data-da=\"{}\"></div><span data-dl=\"62\">Emblem No. 1 is used in black and white or with the flags shown in their national colours.</span><div data-dn=\"BR:129\" data-da=\"{}\"></div><span data-dl=\"63\">L&#x27;embleme No 1 est en usage en noir et blanc ou avec les drapeaux dans leurs couleurs nationales.</span><div data-dn=\"BR:130\" data-da=\"{}\"></div><span data-dl=\"64\">Die Bezeichnung Nr. 2 wird schwarz-weiß oder farbig benutzt.</span><div data-dn=\"BR:131\" data-da=\"{}\"></div><span data-dl=\"65\">Emblem No. 2 is used in black and white or in various colours.</span><div data-dn=\"BR:132\" data-da=\"{}\"></div><span data-dl=\"66\">L&#x27;embleme No 2 est en usage en noir et blanc ou en differentes couleurs.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"133\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4eftabek/\">Official source</a></aside></div></div><span data-dl=\"67\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">WZG§4EFTABek</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1968-05-16</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1968, 478</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Bekanntmachung zu § 4 des Warenzeichengesetzes</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4eftabek/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4eftabek/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968BJNE000100303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968BJNE000100303&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"9\">WZG§4EFTABek</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"10\">(XXXX)</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"11\">(1) Auf Grund des § 4 Abs. 2 Nr. 3a des Warenzeichengesetzes in der Fassung vom 2. Januar 1968 (Bundesgesetzbl. I S. 1, 29) wird bekanntgemacht, daß die in der Anlage wiedergegebenen Bezeichnungen und Kennzeichen der Europäischen Freihandelsassoziation sowie der Assoziation zwischen den Mitgliedstaaten der Europäischen Freihandelsassoziation und der Republik Finnland von der Eintragung als Warenzeichen ausgeschlossen sind.</span></div><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"12\">(2) Die Bekanntmachung ergeht im Anschluß an die Bekanntmachung vom 8. März 1968 (Bundesgesetzblatt I S. 212).</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:25\" data-da=\"{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968BJNE000900303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968BJNE000900303&quot;}</small><div data-dn=\"metadaten:26\" data-da=\"{}\"><div data-dn=\"jurabk:27\" data-da=\"{}\"><span data-dl=\"14\">WZG§4EFTABek</span></div><div data-dn=\"enbez:28\" data-da=\"{}\"><span data-dl=\"15\">Schlussformel</span></div></div><div data-dn=\"textdaten:29\" data-da=\"{}\"><div data-dn=\"text:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:31\" data-da=\"{}\"><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"16\">Der Bundesminister der Justiz</span></div></div></div></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968BJNE000201306&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968BJNE000201306&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"18\">WZG§4EFTABek</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"19\">Anlage</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"41\"><strong>Portal omission — noindex</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/0/children/0/children/0/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4eftabek/\">Official source</a></aside><div data-dn=\"BR:44\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"45\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/0/children/0/children/0/children/2</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4eftabek/\">Official source</a></aside><div data-dn=\"BR:122\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"123\"><strong>Portal omission — noindex</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/0/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4eftabek/\">Official source</a></aside><div data-dn=\"BR:127\" data-da=\"{}\"></div><span data-dl=\"61\">Die Bezeichnung Nr. 1 wird schwarz-weiß oder mit den Flaggen in den Nationalfarben benutzt.</span><div data-dn=\"BR:128\" data-da=\"{}\"></div><span data-dl=\"62\">Emblem No. 1 is used in black and white or with the flags shown in their national colours.</span><div data-dn=\"BR:129\" data-da=\"{}\"></div><span data-dl=\"63\">L&#x27;embleme No 1 est en usage en noir et blanc ou avec les drapeaux dans leurs couleurs nationales.</span><div data-dn=\"BR:130\" data-da=\"{}\"></div><span data-dl=\"64\">Die Bezeichnung Nr. 2 wird schwarz-weiß oder farbig benutzt.</span><div data-dn=\"BR:131\" data-da=\"{}\"></div><span data-dl=\"65\">Emblem No. 2 is used in black and white or in various colours.</span><div data-dn=\"BR:132\" data-da=\"{}\"></div><span data-dl=\"66\">L&#x27;embleme No 2 est en usage en noir et blanc ou en differentes couleurs.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"133\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4eftabek/\">Official source</a></aside></div></div><span data-dl=\"67\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">WZG§4EFTABek</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1968-05-16</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1968, 478</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Bekanntmachung zu § 4 des Warenzeichengesetzes</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4eftabek/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4eftabek/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968BJNE000100303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968BJNE000100303&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"9\">WZG§4EFTABek</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"10\">(XXXX)</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"11\">(1) Auf Grund des § 4 Abs. 2 Nr. 3a des Warenzeichengesetzes in der Fassung vom 2. Januar 1968 (Bundesgesetzbl. I S. 1, 29) wird bekanntgemacht, daß die in der Anlage wiedergegebenen Bezeichnungen und Kennzeichen der Europäischen Freihandelsassoziation sowie der Assoziation zwischen den Mitgliedstaaten der Europäischen Freihandelsassoziation und der Republik Finnland von der Eintragung als Warenzeichen ausgeschlossen sind.</span></div><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"12\">(2) Die Bekanntmachung ergeht im Anschluß an die Bekanntmachung vom 8. März 1968 (Bundesgesetzblatt I S. 212).</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:25\" data-da=\"{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968BJNE000900303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968BJNE000900303&quot;}</small><div data-dn=\"metadaten:26\" data-da=\"{}\"><div data-dn=\"jurabk:27\" data-da=\"{}\"><span data-dl=\"14\">WZG§4EFTABek</span></div><div data-dn=\"enbez:28\" data-da=\"{}\"><span data-dl=\"15\">Schlussformel</span></div></div><div data-dn=\"textdaten:29\" data-da=\"{}\"><div data-dn=\"text:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:31\" data-da=\"{}\"><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"16\">Der Bundesminister der Justiz</span></div></div></div></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968BJNE000201306&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174756&quot;,&quot;doknr&quot;:&quot;BJNR004780968BJNE000201306&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"18\">WZG§4EFTABek</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"19\">Anlage</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"41\"><strong>Portal omission — noindex</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/0/children/0/children/0/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4eftabek/\">Official source</a></aside><div data-dn=\"BR:44\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"45\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/0/children/0/children/0/children/2</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4eftabek/\">Official source</a></aside><div data-dn=\"BR:122\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"123\"><strong>Portal omission — noindex</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/0/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4eftabek/\">Official source</a></aside><div data-dn=\"BR:127\" data-da=\"{}\"></div><span data-dl=\"61\">Die Bezeichnung Nr. 1 wird schwarz-weiß oder mit den Flaggen in den Nationalfarben benutzt.</span><div data-dn=\"BR:128\" data-da=\"{}\"></div><span data-dl=\"62\">Emblem No. 1 is used in black and white or with the flags shown in their national colours.</span><div data-dn=\"BR:129\" data-da=\"{}\"></div><span data-dl=\"63\">L&#x27;embleme No 1 est en usage en noir et blanc ou avec les drapeaux dans leurs couleurs nationales.</span><div data-dn=\"BR:130\" data-da=\"{}\"></div><span data-dl=\"64\">Die Bezeichnung Nr. 2 wird schwarz-weiß oder farbig benutzt.</span><div data-dn=\"BR:131\" data-da=\"{}\"></div><span data-dl=\"65\">Emblem No. 2 is used in black and white or in various colours.</span><div data-dn=\"BR:132\" data-da=\"{}\"></div><span data-dl=\"66\">L&#x27;embleme No 2 est en usage en noir et blanc ou en differentes couleurs.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"133\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4eftabek/\">Official source</a></aside></div></div><span data-dl=\"67\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "WZG§4EFTABek",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1968-05-16",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1968, 478",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Bekanntmachung zu § 4 des Warenzeichengesetzes",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 8,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 9,
+      "text": "WZG§4EFTABek",
+      "sourceParentNode": "jurabk:18",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 10,
+      "text": "(XXXX)",
+      "sourceParentNode": "enbez:19",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "(1) Auf Grund des § 4 Abs. 2 Nr. 3a des Warenzeichengesetzes in der Fassung vom 2. Januar 1968 (Bundesgesetzbl. I S. 1, 29) wird bekanntgemacht, daß die in der Anlage wiedergegebenen Bezeichnungen und Kennzeichen der Europäischen Freihandelsassoziation sowie der Assoziation zwischen den Mitgliedstaaten der Europäischen Freihandelsassoziation und der Republik Finnland von der Eintragung als Warenzeichen ausgeschlossen sind.",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "(2) Die Bekanntmachung ergeht im Anschluß an die Bekanntmachung vom 8. März 1968 (Bundesgesetzblatt I S. 212).",
+      "sourceParentNode": "P:24",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 14,
+      "text": "WZG§4EFTABek",
+      "sourceParentNode": "jurabk:27",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 15,
+      "text": "Schlussformel",
+      "sourceParentNode": "enbez:28",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "Der Bundesminister der Justiz",
+      "sourceParentNode": "P:32",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 18,
+      "text": "WZG§4EFTABek",
+      "sourceParentNode": "jurabk:35",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 19,
+      "text": "Anlage",
+      "sourceParentNode": "enbez:36",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 61,
+      "text": "Die Bezeichnung Nr. 1 wird schwarz-weiß oder mit den Flaggen in den Nationalfarben benutzt.",
+      "sourceParentNode": "P:40",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 62,
+      "text": "Emblem No. 1 is used in black and white or with the flags shown in their national colours.",
+      "sourceParentNode": "P:40",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 63,
+      "text": "L'embleme No 1 est en usage en noir et blanc ou avec les drapeaux dans leurs couleurs nationales.",
+      "sourceParentNode": "P:40",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 64,
+      "text": "Die Bezeichnung Nr. 2 wird schwarz-weiß oder farbig benutzt.",
+      "sourceParentNode": "P:40",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 65,
+      "text": "Emblem No. 2 is used in black and white or in various colours.",
+      "sourceParentNode": "P:40",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 66,
+      "text": "L'embleme No 2 est en usage en noir et blanc ou en differentes couleurs.",
+      "sourceParentNode": "P:40",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 67,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "5092280a138b80e044693fa079ac03a3b3dcfc20031bb3ca69a0c034ff39f994",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated governmental law,ordinance,decree,decision/notice and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation. Execution,signature,governmental consent,source XML build/retrieval and commencement are distinct facts;present force not certified. Editorial annotations,external files,referenced private standards,figures,tables,formulas and reviewed compound pre layouts excluded at their source positions.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T22:57:43.157342+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T22:57:43.993160+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-wzg-4eftabek-20260506174756-5092280a138b.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "19d21868b98551b5209e538e23a60372b1aad426817f0d86cc99f1396dc1fa5e",
+    "rawSourceXmlSha256": "5092280a138b80e044693fa079ac03a3b3dcfc20031bb3ca69a0c034ff39f994",
+    "sourceTreeSha256": "a2d35d894f5397e7c9c2f7f95d0ea5d12485e46d31c1014895138d0170916088",
+    "retainedLeafSequenceSha256": "e2883f094c7bcf06d03f1f0917afd51f366acc1bf9da640c561b95d6e79b2351",
+    "retainedTextSha256": "be6f5108d3b1c6dd05936eb0876bc62bd9865b14c083210f07ccafb35b34e9aa",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch162-private-de-gii-wzg-4eftabek-20260506174756-5092280a138b/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 13
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-wzg-4eftabek-20260506174756-5092280a138b.html",
+    "httpStatus": 200,
+    "entitySha256": "9fc779d5a4efcb32eb8214bcaf00f1b418584eafadbfd45ff5d270a90b552012",
+    "originEquivalentSha256": "66ba01ffe133ab542ac6d2b65af844c125225f169bed4ca973eff20c93a64fc6",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-15T17:22:24.882898+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "sourceId": "de-gii-urkbefritav-20260827215502-55fe56a5797e",
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "bc3f064ad3476eba29597fd7449e49112af6f532",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-urkbefritav-20260827215502-55fe56a5797e.html",
+  "sourceHtmlSha256": "36478cb01056c61b7967e39fbccf156c92f1821923a0fe910cae3afe55bfd01f",
+  "sourceSha256": "55fe56a5797e723fc4a7ba26f26e3e4a1ae164b8c1cbcc765bcf4387ecaa3933",
+  "sourceTextSha256": "18987e384f025d51a8092aef184dfeb284065d5735a4511430c427a76a49bf8d",
+  "sourceLanguage": "de",
+  "targetLanguage": "ru",
+  "revisionIdentifier": "BJNR023530974_20260827215502_55fe56a5797e",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20260827215502; retrieved 2026-12-13T21:10:27.826830+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1974-09-24",
+  "sourceXmlBuildDate": "20260827215502",
+  "sourceRetrievalAt": "2026-12-13T21:10:27.826830+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "55fe56a5797e723fc4a7ba26f26e3e4a1ae164b8c1cbcc765bcf4387ecaa3933",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated law,ordinance,governmental decree/decision/notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation; source execution/build/retrieval facts do not certify commencement or present force. Editorial annotations,external files,referenced private standards,figures,tables,formulas and individually reviewed compound pre layouts excluded with source-position notices.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T21:12:24.154604+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T21:12:25.004494+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-urkbefritav-20260827215502-55fe56a5797e.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "f564b832a21ee62ad05cc3b48a849320e4dac00ac3ab8fcc1a6c411463627eb6",
+  "sourceLeafCount": 22,
+  "translatedLeafCount": 22,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-15T19:08:12.870012+00:00",
+  "verifiedAt": "2026-12-15T19:25:47.608907+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 22,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 5,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 5,
+      "en": 5,
+      "ja": 5,
+      "zh": 5,
+      "es": 5,
+      "fr": 5,
+      "ru": 5,
+      "pt": 5
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "preservedAlreadyTargetLanguageFragmentCounts": {
+      "ko": 0,
+      "en": 0,
+      "ja": 0,
+      "zh": 0,
+      "es": 0,
+      "fr": 0,
+      "ru": 0,
+      "pt": 0
+    },
+    "sourceStructuralMarkersNotLexicalTranslation": 0,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "preservedStandaloneNumericAmountFragmentsNotLexicalTranslation": 0,
+    "preservedOfficialAbbreviationFragmentsNotLexicalTranslation": 0,
+    "translatedStructuralLabelsNotLexicalTranslation": 4,
+    "actualPrivateDraftVerificationAt": "2026-12-15T19:06:19.022043+00:00",
+    "reviewScope": "Complete retained text of24 independently captured immutable published German source snapshots in exactly eight non-German language families. Source rawXML/tree/nodes/attributes/leaves, publication commits, identities, original canonical/revision and execution/build/retrieval dates, statutory roles, retained sequences and omission positions remain fixed. UrhG5(1) is scoped to official normative wording, not referenced private works, actual certificates, collective agreements, contracts, personal/taxpayer/health/registration records, artwork, flags or underlying organisation documents. Unofficial machine-unreviewed translations do not certify legal force, authenticity, currentness or independent human review.\n\nSource0 retains the historical1996 contribution freeze and1997 reduction. Increases through December31,1996 require approval of the necessary charter amendments before May10,1996, not on that date; deviating amendments are ineffective and the printed SocialCode sections are temporarily inapplicable. The exception is only for increases made strictly necessary solely by changed risk-adjustment obligations or claims. The January1997 reduction is0.4 percentage points, not0.4percent. Contribution-class rules correspondingly apply. No current health-insurance rate is inferred.\n\nSource1 entrusts only section27a(1) airport coordination to the exact Fluko company registered at FrankfurtamMain LocalCourt commercialregister SectionB number110551. Court type and company identity remain; managing-director appointment requires ministry agreement. February1,2018 commencement and simultaneous repeal of the1992 ordinance last amended in2011 remain distinct. Source2 equates specified miners-insurance examination certificates based on collective agreements in force March1981–May2004. Those dates qualify the agreements' validity, not certificate issue dates. The examination qualification, miners-insurance specialisation, Education agreement and MainCommittee consultation remain. No actual collective agreement or certificate is copied.\n\nSources3/6/8/9/15 are five different historical administrative delegations and are not blindly merged. Source3 is the GermanFederalPost Board's POSTDIENST assistance-benefit order, not today's DeutschePostAG. The1985 two different law versions/pages, explicit illness/birth/death assistance scope, company name including its source spacing, special-case representation reservation and next-day publication commencement remain. No own-issued-act restriction is added. Source6 concerns FederalChancellery travel costs and implementing administrative provisions. Objection competence requires the AdministrationOffice itself to have issued the act; unlike the ForeignOffice source, refusal to issue an act is not added. The two individual reservations, sections126/127 and April2011 effect remain.\n\nSource8 concerns HealthMinistry civil-service pay, collective pay and child benefit. It preserves both Widersprüche and Einsprüche with translated procedural labels and exact German terms. Competence is limited to cases in which the AdministrationOffice was competent to issue the act or reject the claim, not necessarily cases where it actually issued an act. Administrative-court personnel-cost matters, fiscal-court child-benefit proceedings and the individual representation reservation remain. Source9 instead delegates to the historical FederalOfficeofFinance, not the AdministrationOffice or current CentralTaxOffice. It requires that Office's own measure and ties representation to its objection competence. Publication-day entry differs from the other orders' next-day rule, and already filed objections/actions are excluded. Source15 Labour/SocialAffairs covers salary, office-holder remuneration, travel/relocation statutes and ordinances and federal assistance benefits; no unprinted own-issued-act restriction is added. Only representation is individually reserved; November2005 effect remains. Actual personnel/pay/medical records stay absent.\n\nSource4 consents to the1989 Patras supplementary protocol to the1958 Istanbul civil-status information convention. The dates and1961Gazette pages are distinct. The original publication of an official German translation is a statutory historical statement, not a claim that these LLM targets are official. Interior's general administrative rules require consultation with Justice and Bundesrat consent, not an invented interministerial agreement. Source11 separately consents to the2002 torture optional protocol signed by Germany in2006NewYork to the1984 convention. National-prevention tasks are split between a Land-established commission and Justice-established federal office according to competence; no actual inspection/prison records are reproduced. Each Act's next-day commencement and its own protocol commencement announcement remain separate, with Articles4 and28 respectively.\n\nSource7 consents to the2012 GlobalCropDiversityTrust seat agreement plus note-exchange declarations. Exemption of Article18 persons from compulsory social contributions is not a German-law provision excluding crediting child-rearing/consideration periods; it does not automatically certify anyone's pension entitlement. Article24(2) treaty entry and next-day Act entry remain distinct. Source20 is instead the2023 InternationalEU-LAKFoundation seat ordinance concerning Hamburg. HostStateAct Part2 Chapters2/3 privileges, immunities, exemptions and facilities are granted only to the agreement's extent. Ordinance entry is tied to German agreement entry, expiry to agreement expiry; both dates must be announced. The signing date is not an invented commencement date. Underlying seat agreements and private organisation documents remain absent.\n\nSource10 adjusts the disability compensatory levy and related amounts for2021. The levy-rate table is omitted. New rates apply to jobs unfilled from January2021 and first fall due in March2022 for2021. Transport co-payments are EUR91 for one year OR EUR46 for half a year for severely disabled persons. Childcare costs MAY be covered up to EUR180 per child per month, not automatically or annually. WorkshopCouncil federal-interest-representation transfer amount EUR1.81 has no unprinted monthly/per-member frequency. Repeated SGBIX and section references remain exact, with original Roman identifier IX retained alongside translated surrounding wording.\n\nSources12/22 are separate IsleofMan2009 shipping-enterprise and Panama2016 internationalship/aircraft income-tax agreements, with governments versus republic parties, different dates/places and Articles5/8 retained. Earlier assessments MUST be changed/revoked only insofar as the agreement applies before entry; assessment time-limit reopening is permitted only through the fourth calendar year following the entry calendar year, not indefinitely or for four years from the signing date. No actual assessment, tax benefit or missing treaty text is invented. Source13's1988 jurisdiction/enforcement convention was signed by Germany in Bern in1989. Consent is conditional on the objection in Protocol1 ArticleIV, not ordinary unconditional consent. The competent national authority is Justice/ConsumerProtection under Protocol2 Article2(1)sentence2. Deleted Articles3/4 remain deleted and the original Article2–4 split-commencement range is preserved; no missing provisions are reconstructed.\n\nSource14 is life-insurance guarantee-fund delegation to ProtektorLebensversicherungsAG, distinct from Medicator health insurance. Charter amendments require Finance approval, and InsuranceSupervisionAct13(1) remains unaffected. Ministry agreement and next-day entry remain. Source5 is the historical automotive-mechatronics training trial with only retained transitional provisions. Deleted3(1), training relationships begun by July31,2007, August2003 commencement and July2007 expiry EXCEPT3(2) remain; deleted sections are not supplied. Source18 distinguishes amended articles1–19 AND21–83 from the old-law transition covering1–83. October2020 application, old versions through December2019 and first registration before endSeptember2020 preserving old procedure beyond October1 remain. No current qualification entitlement is certified.\n\nSource16 is the historical EFTA/FinnishAssociation trademark notice. Printed1968 version, Article4(2)number3a registration prohibition and prior March1968 notice remain; Finland is not modernised into current EFTA membership. All six repeated German/English/French annex-description positions remain, with designation/emblem and colour wording preserved. Exactly four original already-target-language fragments are retained in English leaves62/65 and French63/66, full-source/full-language-map bound, separately counted and never claimed as newly translated wording. The German statutory body and all other fragments are actually translated into every target. Document language remains German and targets remain exactly eight non-German families. No generic foreign-language copy permission or absent emblem image/table restoration is added.\n\nSource17 is the historical registration-office support delegation, not an actual person-tracking operation. The1959 establishment Act,1956 registration measures,1957 decree and1958 publication remain separate. AdministrationOffice establishes a central office to SUPPORT registration authorities' location measures and replaces the earlier Interior administrative office; unchanged procedures and next-day Bundesanzeiger commencement remain. Senatoren in the LandInteriorMinisters context denotes executive Land-government members, not legislative upper-house members; the exact source term is retained with a translated executive-office gloss. The pre-admission initial mistranslation and Portuguese typo remain preserved as initial drafts, with a separate corrected selection. No private personal data is reproduced.\n\nSource19 authenticates the specified federal-authority/direct-federal-public-law documents under the1969 Italy treatyArticle2 and1974 Act, not the1975 Belgium agreementArticle3. ThirdTransitionAct1952section14 and ActArticle5 Berlin reference remain; dates and repeated references are not inferred or shortened. Source21 equates Hanau Academy certificates issued January2018 through endJuly2028 only according to the omitted occupation list; no individual matches or artistic works are reconstructed. The2028 expiry, consultation/agreement/consent distinctions and next-day commencement remain.\n\nSource23 retains the2026 standard-needs updating rates2.25percent and1.8percent as rates of change, not percentage-point reductions. Computed euro amounts would be below2025 amounts, so the statutory floor retains2025 amounts for January2026; the first-school-half-year partial amount follows correspondingly for calendar2026. Omitted annex amounts are not calculated. Dates, years, alternatives, negations, duties, powers, exclusions, boundaries and money units/frequencies require full semantic/numeric/corruption checks before admission. Every retained leaf and structural label is covered; unchanged source fragments are separately disclosed from actual prose translation. Publisher integrations, early localhost guard, shared stable banner, self-canonical/original/peer links and localized small gray LLM/unofficial notice remain mandatory."
+  },
+  "sourceOmissionCount": 1,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {},
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "7": "structural-whitespace",
+    "8": "source-identifier",
+    "11": "structural-whitespace",
+    "12": "source-identifier",
+    "15": "structural-whitespace",
+    "16": "source-identifier",
+    "19": "structural-whitespace",
+    "20": "source-identifier",
+    "23": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 9,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "Исключено из оригинала",
+    "types": {
+      "fussnoten": "Редакционные примечания",
+      "kommentar": "Редакционные примечания",
+      "preformatted table": "ASCII-таблица или рамочная многоячеечная форма"
+    },
+    "body": "Указанная здесь часть оригинала опущена полностью, включая её текст. Прилегающий текст оригинала за пределами этой части сохранён. Это уведомление не является нормативным текстом.",
+    "officialSourceLabel": "Официальный оригинал"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-02/ru/de-gii-urkbefritav-20260827215502-55fe56a5797e.html",
+  "html": "ru/de-gii-urkbefritav-20260827215502-55fe56a5797e.html",
+  "sourceBoundNewShardNonlexicalLeaves": {},
+  "sourceBoundNewShardScopeChecks": {
+    "editionDateFields": 3,
+    "actualTranslatedLexicalLeafOccurrences": 5,
+    "sourceBoundEmbeddedLiteralOccurrences": 0,
+    "sourceBoundConventionRomanArticleOccurrences": 0,
+    "sourceBoundDecimals": 0,
+    "sourceBoundMonetaryValueAndCurrencyChecks": 0,
+    "percentagePointNotPercentChecks": 0,
+    "percentNotPercentagePointChecks": 0,
+    "preservedAlreadyTargetLanguageOccurrencesNotNewlyTranslated": 0,
+    "sourceBoundLegalMeaningChecks": 1,
+    "preservedTerritorialProperNamesNotNewlyTranslated": 0,
+    "sourceBoundNonlexicalPreservationOccurrences": 0
+  },
+  "actualTranslatedLexicalLeafCount": 5,
+  "htmlSha256": "c6fd96a64fc489fce2170cebb0156148a24a2f256269eb02d2015d3339295b19"
+}

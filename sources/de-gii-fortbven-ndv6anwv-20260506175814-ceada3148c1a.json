@@ -1,0 +1,453 @@
+{
+  "document": {
+    "id": "de-gii-fortbven-ndv6anwv-20260506175814-ceada3148c1a",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-02",
+    "documentLanguage": "de",
+    "title": "Verordnung zur Anwendung der Sechsten Verordnung zur Änderung von Fortbildungsordnungen",
+    "inventoryTitle": "Verordnung zur Anwendung der Sechsten Verordnung zur Änderung von Fortbildungsordnungen",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR244000019",
+    "sourceSlug": "fortbven_ndv6anwv",
+    "revisionIdentifier": "BJNR244000019_20260506175814_ceada3148c1a",
+    "sourcePage": "https://www.gesetze-im-internet.de/fortbven_ndv6anwv/",
+    "sourceData": "https://www.gesetze-im-internet.de/fortbven_ndv6anwv/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "ceada3148c1a3cd6bfa0094bab5afc16eb300534c9d63bdda1d19b01d27246d8",
+    "archiveSha256": "81141b25b01a99e4c19f9450f20abcfcfc3c9c4ea49a5c44830cbb0939400640",
+    "retrievedAt": "2026-12-13T15:47:42.576745+00:00",
+    "scopeAsOf": "2026-12-13T15:47:42.576745+00:00",
+    "originalExecutionDate": "2019-12-09",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175814",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175814; retrieved 2026-12-13T15:47:42.576745+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "ceada3148c1a3cd6bfa0094bab5afc16eb300534c9d63bdda1d19b01d27246d8",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T15:54:12.732812+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T15:54:13.596672+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gg/art_53a.html",
+          "sha256": "d536d73a2149fa1a05c2d0334374ccef22e512f2364bf97babc6db2490d1412e",
+          "retrievedAt": "2026-12-13T15:54:14.442742+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gg/art_115d.html",
+          "sha256": "58d7c263dc0cd6764c01b467bd12ad013c22a583f6d7014abb5d8a81cd783359",
+          "retrievedAt": "2026-12-13T15:54:15.300449+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/seearbg/__108.html",
+          "sha256": "df715904d2907f0bd0c6cb6ad10774d594dd88968473264cb712a877715ffecd",
+          "retrievedAt": "2026-12-13T15:54:16.158511+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/fortbven_ndv6anwv/",
+        "sourceNode": 10,
+        "subtreeSha256": "f4d02d4c4dcafa6214d03263c36d56486ea5eb5ea4f1dac65c8d7cfae4974956"
+      }
+    ],
+    "textSha256": "f75f71c129527f00263bf38be7200b9a0c4b37c663f729ce405228b1dd285106",
+    "characters": 1378,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "075686ea99f4c18f4c91f20e45b37d91281691b269277cc987bfde705a0d4b2e",
+      "sourceLeafSequenceSha256": "9800799d68323725e903441ca8fc9294da905bb730714e3ace366aa738ef80f9",
+      "retainedLeafSequenceSha256": "9fd0ce576316a3f6794ad404cae7fdb363374782652478439a2a39b045922e3c",
+      "sourceTreeSha256": "7b9754cbab826eb5b81406d737045889c36b5d42952f666505ac598193593d1c",
+      "textSha256": "f75f71c129527f00263bf38be7200b9a0c4b37c663f729ce405228b1dd285106",
+      "characters": 1378,
+      "sourceLeafCount": 25,
+      "retainedLeafCount": 22,
+      "sourceNodeCount": 45,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 4,
+        "metadaten": 4,
+        "jurabk": 4,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 4,
+        "fussnoten": 1,
+        "Content": 4,
+        "P": 5,
+        "BR": 3,
+        "pre": 1,
+        "enbez": 3,
+        "titel": 3,
+        "text": 3
+      }
+    },
+    "localPath": "world-laws/de-gii-fortbven-ndv6anwv-20260506175814-ceada3148c1a.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-fortbven-ndv6anwv-20260506175814-ceada3148c1a.html",
+    "editionIntent": "new-law",
+    "norms": 4,
+    "projection": {
+      "retainedLeaves": 22,
+      "retainedNodes": 38,
+      "outermostOmissions": 1,
+      "sourceLeaves": 25,
+      "sourceNodes": 45
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "fortbven_ndv6anwv",
+      "title": "Verordnung zur Anwendung der Sechsten Verordnung zur Änderung von Fortbildungsordnungen",
+      "sourceSha256": "ceada3148c1a3cd6bfa0094bab5afc16eb300534c9d63bdda1d19b01d27246d8",
+      "kind": "ordinance",
+      "method": "Reviewed actual official own title, promulgation, statutory/constitutional adoption and government announcement/approval where needed; not an API type enum or a cited-word classifier.",
+      "evidence": [
+        {
+          "sourceSlug": "fortbven_ndv6anwv",
+          "sourceSha256": "ceada3148c1a3cd6bfa0094bab5afc16eb300534c9d63bdda1d19b01d27246d8",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Verordnung zur Anwendung der Sechsten Verordnung zur Änderung von Fortbildungsordnungen",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "2019, 2153, 2440"
+            }
+          ],
+          "scope": "Own official instrument title/form and actual promulgation citation reviewed; a cited Gesetz/Verordnung/Bekanntmachung does not replace the own leading form. Normative body independently projected."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "2019, 2153, 2440"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1055,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 902,
+    "retainedStatutoryBodySha256": "e9a819ad1463d72352e93da8c77bddcc10a02b0236e50249476b28c2125e1a05",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-fortbven-ndv6anwv-20260506175814-ceada3148c1a.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "d961bdde239c35b666b3f9f9c9413ec2359df8fe",
+  "sourceHtmlSha256": "915c9421b0c99be5cc9b57d5e2d4e4d3647241bfcfe69c9670a7144d0882e1ff",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung zur Anwendung der Sechsten Verordnung zur Änderung von Fortbildungsordnungen</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175814; retrieved 2026-12-13T15:47:42.576745+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/fortbven_ndv6anwv/\">Official source</a></dd><dt>Edition</dt><dd>BJNR244000019_20260506175814_ceada3148c1a</dd><dt>XML build date</dt><dd>20260506175814</dd><dt>Retrieved</dt><dd>2026-12-13T15:47:42.576745+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2019-12-09</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>ceada3148c1a3cd6bfa0094bab5afc16eb300534c9d63bdda1d19b01d27246d8</dd><dt>Retained text SHA-256</dt><dd>f75f71c129527f00263bf38be7200b9a0c4b37c663f729ce405228b1dd285106</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">FortbVenÄndV6AnwV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2019-12-09</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2019, 2153, 2440</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Anwendung der Sechsten Verordnung zur Änderung von Fortbildungsordnungen</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/fortbven_ndv6anwv/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019BJNE000100000&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"9\">FortbVenÄndV6AnwV</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"10\">§ 1</span></div><div data-dn=\"titel:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"11\">Anwendung geänderter Fortbildungsordnungen</span></div></div><div data-dn=\"textdaten:22\" data-da=\"{}\"><div data-dn=\"text:23\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:24\" data-da=\"{}\"><div data-dn=\"P:25\" data-da=\"{}\"><span data-dl=\"12\">Die durch die Artikel 1 bis 19 und 21 bis 83 der Sechsten Verordnung zur Änderung von Fortbildungsordnungen vom 9. Dezember 2019 (BGBl. I S. 2153) geänderten Vorschriften der dort bezeichneten Fortbildungsordnungen sind ab dem 1. Oktober 2020 anzuwenden.</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:26\" data-da=\"{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019BJNE000200000&quot;}</small><div data-dn=\"metadaten:27\" data-da=\"{}\"><div data-dn=\"jurabk:28\" data-da=\"{}\"><span data-dl=\"14\">FortbVenÄndV6AnwV</span></div><div data-dn=\"enbez:29\" data-da=\"{}\"><span data-dl=\"15\">§ 2</span></div><div data-dn=\"titel:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"16\">Anwendung der Floristmeister-Fortbildungsprüfungsverordnung</span></div></div><div data-dn=\"textdaten:31\" data-da=\"{}\"><div data-dn=\"text:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:33\" data-da=\"{}\"><div data-dn=\"P:34\" data-da=\"{}\"><span data-dl=\"17\">Die Floristmeister-Fortbildungsprüfungsverordnung vom 9. Dezember 2019 (BGBl. I S. 2153, 2223) ist ab dem 1. Oktober 2020 anzuwenden.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:35\" data-da=\"{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019BJNE000300000&quot;}</small><div data-dn=\"metadaten:36\" data-da=\"{}\"><div data-dn=\"jurabk:37\" data-da=\"{}\"><span data-dl=\"19\">FortbVenÄndV6AnwV</span></div><div data-dn=\"enbez:38\" data-da=\"{}\"><span data-dl=\"20\">§ 3</span></div><div data-dn=\"titel:39\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"21\">Anwendung alten Rechts</span></div></div><div data-dn=\"textdaten:40\" data-da=\"{}\"><div data-dn=\"text:41\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:42\" data-da=\"{}\"><div data-dn=\"P:43\" data-da=\"{}\"><span data-dl=\"22\">(1) Bis zum Ablauf des 30. September 2020 sind die in den Artikeln 1 bis 83 der Sechsten Verordnung zur Änderung von Fortbildungsordnungen bezeichneten Verordnungen jeweils in ihrer bis zum Ablauf des 16. Dezember 2019 geltenden oder angewandten Fassung weiter anzuwenden.</span></div><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"23\">(2) Hat sich eine zu prüfende Person vor Ablauf des 30. September 2020 erstmals für eine Prüfung nach den in den Artikeln 1 bis 83 der Sechsten Verordnung zur Änderung von Fortbildungsordnungen bezeichneten Fortbildungsordnungen angemeldet, sind auf das Prüfungsverfahren auch über den 1. Oktober 2020 hinaus die Vorschriften anzuwenden, die bis zum Ablauf des 30. September 2020 anwendbar waren.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">FortbVenÄndV6AnwV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2019-12-09</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2019, 2153, 2440</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Anwendung der Sechsten Verordnung zur Änderung von Fortbildungsordnungen</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/fortbven_ndv6anwv/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019BJNE000100000&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"9\">FortbVenÄndV6AnwV</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"10\">§ 1</span></div><div data-dn=\"titel:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"11\">Anwendung geänderter Fortbildungsordnungen</span></div></div><div data-dn=\"textdaten:22\" data-da=\"{}\"><div data-dn=\"text:23\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:24\" data-da=\"{}\"><div data-dn=\"P:25\" data-da=\"{}\"><span data-dl=\"12\">Die durch die Artikel 1 bis 19 und 21 bis 83 der Sechsten Verordnung zur Änderung von Fortbildungsordnungen vom 9. Dezember 2019 (BGBl. I S. 2153) geänderten Vorschriften der dort bezeichneten Fortbildungsordnungen sind ab dem 1. Oktober 2020 anzuwenden.</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:26\" data-da=\"{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019BJNE000200000&quot;}</small><div data-dn=\"metadaten:27\" data-da=\"{}\"><div data-dn=\"jurabk:28\" data-da=\"{}\"><span data-dl=\"14\">FortbVenÄndV6AnwV</span></div><div data-dn=\"enbez:29\" data-da=\"{}\"><span data-dl=\"15\">§ 2</span></div><div data-dn=\"titel:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"16\">Anwendung der Floristmeister-Fortbildungsprüfungsverordnung</span></div></div><div data-dn=\"textdaten:31\" data-da=\"{}\"><div data-dn=\"text:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:33\" data-da=\"{}\"><div data-dn=\"P:34\" data-da=\"{}\"><span data-dl=\"17\">Die Floristmeister-Fortbildungsprüfungsverordnung vom 9. Dezember 2019 (BGBl. I S. 2153, 2223) ist ab dem 1. Oktober 2020 anzuwenden.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:35\" data-da=\"{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019BJNE000300000&quot;}</small><div data-dn=\"metadaten:36\" data-da=\"{}\"><div data-dn=\"jurabk:37\" data-da=\"{}\"><span data-dl=\"19\">FortbVenÄndV6AnwV</span></div><div data-dn=\"enbez:38\" data-da=\"{}\"><span data-dl=\"20\">§ 3</span></div><div data-dn=\"titel:39\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"21\">Anwendung alten Rechts</span></div></div><div data-dn=\"textdaten:40\" data-da=\"{}\"><div data-dn=\"text:41\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:42\" data-da=\"{}\"><div data-dn=\"P:43\" data-da=\"{}\"><span data-dl=\"22\">(1) Bis zum Ablauf des 30. September 2020 sind die in den Artikeln 1 bis 83 der Sechsten Verordnung zur Änderung von Fortbildungsordnungen bezeichneten Verordnungen jeweils in ihrer bis zum Ablauf des 16. Dezember 2019 geltenden oder angewandten Fassung weiter anzuwenden.</span></div><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"23\">(2) Hat sich eine zu prüfende Person vor Ablauf des 30. September 2020 erstmals für eine Prüfung nach den in den Artikeln 1 bis 83 der Sechsten Verordnung zur Änderung von Fortbildungsordnungen bezeichneten Fortbildungsordnungen angemeldet, sind auf das Prüfungsverfahren auch über den 1. Oktober 2020 hinaus die Vorschriften anzuwenden, die bis zum Ablauf des 30. September 2020 anwendbar waren.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">FortbVenÄndV6AnwV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2019-12-09</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2019, 2153, 2440</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Anwendung der Sechsten Verordnung zur Änderung von Fortbildungsordnungen</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/fortbven_ndv6anwv/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019BJNE000100000&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"9\">FortbVenÄndV6AnwV</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"10\">§ 1</span></div><div data-dn=\"titel:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"11\">Anwendung geänderter Fortbildungsordnungen</span></div></div><div data-dn=\"textdaten:22\" data-da=\"{}\"><div data-dn=\"text:23\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:24\" data-da=\"{}\"><div data-dn=\"P:25\" data-da=\"{}\"><span data-dl=\"12\">Die durch die Artikel 1 bis 19 und 21 bis 83 der Sechsten Verordnung zur Änderung von Fortbildungsordnungen vom 9. Dezember 2019 (BGBl. I S. 2153) geänderten Vorschriften der dort bezeichneten Fortbildungsordnungen sind ab dem 1. Oktober 2020 anzuwenden.</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:26\" data-da=\"{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019BJNE000200000&quot;}</small><div data-dn=\"metadaten:27\" data-da=\"{}\"><div data-dn=\"jurabk:28\" data-da=\"{}\"><span data-dl=\"14\">FortbVenÄndV6AnwV</span></div><div data-dn=\"enbez:29\" data-da=\"{}\"><span data-dl=\"15\">§ 2</span></div><div data-dn=\"titel:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"16\">Anwendung der Floristmeister-Fortbildungsprüfungsverordnung</span></div></div><div data-dn=\"textdaten:31\" data-da=\"{}\"><div data-dn=\"text:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:33\" data-da=\"{}\"><div data-dn=\"P:34\" data-da=\"{}\"><span data-dl=\"17\">Die Floristmeister-Fortbildungsprüfungsverordnung vom 9. Dezember 2019 (BGBl. I S. 2153, 2223) ist ab dem 1. Oktober 2020 anzuwenden.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:35\" data-da=\"{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175814&quot;,&quot;doknr&quot;:&quot;BJNR244000019BJNE000300000&quot;}</small><div data-dn=\"metadaten:36\" data-da=\"{}\"><div data-dn=\"jurabk:37\" data-da=\"{}\"><span data-dl=\"19\">FortbVenÄndV6AnwV</span></div><div data-dn=\"enbez:38\" data-da=\"{}\"><span data-dl=\"20\">§ 3</span></div><div data-dn=\"titel:39\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"21\">Anwendung alten Rechts</span></div></div><div data-dn=\"textdaten:40\" data-da=\"{}\"><div data-dn=\"text:41\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:42\" data-da=\"{}\"><div data-dn=\"P:43\" data-da=\"{}\"><span data-dl=\"22\">(1) Bis zum Ablauf des 30. September 2020 sind die in den Artikeln 1 bis 83 der Sechsten Verordnung zur Änderung von Fortbildungsordnungen bezeichneten Verordnungen jeweils in ihrer bis zum Ablauf des 16. Dezember 2019 geltenden oder angewandten Fassung weiter anzuwenden.</span></div><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"23\">(2) Hat sich eine zu prüfende Person vor Ablauf des 30. September 2020 erstmals für eine Prüfung nach den in den Artikeln 1 bis 83 der Sechsten Verordnung zur Änderung von Fortbildungsordnungen bezeichneten Fortbildungsordnungen angemeldet, sind auf das Prüfungsverfahren auch über den 1. Oktober 2020 hinaus die Vorschriften anzuwenden, die bis zum Ablauf des 30. September 2020 anwendbar waren.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "FortbVenÄndV6AnwV",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "2019-12-09",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "2019, 2153, 2440",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Verordnung zur Anwendung der Sechsten Verordnung zur Änderung von Fortbildungsordnungen",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 8,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 9,
+      "text": "FortbVenÄndV6AnwV",
+      "sourceParentNode": "jurabk:19",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 10,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:20",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "Anwendung geänderter Fortbildungsordnungen",
+      "sourceParentNode": "titel:21",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "Die durch die Artikel 1 bis 19 und 21 bis 83 der Sechsten Verordnung zur Änderung von Fortbildungsordnungen vom 9. Dezember 2019 (BGBl. I S. 2153) geänderten Vorschriften der dort bezeichneten Fortbildungsordnungen sind ab dem 1. Oktober 2020 anzuwenden.",
+      "sourceParentNode": "P:25",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 14,
+      "text": "FortbVenÄndV6AnwV",
+      "sourceParentNode": "jurabk:28",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 15,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:29",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "Anwendung der Floristmeister-Fortbildungsprüfungsverordnung",
+      "sourceParentNode": "titel:30",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "Die Floristmeister-Fortbildungsprüfungsverordnung vom 9. Dezember 2019 (BGBl. I S. 2153, 2223) ist ab dem 1. Oktober 2020 anzuwenden.",
+      "sourceParentNode": "P:34",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 19,
+      "text": "FortbVenÄndV6AnwV",
+      "sourceParentNode": "jurabk:37",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 20,
+      "text": "§ 3",
+      "sourceParentNode": "enbez:38",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "Anwendung alten Rechts",
+      "sourceParentNode": "titel:39",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "(1) Bis zum Ablauf des 30. September 2020 sind die in den Artikeln 1 bis 83 der Sechsten Verordnung zur Änderung von Fortbildungsordnungen bezeichneten Verordnungen jeweils in ihrer bis zum Ablauf des 16. Dezember 2019 geltenden oder angewandten Fassung weiter anzuwenden.",
+      "sourceParentNode": "P:43",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "(2) Hat sich eine zu prüfende Person vor Ablauf des 30. September 2020 erstmals für eine Prüfung nach den in den Artikeln 1 bis 83 der Sechsten Verordnung zur Änderung von Fortbildungsordnungen bezeichneten Fortbildungsordnungen angemeldet, sind auf das Prüfungsverfahren auch über den 1. Oktober 2020 hinaus die Vorschriften anzuwenden, die bis zum Ablauf des 30. September 2020 anwendbar waren.",
+      "sourceParentNode": "P:44",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "ceada3148c1a3cd6bfa0094bab5afc16eb300534c9d63bdda1d19b01d27246d8",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T15:54:12.732812+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T15:54:13.596672+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_53a.html",
+        "sha256": "d536d73a2149fa1a05c2d0334374ccef22e512f2364bf97babc6db2490d1412e",
+        "retrievedAt": "2026-12-13T15:54:14.442742+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_115d.html",
+        "sha256": "58d7c263dc0cd6764c01b467bd12ad013c22a583f6d7014abb5d8a81cd783359",
+        "retrievedAt": "2026-12-13T15:54:15.300449+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/seearbg/__108.html",
+        "sha256": "df715904d2907f0bd0c6cb6ad10774d594dd88968473264cb712a877715ffecd",
+        "retrievedAt": "2026-12-13T15:54:16.158511+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-fortbven-ndv6anwv-20260506175814-ceada3148c1a.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "075686ea99f4c18f4c91f20e45b37d91281691b269277cc987bfde705a0d4b2e",
+    "rawSourceXmlSha256": "ceada3148c1a3cd6bfa0094bab5afc16eb300534c9d63bdda1d19b01d27246d8",
+    "sourceTreeSha256": "7b9754cbab826eb5b81406d737045889c36b5d42952f666505ac598193593d1c",
+    "retainedLeafSequenceSha256": "9fd0ce576316a3f6794ad404cae7fdb363374782652478439a2a39b045922e3c",
+    "retainedTextSha256": "f75f71c129527f00263bf38be7200b9a0c4b37c663f729ce405228b1dd285106",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch162-private-de-gii-fortbven-ndv6anwv-20260506175814-ceada3148c1a/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 11
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-fortbven-ndv6anwv-20260506175814-ceada3148c1a.html",
+    "httpStatus": 200,
+    "entitySha256": "ec659a4b1508d23538144549790b95c900f6f6aacd2f61c98d655f8c0796a811",
+    "originEquivalentSha256": "915c9421b0c99be5cc9b57d5e2d4e4d3647241bfcfe69c9670a7144d0882e1ff",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-15T17:22:31.532986+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

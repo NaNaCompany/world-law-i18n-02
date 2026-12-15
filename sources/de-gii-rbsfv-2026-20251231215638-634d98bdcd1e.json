@@ -1,0 +1,459 @@
+{
+  "document": {
+    "id": "de-gii-rbsfv-2026-20251231215638-634d98bdcd1e",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-02",
+    "documentLanguage": "de",
+    "title": "Verordnung zur Bestimmung der für die Fortschreibung der Regelbedarfsstufen nach § 28a und für die Fortschreibung des Teilbetrags nach § 34 Absatz 3a Satz 1 des Zwölften Buches Sozialgesetzbuch maßgeblichen Prozentsätze sowie zur Ergänzung der Anlage zu §§ 28 und 34 des Zwölften Buches Sozialgesetzbuch für das Jahr 2026",
+    "inventoryTitle": "Verordnung zur Bestimmung der für die Fortschreibung der Regelbedarfsstufen nach § 28a und für die Fortschreibung des Teilbetrags nach § 34 Absatz 3a Satz 1 des Zwölften Buches Sozialgesetzbuch maßgeblichen Prozentsätze sowie zur Ergänzung der Anlage zu §§ 28 und 34 des Zwölften Buches Sozialgesetzbuch für das Jahr 2026",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR0F30B0025",
+    "sourceSlug": "rbsfv_2026",
+    "revisionIdentifier": "BJNR0F30B0025_20251231215638_634d98bdcd1e",
+    "sourcePage": "https://www.gesetze-im-internet.de/rbsfv_2026/",
+    "sourceData": "https://www.gesetze-im-internet.de/rbsfv_2026/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "634d98bdcd1e08c8e009ed13bda0915464a5378d352100d4b96f7db08d0fca34",
+    "archiveSha256": "56a8c82e7a5a6f02b3397be867681e855e96aa3643a1e7ee9532497897747d28",
+    "retrievedAt": "2026-12-13T18:25:43.064041+00:00",
+    "scopeAsOf": "2026-12-13T18:25:43.064041+00:00",
+    "originalExecutionDate": "2025-10-17",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20251231215638",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20251231215638; retrieved 2026-12-13T18:25:43.064041+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "634d98bdcd1e08c8e009ed13bda0915464a5378d352100d4b96f7db08d0fca34",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Exact officially promulgated law, ordinance, governmental decree/decision or notice wording and factual identifiers only under UrhG section5(1). Editorial/version annotations, all structured figures/tables/formulas, reviewed pre layouts, external files and referenced private standards excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T18:24:54.921870+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T18:24:55.764004+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/rbsfv_2026/",
+        "sourceNode": 12,
+        "subtreeSha256": "3a9b4e40d53196f066ea648ebac7638e4967b9d1c607271f253a13505c95df89"
+      },
+      {
+        "type": "table",
+        "position": "/dokumente/children/4/children/1/children/0/children/0/children/0/children/0",
+        "scope": "Entire official table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: table omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/rbsfv_2026/",
+        "sourceNode": 39,
+        "subtreeSha256": "b1ec84e93556cda2d7890bc5b318038ba150dd4c68f4eb337698a44904524c9e"
+      },
+      {
+        "type": "table",
+        "position": "/dokumente/children/6/children/1/children/0/children/0/children/0/children/0",
+        "scope": "Entire official table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: table omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/rbsfv_2026/",
+        "sourceNode": 82,
+        "subtreeSha256": "c6791d0d0aa6f77d5ede252f7be99494385887c0e073b342e7e2614dd1c58b13"
+      }
+    ],
+    "textSha256": "32464c8725550fcbc7a23b90fdcc2ad0792d47df35ef24102176f254cda25891",
+    "characters": 1697,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "eadb9a2bba0eb49b47db5422c7aa6eb5c753e53d1c646ca2e943d67cbebf5b2c",
+      "sourceLeafSequenceSha256": "ac9f6e3b698f93f8d8d86cfe4fe871f3cbca8b7ea937f850ac6b0217c9edb737",
+      "retainedLeafSequenceSha256": "946fa3e7dcd1ad8233d43d6b29e20e41625b446c153b3c79acfe133947f9c8eb",
+      "sourceTreeSha256": "4536719bf5f3f61cd13321529ae509e872dc4938445e9fc1a198868818931604",
+      "textSha256": "32464c8725550fcbc7a23b90fdcc2ad0792d47df35ef24102176f254cda25891",
+      "characters": 1697,
+      "sourceLeafCount": 60,
+      "retainedLeafCount": 23,
+      "sourceNodeCount": 104,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 4,
+        "metadaten": 4,
+        "jurabk": 4,
+        "amtabk": 1,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "kurzue": 1,
+        "langue": 1,
+        "textdaten": 4,
+        "fussnoten": 1,
+        "Content": 4,
+        "P": 6,
+        "BR": 15,
+        "pre": 1,
+        "enbez": 3,
+        "titel": 3,
+        "text": 3,
+        "table": 2,
+        "Title": 2,
+        "tgroup": 2,
+        "colspec": 10,
+        "thead": 2,
+        "row": 4,
+        "entry": 20,
+        "tbody": 2
+      }
+    },
+    "localPath": "world-laws/de-gii-rbsfv-2026-20251231215638-634d98bdcd1e.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-rbsfv-2026-20251231215638-634d98bdcd1e.html",
+    "editionIntent": "new-law",
+    "norms": 4,
+    "projection": {
+      "retainedLeaves": 23,
+      "retainedNodes": 41,
+      "outermostOmissions": 3,
+      "sourceLeaves": 60,
+      "sourceNodes": 104
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "rbsfv_2026",
+      "title": "Verordnung zur Bestimmung der für die Fortschreibung der Regelbedarfsstufen nach § 28a und für die Fortschreibung des Teilbetrags nach § 34 Absatz 3a Satz 1 des Zwölften Buches Sozialgesetzbuch maßgeblichen Prozentsätze sowie zur Ergänzung der Anlage zu §§ 28 und 34 des Zwölften Buches Sozialgesetzbuch für das Jahr 2026",
+      "sourceSha256": "634d98bdcd1e08c8e009ed13bda0915464a5378d352100d4b96f7db08d0fca34",
+      "kind": "ordinance",
+      "method": "Own actual official form/promulgation and source-bound operative issuing/adoption/application evidence, with absent unknown forms restricted to factual bibliographic headings.",
+      "evidence": [
+        {
+          "sourceSlug": "rbsfv_2026",
+          "sourceSha256": "634d98bdcd1e08c8e009ed13bda0915464a5378d352100d4b96f7db08d0fca34",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Verordnung zur Bestimmung der für die Fortschreibung der Regelbedarfsstufen nach § 28a und für die Fortschreibung des Teilbetrags nach § 34 Absatz 3a Satz 1 des Zwölften Buches Sozialgesetzbuch maßgeblichen Prozentsätze sowie zur Ergänzung der Anlage zu §§ 28 und 34 des Zwölften Buches Sozialgesetzbuch für das Jahr 2026",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl. I",
+              "citation": "2025, Nr. 243"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual official promulgation, with actual supplied body independently projected and absent bodies separately labelled. No inference from merely cited instrument."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl. I",
+          "citation": "2025, Nr. 243"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Exact officially promulgated law, ordinance, governmental decree/decision or notice wording and factual identifiers only under UrhG section5(1). Editorial/version annotations, all structured figures/tables/formulas, reviewed pre layouts, external files and referenced private standards excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1072,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 921,
+    "retainedStatutoryBodySha256": "3e824e7e5e0ba5c2c54056657b5b5b92cef4fd23f8024414a3a8ee7742ad57ad",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-rbsfv-2026-20251231215638-634d98bdcd1e.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 6,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "4c0c8cc241ab31d12386f0fd852c2f922571cd06",
+  "sourceHtmlSha256": "65eea0871c2e433dbc7b0f0e37acb5835ef01da50951d0cf7e6a717910e4df6f",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung zur Bestimmung der für die Fortschreibung der Regelbedarfsstufen nach § 28a und für die Fortschreibung des Teilbetrags nach § 34 Absatz 3a Satz 1 des Zwölften Buches Sozialgesetzbuch maßgeblichen Prozentsätze sowie zur Ergänzung der Anlage zu §§ 28 und 34 des Zwölften Buches Sozialgesetzbuch für das Jahr 2026</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20251231215638; retrieved 2026-12-13T18:25:43.064041+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/rbsfv_2026/\">Official source</a></dd><dt>Edition</dt><dd>BJNR0F30B0025_20251231215638_634d98bdcd1e</dd><dt>XML build date</dt><dd>20251231215638</dd><dt>Retrieved</dt><dd>2026-12-13T18:25:43.064041+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2025-10-17</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>634d98bdcd1e08c8e009ed13bda0915464a5378d352100d4b96f7db08d0fca34</dd><dt>Retained text SHA-256</dt><dd>32464c8725550fcbc7a23b90fdcc2ad0792d47df35ef24102176f254cda25891</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">RBSFV 2026</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">RBSFV 2026</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2025-10-17</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl. I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2025, Nr. 243</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Regelbedarfsstufen-Fortschreibungsverordnung 2026</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung zur Bestimmung der für die Fortschreibung der Regelbedarfsstufen nach § 28a und für die Fortschreibung des Teilbetrags nach § 34 Absatz 3a Satz 1 des Zwölften Buches Sozialgesetzbuch maßgeblichen Prozentsätze sowie zur Ergänzung der Anlage zu §§ 28 und 34 des Zwölften Buches Sozialgesetzbuch für das Jahr 2026</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"12\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rbsfv_2026/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:19\" data-da=\"{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025BJNE000100000&quot;}</small><div data-dn=\"metadaten:20\" data-da=\"{}\"><div data-dn=\"jurabk:21\" data-da=\"{}\"><span data-dl=\"11\">RBSFV 2026</span></div><div data-dn=\"enbez:22\" data-da=\"{}\"><span data-dl=\"12\">§ 1</span></div><div data-dn=\"titel:23\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"13\">Fortschreibung für das Jahr 2026</span></div></div><div data-dn=\"textdaten:24\" data-da=\"{}\"><div data-dn=\"text:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:26\" data-da=\"{}\"><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"14\">(1) Die Veränderungsrate für die Basisfortschreibung der Regelbedarfsstufen nach § 28a Absatz 3 des Zwölften Buches Sozialgesetzbuch zum 1. Januar 2026 beträgt 2,25 Prozent. Die Veränderungsrate für die ergänzende Fortschreibung der Regelbedarfsstufen nach § 28a Absatz 4 des Zwölften Buches Sozialgesetzbuch zum 1. Januar 2026 beträgt 1,8 Prozent.</span></div><div data-dn=\"P:28\" data-da=\"{}\"><span data-dl=\"15\">(2) Die Regelbedarfsstufen nach § 8 Absatz 1 des Regelbedarfsermittlungsgesetzes werden entsprechend der Veränderungsraten nach Absatz 1 zum 1. Januar 2026 fortgeschrieben. Die sich daraus ergebenden Eurobeträge der Regelbedarfsstufen sind niedriger als die für das Jahr 2025 geltenden Eurobeträge. Nach § 28a Absatz 5 des Zwölften Buches Sozialgesetzbuch gelten deshalb die für das Jahr 2025 geltenden Eurobeträge der Regelbedarfsstufen auch zum 1. Januar 2026.</span></div><div data-dn=\"P:29\" data-da=\"{}\"><span data-dl=\"16\">(3) Die Absätze 1 und 2 gelten entsprechend für die Fortschreibung des Teilbetrags für das erste Schulhalbjahr nach § 34 Absatz 3a Satz 1 des Zwölften Buches Sozialgesetzbuch. Die für das Jahr 2025 geltenden Beträge gelten daher für das Kalenderjahr 2026 weiter.</span></div></div></div></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:30\" data-da=\"{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025BJNE000200000&quot;}</small><div data-dn=\"metadaten:31\" data-da=\"{}\"><div data-dn=\"jurabk:32\" data-da=\"{}\"><span data-dl=\"18\">RBSFV 2026</span></div><div data-dn=\"enbez:33\" data-da=\"{}\"><span data-dl=\"19\">§ 2</span></div><div data-dn=\"titel:34\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"20\">Ergänzung der Anlage zu § 28 des Zwölften Buches Sozialgesetzbuch</span></div></div><div data-dn=\"textdaten:35\" data-da=\"{}\"><div data-dn=\"text:36\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:37\" data-da=\"{}\"><div data-dn=\"P:38\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"39\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/0/children/0/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rbsfv_2026/\">Official source</a></aside></div></div></div></div></div><span data-dl=\"42\">&#10;</span><div data-dn=\"norm:73\" data-da=\"{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025BJNE000300000&quot;}</small><div data-dn=\"metadaten:74\" data-da=\"{}\"><div data-dn=\"jurabk:75\" data-da=\"{}\"><span data-dl=\"43\">RBSFV 2026</span></div><div data-dn=\"enbez:76\" data-da=\"{}\"><span data-dl=\"44\">§ 3</span></div><div data-dn=\"titel:77\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"45\">Ergänzung der Anlage zu § 34 des Zwölften Buches Sozialgesetzbuch</span></div></div><div data-dn=\"textdaten:78\" data-da=\"{}\"><div data-dn=\"text:79\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:80\" data-da=\"{}\"><div data-dn=\"P:81\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"82\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/0/children/0/children/0/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rbsfv_2026/\">Official source</a></aside></div></div></div></div></div><span data-dl=\"59\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">RBSFV 2026</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">RBSFV 2026</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2025-10-17</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl. I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2025, Nr. 243</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Regelbedarfsstufen-Fortschreibungsverordnung 2026</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung zur Bestimmung der für die Fortschreibung der Regelbedarfsstufen nach § 28a und für die Fortschreibung des Teilbetrags nach § 34 Absatz 3a Satz 1 des Zwölften Buches Sozialgesetzbuch maßgeblichen Prozentsätze sowie zur Ergänzung der Anlage zu §§ 28 und 34 des Zwölften Buches Sozialgesetzbuch für das Jahr 2026</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"12\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rbsfv_2026/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:19\" data-da=\"{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025BJNE000100000&quot;}</small><div data-dn=\"metadaten:20\" data-da=\"{}\"><div data-dn=\"jurabk:21\" data-da=\"{}\"><span data-dl=\"11\">RBSFV 2026</span></div><div data-dn=\"enbez:22\" data-da=\"{}\"><span data-dl=\"12\">§ 1</span></div><div data-dn=\"titel:23\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"13\">Fortschreibung für das Jahr 2026</span></div></div><div data-dn=\"textdaten:24\" data-da=\"{}\"><div data-dn=\"text:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:26\" data-da=\"{}\"><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"14\">(1) Die Veränderungsrate für die Basisfortschreibung der Regelbedarfsstufen nach § 28a Absatz 3 des Zwölften Buches Sozialgesetzbuch zum 1. Januar 2026 beträgt 2,25 Prozent. Die Veränderungsrate für die ergänzende Fortschreibung der Regelbedarfsstufen nach § 28a Absatz 4 des Zwölften Buches Sozialgesetzbuch zum 1. Januar 2026 beträgt 1,8 Prozent.</span></div><div data-dn=\"P:28\" data-da=\"{}\"><span data-dl=\"15\">(2) Die Regelbedarfsstufen nach § 8 Absatz 1 des Regelbedarfsermittlungsgesetzes werden entsprechend der Veränderungsraten nach Absatz 1 zum 1. Januar 2026 fortgeschrieben. Die sich daraus ergebenden Eurobeträge der Regelbedarfsstufen sind niedriger als die für das Jahr 2025 geltenden Eurobeträge. Nach § 28a Absatz 5 des Zwölften Buches Sozialgesetzbuch gelten deshalb die für das Jahr 2025 geltenden Eurobeträge der Regelbedarfsstufen auch zum 1. Januar 2026.</span></div><div data-dn=\"P:29\" data-da=\"{}\"><span data-dl=\"16\">(3) Die Absätze 1 und 2 gelten entsprechend für die Fortschreibung des Teilbetrags für das erste Schulhalbjahr nach § 34 Absatz 3a Satz 1 des Zwölften Buches Sozialgesetzbuch. Die für das Jahr 2025 geltenden Beträge gelten daher für das Kalenderjahr 2026 weiter.</span></div></div></div></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:30\" data-da=\"{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025BJNE000200000&quot;}</small><div data-dn=\"metadaten:31\" data-da=\"{}\"><div data-dn=\"jurabk:32\" data-da=\"{}\"><span data-dl=\"18\">RBSFV 2026</span></div><div data-dn=\"enbez:33\" data-da=\"{}\"><span data-dl=\"19\">§ 2</span></div><div data-dn=\"titel:34\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"20\">Ergänzung der Anlage zu § 28 des Zwölften Buches Sozialgesetzbuch</span></div></div><div data-dn=\"textdaten:35\" data-da=\"{}\"><div data-dn=\"text:36\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:37\" data-da=\"{}\"><div data-dn=\"P:38\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"39\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/0/children/0/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rbsfv_2026/\">Official source</a></aside></div></div></div></div></div><span data-dl=\"42\">&#10;</span><div data-dn=\"norm:73\" data-da=\"{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025BJNE000300000&quot;}</small><div data-dn=\"metadaten:74\" data-da=\"{}\"><div data-dn=\"jurabk:75\" data-da=\"{}\"><span data-dl=\"43\">RBSFV 2026</span></div><div data-dn=\"enbez:76\" data-da=\"{}\"><span data-dl=\"44\">§ 3</span></div><div data-dn=\"titel:77\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"45\">Ergänzung der Anlage zu § 34 des Zwölften Buches Sozialgesetzbuch</span></div></div><div data-dn=\"textdaten:78\" data-da=\"{}\"><div data-dn=\"text:79\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:80\" data-da=\"{}\"><div data-dn=\"P:81\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"82\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/0/children/0/children/0/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rbsfv_2026/\">Official source</a></aside></div></div></div></div></div><span data-dl=\"59\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">RBSFV 2026</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">RBSFV 2026</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2025-10-17</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl. I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2025, Nr. 243</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Regelbedarfsstufen-Fortschreibungsverordnung 2026</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung zur Bestimmung der für die Fortschreibung der Regelbedarfsstufen nach § 28a und für die Fortschreibung des Teilbetrags nach § 34 Absatz 3a Satz 1 des Zwölften Buches Sozialgesetzbuch maßgeblichen Prozentsätze sowie zur Ergänzung der Anlage zu §§ 28 und 34 des Zwölften Buches Sozialgesetzbuch für das Jahr 2026</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"12\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rbsfv_2026/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:19\" data-da=\"{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025BJNE000100000&quot;}</small><div data-dn=\"metadaten:20\" data-da=\"{}\"><div data-dn=\"jurabk:21\" data-da=\"{}\"><span data-dl=\"11\">RBSFV 2026</span></div><div data-dn=\"enbez:22\" data-da=\"{}\"><span data-dl=\"12\">§ 1</span></div><div data-dn=\"titel:23\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"13\">Fortschreibung für das Jahr 2026</span></div></div><div data-dn=\"textdaten:24\" data-da=\"{}\"><div data-dn=\"text:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:26\" data-da=\"{}\"><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"14\">(1) Die Veränderungsrate für die Basisfortschreibung der Regelbedarfsstufen nach § 28a Absatz 3 des Zwölften Buches Sozialgesetzbuch zum 1. Januar 2026 beträgt 2,25 Prozent. Die Veränderungsrate für die ergänzende Fortschreibung der Regelbedarfsstufen nach § 28a Absatz 4 des Zwölften Buches Sozialgesetzbuch zum 1. Januar 2026 beträgt 1,8 Prozent.</span></div><div data-dn=\"P:28\" data-da=\"{}\"><span data-dl=\"15\">(2) Die Regelbedarfsstufen nach § 8 Absatz 1 des Regelbedarfsermittlungsgesetzes werden entsprechend der Veränderungsraten nach Absatz 1 zum 1. Januar 2026 fortgeschrieben. Die sich daraus ergebenden Eurobeträge der Regelbedarfsstufen sind niedriger als die für das Jahr 2025 geltenden Eurobeträge. Nach § 28a Absatz 5 des Zwölften Buches Sozialgesetzbuch gelten deshalb die für das Jahr 2025 geltenden Eurobeträge der Regelbedarfsstufen auch zum 1. Januar 2026.</span></div><div data-dn=\"P:29\" data-da=\"{}\"><span data-dl=\"16\">(3) Die Absätze 1 und 2 gelten entsprechend für die Fortschreibung des Teilbetrags für das erste Schulhalbjahr nach § 34 Absatz 3a Satz 1 des Zwölften Buches Sozialgesetzbuch. Die für das Jahr 2025 geltenden Beträge gelten daher für das Kalenderjahr 2026 weiter.</span></div></div></div></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:30\" data-da=\"{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025BJNE000200000&quot;}</small><div data-dn=\"metadaten:31\" data-da=\"{}\"><div data-dn=\"jurabk:32\" data-da=\"{}\"><span data-dl=\"18\">RBSFV 2026</span></div><div data-dn=\"enbez:33\" data-da=\"{}\"><span data-dl=\"19\">§ 2</span></div><div data-dn=\"titel:34\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"20\">Ergänzung der Anlage zu § 28 des Zwölften Buches Sozialgesetzbuch</span></div></div><div data-dn=\"textdaten:35\" data-da=\"{}\"><div data-dn=\"text:36\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:37\" data-da=\"{}\"><div data-dn=\"P:38\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"39\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/0/children/0/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rbsfv_2026/\">Official source</a></aside></div></div></div></div></div><span data-dl=\"42\">&#10;</span><div data-dn=\"norm:73\" data-da=\"{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20251231215638&quot;,&quot;doknr&quot;:&quot;BJNR0F30B0025BJNE000300000&quot;}</small><div data-dn=\"metadaten:74\" data-da=\"{}\"><div data-dn=\"jurabk:75\" data-da=\"{}\"><span data-dl=\"43\">RBSFV 2026</span></div><div data-dn=\"enbez:76\" data-da=\"{}\"><span data-dl=\"44\">§ 3</span></div><div data-dn=\"titel:77\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"45\">Ergänzung der Anlage zu § 34 des Zwölften Buches Sozialgesetzbuch</span></div></div><div data-dn=\"textdaten:78\" data-da=\"{}\"><div data-dn=\"text:79\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:80\" data-da=\"{}\"><div data-dn=\"P:81\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"82\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/0/children/0/children/0/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rbsfv_2026/\">Official source</a></aside></div></div></div></div></div><span data-dl=\"59\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "RBSFV 2026",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "RBSFV 2026",
+      "sourceParentNode": "amtabk:4",
+      "sourceParentTag": "amtabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "2025-10-17",
+      "sourceParentNode": "ausfertigung-datum:5",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "BGBl. I",
+      "sourceParentNode": "periodikum:7",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "2025, Nr. 243",
+      "sourceParentNode": "zitstelle:8",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 5,
+      "text": "Regelbedarfsstufen-Fortschreibungsverordnung 2026",
+      "sourceParentNode": "kurzue:9",
+      "sourceParentTag": "kurzue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "Verordnung zur Bestimmung der für die Fortschreibung der Regelbedarfsstufen nach § 28a und für die Fortschreibung des Teilbetrags nach § 34 Absatz 3a Satz 1 des Zwölften Buches Sozialgesetzbuch maßgeblichen Prozentsätze sowie zur Ergänzung der Anlage zu §§ 28 und 34 des Zwölften Buches Sozialgesetzbuch für das Jahr 2026",
+      "sourceParentNode": "langue:10",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 11,
+      "text": "RBSFV 2026",
+      "sourceParentNode": "jurabk:21",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 12,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:22",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "Fortschreibung für das Jahr 2026",
+      "sourceParentNode": "titel:23",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "(1) Die Veränderungsrate für die Basisfortschreibung der Regelbedarfsstufen nach § 28a Absatz 3 des Zwölften Buches Sozialgesetzbuch zum 1. Januar 2026 beträgt 2,25 Prozent. Die Veränderungsrate für die ergänzende Fortschreibung der Regelbedarfsstufen nach § 28a Absatz 4 des Zwölften Buches Sozialgesetzbuch zum 1. Januar 2026 beträgt 1,8 Prozent.",
+      "sourceParentNode": "P:27",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "(2) Die Regelbedarfsstufen nach § 8 Absatz 1 des Regelbedarfsermittlungsgesetzes werden entsprechend der Veränderungsraten nach Absatz 1 zum 1. Januar 2026 fortgeschrieben. Die sich daraus ergebenden Eurobeträge der Regelbedarfsstufen sind niedriger als die für das Jahr 2025 geltenden Eurobeträge. Nach § 28a Absatz 5 des Zwölften Buches Sozialgesetzbuch gelten deshalb die für das Jahr 2025 geltenden Eurobeträge der Regelbedarfsstufen auch zum 1. Januar 2026.",
+      "sourceParentNode": "P:28",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "(3) Die Absätze 1 und 2 gelten entsprechend für die Fortschreibung des Teilbetrags für das erste Schulhalbjahr nach § 34 Absatz 3a Satz 1 des Zwölften Buches Sozialgesetzbuch. Die für das Jahr 2025 geltenden Beträge gelten daher für das Kalenderjahr 2026 weiter.",
+      "sourceParentNode": "P:29",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 18,
+      "text": "RBSFV 2026",
+      "sourceParentNode": "jurabk:32",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 19,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:33",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "Ergänzung der Anlage zu § 28 des Zwölften Buches Sozialgesetzbuch",
+      "sourceParentNode": "titel:34",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 42,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 43,
+      "text": "RBSFV 2026",
+      "sourceParentNode": "jurabk:75",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 44,
+      "text": "§ 3",
+      "sourceParentNode": "enbez:76",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 45,
+      "text": "Ergänzung der Anlage zu § 34 des Zwölften Buches Sozialgesetzbuch",
+      "sourceParentNode": "titel:77",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 59,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "634d98bdcd1e08c8e009ed13bda0915464a5378d352100d4b96f7db08d0fca34",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Exact officially promulgated law, ordinance, governmental decree/decision or notice wording and factual identifiers only under UrhG section5(1). Editorial/version annotations, all structured figures/tables/formulas, reviewed pre layouts, external files and referenced private standards excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T18:24:54.921870+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T18:24:55.764004+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-rbsfv-2026-20251231215638-634d98bdcd1e.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "eadb9a2bba0eb49b47db5422c7aa6eb5c753e53d1c646ca2e943d67cbebf5b2c",
+    "rawSourceXmlSha256": "634d98bdcd1e08c8e009ed13bda0915464a5378d352100d4b96f7db08d0fca34",
+    "sourceTreeSha256": "4536719bf5f3f61cd13321529ae509e872dc4938445e9fc1a198868818931604",
+    "retainedLeafSequenceSha256": "946fa3e7dcd1ad8233d43d6b29e20e41625b446c153b3c79acfe133947f9c8eb",
+    "retainedTextSha256": "32464c8725550fcbc7a23b90fdcc2ad0792d47df35ef24102176f254cda25891",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch162-private-de-gii-rbsfv-2026-20251231215638-634d98bdcd1e/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 11
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-rbsfv-2026-20251231215638-634d98bdcd1e.html",
+    "httpStatus": 200,
+    "entitySha256": "9506212eb5f012853705cb37dfe4f6063bec6f768d86f38a98c12d810b0d9ba3",
+    "originEquivalentSha256": "65eea0871c2e433dbc7b0f0e37acb5835ef01da50951d0cf7e6a717910e4df6f",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-15T17:22:50.188892+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

@@ -1,0 +1,466 @@
+{
+  "document": {
+    "id": "de-gii-dbag-man-20260506175258-fe3f381379ce",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Gesetz zu dem Abkommen vom 2. März 2009 zwischen der Regierung der Bundesrepublik Deutschland und der Regierung der Insel Man zur Vermeidung der Doppelbesteuerung von im internationalen Verkehr tätigen Schifffahrtsunternehmen",
+    "inventoryTitle": "Gesetz zu dem Abkommen vom 2. März 2009 zwischen der Regierung der Bundesrepublik Deutschland und der Regierung der Insel Man zur Vermeidung der Doppelbesteuerung von im internationalen Verkehr tätigen Schifffahrtsunternehmen",
+    "kind": "act",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR096820010",
+    "sourceSlug": "dbag_man",
+    "revisionIdentifier": "BJNR096820010_20260506175258_fe3f381379ce",
+    "sourcePage": "https://www.gesetze-im-internet.de/dbag_man/",
+    "sourceData": "https://www.gesetze-im-internet.de/dbag_man/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "fe3f381379ce81813459013c028b4729c7971b30734efc69d52ec911228782b7",
+    "archiveSha256": "1f2eb29a74fb097fdf08171810a7e6728f48790b7b9ffdbbfd679c77405b9528",
+    "retrievedAt": "2026-12-13T13:48:50.900197+00:00",
+    "scopeAsOf": "2026-12-13T13:48:50.900197+00:00",
+    "originalExecutionDate": "2010-08-18",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175258",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175258; retrieved 2026-12-13T13:48:50.900197+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "fe3f381379ce81813459013c028b4729c7971b30734efc69d52ec911228782b7",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gg/art_40.html",
+          "sha256": "1338063a7a75ce4fd8487c84e927ab0c4c2ace7ce7a595eb3df371cf7f1c2afd",
+          "retrievedAt": "2026-12-13T13:53:08.463842+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gg/art_52.html",
+          "sha256": "60730ae4768676c8978acc64c198469aecac62d823c3e85c6bcf54265844c972",
+          "retrievedAt": "2026-12-13T13:53:09.305328+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/bverfgg/__1.html",
+          "sha256": "56cbecd5e926acd93a033a70a2e1e391326da4e7395164a4e910e995b5560e0e",
+          "retrievedAt": "2026-12-13T13:53:10.159789+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/btgo_2025/",
+          "sha256": "9f7539aae0664ef886d5135dfae2c45b70a9b215b2384941f20bb82005a3757e",
+          "retrievedAt": "2026-12-13T13:53:11.031384+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T13:53:11.890388+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T13:53:12.747040+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/dbag_man/",
+        "sourceNode": 10,
+        "subtreeSha256": "dbbf89d31e530ad60a9694a6aae4ca6e0331cedff422c86e5d0ee16fa34337d0"
+      }
+    ],
+    "textSha256": "45377b98c57c0480347f7dc820aa87fe14ba4a33170352e499373eb8aa800b84",
+    "characters": 1332,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "730b374d090a6d6b1c1ec7dc0d0e2d60910e5623dcb5dea716120752893363ad",
+      "sourceLeafSequenceSha256": "cb24b8b589c93c18d09fb5098c64496a37ac1a1f7d588bbd657657832d795c0a",
+      "retainedLeafSequenceSha256": "48ac5f0a3ada0aa74b4b7940c8944ac9cb12fa93c84693f2cccc040b9c602eab",
+      "sourceTreeSha256": "54b544f8b19117afccf95392e19c3dba35b6d3da38749d46de7d1db3099b39e9",
+      "textSha256": "45377b98c57c0480347f7dc820aa87fe14ba4a33170352e499373eb8aa800b84",
+      "characters": 1332,
+      "sourceLeafCount": 24,
+      "retainedLeafCount": 23,
+      "sourceNodeCount": 46,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 5,
+        "fussnoten": 1,
+        "Content": 5,
+        "P": 6,
+        "enbez": 4,
+        "text": 4
+      }
+    },
+    "localPath": "world-laws/de-gii-dbag-man-20260506175258-fe3f381379ce.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-dbag-man-20260506175258-fe3f381379ce.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 23,
+      "retainedNodes": 43,
+      "outermostOmissions": 1,
+      "sourceLeaves": 24,
+      "sourceNodes": 46
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "dbag_man",
+      "title": "Gesetz zu dem Abkommen vom 2. März 2009 zwischen der Regierung der Bundesrepublik Deutschland und der Regierung der Insel Man zur Vermeidung der Doppelbesteuerung von im internationalen Verkehr tätigen Schifffahrtsunternehmen",
+      "sourceSha256": "fe3f381379ce81813459013c028b4729c7971b30734efc69d52ec911228782b7",
+      "kind": "act",
+      "method": "Reviewed actual instrument title, official promulgation citation, operative/adopting wording and constitutional/statutory authority where needed; not an API legal-type enumeration. Bibliographic-only exceptions cannot be promoted to normative full text.",
+      "evidence": [
+        {
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Gesetz zu dem Abkommen vom 2. März 2009 zwischen der Regierung der Bundesrepublik Deutschland und der Regierung der Insel Man zur Vermeidung der Doppelbesteuerung von im internationalen Verkehr tätigen Schifffahrtsunternehmen",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl II",
+              "citation": "2010, 968"
+            }
+          ],
+          "scope": "Official instrument form from its own title; cited legal forms do not replace the leading instrument form. Original XML body is independently projected separately."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl II",
+          "citation": "2010, 968"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1007,
+    "officialSourceExcerpt": false,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 867,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "retainedStatutoryBodySha256": "fb61ff414be92878da6100737f9d25d1df00a0a113162c963e8c7359619f95ae",
+    "html": "world-laws/de-gii-dbag-man-20260506175258-fe3f381379ce.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "b9974edccd706e093effda0f9c98e960c4ee6b4e",
+  "sourceHtmlSha256": "6fb909310c83a88c06598320bc9899d2ac332f98b50684a7d57c418f2878ad33",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">act</p><h1>Gesetz zu dem Abkommen vom 2. März 2009 zwischen der Regierung der Bundesrepublik Deutschland und der Regierung der Insel Man zur Vermeidung der Doppelbesteuerung von im internationalen Verkehr tätigen Schifffahrtsunternehmen</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175258; retrieved 2026-12-13T13:48:50.900197+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/dbag_man/\">Official source</a></dd><dt>Edition</dt><dd>BJNR096820010_20260506175258_fe3f381379ce</dd><dt>XML build date</dt><dd>20260506175258</dd><dt>Retrieved</dt><dd>2026-12-13T13:48:50.900197+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2010-08-18</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>fe3f381379ce81813459013c028b4729c7971b30734efc69d52ec911228782b7</dd><dt>Retained text SHA-256</dt><dd>45377b98c57c0480347f7dc820aa87fe14ba4a33170352e499373eb8aa800b84</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">DBAG MAN</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2010-08-18</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2010, 968</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu dem Abkommen vom 2. März 2009 zwischen der Regierung der Bundesrepublik Deutschland und der Regierung der Insel Man zur Vermeidung der Doppelbesteuerung von im internationalen Verkehr tätigen Schifffahrtsunternehmen</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/dbag_man/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:13\" data-da=\"{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010BJNE000100000&quot;}</small><div data-dn=\"metadaten:14\" data-da=\"{}\"><div data-dn=\"jurabk:15\" data-da=\"{}\"><span data-dl=\"7\">DBAG MAN</span></div><div data-dn=\"enbez:16\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:17\" data-da=\"{}\"><div data-dn=\"text:18\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:19\" data-da=\"{}\"><div data-dn=\"P:20\" data-da=\"{}\"><span data-dl=\"9\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:21\" data-da=\"{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010BJNE000200000&quot;}</small><div data-dn=\"metadaten:22\" data-da=\"{}\"><div data-dn=\"jurabk:23\" data-da=\"{}\"><span data-dl=\"11\">DBAG MAN</span></div><div data-dn=\"enbez:24\" data-da=\"{}\"><span data-dl=\"12\">Art 1</span></div></div><div data-dn=\"textdaten:25\" data-da=\"{}\"><div data-dn=\"text:26\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:27\" data-da=\"{}\"><div data-dn=\"P:28\" data-da=\"{}\"><span data-dl=\"13\">Dem in Berlin am 2. März 2009 unterzeichneten Abkommen zwischen der Regierung der Bundesrepublik Deutschland und der Regierung der Insel Man zur Vermeidung der Doppelbesteuerung von im internationalen Verkehr tätigen Schifffahrtsunternehmen wird zugestimmt. Das Abkommen wird nachstehend veröffentlicht.</span></div></div></div></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:29\" data-da=\"{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010BJNE000300000&quot;}</small><div data-dn=\"metadaten:30\" data-da=\"{}\"><div data-dn=\"jurabk:31\" data-da=\"{}\"><span data-dl=\"15\">DBAG MAN</span></div><div data-dn=\"enbez:32\" data-da=\"{}\"><span data-dl=\"16\">Art 2</span></div></div><div data-dn=\"textdaten:33\" data-da=\"{}\"><div data-dn=\"text:34\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:35\" data-da=\"{}\"><div data-dn=\"P:36\" data-da=\"{}\"><span data-dl=\"17\">Soweit das Abkommen auf Grund seines Artikels 5 Absatz 2 für die Zeit vor seinem Inkrafttreten anzuwenden ist, sind bereits ergangene Steuerfestsetzungen zu ändern oder aufzuheben. Steuerfestsetzungen sowie ihre Aufhebung und Änderung sind insoweit auch zulässig, wenn die Festsetzungsfrist abgelaufen ist; dies gilt nur bis zum Ablauf des vierten Kalenderjahrs, das auf das Kalenderjahr folgt, in dem das Abkommen in Kraft getreten ist.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:37\" data-da=\"{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010BJNE000400000&quot;}</small><div data-dn=\"metadaten:38\" data-da=\"{}\"><div data-dn=\"jurabk:39\" data-da=\"{}\"><span data-dl=\"19\">DBAG MAN</span></div><div data-dn=\"enbez:40\" data-da=\"{}\"><span data-dl=\"20\">Art 3</span></div></div><div data-dn=\"textdaten:41\" data-da=\"{}\"><div data-dn=\"text:42\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:43\" data-da=\"{}\"><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"21\">(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:45\" data-da=\"{}\"><span data-dl=\"22\">(2) Der Tag, an dem das Abkommen nach seinem Artikel 5 Absatz 1 in Kraft tritt, ist im Bundesgesetzblatt bekannt zu geben.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">DBAG MAN</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2010-08-18</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2010, 968</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu dem Abkommen vom 2. März 2009 zwischen der Regierung der Bundesrepublik Deutschland und der Regierung der Insel Man zur Vermeidung der Doppelbesteuerung von im internationalen Verkehr tätigen Schifffahrtsunternehmen</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/dbag_man/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:13\" data-da=\"{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010BJNE000100000&quot;}</small><div data-dn=\"metadaten:14\" data-da=\"{}\"><div data-dn=\"jurabk:15\" data-da=\"{}\"><span data-dl=\"7\">DBAG MAN</span></div><div data-dn=\"enbez:16\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:17\" data-da=\"{}\"><div data-dn=\"text:18\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:19\" data-da=\"{}\"><div data-dn=\"P:20\" data-da=\"{}\"><span data-dl=\"9\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:21\" data-da=\"{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010BJNE000200000&quot;}</small><div data-dn=\"metadaten:22\" data-da=\"{}\"><div data-dn=\"jurabk:23\" data-da=\"{}\"><span data-dl=\"11\">DBAG MAN</span></div><div data-dn=\"enbez:24\" data-da=\"{}\"><span data-dl=\"12\">Art 1</span></div></div><div data-dn=\"textdaten:25\" data-da=\"{}\"><div data-dn=\"text:26\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:27\" data-da=\"{}\"><div data-dn=\"P:28\" data-da=\"{}\"><span data-dl=\"13\">Dem in Berlin am 2. März 2009 unterzeichneten Abkommen zwischen der Regierung der Bundesrepublik Deutschland und der Regierung der Insel Man zur Vermeidung der Doppelbesteuerung von im internationalen Verkehr tätigen Schifffahrtsunternehmen wird zugestimmt. Das Abkommen wird nachstehend veröffentlicht.</span></div></div></div></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:29\" data-da=\"{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010BJNE000300000&quot;}</small><div data-dn=\"metadaten:30\" data-da=\"{}\"><div data-dn=\"jurabk:31\" data-da=\"{}\"><span data-dl=\"15\">DBAG MAN</span></div><div data-dn=\"enbez:32\" data-da=\"{}\"><span data-dl=\"16\">Art 2</span></div></div><div data-dn=\"textdaten:33\" data-da=\"{}\"><div data-dn=\"text:34\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:35\" data-da=\"{}\"><div data-dn=\"P:36\" data-da=\"{}\"><span data-dl=\"17\">Soweit das Abkommen auf Grund seines Artikels 5 Absatz 2 für die Zeit vor seinem Inkrafttreten anzuwenden ist, sind bereits ergangene Steuerfestsetzungen zu ändern oder aufzuheben. Steuerfestsetzungen sowie ihre Aufhebung und Änderung sind insoweit auch zulässig, wenn die Festsetzungsfrist abgelaufen ist; dies gilt nur bis zum Ablauf des vierten Kalenderjahrs, das auf das Kalenderjahr folgt, in dem das Abkommen in Kraft getreten ist.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:37\" data-da=\"{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010BJNE000400000&quot;}</small><div data-dn=\"metadaten:38\" data-da=\"{}\"><div data-dn=\"jurabk:39\" data-da=\"{}\"><span data-dl=\"19\">DBAG MAN</span></div><div data-dn=\"enbez:40\" data-da=\"{}\"><span data-dl=\"20\">Art 3</span></div></div><div data-dn=\"textdaten:41\" data-da=\"{}\"><div data-dn=\"text:42\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:43\" data-da=\"{}\"><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"21\">(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:45\" data-da=\"{}\"><span data-dl=\"22\">(2) Der Tag, an dem das Abkommen nach seinem Artikel 5 Absatz 1 in Kraft tritt, ist im Bundesgesetzblatt bekannt zu geben.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">DBAG MAN</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2010-08-18</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2010, 968</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu dem Abkommen vom 2. März 2009 zwischen der Regierung der Bundesrepublik Deutschland und der Regierung der Insel Man zur Vermeidung der Doppelbesteuerung von im internationalen Verkehr tätigen Schifffahrtsunternehmen</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/dbag_man/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:13\" data-da=\"{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010BJNE000100000&quot;}</small><div data-dn=\"metadaten:14\" data-da=\"{}\"><div data-dn=\"jurabk:15\" data-da=\"{}\"><span data-dl=\"7\">DBAG MAN</span></div><div data-dn=\"enbez:16\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:17\" data-da=\"{}\"><div data-dn=\"text:18\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:19\" data-da=\"{}\"><div data-dn=\"P:20\" data-da=\"{}\"><span data-dl=\"9\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:21\" data-da=\"{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010BJNE000200000&quot;}</small><div data-dn=\"metadaten:22\" data-da=\"{}\"><div data-dn=\"jurabk:23\" data-da=\"{}\"><span data-dl=\"11\">DBAG MAN</span></div><div data-dn=\"enbez:24\" data-da=\"{}\"><span data-dl=\"12\">Art 1</span></div></div><div data-dn=\"textdaten:25\" data-da=\"{}\"><div data-dn=\"text:26\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:27\" data-da=\"{}\"><div data-dn=\"P:28\" data-da=\"{}\"><span data-dl=\"13\">Dem in Berlin am 2. März 2009 unterzeichneten Abkommen zwischen der Regierung der Bundesrepublik Deutschland und der Regierung der Insel Man zur Vermeidung der Doppelbesteuerung von im internationalen Verkehr tätigen Schifffahrtsunternehmen wird zugestimmt. Das Abkommen wird nachstehend veröffentlicht.</span></div></div></div></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:29\" data-da=\"{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010BJNE000300000&quot;}</small><div data-dn=\"metadaten:30\" data-da=\"{}\"><div data-dn=\"jurabk:31\" data-da=\"{}\"><span data-dl=\"15\">DBAG MAN</span></div><div data-dn=\"enbez:32\" data-da=\"{}\"><span data-dl=\"16\">Art 2</span></div></div><div data-dn=\"textdaten:33\" data-da=\"{}\"><div data-dn=\"text:34\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:35\" data-da=\"{}\"><div data-dn=\"P:36\" data-da=\"{}\"><span data-dl=\"17\">Soweit das Abkommen auf Grund seines Artikels 5 Absatz 2 für die Zeit vor seinem Inkrafttreten anzuwenden ist, sind bereits ergangene Steuerfestsetzungen zu ändern oder aufzuheben. Steuerfestsetzungen sowie ihre Aufhebung und Änderung sind insoweit auch zulässig, wenn die Festsetzungsfrist abgelaufen ist; dies gilt nur bis zum Ablauf des vierten Kalenderjahrs, das auf das Kalenderjahr folgt, in dem das Abkommen in Kraft getreten ist.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:37\" data-da=\"{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175258&quot;,&quot;doknr&quot;:&quot;BJNR096820010BJNE000400000&quot;}</small><div data-dn=\"metadaten:38\" data-da=\"{}\"><div data-dn=\"jurabk:39\" data-da=\"{}\"><span data-dl=\"19\">DBAG MAN</span></div><div data-dn=\"enbez:40\" data-da=\"{}\"><span data-dl=\"20\">Art 3</span></div></div><div data-dn=\"textdaten:41\" data-da=\"{}\"><div data-dn=\"text:42\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:43\" data-da=\"{}\"><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"21\">(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:45\" data-da=\"{}\"><span data-dl=\"22\">(2) Der Tag, an dem das Abkommen nach seinem Artikel 5 Absatz 1 in Kraft tritt, ist im Bundesgesetzblatt bekannt zu geben.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "DBAG MAN",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "2010-08-18",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl II",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "2010, 968",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Gesetz zu dem Abkommen vom 2. März 2009 zwischen der Regierung der Bundesrepublik Deutschland und der Regierung der Insel Man zur Vermeidung der Doppelbesteuerung von im internationalen Verkehr tätigen Schifffahrtsunternehmen",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 7,
+      "text": "DBAG MAN",
+      "sourceParentNode": "jurabk:15",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 8,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:16",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:",
+      "sourceParentNode": "P:20",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 11,
+      "text": "DBAG MAN",
+      "sourceParentNode": "jurabk:23",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 12,
+      "text": "Art 1",
+      "sourceParentNode": "enbez:24",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "Dem in Berlin am 2. März 2009 unterzeichneten Abkommen zwischen der Regierung der Bundesrepublik Deutschland und der Regierung der Insel Man zur Vermeidung der Doppelbesteuerung von im internationalen Verkehr tätigen Schifffahrtsunternehmen wird zugestimmt. Das Abkommen wird nachstehend veröffentlicht.",
+      "sourceParentNode": "P:28",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 15,
+      "text": "DBAG MAN",
+      "sourceParentNode": "jurabk:31",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 16,
+      "text": "Art 2",
+      "sourceParentNode": "enbez:32",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "Soweit das Abkommen auf Grund seines Artikels 5 Absatz 2 für die Zeit vor seinem Inkrafttreten anzuwenden ist, sind bereits ergangene Steuerfestsetzungen zu ändern oder aufzuheben. Steuerfestsetzungen sowie ihre Aufhebung und Änderung sind insoweit auch zulässig, wenn die Festsetzungsfrist abgelaufen ist; dies gilt nur bis zum Ablauf des vierten Kalenderjahrs, das auf das Kalenderjahr folgt, in dem das Abkommen in Kraft getreten ist.",
+      "sourceParentNode": "P:36",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 19,
+      "text": "DBAG MAN",
+      "sourceParentNode": "jurabk:39",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 20,
+      "text": "Art 3",
+      "sourceParentNode": "enbez:40",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.",
+      "sourceParentNode": "P:44",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "(2) Der Tag, an dem das Abkommen nach seinem Artikel 5 Absatz 1 in Kraft tritt, ist im Bundesgesetzblatt bekannt zu geben.",
+      "sourceParentNode": "P:45",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "fe3f381379ce81813459013c028b4729c7971b30734efc69d52ec911228782b7",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_40.html",
+        "sha256": "1338063a7a75ce4fd8487c84e927ab0c4c2ace7ce7a595eb3df371cf7f1c2afd",
+        "retrievedAt": "2026-12-13T13:53:08.463842+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_52.html",
+        "sha256": "60730ae4768676c8978acc64c198469aecac62d823c3e85c6bcf54265844c972",
+        "retrievedAt": "2026-12-13T13:53:09.305328+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/bverfgg/__1.html",
+        "sha256": "56cbecd5e926acd93a033a70a2e1e391326da4e7395164a4e910e995b5560e0e",
+        "retrievedAt": "2026-12-13T13:53:10.159789+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/btgo_2025/",
+        "sha256": "9f7539aae0664ef886d5135dfae2c45b70a9b215b2384941f20bb82005a3757e",
+        "retrievedAt": "2026-12-13T13:53:11.031384+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T13:53:11.890388+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T13:53:12.747040+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-dbag-man-20260506175258-fe3f381379ce.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "730b374d090a6d6b1c1ec7dc0d0e2d60910e5623dcb5dea716120752893363ad",
+    "rawSourceXmlSha256": "fe3f381379ce81813459013c028b4729c7971b30734efc69d52ec911228782b7",
+    "sourceTreeSha256": "54b544f8b19117afccf95392e19c3dba35b6d3da38749d46de7d1db3099b39e9",
+    "retainedLeafSequenceSha256": "48ac5f0a3ada0aa74b4b7940c8944ac9cb12fa93c84693f2cccc040b9c602eab",
+    "retainedTextSha256": "45377b98c57c0480347f7dc820aa87fe14ba4a33170352e499373eb8aa800b84",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch162-private-de-gii-dbag-man-20260506175258-fe3f381379ce/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 10
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-dbag-man-20260506175258-fe3f381379ce.html",
+    "httpStatus": 200,
+    "entitySha256": "4556fa05545a79d10d7ccf1212f4ab7d66102557625de5d5679b69ef4880a881",
+    "originEquivalentSha256": "6fb909310c83a88c06598320bc9899d2ac332f98b50684a7d57c418f2878ad33",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-15T17:22:10.661062+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

@@ -1,0 +1,401 @@
+{
+  "document": {
+    "id": "de-gii-albeitrbek-2019-20260506175640-6aa7975fcef8",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Bekanntmachung der Beiträge und der Beitragszuschüsse in der Alterssicherung der Landwirte für das Jahr 2019",
+    "inventoryTitle": "Bekanntmachung der Beiträge und der Beitragszuschüsse in der Alterssicherung der Landwirte für das Jahr 2019",
+    "kind": "official-notice",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR203100018",
+    "sourceSlug": "albeitrbek_2019",
+    "revisionIdentifier": "BJNR203100018_20260506175640_6aa7975fcef8",
+    "sourcePage": "https://www.gesetze-im-internet.de/albeitrbek_2019/",
+    "sourceData": "https://www.gesetze-im-internet.de/albeitrbek_2019/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "6aa7975fcef8414ccdd82e12e973641c305bab549bdcc62471cba79c0a2f7e8e",
+    "archiveSha256": "e8cca1894a55176e31c26320f83bad44579fd83057965205c70765c1ec82fa17",
+    "retrievedAt": "2026-12-13T12:19:01.678250+00:00",
+    "scopeAsOf": "2026-12-13T12:19:01.678250+00:00",
+    "originalExecutionDate": "2018-11-27",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175640",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175640; retrieved 2026-12-13T12:19:01.678250+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "6aa7975fcef8414ccdd82e12e973641c305bab549bdcc62471cba79c0a2f7e8e",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/albeitrbek_2019/",
+        "sourceNode": 10,
+        "subtreeSha256": "fa420adeb86ed8d47dc6f3bbeb4ece042c38007756a0b9968d50c5da8d9f3280"
+      },
+      {
+        "type": "table",
+        "position": "/dokumente/children/2/children/1/children/0/children/0/children/0/children/3/children/5/children/0/children/3",
+        "scope": "Entire official table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: table omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/albeitrbek_2019/",
+        "sourceNode": 39,
+        "subtreeSha256": "ce24a1de2885485fc9d3eb08f3830e8793796cc957c3cc2e76f01de77f87c329"
+      },
+      {
+        "type": "table",
+        "position": "/dokumente/children/2/children/1/children/0/children/0/children/0/children/3/children/7/children/0/children/3",
+        "scope": "Entire official table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: table omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/albeitrbek_2019/",
+        "sourceNode": 116,
+        "subtreeSha256": "29017b9b5f52de800921a7f4d6cbd8f529e3cfed3f0235d5141ba74aba3d5c68"
+      }
+    ],
+    "textSha256": "4953ab93038ca61fbbaea0d8a3d4eea0043e28e111d89ab292d707716dd4804f",
+    "characters": 1111,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "2410d5df181dbe18d9b2e1c0d2caf32e8469b6a086bb782c146ca9460f536304",
+      "sourceLeafSequenceSha256": "8702dbed9ee4eb79b3604ef1f9f1c3b62c9de93494ce2b1ef5236299cac8c7a2",
+      "retainedLeafSequenceSha256": "9c801dc6e9db1554dda247d3d740c3e01150551f51328b64015dfae3d5863a10",
+      "sourceTreeSha256": "3bac58b144aa2bbbf1285e2ab90bf5044225afd5889c7feeeaa4c75bbe6f8f6e",
+      "textSha256": "4953ab93038ca61fbbaea0d8a3d4eea0043e28e111d89ab292d707716dd4804f",
+      "characters": 1111,
+      "sourceLeafCount": 93,
+      "retainedLeafCount": 22,
+      "sourceNodeCount": 197,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 3,
+        "metadaten": 3,
+        "jurabk": 3,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 3,
+        "fussnoten": 1,
+        "Content": 3,
+        "P": 3,
+        "BR": 13,
+        "pre": 1,
+        "enbez": 2,
+        "text": 2,
+        "DL": 1,
+        "DT": 4,
+        "DD": 4,
+        "LA": 4,
+        "table": 2,
+        "tgroup": 2,
+        "colspec": 6,
+        "thead": 2,
+        "row": 32,
+        "entry": 94,
+        "tbody": 2,
+        "SP": 1
+      }
+    },
+    "localPath": "world-laws/de-gii-albeitrbek-2019-20260506175640-6aa7975fcef8.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-albeitrbek-2019-20260506175640-6aa7975fcef8.html",
+    "editionIntent": "new-law",
+    "norms": 3,
+    "projection": {
+      "retainedLeaves": 22,
+      "retainedNodes": 47,
+      "outermostOmissions": 3,
+      "sourceLeaves": 93,
+      "sourceNodes": 197
+    },
+    "sourceLawTypeReview": {
+      "method": "Reviewed statutory/ordinance/official-notice title and official XML body; not an API legal-type enumeration",
+      "title": "Bekanntmachung der Beiträge und der Beitragszuschüsse in der Alterssicherung der Landwirte für das Jahr 2019",
+      "sourceSha256": "6aa7975fcef8414ccdd82e12e973641c305bab549bdcc62471cba79c0a2f7e8e"
+    },
+    "retainedStatutoryBodyCharacters": 910,
+    "officialSourceExcerpt": false,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 764,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-albeitrbek-2019-20260506175640-6aa7975fcef8.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b",
+  "sourceHtmlSha256": "3318d8a2cb4b9476f9b12ffca7bb598eff9e73ba0a8644862d99bfa471e0f00c",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">official-notice</p><h1>Bekanntmachung der Beiträge und der Beitragszuschüsse in der Alterssicherung der Landwirte für das Jahr 2019</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175640; retrieved 2026-12-13T12:19:01.678250+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/albeitrbek_2019/\">Official source</a></dd><dt>Edition</dt><dd>BJNR203100018_20260506175640_6aa7975fcef8</dd><dt>XML build date</dt><dd>20260506175640</dd><dt>Retrieved</dt><dd>2026-12-13T12:19:01.678250+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2018-11-27</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>6aa7975fcef8414ccdd82e12e973641c305bab549bdcc62471cba79c0a2f7e8e</dd><dt>Retained text SHA-256</dt><dd>4953ab93038ca61fbbaea0d8a3d4eea0043e28e111d89ab292d707716dd4804f</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175640&quot;,&quot;doknr&quot;:&quot;BJNR203100018&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175640&quot;,&quot;doknr&quot;:&quot;BJNR203100018&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175640&quot;,&quot;doknr&quot;:&quot;BJNR203100018&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175640&quot;,&quot;doknr&quot;:&quot;BJNR203100018&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">ALBeitrBek 2019</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2018-11-27</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2018, 2031</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Bekanntmachung der Beiträge und der Beitragszuschüsse in der Alterssicherung der Landwirte für das Jahr 2019</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/albeitrbek_2019/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20260506175640&quot;,&quot;doknr&quot;:&quot;BJNR203100018BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175640&quot;,&quot;doknr&quot;:&quot;BJNR203100018BJNE000100000&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"8\">ALBeitrBek 2019</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"9\">(XXXX)</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"10\">Auf Grund des § 33 Absatz 1 und der §§ 68, 114 und 120 des Gesetzes über die Alterssicherung der Landwirte, von denen § 33 Absatz 1 und § 68 zuletzt durch Artikel 17 Nummer 13 und 23 geändert und § 120 durch Artikel 17 Nummer 38 des Gesetzes vom 20. April 2007 (BGBl. I S. 554) neu gefasst worden sind, sowie § 114 zuletzt durch Artikel 7 Nummer 11 des Gesetzes vom 17. Juli 2017 (BGBl. I S. 2575) geändert worden ist, wird bekannt gemacht: </span><div data-dn=\"BR:25\" data-da=\"{}\"></div><div data-dn=\"BR:26\" data-da=\"{}\"></div><div data-dn=\"DL:27\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:28\" data-da=\"{}\"><span data-dl=\"11\">1.</span></div><div data-dn=\"DD:29\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:30\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"12\">Der Beitrag in der Alterssicherung der Landwirte beträgt für das Kalenderjahr 2019 monatlich 253 Euro.</span></div></div><div data-dn=\"DT:31\" data-da=\"{}\"><span data-dl=\"13\">2.</span></div><div data-dn=\"DD:32\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:33\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"14\">Der Beitrag in der Alterssicherung der Landwirte beträgt für das Beitrittsgebiet für das Kalenderjahr 2019 monatlich 234 Euro.</span></div></div><div data-dn=\"DT:34\" data-da=\"{}\"><span data-dl=\"15\">3.</span></div><div data-dn=\"DD:35\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:36\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"16\">Der monatliche Zuschussbetrag für das Kalenderjahr 2019 wird wie folgt festgesetzt: </span><div data-dn=\"BR:37\" data-da=\"{}\"></div><div data-dn=\"BR:38\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"39\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/0/children/0/children/0/children/3/children/5/children/0/children/3</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/albeitrbek_2019/\">Official source</a></aside><div data-dn=\"BR:110\" data-da=\"{}\"></div></div></div><div data-dn=\"DT:111\" data-da=\"{}\"><span data-dl=\"51\">4.</span></div><div data-dn=\"DD:112\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:113\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"52\">Der monatliche Zuschussbetrag für das Beitrittsgebiet für das Kalenderjahr 2019 wird wie folgt festgesetzt: </span><div data-dn=\"BR:114\" data-da=\"{}\"></div><div data-dn=\"BR:115\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"116\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/0/children/0/children/0/children/3/children/7/children/0/children/3</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/albeitrbek_2019/\">Official source</a></aside></div></div></div></div></div></div></div></div><span data-dl=\"88\">&#10;</span><div data-dn=\"norm:188\" data-da=\"{&quot;builddate&quot;:&quot;20260506175640&quot;,&quot;doknr&quot;:&quot;BJNR203100018BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175640&quot;,&quot;doknr&quot;:&quot;BJNR203100018BJNE000200000&quot;}</small><div data-dn=\"metadaten:189\" data-da=\"{}\"><div data-dn=\"jurabk:190\" data-da=\"{}\"><span data-dl=\"89\">ALBeitrBek 2019</span></div><div data-dn=\"enbez:191\" data-da=\"{}\"><span data-dl=\"90\">Schlussformel</span></div></div><div data-dn=\"textdaten:192\" data-da=\"{}\"><div data-dn=\"text:193\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:194\" data-da=\"{}\"><div data-dn=\"P:195\" data-da=\"{}\"><span data-dn=\"SP:196\" data-da=\"{}\"><span data-dl=\"91\">Bundesministerium für Arbeit und Soziales</span></span></div></div></div></div></div><span data-dl=\"92\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175640&quot;,&quot;doknr&quot;:&quot;BJNR203100018&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175640&quot;,&quot;doknr&quot;:&quot;BJNR203100018&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175640&quot;,&quot;doknr&quot;:&quot;BJNR203100018&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175640&quot;,&quot;doknr&quot;:&quot;BJNR203100018&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">ALBeitrBek 2019</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2018-11-27</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2018, 2031</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Bekanntmachung der Beiträge und der Beitragszuschüsse in der Alterssicherung der Landwirte für das Jahr 2019</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/albeitrbek_2019/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20260506175640&quot;,&quot;doknr&quot;:&quot;BJNR203100018BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175640&quot;,&quot;doknr&quot;:&quot;BJNR203100018BJNE000100000&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"8\">ALBeitrBek 2019</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"9\">(XXXX)</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"10\">Auf Grund des § 33 Absatz 1 und der §§ 68, 114 und 120 des Gesetzes über die Alterssicherung der Landwirte, von denen § 33 Absatz 1 und § 68 zuletzt durch Artikel 17 Nummer 13 und 23 geändert und § 120 durch Artikel 17 Nummer 38 des Gesetzes vom 20. April 2007 (BGBl. I S. 554) neu gefasst worden sind, sowie § 114 zuletzt durch Artikel 7 Nummer 11 des Gesetzes vom 17. Juli 2017 (BGBl. I S. 2575) geändert worden ist, wird bekannt gemacht: </span><div data-dn=\"BR:25\" data-da=\"{}\"></div><div data-dn=\"BR:26\" data-da=\"{}\"></div><div data-dn=\"DL:27\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:28\" data-da=\"{}\"><span data-dl=\"11\">1.</span></div><div data-dn=\"DD:29\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:30\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"12\">Der Beitrag in der Alterssicherung der Landwirte beträgt für das Kalenderjahr 2019 monatlich 253 Euro.</span></div></div><div data-dn=\"DT:31\" data-da=\"{}\"><span data-dl=\"13\">2.</span></div><div data-dn=\"DD:32\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:33\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"14\">Der Beitrag in der Alterssicherung der Landwirte beträgt für das Beitrittsgebiet für das Kalenderjahr 2019 monatlich 234 Euro.</span></div></div><div data-dn=\"DT:34\" data-da=\"{}\"><span data-dl=\"15\">3.</span></div><div data-dn=\"DD:35\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:36\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"16\">Der monatliche Zuschussbetrag für das Kalenderjahr 2019 wird wie folgt festgesetzt: </span><div data-dn=\"BR:37\" data-da=\"{}\"></div><div data-dn=\"BR:38\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"39\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/0/children/0/children/0/children/3/children/5/children/0/children/3</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/albeitrbek_2019/\">Official source</a></aside><div data-dn=\"BR:110\" data-da=\"{}\"></div></div></div><div data-dn=\"DT:111\" data-da=\"{}\"><span data-dl=\"51\">4.</span></div><div data-dn=\"DD:112\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:113\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"52\">Der monatliche Zuschussbetrag für das Beitrittsgebiet für das Kalenderjahr 2019 wird wie folgt festgesetzt: </span><div data-dn=\"BR:114\" data-da=\"{}\"></div><div data-dn=\"BR:115\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"116\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/0/children/0/children/0/children/3/children/7/children/0/children/3</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/albeitrbek_2019/\">Official source</a></aside></div></div></div></div></div></div></div></div><span data-dl=\"88\">&#10;</span><div data-dn=\"norm:188\" data-da=\"{&quot;builddate&quot;:&quot;20260506175640&quot;,&quot;doknr&quot;:&quot;BJNR203100018BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175640&quot;,&quot;doknr&quot;:&quot;BJNR203100018BJNE000200000&quot;}</small><div data-dn=\"metadaten:189\" data-da=\"{}\"><div data-dn=\"jurabk:190\" data-da=\"{}\"><span data-dl=\"89\">ALBeitrBek 2019</span></div><div data-dn=\"enbez:191\" data-da=\"{}\"><span data-dl=\"90\">Schlussformel</span></div></div><div data-dn=\"textdaten:192\" data-da=\"{}\"><div data-dn=\"text:193\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:194\" data-da=\"{}\"><div data-dn=\"P:195\" data-da=\"{}\"><span data-dn=\"SP:196\" data-da=\"{}\"><span data-dl=\"91\">Bundesministerium für Arbeit und Soziales</span></span></div></div></div></div></div><span data-dl=\"92\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175640&quot;,&quot;doknr&quot;:&quot;BJNR203100018&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175640&quot;,&quot;doknr&quot;:&quot;BJNR203100018&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175640&quot;,&quot;doknr&quot;:&quot;BJNR203100018&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175640&quot;,&quot;doknr&quot;:&quot;BJNR203100018&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">ALBeitrBek 2019</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2018-11-27</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2018, 2031</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Bekanntmachung der Beiträge und der Beitragszuschüsse in der Alterssicherung der Landwirte für das Jahr 2019</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/albeitrbek_2019/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20260506175640&quot;,&quot;doknr&quot;:&quot;BJNR203100018BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175640&quot;,&quot;doknr&quot;:&quot;BJNR203100018BJNE000100000&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"8\">ALBeitrBek 2019</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"9\">(XXXX)</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"10\">Auf Grund des § 33 Absatz 1 und der §§ 68, 114 und 120 des Gesetzes über die Alterssicherung der Landwirte, von denen § 33 Absatz 1 und § 68 zuletzt durch Artikel 17 Nummer 13 und 23 geändert und § 120 durch Artikel 17 Nummer 38 des Gesetzes vom 20. April 2007 (BGBl. I S. 554) neu gefasst worden sind, sowie § 114 zuletzt durch Artikel 7 Nummer 11 des Gesetzes vom 17. Juli 2017 (BGBl. I S. 2575) geändert worden ist, wird bekannt gemacht: </span><div data-dn=\"BR:25\" data-da=\"{}\"></div><div data-dn=\"BR:26\" data-da=\"{}\"></div><div data-dn=\"DL:27\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:28\" data-da=\"{}\"><span data-dl=\"11\">1.</span></div><div data-dn=\"DD:29\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:30\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"12\">Der Beitrag in der Alterssicherung der Landwirte beträgt für das Kalenderjahr 2019 monatlich 253 Euro.</span></div></div><div data-dn=\"DT:31\" data-da=\"{}\"><span data-dl=\"13\">2.</span></div><div data-dn=\"DD:32\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:33\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"14\">Der Beitrag in der Alterssicherung der Landwirte beträgt für das Beitrittsgebiet für das Kalenderjahr 2019 monatlich 234 Euro.</span></div></div><div data-dn=\"DT:34\" data-da=\"{}\"><span data-dl=\"15\">3.</span></div><div data-dn=\"DD:35\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:36\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"16\">Der monatliche Zuschussbetrag für das Kalenderjahr 2019 wird wie folgt festgesetzt: </span><div data-dn=\"BR:37\" data-da=\"{}\"></div><div data-dn=\"BR:38\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"39\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/0/children/0/children/0/children/3/children/5/children/0/children/3</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/albeitrbek_2019/\">Official source</a></aside><div data-dn=\"BR:110\" data-da=\"{}\"></div></div></div><div data-dn=\"DT:111\" data-da=\"{}\"><span data-dl=\"51\">4.</span></div><div data-dn=\"DD:112\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:113\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"52\">Der monatliche Zuschussbetrag für das Beitrittsgebiet für das Kalenderjahr 2019 wird wie folgt festgesetzt: </span><div data-dn=\"BR:114\" data-da=\"{}\"></div><div data-dn=\"BR:115\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"116\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/0/children/0/children/0/children/3/children/7/children/0/children/3</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/albeitrbek_2019/\">Official source</a></aside></div></div></div></div></div></div></div></div><span data-dl=\"88\">&#10;</span><div data-dn=\"norm:188\" data-da=\"{&quot;builddate&quot;:&quot;20260506175640&quot;,&quot;doknr&quot;:&quot;BJNR203100018BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175640&quot;,&quot;doknr&quot;:&quot;BJNR203100018BJNE000200000&quot;}</small><div data-dn=\"metadaten:189\" data-da=\"{}\"><div data-dn=\"jurabk:190\" data-da=\"{}\"><span data-dl=\"89\">ALBeitrBek 2019</span></div><div data-dn=\"enbez:191\" data-da=\"{}\"><span data-dl=\"90\">Schlussformel</span></div></div><div data-dn=\"textdaten:192\" data-da=\"{}\"><div data-dn=\"text:193\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:194\" data-da=\"{}\"><div data-dn=\"P:195\" data-da=\"{}\"><span data-dn=\"SP:196\" data-da=\"{}\"><span data-dl=\"91\">Bundesministerium für Arbeit und Soziales</span></span></div></div></div></div></div><span data-dl=\"92\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "ALBeitrBek 2019",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "2018-11-27",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "2018, 2031",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Bekanntmachung der Beiträge und der Beitragszuschüsse in der Alterssicherung der Landwirte für das Jahr 2019",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 7,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 8,
+      "text": "ALBeitrBek 2019",
+      "sourceParentNode": "jurabk:19",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 9,
+      "text": "(XXXX)",
+      "sourceParentNode": "enbez:20",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "Auf Grund des § 33 Absatz 1 und der §§ 68, 114 und 120 des Gesetzes über die Alterssicherung der Landwirte, von denen § 33 Absatz 1 und § 68 zuletzt durch Artikel 17 Nummer 13 und 23 geändert und § 120 durch Artikel 17 Nummer 38 des Gesetzes vom 20. April 2007 (BGBl. I S. 554) neu gefasst worden sind, sowie § 114 zuletzt durch Artikel 7 Nummer 11 des Gesetzes vom 17. Juli 2017 (BGBl. I S. 2575) geändert worden ist, wird bekannt gemacht: ",
+      "sourceParentNode": "P:24",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "1.",
+      "sourceParentNode": "DT:28",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "Der Beitrag in der Alterssicherung der Landwirte beträgt für das Kalenderjahr 2019 monatlich 253 Euro.",
+      "sourceParentNode": "LA:30",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "2.",
+      "sourceParentNode": "DT:31",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "Der Beitrag in der Alterssicherung der Landwirte beträgt für das Beitrittsgebiet für das Kalenderjahr 2019 monatlich 234 Euro.",
+      "sourceParentNode": "LA:33",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "3.",
+      "sourceParentNode": "DT:34",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "Der monatliche Zuschussbetrag für das Kalenderjahr 2019 wird wie folgt festgesetzt: ",
+      "sourceParentNode": "LA:36",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 51,
+      "text": "4.",
+      "sourceParentNode": "DT:111",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 52,
+      "text": "Der monatliche Zuschussbetrag für das Beitrittsgebiet für das Kalenderjahr 2019 wird wie folgt festgesetzt: ",
+      "sourceParentNode": "LA:113",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 88,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 89,
+      "text": "ALBeitrBek 2019",
+      "sourceParentNode": "jurabk:190",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 90,
+      "text": "Schlussformel",
+      "sourceParentNode": "enbez:191",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 91,
+      "text": "Bundesministerium für Arbeit und Soziales",
+      "sourceParentNode": "SP:196",
+      "sourceParentTag": "SP",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 92,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "6aa7975fcef8414ccdd82e12e973641c305bab549bdcc62471cba79c0a2f7e8e",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-albeitrbek-2019-20260506175640-6aa7975fcef8.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "2410d5df181dbe18d9b2e1c0d2caf32e8469b6a086bb782c146ca9460f536304",
+    "rawSourceXmlSha256": "6aa7975fcef8414ccdd82e12e973641c305bab549bdcc62471cba79c0a2f7e8e",
+    "sourceTreeSha256": "3bac58b144aa2bbbf1285e2ab90bf5044225afd5889c7feeeaa4c75bbe6f8f6e",
+    "retainedLeafSequenceSha256": "9c801dc6e9db1554dda247d3d740c3e01150551f51328b64015dfae3d5863a10",
+    "retainedTextSha256": "4953ab93038ca61fbbaea0d8a3d4eea0043e28e111d89ab292d707716dd4804f",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch161-private-de-gii-albeitrbek-2019-20260506175640-6aa7975fcef8/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 13
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-albeitrbek-2019-20260506175640-6aa7975fcef8.html",
+    "httpStatus": 200,
+    "entitySha256": "6fa022070cfa40a8afd2803b02e171b828077e85b8418827510b12c4d680732c",
+    "originEquivalentSha256": "3318d8a2cb4b9476f9b12ffca7bb598eff9e73ba0a8644862d99bfa471e0f00c",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-15T16:08:57.851928+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

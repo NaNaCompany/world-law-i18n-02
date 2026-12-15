@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-15T19:27:38.735246+00:00",
+  "sourceCases": 48,
+  "actualTargetMappings": 384,
+  "strictWholeSourceAndMappingBindings": true,
+  "allNonlexicalInterfaceKeysAreStrings": true,
+  "negativeChecks": {
+    "changed-source-bound-preserved-fact": 228,
+    "invented-roman-label-permission": 384,
+    "source-canonical-change": 384,
+    "unknown-source-cannot-enter-build": 384
+  },
+  "checks": {
+    "editionDateFields": 1152,
+    "actualTranslatedLexicalLeafOccurrences": 2268,
+    "sourceBoundMonetaryValueAndCurrencyChecks": 96,
+    "sourceBoundMonthlyPaymentNotAnnualChecks": 48,
+    "sourceBoundDecimalNotMagnitudeChanges": 56,
+    "sourceBoundPermissibleWeightBoundaryChecks": 24,
+    "sourceBoundExactTrafficSignIdentifierChecks": 16,
+    "sourceBoundWaterwayDistanceBoundaryChecks": 16,
+    "preservedHistoricalAddressContactFactsNotTranslatedProse": 32,
+    "preservedOriginalFootnoteCommaMarkersNotTranslatedProse": 16,
+    "sourceBoundLegalMeaningChecks": 384,
+    "preservedTerritorialProperNamesNotNewlyTranslated": 8,
+    "sourceBoundNonlexicalPreservationOccurrences": 220,
+    "sourceBoundEmbeddedLiteralOccurrences": 208,
+    "sourceBoundConventionRomanArticleOccurrences": 8,
+    "sourceBoundDecimals": 32,
+    "percentagePointNotPercentChecks": 8,
+    "percentNotPercentagePointChecks": 16,
+    "preservedAlreadyTargetLanguageOccurrencesNotNewlyTranslated": 4
+  },
+  "oldSourceIdsReceivingNoNewPermission": 2161,
+  "sourceAndMappingBytesSameAtStartAndEnd": true,
+  "exactScopeModuleSha256": "d5c02644faa349aaca119290cf634045227fe292bf9583677a99d5447c1dec23",
+  "priorPublicCompletionPreserved": {
+    "repository": "world-law-i18n-01",
+    "commit": "0fbaf5df33dadc24b5f553960d85e2c744bf9e97",
+    "translations": 8240
+  },
+  "newPublicCompletedTranslations": 0,
+  "sharedWrites": 0
+}

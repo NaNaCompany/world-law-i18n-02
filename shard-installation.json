@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 1,
+  "preparedAt": "2026-12-15T19:22:47.733069+00:00",
+  "sourceDocuments": 48,
+  "actualTargetMappings": 384,
+  "notPubliclyCompleted": true,
+  "precedingCompleteShardCommit": "0fbaf5df33dadc24b5f553960d85e2c744bf9e97",
+  "precedingCompleteShardTranslations": 8240,
+  "documents": [
+    {
+      "sourceId": "de-gii-aug-1abs2bek-13-20130405125354-c0e61283a4f7",
+      "group": 161,
+      "sourceCaptureSha256": "de233d9c1ac9f533c670fc0c88f6b4873881a5d4f547bd8c26e081796ff39818",
+      "mappingSha256": "111449d2bc77b8229eac9bdf855f3c57b12611f6f6dfb6699da157ed20d15a7d"
+    },
+    {
+      "sourceId": "de-gii-telefinv-2026-20260506175430-651aabb734f1",
+      "group": 161,
+      "sourceCaptureSha256": "7ae132d99da975270b21a1ef1a6220402dc0363a2fd941ab7780eb92f0581d5e",
+      "mappingSha256": "b9496f40a5561cfe60ebf77b39047d6b8fefde9e52fda0027d5ba7abacfa75be"
+    },
+    {
+      "sourceId": "de-gii-zoz-v-20120625151852-fce94f17c165",
+      "group": 161,
+      "sourceCaptureSha256": "88428cd6ce3ba2b4fe11212164c8bb8e76c693ec491257d47d1ef94282427bfd",
+      "mappingSha256": "1ee7c5807a4e2eff1fed1fbec317d41e6e724714dac2095b5c9d15342c1570b1"
+    },
+    {
+      "sourceId": "de-gii-stvoausnv-12-20120625145920-376feef39baf",
+      "group": 161,
+      "sourceCaptureSha256": "687fa3f4c527c1d1b6f8329a09656db6b4a45dab33577015cf30514f21818e38",
+      "mappingSha256": "6dc78e9a3592aa73f11491b15c9f757c1add612b3e4d041861a10ce93df4c274"
+    },
+    {
+      "sourceId": "de-gii-cmrg-20260506175723-36468a561969",
+      "group": 161,
+      "sourceCaptureSha256": "9b7d5c831a18bb88002976162416b8bab4d75a879bf401fa8c3a43fef62832eb",
+      "mappingSha256": "84d2b1cd8605b0fced6be4d70ae4c6f89374d78aeff7e419329588be5a519241"
+    },
+    {
+      "sourceId": "de-gii-stabzveranlz-v-20130702220144-d8976775bfb5",
+      "group": 161,
+      "sourceCaptureSha256": "23aaa3b446bb5ddb72031cb10244f0db7944c970aa12ae05b522a884177af25a",
+      "mappingSha256": "0d6a79d88a33c8164f11aa09f5251a75d02695b068a2ca68739b5867e5ac23e8"
+    },
+    {
+      "sourceId": "de-gii-besitzbek-20260506175755-ca559cbed32e",
+      "group": 161,
+      "sourceCaptureSha256": "56d4f110af2c6d34aa915bf780873b81206156ca92bf1e5a971a890bdb9aa253",
+      "mappingSha256": "8bc11c20d45ec6f10b54f85a5a8a882d8a9290a47340406287a201629a5268c1"
+    },
+    {
+      "sourceId": "de-gii-pbowizv-20230901213506-60d537a8ef81",
+      "group": 161,
+      "sourceCaptureSha256": "5c028c5026aa831d2d47ff09e6fb56d9c5d36c2805df2e11d049567c4da0285b",
+      "mappingSha256": "ae14882c91b560b4adaf2a0400d30e34e31e282f19c615dd255ebea8f68bcac0"
+    },
+    {
+      "sourceId": "de-gii-bmjgerernano-20231127213502-db2318160fef",
+      "group": 161,
+      "sourceCaptureSha256": "374a685169b0d91853558e9dcd89997afb94a2d7d1005435cea54b8e77ca2b3d",
+      "mappingSha256": "f84335a3478aedaf98cdd12bc7e635bb0480aff91a96da1289d610dcb4b8685b"
+    },
+    {
+      "sourceId": "de-gii-urkbefrbelv-20260827215502-ce3d5590d730",
+      "group": 161,
+      "sourceCaptureSha256": "ec873e384553bd14d23d96dc5e2d63407110a2103a32e1dd1edc5034df0f7930",
+      "mappingSha256": "7312c6c52cfc988be4d6d14d77bd4d64b750aa95a0901e31a4f58bc88f25e823"
+    },
+    {
+      "sourceId": "de-gii-clnig-20150907215953-5b913091315c",
+      "group": 161,
+      "sourceCaptureSha256": "40de0f3f9a7471b61d0141d4f337332e0a7721e8627a2843fe3743521af5dd28",
+      "mappingSha256": "c322445b2e7e76327d4eef646aa69dcf030498c21387297b680ef5e5e8148856"
+    },
+    {
+      "sourceId": "de-gii-stiftkstbegv-20260506174710-464444720ef0",
+      "group": 161,
+      "sourceCaptureSha256": "cc41ee086f4ba4ba885236daf16036e388e286d7ceab429ffe714aee7c6ea753",
+      "mappingSha256": "5f425d63c01e3c2bcfd8dda2c306e6ab47d3bf05eb5b25a20be46ed5f4b89fea"
+    },
+    {
+      "sourceId": "de-gii-grenzverkautvtrg-2-20120625145705-11675b1c0277",
+      "group": 161,
+      "sourceCaptureSha256": "406f037662832b6114aa1c25e49205693300a07d5a695cfe8fb3faf25036fb8d",
+      "mappingSha256": "fcf4b9e7ddbb5f998ea3f052a9dfba6ae02259b2a461ee41bc5d9e57296c4b15"
+    },
+    {
+      "sourceId": "de-gii-albeitrbek-2019-20260506175640-6aa7975fcef8",
+      "group": 161,
+      "sourceCaptureSha256": "ea76d5f9b0a99c4514890496c589cdca02945441a5c90b85bfb930111d456ee6",
+      "mappingSha256": "1451cf323844c7a5d86702f9616f8ae97b9a95663c579ef570ddfce2092027fb"
+    },
+    {
+      "sourceId": "de-gii-behwerkprzustv-20120625151420-85b065a9f24b",
+      "group": 161,
+      "sourceCaptureSha256": "948d48ce7705e5b4fd6dd8823a0dfa3305a23b8c9f9ad5dfd0bcd2f11d80e72e",
+      "mappingSha256": "26c4f9d3722af0ee59139189628117cf4f7025006313c527726795bd0a353b1d"
+    },
+    {
+      "sourceId": "de-gii-bdgbibbbminbfano-20260506175447-555f51bc8813",
+      "group": 161,
+      "sourceCaptureSha256": "b3de92c110cfc74a65fd51b4aa9f93ea328df81eb3e8950c1a44cac06783fd4b",
+      "mappingSha256": "ae03a58465c7f269c4f9e16b34f653352e357054d2038ecdbb38a9a3131e4601"
+    },
+    {
+      "sourceId": "de-gii-aarkzustano-20260506174825-49b36626a336",
+      "group": 161,
+      "sourceCaptureSha256": "a972495dd43afa5c63252a44278e65404ed451bd8e7dfd446ac6a6a451401ad1",
+      "mappingSha256": "d51dc1442b77730c729a38c8c2cb904b16d9e6c6e658a15a951bdf90b4b24316"
+    },
+    {
+      "sourceId": "de-gii-brphv-20211125213514-049027ac31b3",
+      "group": 161,
+      "sourceCaptureSha256": "0a63f83c84af976a8e0ada6c3d8583528dc70d1712ec8d9198d3214fe7cb6088",
+      "mappingSha256": "22fd4597767811eaccf824ac80a2514b0869a178dff12c241b722c436710591d"
+    },
+    {
+      "sourceId": "de-gii-fehmarnbeltqvtrg-20120625151005-e68b42d6f7d6",
+      "group": 161,
+      "sourceCaptureSha256": "a8fbf98968bff86302aec1ce79ba5f36f024bf9cea43ec2451ad81056b8b2d1a",
+      "mappingSha256": "d4e4611dff0f35dbd14aab424d4f609c48582fcfaf7f62fa134431e650ad7db3"
+    },
+    {
+      "sourceId": "de-gii-sichkvv-20120625150252-42ffd6fe4ef3",
+      "group": 161,
+      "sourceCaptureSha256": "bb8f4211fc94e0776cbd8d6b9f0d0025a7679f2c00494a41e7959c3773231901",
+      "mappingSha256": "f6bfc08c453af210ab0dc5a375865bfc4bf39118a3bd55643d827fd6cf7f1059"
+    },
+    {
+      "sourceId": "de-gii-wastrl-he-bgv-20160223215535-dfa8e23a8d9d",
+      "group": 161,
+      "sourceCaptureSha256": "1e58520a2f6fbde42dfcc419ecef37d4d71fa92575a9dc55ad952b2d198b57b3",
+      "mappingSha256": "1ca4f0a3f9ce129903ed3df9f62981ed509170a28c18a49c6cb2456e5a68403b"
+    },
+    {
+      "sourceId": "de-gii-euschulauslvorrv-20260506175207-0aa1771e4dd0",
+      "group": 161,
+      "sourceCaptureSha256": "e442f0901312d323b48dfb3bc85668da4e82ad6b3b976a3a2dd7124a0d396f03",
+      "mappingSha256": "7728e356ae0f3ee6be857e15bdea56d3cc9206dc84f8f8e7c88eead2c9742ae2"
+    },
+    {
+      "sourceId": "de-gii-albeitrbek-2020-20260506175855-ac9310587aef",
+      "group": 161,
+      "sourceCaptureSha256": "23e5b1e65a8b9752517e4d1a9f19a9607ff428ce2cc468ecc6a08d44c4891c93",
+      "mappingSha256": "0352776bdfe9cdbff790082ac170836ba2bbf32740bb0d5f86a65202a5bd83a0"
+    },
+    {
+      "sourceId": "de-gii-albeitrbek-2021-20260506175849-2448f359844b",
+      "group": 161,
+      "sourceCaptureSha256": "168afaa2d1f9cc0763ec4c08478de553d1904fa6d31d8e368f01ffd3104b3d01",
+      "mappingSha256": "86d60a54711ef5f2cd1abef9ba5fcd36a22fc773245f727aa71ba290269a62d7"
+    },
+    {
+      "sourceId": "de-gii-beitrentlkrg-20120625150342-d47d0b4ae16b",
+      "group": 162,
+      "sourceCaptureSha256": "5b8a0ff62693ef99213f2d28c6ee013b90c3496349ddace8c25174196cb21460",
+      "mappingSha256": "e7dc7f9d6b42cd2c57f741c537e193ce373253545299020b938a5c11301581a4"
+    },
+    {
+      "sourceId": "de-gii-fhkbeauftrv-20260506174916-67dd68333541",
+      "group": 162,
+      "sourceCaptureSha256": "087467af423697dfb01eb1ed620aaec0ebe087e72f502d86bbe251306facd02e",
+      "mappingSha256": "4ef01e47d53f348a57aac0adf6bf03ab6836e0e94abdd8bc73a7527a687fa54f"
+    },
+    {
+      "sourceId": "de-gii-glprzbknv-20260506175434-e736027e298d",
+      "group": 162,
+      "sourceCaptureSha256": "751647149c005daf9cd4a95f692cb366eaf86fed1b4c69576ecad18218317ba4",
+      "mappingSha256": "87947f38cf1852ee34ab09e20d026129444ebf3bd3310252d23253e1c33be157"
+    },
+    {
+      "sourceId": "de-gii-postdienstbeihazano-20260506175008-cba36a9fd31d",
+      "group": 162,
+      "sourceCaptureSha256": "32d83db146b67a3817d63b78c14ddf8648097c0ae16e186a6293e40c566795a3",
+      "mappingSha256": "c1c61f380250df424803f055442e17723e3280a3f7940098b7d0fcd7170636a7"
+    },
+    {
+      "sourceId": "de-gii-persstdnamzprotg-20200921213003-a61aad94cadb",
+      "group": 162,
+      "sourceCaptureSha256": "c80757923175e529bbb88ba7e66e703acb629636798aa3ad14a06a5394f895f6",
+      "mappingSha256": "60ebd1e5e592561a7f0ff357089ccaaaa880a30408f8a6ad885ea17e3cba1b4a"
+    },
+    {
+      "sourceId": "de-gii-kfzmechaausberprobv-20260506175435-bc0b2ff897fe",
+      "group": 162,
+      "sourceCaptureSha256": "c6f172002c712f6196a18d759a41a84985247409d5987a638d87073a3aefba99",
+      "mappingSha256": "18d1d429695edf8cc2ae4d19c87bda7ef4e2e392856ebecedf13ee05fe29428d"
+    },
+    {
+      "sourceId": "de-gii-bkwid-vtrbrkguaano-20160811220040-e10149bba2cb",
+      "group": 162,
+      "sourceCaptureSha256": "7f0d0f69f317a8f3b892b938b016224f38a2fbbe8970ffc240a8ef60f5041a01",
+      "mappingSha256": "5b34e41c9cc86b4f685a4bda5cb58fa9234c44f5695b5f60f1c8014e1b4ee682"
+    },
+    {
+      "sourceId": "de-gii-gtnsitzabkg-20130603220008-503414c73eab",
+      "group": 162,
+      "sourceCaptureSha256": "1e1659242369d0dc30c3b66c0c0acc8389780d1ab1f3f4ad85d8b73bc50276fd",
+      "mappingSha256": "05100e17bd2db76719a4d90d6a4244fb3e26b028fb7dc71b9efd9b83de85f034"
+    },
+    {
+      "sourceId": "de-gii-bmingzustano-20260506175136-2e1bde0abb66",
+      "group": 162,
+      "sourceCaptureSha256": "c6a6f0bc8d8e6829b572f3385c6143686efc0dd9c650be082bbe09643df999aa",
+      "mappingSha256": "f67065f733d419f24fd93523f9d967b152e1cfbbf5b3fa14eabd478b7f67566a"
+    },
+    {
+      "sourceId": "de-gii-bpawidano-20120625152635-f8926ce17e75",
+      "group": 162,
+      "sourceCaptureSha256": "ef59c1c358cfab2967ae2998b6dbbfae581c395a6853066ec912f82fc2613d46",
+      "mappingSha256": "8cd9efc988d509df4e23f31bf3a1428130f7d2b1c23702af1abc689bfa6abe2f"
+    },
+    {
+      "sourceId": "de-gii-sgb92018--160abs3ua-wmvo-39abs4bek-20260506180027-cdc3349ca8c1",
+      "group": 162,
+      "sourceCaptureSha256": "f497e4fc8156f5cc34158ec4598dba56acef66a64be64e563c16010eae374db3",
+      "mappingSha256": "8a9e34967cf9bb9a54349aa871e1155fa0ee52b0b8ba599d268251b53c961907"
+    },
+    {
+      "sourceId": "de-gii-folt-bkfakprotg-20120625145940-4dd346c79bb5",
+      "group": 162,
+      "sourceCaptureSha256": "b31fbea4eefa377ffdd9b62f5ed9ede758053667c09a667b7dd0f53af61746c7",
+      "mappingSha256": "a1251e5f089a52cc0179b90b0edab9cd9e1fec8a958e5520fc3cb88a8df0d643"
+    },
+    {
+      "sourceId": "de-gii-dbag-man-20260506175258-fe3f381379ce",
+      "group": 162,
+      "sourceCaptureSha256": "8039fadb5af4c0409a37871807f2ddf8aa91466ae602e33171ba8198f31b9da7",
+      "mappingSha256": "d5e8397bfdab34a7f530e1e817488f499779305fc216f6c16d8dd0e440db1e08"
+    },
+    {
+      "sourceId": "de-gii-vollstrzust-bk1988g-20261203215513-88ad766232fc",
+      "group": 162,
+      "sourceCaptureSha256": "3fea363af8da663d158e05f341dbe053f50a514e794fa0553366245ffe2fb40f",
+      "mappingSha256": "6251e65ec75149a043cde11111b8f9c19c9a506ae5d41d772e291f78b0c8b72e"
+    },
+    {
+      "sourceId": "de-gii-sichlvv-20260506175348-390b1448da92",
+      "group": 162,
+      "sourceCaptureSha256": "305d5ab4d1c068ed07b6fc58572bf663500f505597955601d89555e984b725a3",
+      "mappingSha256": "08562c61365f791411f37f13de60b51d8320e90b082f06f2fefd430397f68490"
+    },
+    {
+      "sourceId": "de-gii-bmaszustano-20120625151336-f7c235f31ab0",
+      "group": 162,
+      "sourceCaptureSha256": "f34cab07926d1ad83c5671282645d304664fa709df85fee0318968fd07d5de33",
+      "mappingSha256": "a44e9ad4289b0f6b52c35512219f354d8b25fad2dfa6e6599f8cc06c9ee6cd5e"
+    },
+    {
+      "sourceId": "de-gii-wzg-4eftabek-20260506174756-5092280a138b",
+      "group": 162,
+      "sourceCaptureSha256": "b46c8a529eea8333a7eca6188f29e49d925f69b6d603c3e080fc961e623987a3",
+      "mappingSha256": "9c580cbffd7a51fd6e12a2fe88318e323000e7b84d8bf03a10aeff945592a174"
+    },
+    {
+      "sourceId": "de-gii-bvwawehrpflano-20260506180006-e08fb3502a5b",
+      "group": 162,
+      "sourceCaptureSha256": "73d5ff339bbc19a23d023ef3d572bfc55578e19e3bf188755855347752a68ee0",
+      "mappingSha256": "cce1cab90ad9931dc08f702b94591153a7a7ae3d0be1b8dae6b20912db4365c1"
+    },
+    {
+      "sourceId": "de-gii-fortbven-ndv6anwv-20260506175814-ceada3148c1a",
+      "group": 162,
+      "sourceCaptureSha256": "8e1b260cc02b531eb7edf8c3b41c93027e3962fcaa3fc175fabbab1a491e727a",
+      "mappingSha256": "e7deed36a3bf2eaa3a5c1350a43f9886d5c7c3f2f4f2973573de51560417ad1f"
+    },
+    {
+      "sourceId": "de-gii-urkbefritav-20260827215502-55fe56a5797e",
+      "group": 162,
+      "sourceCaptureSha256": "ad4036f0cc22653e5b025561baa462de35987cf1bd42535dac2bcae7f644e638",
+      "mappingSha256": "0318e685d5b80143e390e7cf621f968b0614779e225d29dcfde1cff17143823c"
+    },
+    {
+      "sourceId": "de-gii-eulakstiftabkv-20251118220008-0dd8232bc58d",
+      "group": 162,
+      "sourceCaptureSha256": "6002d9c7d4b6324ea6c72164c67626598a7f2c381f5d0fa2e88d618b65bfcaf7",
+      "mappingSha256": "bbc5460854a5bfd8c2b2081ede82a8ff1f1b2556b9f58dfcce7226cdaa94e673"
+    },
+    {
+      "sourceId": "de-gii-glprzhanauv-2019-20260731215512-8c9ba6ed801f",
+      "group": 162,
+      "sourceCaptureSha256": "83b1dc2cf5aaf0678b6a75faca536aa9c64174a180ec17cd282e2ae6d25e24cb",
+      "mappingSha256": "b006dce5032fe890dc347a01d16fc571f65e5489c7e194ee0243360408d1b1f0"
+    },
+    {
+      "sourceId": "de-gii-dbseeluftabkg-pan-20260506175330-b5e6de2b31d0",
+      "group": 162,
+      "sourceCaptureSha256": "ddc0dca078cf9a5adcbc5c6887beddfc7405d58b58f0cf9069bb5e4663b87f95",
+      "mappingSha256": "b3072a2d5a906fc04fbfa347547d1332b7464ba3f5c9dfd4ed8cdc01d0156671"
+    },
+    {
+      "sourceId": "de-gii-rbsfv-2026-20251231215638-634d98bdcd1e",
+      "group": 162,
+      "sourceCaptureSha256": "ef1db63a96a909f5057ff7ff8f501fa53e7dfd0791d99b08b9abca1d12aff33d",
+      "mappingSha256": "dd3e2594cd00db8a91a3bdb5d82fdf6f1cf0ac3efe6ea7dd61aab413f31a44a6"
+    }
+  ]
+}

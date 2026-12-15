@@ -1,0 +1,39 @@
+"""Two exactly bound reviewed groups. Unknown sources receive no new preservation permission."""
+import collections,re
+import german_shard02_authority_allowances_historical_scope as authority
+import german_shard02_transitions_authorities_consent_scope as transitions
+MODULES=(authority,transitions)
+SCOPE=set(authority.BIND)|set(transitions.BIND)
+assert len(SCOPE)==48 and not set(authority.BIND)&set(transitions.BIND)
+def selected(source,mapping,lang):
+ sid=mapping['sourceId'];assert sid in SCOPE
+ module=authority if sid in authority.BIND else transitions
+ module.bind(source,mapping,lang);return module
+
+def preserved_proper_names(source,mapping,lang,values):
+ if mapping.get('sourceId') not in SCOPE:return {}
+ return selected(source,mapping,lang).preserved_proper_names(source,mapping,lang,values)
+
+def preserved_punctuation(source,mapping):
+ if mapping.get('sourceId') not in SCOPE:return {}
+ return selected(source,mapping,'en').preserved_original_footnote_punctuation_markers(source,mapping)
+
+def preserved_reviewed_nonlexical(source,mapping,lang,values):
+ if mapping.get('sourceId') not in SCOPE:return {}
+ module=selected(source,mapping,lang);module.integrity(source,mapping,lang,values)
+ out=module.preserved_historical_address_contact_facts(source,mapping,lang,values)
+ if module is transitions:out.update(module.preserved_already_target_language_fragments(source,mapping,lang,values))
+ pos={str(x['id']):i for i,x in enumerate(source['leaves'])}
+ for key,value in mapping['preservedNumericListLabels'].items():
+  if re.fullmatch(r'[IVXLCDM]+\.',value):
+   leaf=source['leaves'][pos[key]];assert leaf['text']==values[pos[key]]==value and leaf['role']=='translatable-text' and leaf['sourceParentTag']=='enbez';assert key not in out;out[key]=value
+ assert all(isinstance(k,str) for k in out);return out
+
+def check(source,mapping,lang,values):
+ module=selected(source,mapping,lang);stats=collections.Counter()
+ stats['editionDateFields']=module.notice(source,mapping,lang)
+ stats['actualTranslatedLexicalLeafOccurrences']=module.integrity(source,mapping,lang,values)
+ stats.update(module.quantities(source,mapping,lang,values));stats.update(module.semantic(source,mapping,lang,values))
+ stats['preservedTerritorialProperNamesNotNewlyTranslated']=len(preserved_proper_names(source,mapping,lang,values))
+ stats['sourceBoundNonlexicalPreservationOccurrences']=len(preserved_reviewed_nonlexical(source,mapping,lang,values))
+ return dict(stats)

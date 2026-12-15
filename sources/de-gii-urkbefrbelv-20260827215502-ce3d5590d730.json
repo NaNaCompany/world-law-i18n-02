@@ -1,0 +1,422 @@
+{
+  "document": {
+    "id": "de-gii-urkbefrbelv-20260827215502-ce3d5590d730",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-03",
+    "documentLanguage": "de",
+    "title": "Verordnung über die Bestimmung der Beglaubigungsbehörde nach dem deutsch-belgischen Abkommen vom 13. Mai 1975 über die Befreiung öffentlicher Urkunden von der Legalisation",
+    "inventoryTitle": "Verordnung über die Bestimmung der Beglaubigungsbehörde nach dem deutsch-belgischen Abkommen vom 13. Mai 1975 über die Befreiung öffentlicher Urkunden von der Legalisation",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR020020980",
+    "sourceSlug": "urkbefrbelv",
+    "revisionIdentifier": "BJNR020020980_20260827215502_ce3d5590d730",
+    "sourcePage": "https://www.gesetze-im-internet.de/urkbefrbelv/",
+    "sourceData": "https://www.gesetze-im-internet.de/urkbefrbelv/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "ce3d5590d7309026b029efb1ac13850ce5035804fc92f5a977b91ff3fb42c607",
+    "archiveSha256": "bd0d62e8fa90a85f3326e364d70abb7c14dbd130709cd42c85ce5dff4f67ec40",
+    "retrievedAt": "2026-12-13T21:10:26.997965+00:00",
+    "scopeAsOf": "2026-12-13T21:10:26.997965+00:00",
+    "originalExecutionDate": "1980-10-15",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260827215502",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260827215502; retrieved 2026-12-13T21:10:26.997965+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "ce3d5590d7309026b029efb1ac13850ce5035804fc92f5a977b91ff3fb42c607",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only own officially promulgated law,ordinance,governmental decree/decision/notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation; source execution/build/retrieval facts do not certify commencement or present force. Editorial annotations,external files,referenced private standards,figures,tables,formulas and individually reviewed compound pre layouts excluded with source-position notices.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T21:12:24.154604+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T21:12:25.004494+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/urkbefrbelv/",
+        "sourceNode": 13,
+        "subtreeSha256": "f68fc1ebb01613b024ae3d9f0caea7e0a6144eebfcb4f16bd48027258cf66720"
+      }
+    ],
+    "textSha256": "349b83adc54a3eb5eaeb919e1c2ebf8517eb060ceb305996da53d05d0681af1a",
+    "characters": 1138,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "314d2691a89e77c41059a95ff30c5086104db265a1131368153b49839685234d",
+      "sourceLeafSequenceSha256": "ec88d8b4257e2e073542912a96f60b73cd8852c244313bdf0424f98164ffca3f",
+      "retainedLeafSequenceSha256": "d0d47cd02fbc10d10f412705d20e2fbd985a46d7bec1972949d8daf5ea059156",
+      "sourceTreeSha256": "f733f9820646dd7898c1308995cf0d020b19b8f4804e415e76b884e257bcfe86",
+      "textSha256": "349b83adc54a3eb5eaeb919e1c2ebf8517eb060ceb305996da53d05d0681af1a",
+      "characters": 1138,
+      "sourceLeafCount": 24,
+      "retainedLeafCount": 22,
+      "sourceNodeCount": 52,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 5,
+        "text": 5,
+        "Content": 6,
+        "P": 6,
+        "fussnoten": 1,
+        "BR": 3,
+        "pre": 1,
+        "enbez": 4
+      }
+    },
+    "localPath": "world-laws/de-gii-urkbefrbelv-20260827215502-ce3d5590d730.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-urkbefrbelv-20260827215502-ce3d5590d730.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 22,
+      "retainedNodes": 45,
+      "outermostOmissions": 1,
+      "sourceLeaves": 24,
+      "sourceNodes": 52
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "urkbefrbelv",
+      "title": "Verordnung über die Bestimmung der Beglaubigungsbehörde nach dem deutsch-belgischen Abkommen vom 13. Mai 1975 über die Befreiung öffentlicher Urkunden von der Legalisation",
+      "sourceSha256": "ce3d5590d7309026b029efb1ac13850ce5035804fc92f5a977b91ff3fb42c607",
+      "kind": "ordinance",
+      "method": "Actual own official form/promulgation and source-bound operative issuing/adoption/application evidence for every exception.",
+      "evidence": [
+        {
+          "sourceSlug": "urkbefrbelv",
+          "sourceSha256": "ce3d5590d7309026b029efb1ac13850ce5035804fc92f5a977b91ff3fb42c607",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Verordnung über die Bestimmung der Beglaubigungsbehörde nach dem deutsch-belgischen Abkommen vom 13. Mai 1975 über die Befreiung öffentlicher Urkunden von der Legalisation",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "1980, 2002"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual own promulgation,not a merely cited parent. Supplied bodies independently projected and missing bodies separately labelled."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "1980, 2002"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only own officially promulgated law,ordinance,governmental decree/decision/notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation; source execution/build/retrieval facts do not certify commencement or present force. Editorial annotations,external files,referenced private standards,figures,tables,formulas and individually reviewed compound pre layouts excluded with source-position notices.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 858,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 739,
+    "retainedStatutoryBodySha256": "8497126ef1d014a44ce41b48ed4176f3563a8831d0e886477850207597d44f00",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-urkbefrbelv-20260827215502-ce3d5590d730.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "bc3f064ad3476eba29597fd7449e49112af6f532",
+  "sourceHtmlSha256": "fe6b13fa0fa6733c4f715b00647b3f283d86031afa6c3d909fbe84fdbc752188",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung über die Bestimmung der Beglaubigungsbehörde nach dem deutsch-belgischen Abkommen vom 13. Mai 1975 über die Befreiung öffentlicher Urkunden von der Legalisation</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260827215502; retrieved 2026-12-13T21:10:26.997965+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/urkbefrbelv/\">Official source</a></dd><dt>Edition</dt><dd>BJNR020020980_20260827215502_ce3d5590d730</dd><dt>XML build date</dt><dd>20260827215502</dd><dt>Retrieved</dt><dd>2026-12-13T21:10:26.997965+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1980-10-15</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>ce3d5590d7309026b029efb1ac13850ce5035804fc92f5a977b91ff3fb42c607</dd><dt>Retained text SHA-256</dt><dd>349b83adc54a3eb5eaeb919e1c2ebf8517eb060ceb305996da53d05d0681af1a</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">UrkBefrBELV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1980-10-15</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1980, 2002</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung über die Bestimmung der Beglaubigungsbehörde nach dem deutsch-belgischen Abkommen vom 13. Mai 1975 über die Befreiung öffentlicher Urkunden von der Legalisation</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/urkbefrbelv/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:20\" data-da=\"{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980BJNE000100306&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980BJNE000100306&quot;}</small><div data-dn=\"metadaten:21\" data-da=\"{}\"><div data-dn=\"jurabk:22\" data-da=\"{}\"><span data-dl=\"8\">UrkBefrBELV</span></div><div data-dn=\"enbez:23\" data-da=\"{}\"><span data-dl=\"9\">Eingangsformel</span></div></div><div data-dn=\"textdaten:24\" data-da=\"{}\"><div data-dn=\"text:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:26\" data-da=\"{}\"><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"10\">Auf Grund des Artikels 2 des Gesetzes vom 25. Juni 1980 zu dem Abkommen vom 13. Mai 1975 zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über die Befreiung öffentlicher Urkunden von der Legalisation (BGBl. 1980 II S. 813) verordnet die Bundesregierung:</span></div></div></div></div></div><span data-dl=\"11\">&#10;</span><div data-dn=\"norm:28\" data-da=\"{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980BJNE000200306&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980BJNE000200306&quot;}</small><div data-dn=\"metadaten:29\" data-da=\"{}\"><div data-dn=\"jurabk:30\" data-da=\"{}\"><span data-dl=\"12\">UrkBefrBELV</span></div><div data-dn=\"enbez:31\" data-da=\"{}\"><span data-dl=\"13\">§ 1</span></div></div><div data-dn=\"textdaten:32\" data-da=\"{}\"><div data-dn=\"text:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:34\" data-da=\"{}\"><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"14\">Die Beglaubigung nach Artikel 3 des Abkommens vom 13. Mai 1975 zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über die Befreiung öffentlicher Urkunden von der Legalisation erteilt das Bundesverwaltungsamt für Urkunden aus dem Geschäftsbereich der Behörden des Bundes sowie der bundesunmittelbaren Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts.</span></div></div></div></div></div><span data-dl=\"15\">&#10;</span><div data-dn=\"norm:36\" data-da=\"{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980BJNE000300306&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980BJNE000300306&quot;}</small><div data-dn=\"metadaten:37\" data-da=\"{}\"><div data-dn=\"jurabk:38\" data-da=\"{}\"><span data-dl=\"16\">UrkBefrBELV</span></div><div data-dn=\"enbez:39\" data-da=\"{}\"><span data-dl=\"17\">§ 2</span></div></div><div data-dn=\"textdaten:40\" data-da=\"{}\"><div data-dn=\"text:41\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:42\" data-da=\"{}\"><div data-dn=\"P:43\" data-da=\"{}\"><span data-dl=\"18\">Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung mit Artikel 6 des eingangs genannten Gesetzes auch im Land Berlin.</span></div></div></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:44\" data-da=\"{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980BJNE000400306&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980BJNE000400306&quot;}</small><div data-dn=\"metadaten:45\" data-da=\"{}\"><div data-dn=\"jurabk:46\" data-da=\"{}\"><span data-dl=\"20\">UrkBefrBELV</span></div><div data-dn=\"enbez:47\" data-da=\"{}\"><span data-dl=\"21\">§ 3</span></div></div><div data-dn=\"textdaten:48\" data-da=\"{}\"><div data-dn=\"text:49\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:50\" data-da=\"{}\"><div data-dn=\"P:51\" data-da=\"{}\"><span data-dl=\"22\">Diese Verordnung tritt am Tage nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">UrkBefrBELV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1980-10-15</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1980, 2002</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung über die Bestimmung der Beglaubigungsbehörde nach dem deutsch-belgischen Abkommen vom 13. Mai 1975 über die Befreiung öffentlicher Urkunden von der Legalisation</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/urkbefrbelv/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:20\" data-da=\"{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980BJNE000100306&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980BJNE000100306&quot;}</small><div data-dn=\"metadaten:21\" data-da=\"{}\"><div data-dn=\"jurabk:22\" data-da=\"{}\"><span data-dl=\"8\">UrkBefrBELV</span></div><div data-dn=\"enbez:23\" data-da=\"{}\"><span data-dl=\"9\">Eingangsformel</span></div></div><div data-dn=\"textdaten:24\" data-da=\"{}\"><div data-dn=\"text:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:26\" data-da=\"{}\"><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"10\">Auf Grund des Artikels 2 des Gesetzes vom 25. Juni 1980 zu dem Abkommen vom 13. Mai 1975 zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über die Befreiung öffentlicher Urkunden von der Legalisation (BGBl. 1980 II S. 813) verordnet die Bundesregierung:</span></div></div></div></div></div><span data-dl=\"11\">&#10;</span><div data-dn=\"norm:28\" data-da=\"{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980BJNE000200306&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980BJNE000200306&quot;}</small><div data-dn=\"metadaten:29\" data-da=\"{}\"><div data-dn=\"jurabk:30\" data-da=\"{}\"><span data-dl=\"12\">UrkBefrBELV</span></div><div data-dn=\"enbez:31\" data-da=\"{}\"><span data-dl=\"13\">§ 1</span></div></div><div data-dn=\"textdaten:32\" data-da=\"{}\"><div data-dn=\"text:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:34\" data-da=\"{}\"><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"14\">Die Beglaubigung nach Artikel 3 des Abkommens vom 13. Mai 1975 zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über die Befreiung öffentlicher Urkunden von der Legalisation erteilt das Bundesverwaltungsamt für Urkunden aus dem Geschäftsbereich der Behörden des Bundes sowie der bundesunmittelbaren Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts.</span></div></div></div></div></div><span data-dl=\"15\">&#10;</span><div data-dn=\"norm:36\" data-da=\"{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980BJNE000300306&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980BJNE000300306&quot;}</small><div data-dn=\"metadaten:37\" data-da=\"{}\"><div data-dn=\"jurabk:38\" data-da=\"{}\"><span data-dl=\"16\">UrkBefrBELV</span></div><div data-dn=\"enbez:39\" data-da=\"{}\"><span data-dl=\"17\">§ 2</span></div></div><div data-dn=\"textdaten:40\" data-da=\"{}\"><div data-dn=\"text:41\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:42\" data-da=\"{}\"><div data-dn=\"P:43\" data-da=\"{}\"><span data-dl=\"18\">Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung mit Artikel 6 des eingangs genannten Gesetzes auch im Land Berlin.</span></div></div></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:44\" data-da=\"{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980BJNE000400306&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980BJNE000400306&quot;}</small><div data-dn=\"metadaten:45\" data-da=\"{}\"><div data-dn=\"jurabk:46\" data-da=\"{}\"><span data-dl=\"20\">UrkBefrBELV</span></div><div data-dn=\"enbez:47\" data-da=\"{}\"><span data-dl=\"21\">§ 3</span></div></div><div data-dn=\"textdaten:48\" data-da=\"{}\"><div data-dn=\"text:49\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:50\" data-da=\"{}\"><div data-dn=\"P:51\" data-da=\"{}\"><span data-dl=\"22\">Diese Verordnung tritt am Tage nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">UrkBefrBELV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1980-10-15</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1980, 2002</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung über die Bestimmung der Beglaubigungsbehörde nach dem deutsch-belgischen Abkommen vom 13. Mai 1975 über die Befreiung öffentlicher Urkunden von der Legalisation</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/urkbefrbelv/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:20\" data-da=\"{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980BJNE000100306&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980BJNE000100306&quot;}</small><div data-dn=\"metadaten:21\" data-da=\"{}\"><div data-dn=\"jurabk:22\" data-da=\"{}\"><span data-dl=\"8\">UrkBefrBELV</span></div><div data-dn=\"enbez:23\" data-da=\"{}\"><span data-dl=\"9\">Eingangsformel</span></div></div><div data-dn=\"textdaten:24\" data-da=\"{}\"><div data-dn=\"text:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:26\" data-da=\"{}\"><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"10\">Auf Grund des Artikels 2 des Gesetzes vom 25. Juni 1980 zu dem Abkommen vom 13. Mai 1975 zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über die Befreiung öffentlicher Urkunden von der Legalisation (BGBl. 1980 II S. 813) verordnet die Bundesregierung:</span></div></div></div></div></div><span data-dl=\"11\">&#10;</span><div data-dn=\"norm:28\" data-da=\"{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980BJNE000200306&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980BJNE000200306&quot;}</small><div data-dn=\"metadaten:29\" data-da=\"{}\"><div data-dn=\"jurabk:30\" data-da=\"{}\"><span data-dl=\"12\">UrkBefrBELV</span></div><div data-dn=\"enbez:31\" data-da=\"{}\"><span data-dl=\"13\">§ 1</span></div></div><div data-dn=\"textdaten:32\" data-da=\"{}\"><div data-dn=\"text:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:34\" data-da=\"{}\"><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"14\">Die Beglaubigung nach Artikel 3 des Abkommens vom 13. Mai 1975 zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über die Befreiung öffentlicher Urkunden von der Legalisation erteilt das Bundesverwaltungsamt für Urkunden aus dem Geschäftsbereich der Behörden des Bundes sowie der bundesunmittelbaren Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts.</span></div></div></div></div></div><span data-dl=\"15\">&#10;</span><div data-dn=\"norm:36\" data-da=\"{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980BJNE000300306&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980BJNE000300306&quot;}</small><div data-dn=\"metadaten:37\" data-da=\"{}\"><div data-dn=\"jurabk:38\" data-da=\"{}\"><span data-dl=\"16\">UrkBefrBELV</span></div><div data-dn=\"enbez:39\" data-da=\"{}\"><span data-dl=\"17\">§ 2</span></div></div><div data-dn=\"textdaten:40\" data-da=\"{}\"><div data-dn=\"text:41\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:42\" data-da=\"{}\"><div data-dn=\"P:43\" data-da=\"{}\"><span data-dl=\"18\">Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung mit Artikel 6 des eingangs genannten Gesetzes auch im Land Berlin.</span></div></div></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:44\" data-da=\"{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980BJNE000400306&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260827215502&quot;,&quot;doknr&quot;:&quot;BJNR020020980BJNE000400306&quot;}</small><div data-dn=\"metadaten:45\" data-da=\"{}\"><div data-dn=\"jurabk:46\" data-da=\"{}\"><span data-dl=\"20\">UrkBefrBELV</span></div><div data-dn=\"enbez:47\" data-da=\"{}\"><span data-dl=\"21\">§ 3</span></div></div><div data-dn=\"textdaten:48\" data-da=\"{}\"><div data-dn=\"text:49\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:50\" data-da=\"{}\"><div data-dn=\"P:51\" data-da=\"{}\"><span data-dl=\"22\">Diese Verordnung tritt am Tage nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "UrkBefrBELV",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1980-10-15",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1980, 2002",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Verordnung über die Bestimmung der Beglaubigungsbehörde nach dem deutsch-belgischen Abkommen vom 13. Mai 1975 über die Befreiung öffentlicher Urkunden von der Legalisation",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 7,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 8,
+      "text": "UrkBefrBELV",
+      "sourceParentNode": "jurabk:22",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 9,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:23",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "Auf Grund des Artikels 2 des Gesetzes vom 25. Juni 1980 zu dem Abkommen vom 13. Mai 1975 zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über die Befreiung öffentlicher Urkunden von der Legalisation (BGBl. 1980 II S. 813) verordnet die Bundesregierung:",
+      "sourceParentNode": "P:27",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 12,
+      "text": "UrkBefrBELV",
+      "sourceParentNode": "jurabk:30",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 13,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:31",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "Die Beglaubigung nach Artikel 3 des Abkommens vom 13. Mai 1975 zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über die Befreiung öffentlicher Urkunden von der Legalisation erteilt das Bundesverwaltungsamt für Urkunden aus dem Geschäftsbereich der Behörden des Bundes sowie der bundesunmittelbaren Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts.",
+      "sourceParentNode": "P:35",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 16,
+      "text": "UrkBefrBELV",
+      "sourceParentNode": "jurabk:38",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 17,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:39",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung mit Artikel 6 des eingangs genannten Gesetzes auch im Land Berlin.",
+      "sourceParentNode": "P:43",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 20,
+      "text": "UrkBefrBELV",
+      "sourceParentNode": "jurabk:46",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 21,
+      "text": "§ 3",
+      "sourceParentNode": "enbez:47",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "Diese Verordnung tritt am Tage nach der Verkündung in Kraft.",
+      "sourceParentNode": "P:51",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "ce3d5590d7309026b029efb1ac13850ce5035804fc92f5a977b91ff3fb42c607",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated law,ordinance,governmental decree/decision/notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation; source execution/build/retrieval facts do not certify commencement or present force. Editorial annotations,external files,referenced private standards,figures,tables,formulas and individually reviewed compound pre layouts excluded with source-position notices.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T21:12:24.154604+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T21:12:25.004494+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-urkbefrbelv-20260827215502-ce3d5590d730.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "314d2691a89e77c41059a95ff30c5086104db265a1131368153b49839685234d",
+    "rawSourceXmlSha256": "ce3d5590d7309026b029efb1ac13850ce5035804fc92f5a977b91ff3fb42c607",
+    "sourceTreeSha256": "f733f9820646dd7898c1308995cf0d020b19b8f4804e415e76b884e257bcfe86",
+    "retainedLeafSequenceSha256": "d0d47cd02fbc10d10f412705d20e2fbd985a46d7bec1972949d8daf5ea059156",
+    "retainedTextSha256": "349b83adc54a3eb5eaeb919e1c2ebf8517eb060ceb305996da53d05d0681af1a",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch161-private-de-gii-urkbefrbelv-20260827215502-ce3d5590d730/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 9
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-urkbefrbelv-20260827215502-ce3d5590d730.html",
+    "httpStatus": 200,
+    "entitySha256": "0cde33f87df65c66302dee1a9cd96cebd27fb144a3d4dffbad3c592a39f51b89",
+    "originEquivalentSha256": "fe6b13fa0fa6733c4f715b00647b3f283d86031afa6c3d909fbe84fdbc752188",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-15T16:08:43.509008+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

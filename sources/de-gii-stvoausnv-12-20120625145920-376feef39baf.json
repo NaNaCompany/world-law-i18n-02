@@ -1,0 +1,488 @@
+{
+  "document": {
+    "id": "de-gii-stvoausnv-12-20120625145920-376feef39baf",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-03",
+    "documentLanguage": "de",
+    "title": "Zwölfte Verordnung über Ausnahmen von den Vorschriften der Straßenverkehrs-Ordnung",
+    "inventoryTitle": "Zwölfte Verordnung über Ausnahmen von den Vorschriften der Straßenverkehrs-Ordnung",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR086600005",
+    "sourceSlug": "stvoausnv_12",
+    "revisionIdentifier": "BJNR086600005_20120625145920_376feef39baf",
+    "sourcePage": "https://www.gesetze-im-internet.de/stvoausnv_12/",
+    "sourceData": "https://www.gesetze-im-internet.de/stvoausnv_12/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "376feef39baf10f1367c2fbdc0b0927008ccdf4430286bf42411380d56f81214",
+    "archiveSha256": "43309a53b14f368e7e6d2a3b0c8680bee43fa8974dff646b8fd7af3467f1706c",
+    "retrievedAt": "2026-12-13T19:51:14.391381+00:00",
+    "scopeAsOf": "2026-12-13T19:51:14.391381+00:00",
+    "originalExecutionDate": "2005-03-18",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20120625145920",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625145920; retrieved 2026-12-13T19:51:14.391381+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "376feef39baf10f1367c2fbdc0b0927008ccdf4430286bf42411380d56f81214",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only own officially promulgated legislative/ordinance/governmental order/decision/notice wording under UrhG section5(1) and factual identifiers. Official non-authentic portal XML snapshot; editorial prose, external documents, referenced private standards and all figures/tables/formulas excluded. Individual pre layouts source-bound separately. Execution/build/retrieval dates do not certify commencement or present force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T19:56:21.554921+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T19:56:22.398956+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-version-note",
+        "position": "/dokumente/children/0/children/0/children/5",
+        "scope": "Entire official standangabe subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: standangabe omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/stvoausnv_12/",
+        "sourceNode": 10,
+        "subtreeSha256": "cfc57e8b88b819d2408baa6cfd5b63503442d825807f636c3ecbfe899998d575"
+      },
+      {
+        "type": "editorial-version-note",
+        "position": "/dokumente/children/0/children/0/children/6",
+        "scope": "Entire official standangabe subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: standangabe omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/stvoausnv_12/",
+        "sourceNode": 13,
+        "subtreeSha256": "8a2a85fe0f2f882a4c6e061e037798d7cb3692aa74e2d532e29682769b2c114f"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/stvoausnv_12/",
+        "sourceNode": 17,
+        "subtreeSha256": "c102f0ddff229b0efa8b50b5c77544b8947f4e9cf594622b2716df21a65309b2"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/2/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/stvoausnv_12/",
+        "sourceNode": 32,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/4/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/stvoausnv_12/",
+        "sourceNode": 41,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/6/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/stvoausnv_12/",
+        "sourceNode": 50,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/8/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/stvoausnv_12/",
+        "sourceNode": 59,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "8e0c1ab1be1272bdfe78e7fc2fef1bf12dd144c773ee3cc9cdec240c9696a72d",
+    "characters": 1075,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "294519b5cca475e581c45379e28ab1cc4e0ef2c18f4de2a4833025b3b4b1b974",
+      "sourceLeafSequenceSha256": "87034820f8f7e3e3c2c29f63e8e0b6f8075a811b3929d0fd94c834b5ad17c135",
+      "retainedLeafSequenceSha256": "e3f2f947261b7f39cd20a4d61c616c38309acb2962757b586b31d28017a1c5b4",
+      "sourceTreeSha256": "9dcda87e5d3f90322a7bb3d6193a7183c5c72833c98162d0b47daed27f5042ca",
+      "textSha256": "8e0c1ab1be1272bdfe78e7fc2fef1bf12dd144c773ee3cc9cdec240c9696a72d",
+      "characters": 1075,
+      "sourceLeafCount": 29,
+      "retainedLeafCount": 23,
+      "sourceNodeCount": 60,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "kurzue": 1,
+        "langue": 1,
+        "standangabe": 2,
+        "standtyp": 2,
+        "standkommentar": 2,
+        "textdaten": 5,
+        "fussnoten": 5,
+        "Content": 5,
+        "P": 5,
+        "BR": 3,
+        "pre": 1,
+        "enbez": 4,
+        "text": 4
+      }
+    },
+    "localPath": "world-laws/de-gii-stvoausnv-12-20120625145920-376feef39baf.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-stvoausnv-12-20120625145920-376feef39baf.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 23,
+      "retainedNodes": 43,
+      "outermostOmissions": 7,
+      "sourceLeaves": 29,
+      "sourceNodes": 60
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "stvoausnv_12",
+      "title": "Zwölfte Verordnung über Ausnahmen von den Vorschriften der Straßenverkehrs-Ordnung",
+      "sourceSha256": "376feef39baf10f1367c2fbdc0b0927008ccdf4430286bf42411380d56f81214",
+      "kind": "ordinance",
+      "method": "Actual own form and official promulgation with source-bound operative evidence for every exception.",
+      "evidence": [
+        {
+          "sourceSlug": "stvoausnv_12",
+          "sourceSha256": "376feef39baf10f1367c2fbdc0b0927008ccdf4430286bf42411380d56f81214",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Zwölfte Verordnung über Ausnahmen von den Vorschriften der Straßenverkehrs-Ordnung",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "2005, 866"
+            }
+          ],
+          "scope": "Own exact official law/ordinance/notice title and actual own official promulgation; absent body independently labelled without reconstruction."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "2005, 866"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only own officially promulgated legislative/ordinance/governmental order/decision/notice wording under UrhG section5(1) and factual identifiers. Official non-authentic portal XML snapshot; editorial prose, external documents, referenced private standards and all figures/tables/formulas excluded. Individual pre layouts source-bound separately. Execution/build/retrieval dates do not certify commencement or present force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 849,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 725,
+    "retainedStatutoryBodySha256": "41e8dd96533164a146919591f54ff578f9491d88e345694ccc9f7d5b2569120f",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-stvoausnv-12-20120625145920-376feef39baf.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 5,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "bc0a837f58ba03a2bdae9111a3abcee389f7fb33",
+  "sourceHtmlSha256": "5d30b1017a2026f1e44011bd3430b1e551b169d3963836f963f47d008c3aafbe",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Zwölfte Verordnung über Ausnahmen von den Vorschriften der Straßenverkehrs-Ordnung</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20120625145920; retrieved 2026-12-13T19:51:14.391381+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/stvoausnv_12/\">Official source</a></dd><dt>Edition</dt><dd>BJNR086600005_20120625145920_376feef39baf</dd><dt>XML build date</dt><dd>20120625145920</dd><dt>Retrieved</dt><dd>2026-12-13T19:51:14.391381+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2005-03-18</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>376feef39baf10f1367c2fbdc0b0927008ccdf4430286bf42411380d56f81214</dd><dt>Retained text SHA-256</dt><dd>8e0c1ab1be1272bdfe78e7fc2fef1bf12dd144c773ee3cc9cdec240c9696a72d</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">StVOAusnV 12</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2005-03-18</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2005, 866</span></div></div><div data-dn=\"kurzue:8\" data-da=\"{}\"><span data-dl=\"4\">12. Ausnahmeverordnung zur StVO</span></div><div data-dn=\"langue:9\" data-da=\"{}\"><span data-dl=\"5\">Zwölfte Verordnung über Ausnahmen von den Vorschriften der Straßenverkehrs-Ordnung</span></div><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/5</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvoausnv_12/\">Official source</a></aside><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/6</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvoausnv_12/\">Official source</a></aside></div><div data-dn=\"textdaten:16\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"17\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvoausnv_12/\">Official source</a></aside></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005BJNE000101308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005BJNE000101308&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"13\">StVOAusnV 12</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"14\">Eingangsformel</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"15\">Auf Grund des § 6 Abs. 1 Nr. 3 in Verbindung mit Abs. 3 des Straßenverkehrsgesetzes in der Fassung der Bekanntmachung vom 5. März 2003 (BGBl. I S. 310, 919) verordnet das Bundesministerium für Verkehr, Bau- und Wohnungswesen nach Anhörung der zuständigen obersten Landesbehörden:</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"32\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvoausnv_12/\">Official source</a></aside></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005BJNE000202308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005BJNE000202308&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"17\">StVOAusnV 12</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"18\">§ 1</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"19\">Abweichend von § 18 Abs. 5 Satz 2 Nr. 1 der Straßenverkehrs-Ordnung beträgt die zulässige Höchstgeschwindigkeit für Kraftfahrzeuge mit einem zulässigen Gesamtgewicht von über 3,5 t bis 7,5 t, die im Fahrzeugschein als Wohnmobil bezeichnet sind, auf Autobahnen (Zeichen 330.1) und Kraftfahrstraßen (Zeichen 331.1) 100 km/h.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"41\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvoausnv_12/\">Official source</a></aside></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005BJNE000301308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005BJNE000301308&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"21\">StVOAusnV 12</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"22\">§ 2</span></div></div><div data-dn=\"textdaten:46\" data-da=\"{}\"><div data-dn=\"text:47\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:48\" data-da=\"{}\"><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"23\">Aus den Fahrzeugpapieren von im Ausland zugelassenen Wohnmobilen im Sinne des § 1 muss eindeutig zu ersehen sein, dass diese das zulässige Gesamtgewicht von 7,5 Tonnen nicht überschreiten.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"50\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvoausnv_12/\">Official source</a></aside></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:51\" data-da=\"{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005BJNE000401308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005BJNE000401308&quot;}</small><div data-dn=\"metadaten:52\" data-da=\"{}\"><div data-dn=\"jurabk:53\" data-da=\"{}\"><span data-dl=\"25\">StVOAusnV 12</span></div><div data-dn=\"enbez:54\" data-da=\"{}\"><span data-dl=\"26\">§ 3</span></div></div><div data-dn=\"textdaten:55\" data-da=\"{}\"><div data-dn=\"text:56\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:57\" data-da=\"{}\"><div data-dn=\"P:58\" data-da=\"{}\"><span data-dl=\"27\">Diese Verordnung tritt am Tage nach der Verkündung in Kraft.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"59\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvoausnv_12/\">Official source</a></aside></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">StVOAusnV 12</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2005-03-18</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2005, 866</span></div></div><div data-dn=\"kurzue:8\" data-da=\"{}\"><span data-dl=\"4\">12. Ausnahmeverordnung zur StVO</span></div><div data-dn=\"langue:9\" data-da=\"{}\"><span data-dl=\"5\">Zwölfte Verordnung über Ausnahmen von den Vorschriften der Straßenverkehrs-Ordnung</span></div><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/5</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvoausnv_12/\">Official source</a></aside><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/6</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvoausnv_12/\">Official source</a></aside></div><div data-dn=\"textdaten:16\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"17\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvoausnv_12/\">Official source</a></aside></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005BJNE000101308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005BJNE000101308&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"13\">StVOAusnV 12</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"14\">Eingangsformel</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"15\">Auf Grund des § 6 Abs. 1 Nr. 3 in Verbindung mit Abs. 3 des Straßenverkehrsgesetzes in der Fassung der Bekanntmachung vom 5. März 2003 (BGBl. I S. 310, 919) verordnet das Bundesministerium für Verkehr, Bau- und Wohnungswesen nach Anhörung der zuständigen obersten Landesbehörden:</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"32\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvoausnv_12/\">Official source</a></aside></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005BJNE000202308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005BJNE000202308&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"17\">StVOAusnV 12</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"18\">§ 1</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"19\">Abweichend von § 18 Abs. 5 Satz 2 Nr. 1 der Straßenverkehrs-Ordnung beträgt die zulässige Höchstgeschwindigkeit für Kraftfahrzeuge mit einem zulässigen Gesamtgewicht von über 3,5 t bis 7,5 t, die im Fahrzeugschein als Wohnmobil bezeichnet sind, auf Autobahnen (Zeichen 330.1) und Kraftfahrstraßen (Zeichen 331.1) 100 km/h.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"41\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvoausnv_12/\">Official source</a></aside></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005BJNE000301308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005BJNE000301308&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"21\">StVOAusnV 12</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"22\">§ 2</span></div></div><div data-dn=\"textdaten:46\" data-da=\"{}\"><div data-dn=\"text:47\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:48\" data-da=\"{}\"><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"23\">Aus den Fahrzeugpapieren von im Ausland zugelassenen Wohnmobilen im Sinne des § 1 muss eindeutig zu ersehen sein, dass diese das zulässige Gesamtgewicht von 7,5 Tonnen nicht überschreiten.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"50\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvoausnv_12/\">Official source</a></aside></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:51\" data-da=\"{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005BJNE000401308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005BJNE000401308&quot;}</small><div data-dn=\"metadaten:52\" data-da=\"{}\"><div data-dn=\"jurabk:53\" data-da=\"{}\"><span data-dl=\"25\">StVOAusnV 12</span></div><div data-dn=\"enbez:54\" data-da=\"{}\"><span data-dl=\"26\">§ 3</span></div></div><div data-dn=\"textdaten:55\" data-da=\"{}\"><div data-dn=\"text:56\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:57\" data-da=\"{}\"><div data-dn=\"P:58\" data-da=\"{}\"><span data-dl=\"27\">Diese Verordnung tritt am Tage nach der Verkündung in Kraft.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"59\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvoausnv_12/\">Official source</a></aside></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">StVOAusnV 12</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2005-03-18</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2005, 866</span></div></div><div data-dn=\"kurzue:8\" data-da=\"{}\"><span data-dl=\"4\">12. Ausnahmeverordnung zur StVO</span></div><div data-dn=\"langue:9\" data-da=\"{}\"><span data-dl=\"5\">Zwölfte Verordnung über Ausnahmen von den Vorschriften der Straßenverkehrs-Ordnung</span></div><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/5</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvoausnv_12/\">Official source</a></aside><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/6</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvoausnv_12/\">Official source</a></aside></div><div data-dn=\"textdaten:16\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"17\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvoausnv_12/\">Official source</a></aside></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005BJNE000101308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005BJNE000101308&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"13\">StVOAusnV 12</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"14\">Eingangsformel</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"15\">Auf Grund des § 6 Abs. 1 Nr. 3 in Verbindung mit Abs. 3 des Straßenverkehrsgesetzes in der Fassung der Bekanntmachung vom 5. März 2003 (BGBl. I S. 310, 919) verordnet das Bundesministerium für Verkehr, Bau- und Wohnungswesen nach Anhörung der zuständigen obersten Landesbehörden:</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"32\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvoausnv_12/\">Official source</a></aside></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005BJNE000202308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005BJNE000202308&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"17\">StVOAusnV 12</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"18\">§ 1</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"19\">Abweichend von § 18 Abs. 5 Satz 2 Nr. 1 der Straßenverkehrs-Ordnung beträgt die zulässige Höchstgeschwindigkeit für Kraftfahrzeuge mit einem zulässigen Gesamtgewicht von über 3,5 t bis 7,5 t, die im Fahrzeugschein als Wohnmobil bezeichnet sind, auf Autobahnen (Zeichen 330.1) und Kraftfahrstraßen (Zeichen 331.1) 100 km/h.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"41\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvoausnv_12/\">Official source</a></aside></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005BJNE000301308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005BJNE000301308&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"21\">StVOAusnV 12</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"22\">§ 2</span></div></div><div data-dn=\"textdaten:46\" data-da=\"{}\"><div data-dn=\"text:47\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:48\" data-da=\"{}\"><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"23\">Aus den Fahrzeugpapieren von im Ausland zugelassenen Wohnmobilen im Sinne des § 1 muss eindeutig zu ersehen sein, dass diese das zulässige Gesamtgewicht von 7,5 Tonnen nicht überschreiten.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"50\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvoausnv_12/\">Official source</a></aside></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:51\" data-da=\"{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005BJNE000401308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145920&quot;,&quot;doknr&quot;:&quot;BJNR086600005BJNE000401308&quot;}</small><div data-dn=\"metadaten:52\" data-da=\"{}\"><div data-dn=\"jurabk:53\" data-da=\"{}\"><span data-dl=\"25\">StVOAusnV 12</span></div><div data-dn=\"enbez:54\" data-da=\"{}\"><span data-dl=\"26\">§ 3</span></div></div><div data-dn=\"textdaten:55\" data-da=\"{}\"><div data-dn=\"text:56\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:57\" data-da=\"{}\"><div data-dn=\"P:58\" data-da=\"{}\"><span data-dl=\"27\">Diese Verordnung tritt am Tage nach der Verkündung in Kraft.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"59\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvoausnv_12/\">Official source</a></aside></div></div><span data-dl=\"28\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "StVOAusnV 12",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "2005-03-18",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "2005, 866",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "12. Ausnahmeverordnung zur StVO",
+      "sourceParentNode": "kurzue:8",
+      "sourceParentTag": "kurzue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 5,
+      "text": "Zwölfte Verordnung über Ausnahmen von den Vorschriften der Straßenverkehrs-Ordnung",
+      "sourceParentNode": "langue:9",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 13,
+      "text": "StVOAusnV 12",
+      "sourceParentNode": "jurabk:26",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 14,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:27",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "Auf Grund des § 6 Abs. 1 Nr. 3 in Verbindung mit Abs. 3 des Straßenverkehrsgesetzes in der Fassung der Bekanntmachung vom 5. März 2003 (BGBl. I S. 310, 919) verordnet das Bundesministerium für Verkehr, Bau- und Wohnungswesen nach Anhörung der zuständigen obersten Landesbehörden:",
+      "sourceParentNode": "P:31",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 17,
+      "text": "StVOAusnV 12",
+      "sourceParentNode": "jurabk:35",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 18,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:36",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "Abweichend von § 18 Abs. 5 Satz 2 Nr. 1 der Straßenverkehrs-Ordnung beträgt die zulässige Höchstgeschwindigkeit für Kraftfahrzeuge mit einem zulässigen Gesamtgewicht von über 3,5 t bis 7,5 t, die im Fahrzeugschein als Wohnmobil bezeichnet sind, auf Autobahnen (Zeichen 330.1) und Kraftfahrstraßen (Zeichen 331.1) 100 km/h.",
+      "sourceParentNode": "P:40",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 21,
+      "text": "StVOAusnV 12",
+      "sourceParentNode": "jurabk:44",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 22,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:45",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "Aus den Fahrzeugpapieren von im Ausland zugelassenen Wohnmobilen im Sinne des § 1 muss eindeutig zu ersehen sein, dass diese das zulässige Gesamtgewicht von 7,5 Tonnen nicht überschreiten.",
+      "sourceParentNode": "P:49",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 25,
+      "text": "StVOAusnV 12",
+      "sourceParentNode": "jurabk:53",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 26,
+      "text": "§ 3",
+      "sourceParentNode": "enbez:54",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "Diese Verordnung tritt am Tage nach der Verkündung in Kraft.",
+      "sourceParentNode": "P:58",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 28,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "376feef39baf10f1367c2fbdc0b0927008ccdf4430286bf42411380d56f81214",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated legislative/ordinance/governmental order/decision/notice wording under UrhG section5(1) and factual identifiers. Official non-authentic portal XML snapshot; editorial prose, external documents, referenced private standards and all figures/tables/formulas excluded. Individual pre layouts source-bound separately. Execution/build/retrieval dates do not certify commencement or present force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T19:56:21.554921+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T19:56:22.398956+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-stvoausnv-12-20120625145920-376feef39baf.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "294519b5cca475e581c45379e28ab1cc4e0ef2c18f4de2a4833025b3b4b1b974",
+    "rawSourceXmlSha256": "376feef39baf10f1367c2fbdc0b0927008ccdf4430286bf42411380d56f81214",
+    "sourceTreeSha256": "9dcda87e5d3f90322a7bb3d6193a7183c5c72833c98162d0b47daed27f5042ca",
+    "retainedLeafSequenceSha256": "e3f2f947261b7f39cd20a4d61c616c38309acb2962757b586b31d28017a1c5b4",
+    "retainedTextSha256": "8e0c1ab1be1272bdfe78e7fc2fef1bf12dd144c773ee3cc9cdec240c9696a72d",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch161-private-de-gii-stvoausnv-12-20120625145920-376feef39baf/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 10
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-stvoausnv-12-20120625145920-376feef39baf.html",
+    "httpStatus": 200,
+    "entitySha256": "6bbcca19ce579136b289b30e4fce8b407228bff6da6ac07be935b4c255e042e7",
+    "originEquivalentSha256": "5d30b1017a2026f1e44011bd3430b1e551b169d3963836f963f47d008c3aafbe",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-15T16:08:22.642069+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

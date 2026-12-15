@@ -1,0 +1,364 @@
+{
+  "document": {
+    "id": "de-gii-beitrentlkrg-20120625150342-d47d0b4ae16b",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Gesetz zur Beitragsentlastung der\ngesetzlichen Krankenversicherung",
+    "inventoryTitle": "Gesetz zur Beitragsentlastung der gesetzlichen Krankenversicherung",
+    "kind": "act",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR163110996",
+    "sourceSlug": "beitrentlkrg",
+    "revisionIdentifier": "BJNR163110996_20120625150342_d47d0b4ae16b",
+    "sourcePage": "https://www.gesetze-im-internet.de/beitrentlkrg/",
+    "sourceData": "https://www.gesetze-im-internet.de/beitrentlkrg/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "d47d0b4ae16b97caa920768691b5424832c4a3d88b501924abe7aad7c6301448",
+    "archiveSha256": "9a3b1f344225a0814ed71d2fb34b88dd3618a74515213a5937ee0d55c42a09cf",
+    "retrievedAt": "2026-12-13T13:04:52.939804+00:00",
+    "scopeAsOf": "2026-12-13T13:04:52.939804+00:00",
+    "originalExecutionDate": "1996-11-01",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20120625150342",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625150342; retrieved 2026-12-13T13:04:52.939804+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "d47d0b4ae16b97caa920768691b5424832c4a3d88b501924abe7aad7c6301448",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/beitrentlkrg/",
+        "sourceNode": 13,
+        "subtreeSha256": "36d5e99aa2a9fb7a13c96d66308f845477d01541d7bb3283fb1e7bd88fa50c39"
+      }
+    ],
+    "textSha256": "2c350b2158dfc53f08c81fba9b5b818cf4eaf92ab2b42964bac31795bca18dd0",
+    "characters": 1096,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "60cf596243fdd651bba93097e0c16c5ff3ac602f1801df6cfa11d1780c4e6c1f",
+      "sourceLeafSequenceSha256": "51bbd1ee54bde7efb6e9bec0de42a11b9725085cd442082baf80fbd1c5212d03",
+      "retainedLeafSequenceSha256": "c8d344b487c7a9a68ed2a9908af5ff0c56b0b3ace01d4a8c68cf1ecf0fe56c80",
+      "sourceTreeSha256": "391e7eb9d4298fc0ec4ce838def0c54bf85609272b7ca3e97ea7c7163917e0fc",
+      "textSha256": "2c350b2158dfc53f08c81fba9b5b818cf4eaf92ab2b42964bac31795bca18dd0",
+      "characters": 1096,
+      "sourceLeafCount": 23,
+      "retainedLeafCount": 21,
+      "sourceNodeCount": 39,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 3,
+        "metadaten": 3,
+        "jurabk": 3,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 3,
+        "text": 3,
+        "Content": 4,
+        "P": 8,
+        "fussnoten": 1,
+        "BR": 1,
+        "enbez": 2,
+        "titel": 2
+      }
+    },
+    "localPath": "world-laws/de-gii-beitrentlkrg-20120625150342-d47d0b4ae16b.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-beitrentlkrg-20120625150342-d47d0b4ae16b.html",
+    "editionIntent": "new-law",
+    "norms": 3,
+    "projection": {
+      "retainedLeaves": 21,
+      "retainedNodes": 34,
+      "outermostOmissions": 1,
+      "sourceLeaves": 23,
+      "sourceNodes": 39
+    },
+    "sourceLawTypeReview": {
+      "method": "Reviewed statutory/ordinance/official-notice title and official XML body; not an API legal-type enumeration",
+      "title": "Gesetz zur Beitragsentlastung der\ngesetzlichen Krankenversicherung",
+      "sourceSha256": "d47d0b4ae16b97caa920768691b5424832c4a3d88b501924abe7aad7c6301448"
+    },
+    "retainedStatutoryBodyCharacters": 917,
+    "officialSourceExcerpt": false,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 791,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "retainedStatutoryBodySha256": "d45690a9a981c8728fd98d8c70578ae77310eba3a3795b7b7a9922c54ecf59a6",
+    "html": "world-laws/de-gii-beitrentlkrg-20120625150342-d47d0b4ae16b.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+  "sourceHtmlSha256": "0d8626017b6767d06397467ded94173eca6fda6033253e54ce14e92a9ced90ab",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">act</p><h1>Gesetz zur Beitragsentlastung der&#10;gesetzlichen Krankenversicherung</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20120625150342; retrieved 2026-12-13T13:04:52.939804+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/beitrentlkrg/\">Official source</a></dd><dt>Edition</dt><dd>BJNR163110996_20120625150342_d47d0b4ae16b</dd><dt>XML build date</dt><dd>20120625150342</dd><dt>Retrieved</dt><dd>2026-12-13T13:04:52.939804+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1996-11-01</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>d47d0b4ae16b97caa920768691b5424832c4a3d88b501924abe7aad7c6301448</dd><dt>Retained text SHA-256</dt><dd>2c350b2158dfc53f08c81fba9b5b818cf4eaf92ab2b42964bac31795bca18dd0</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150342&quot;,&quot;doknr&quot;:&quot;BJNR163110996&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150342&quot;,&quot;doknr&quot;:&quot;BJNR163110996&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150342&quot;,&quot;doknr&quot;:&quot;BJNR163110996&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150342&quot;,&quot;doknr&quot;:&quot;BJNR163110996&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BeitrEntlKrG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1996-11-01</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1996, 1631</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zur Beitragsentlastung der&#10;gesetzlichen Krankenversicherung</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/beitrentlkrg/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:18\" data-da=\"{&quot;builddate&quot;:&quot;20120625150342&quot;,&quot;doknr&quot;:&quot;BJNR163110996BJNE000100310&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150342&quot;,&quot;doknr&quot;:&quot;BJNR163110996BJNE000100310&quot;}</small><div data-dn=\"metadaten:19\" data-da=\"{}\"><div data-dn=\"jurabk:20\" data-da=\"{}\"><span data-dl=\"8\">BeitrEntlKrG</span></div><div data-dn=\"enbez:21\" data-da=\"{}\"><span data-dl=\"9\">§ 1</span></div><div data-dn=\"titel:22\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"10\">Beitragsfestschreibung</span></div></div><div data-dn=\"textdaten:23\" data-da=\"{}\"><div data-dn=\"text:24\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:25\" data-da=\"{}\"><div data-dn=\"P:26\" data-da=\"{}\"><span data-dl=\"11\">(1) Bis zum 31. Dezember 1996 sind Beitragssatzanhebungen der Krankenkassen (§ 4 des Fünften Buches Sozialgesetzbuch) nur zulässig, wenn die dafür erforderlichen Satzungsänderungen vor dem 10. Mai 1996 genehmigt worden sind. Eine hiervon abweichende Satzungsänderung ist unwirksam. § 220 Abs. 2 sowie die §§ 221, 222 des Fünften Buches Sozialgesetzbuch sind in dem in Satz 1 genannten Zeitraum nicht anzuwenden.</span></div><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"12\">(2) Absatz 1 gilt für Beiträge, die in Beitragsklassen festgesetzt werden, entsprechend.</span></div><div data-dn=\"P:28\" data-da=\"{}\"><span data-dl=\"13\">(3) Die Absätze 1 und 2 gelten nicht, soweit allein durch Veränderungen der Verpflichtungen oder Ansprüche im Risikostrukturausgleich Beitragssatzanhebungen zwingend erforderlich sind.</span></div></div><span data-dl=\"14\">  </span></div></div></div><span data-dl=\"15\">&#10;</span><div data-dn=\"norm:29\" data-da=\"{&quot;builddate&quot;:&quot;20120625150342&quot;,&quot;doknr&quot;:&quot;BJNR163110996BJNE000200310&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150342&quot;,&quot;doknr&quot;:&quot;BJNR163110996BJNE000200310&quot;}</small><div data-dn=\"metadaten:30\" data-da=\"{}\"><div data-dn=\"jurabk:31\" data-da=\"{}\"><span data-dl=\"16\">BeitrEntlKrG</span></div><div data-dn=\"enbez:32\" data-da=\"{}\"><span data-dl=\"17\">§ 2</span></div><div data-dn=\"titel:33\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"18\">Beitragsverminderung</span></div></div><div data-dn=\"textdaten:34\" data-da=\"{}\"><div data-dn=\"text:35\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:36\" data-da=\"{}\"><div data-dn=\"P:37\" data-da=\"{}\"><span data-dl=\"19\">(1) Die Beitragssätze nach den §§ 241 bis 243 des Fünften Buches Sozialgesetzbuch vermindern sich zum 1. Januar 1997 um 0,4 Beitragssatzpunkte.</span></div><div data-dn=\"P:38\" data-da=\"{}\"><span data-dl=\"20\">(2) Absatz 1 gilt für Beiträge, die in Beitragsklassen festgesetzt werden, entsprechend.</span></div></div><span data-dl=\"21\"> </span></div></div></div><span data-dl=\"22\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150342&quot;,&quot;doknr&quot;:&quot;BJNR163110996&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150342&quot;,&quot;doknr&quot;:&quot;BJNR163110996&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150342&quot;,&quot;doknr&quot;:&quot;BJNR163110996&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150342&quot;,&quot;doknr&quot;:&quot;BJNR163110996&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BeitrEntlKrG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1996-11-01</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1996, 1631</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zur Beitragsentlastung der&#10;gesetzlichen Krankenversicherung</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/beitrentlkrg/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:18\" data-da=\"{&quot;builddate&quot;:&quot;20120625150342&quot;,&quot;doknr&quot;:&quot;BJNR163110996BJNE000100310&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150342&quot;,&quot;doknr&quot;:&quot;BJNR163110996BJNE000100310&quot;}</small><div data-dn=\"metadaten:19\" data-da=\"{}\"><div data-dn=\"jurabk:20\" data-da=\"{}\"><span data-dl=\"8\">BeitrEntlKrG</span></div><div data-dn=\"enbez:21\" data-da=\"{}\"><span data-dl=\"9\">§ 1</span></div><div data-dn=\"titel:22\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"10\">Beitragsfestschreibung</span></div></div><div data-dn=\"textdaten:23\" data-da=\"{}\"><div data-dn=\"text:24\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:25\" data-da=\"{}\"><div data-dn=\"P:26\" data-da=\"{}\"><span data-dl=\"11\">(1) Bis zum 31. Dezember 1996 sind Beitragssatzanhebungen der Krankenkassen (§ 4 des Fünften Buches Sozialgesetzbuch) nur zulässig, wenn die dafür erforderlichen Satzungsänderungen vor dem 10. Mai 1996 genehmigt worden sind. Eine hiervon abweichende Satzungsänderung ist unwirksam. § 220 Abs. 2 sowie die §§ 221, 222 des Fünften Buches Sozialgesetzbuch sind in dem in Satz 1 genannten Zeitraum nicht anzuwenden.</span></div><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"12\">(2) Absatz 1 gilt für Beiträge, die in Beitragsklassen festgesetzt werden, entsprechend.</span></div><div data-dn=\"P:28\" data-da=\"{}\"><span data-dl=\"13\">(3) Die Absätze 1 und 2 gelten nicht, soweit allein durch Veränderungen der Verpflichtungen oder Ansprüche im Risikostrukturausgleich Beitragssatzanhebungen zwingend erforderlich sind.</span></div></div><span data-dl=\"14\">  </span></div></div></div><span data-dl=\"15\">&#10;</span><div data-dn=\"norm:29\" data-da=\"{&quot;builddate&quot;:&quot;20120625150342&quot;,&quot;doknr&quot;:&quot;BJNR163110996BJNE000200310&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150342&quot;,&quot;doknr&quot;:&quot;BJNR163110996BJNE000200310&quot;}</small><div data-dn=\"metadaten:30\" data-da=\"{}\"><div data-dn=\"jurabk:31\" data-da=\"{}\"><span data-dl=\"16\">BeitrEntlKrG</span></div><div data-dn=\"enbez:32\" data-da=\"{}\"><span data-dl=\"17\">§ 2</span></div><div data-dn=\"titel:33\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"18\">Beitragsverminderung</span></div></div><div data-dn=\"textdaten:34\" data-da=\"{}\"><div data-dn=\"text:35\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:36\" data-da=\"{}\"><div data-dn=\"P:37\" data-da=\"{}\"><span data-dl=\"19\">(1) Die Beitragssätze nach den §§ 241 bis 243 des Fünften Buches Sozialgesetzbuch vermindern sich zum 1. Januar 1997 um 0,4 Beitragssatzpunkte.</span></div><div data-dn=\"P:38\" data-da=\"{}\"><span data-dl=\"20\">(2) Absatz 1 gilt für Beiträge, die in Beitragsklassen festgesetzt werden, entsprechend.</span></div></div><span data-dl=\"21\"> </span></div></div></div><span data-dl=\"22\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150342&quot;,&quot;doknr&quot;:&quot;BJNR163110996&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150342&quot;,&quot;doknr&quot;:&quot;BJNR163110996&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150342&quot;,&quot;doknr&quot;:&quot;BJNR163110996&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150342&quot;,&quot;doknr&quot;:&quot;BJNR163110996&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BeitrEntlKrG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1996-11-01</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1996, 1631</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zur Beitragsentlastung der&#10;gesetzlichen Krankenversicherung</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/beitrentlkrg/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:18\" data-da=\"{&quot;builddate&quot;:&quot;20120625150342&quot;,&quot;doknr&quot;:&quot;BJNR163110996BJNE000100310&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150342&quot;,&quot;doknr&quot;:&quot;BJNR163110996BJNE000100310&quot;}</small><div data-dn=\"metadaten:19\" data-da=\"{}\"><div data-dn=\"jurabk:20\" data-da=\"{}\"><span data-dl=\"8\">BeitrEntlKrG</span></div><div data-dn=\"enbez:21\" data-da=\"{}\"><span data-dl=\"9\">§ 1</span></div><div data-dn=\"titel:22\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"10\">Beitragsfestschreibung</span></div></div><div data-dn=\"textdaten:23\" data-da=\"{}\"><div data-dn=\"text:24\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:25\" data-da=\"{}\"><div data-dn=\"P:26\" data-da=\"{}\"><span data-dl=\"11\">(1) Bis zum 31. Dezember 1996 sind Beitragssatzanhebungen der Krankenkassen (§ 4 des Fünften Buches Sozialgesetzbuch) nur zulässig, wenn die dafür erforderlichen Satzungsänderungen vor dem 10. Mai 1996 genehmigt worden sind. Eine hiervon abweichende Satzungsänderung ist unwirksam. § 220 Abs. 2 sowie die §§ 221, 222 des Fünften Buches Sozialgesetzbuch sind in dem in Satz 1 genannten Zeitraum nicht anzuwenden.</span></div><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"12\">(2) Absatz 1 gilt für Beiträge, die in Beitragsklassen festgesetzt werden, entsprechend.</span></div><div data-dn=\"P:28\" data-da=\"{}\"><span data-dl=\"13\">(3) Die Absätze 1 und 2 gelten nicht, soweit allein durch Veränderungen der Verpflichtungen oder Ansprüche im Risikostrukturausgleich Beitragssatzanhebungen zwingend erforderlich sind.</span></div></div><span data-dl=\"14\">  </span></div></div></div><span data-dl=\"15\">&#10;</span><div data-dn=\"norm:29\" data-da=\"{&quot;builddate&quot;:&quot;20120625150342&quot;,&quot;doknr&quot;:&quot;BJNR163110996BJNE000200310&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150342&quot;,&quot;doknr&quot;:&quot;BJNR163110996BJNE000200310&quot;}</small><div data-dn=\"metadaten:30\" data-da=\"{}\"><div data-dn=\"jurabk:31\" data-da=\"{}\"><span data-dl=\"16\">BeitrEntlKrG</span></div><div data-dn=\"enbez:32\" data-da=\"{}\"><span data-dl=\"17\">§ 2</span></div><div data-dn=\"titel:33\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"18\">Beitragsverminderung</span></div></div><div data-dn=\"textdaten:34\" data-da=\"{}\"><div data-dn=\"text:35\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:36\" data-da=\"{}\"><div data-dn=\"P:37\" data-da=\"{}\"><span data-dl=\"19\">(1) Die Beitragssätze nach den §§ 241 bis 243 des Fünften Buches Sozialgesetzbuch vermindern sich zum 1. Januar 1997 um 0,4 Beitragssatzpunkte.</span></div><div data-dn=\"P:38\" data-da=\"{}\"><span data-dl=\"20\">(2) Absatz 1 gilt für Beiträge, die in Beitragsklassen festgesetzt werden, entsprechend.</span></div></div><span data-dl=\"21\"> </span></div></div></div><span data-dl=\"22\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "BeitrEntlKrG",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1996-11-01",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1996, 1631",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Gesetz zur Beitragsentlastung der\ngesetzlichen Krankenversicherung",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 7,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 8,
+      "text": "BeitrEntlKrG",
+      "sourceParentNode": "jurabk:20",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 9,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:21",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "Beitragsfestschreibung",
+      "sourceParentNode": "titel:22",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "(1) Bis zum 31. Dezember 1996 sind Beitragssatzanhebungen der Krankenkassen (§ 4 des Fünften Buches Sozialgesetzbuch) nur zulässig, wenn die dafür erforderlichen Satzungsänderungen vor dem 10. Mai 1996 genehmigt worden sind. Eine hiervon abweichende Satzungsänderung ist unwirksam. § 220 Abs. 2 sowie die §§ 221, 222 des Fünften Buches Sozialgesetzbuch sind in dem in Satz 1 genannten Zeitraum nicht anzuwenden.",
+      "sourceParentNode": "P:26",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "(2) Absatz 1 gilt für Beiträge, die in Beitragsklassen festgesetzt werden, entsprechend.",
+      "sourceParentNode": "P:27",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "(3) Die Absätze 1 und 2 gelten nicht, soweit allein durch Veränderungen der Verpflichtungen oder Ansprüche im Risikostrukturausgleich Beitragssatzanhebungen zwingend erforderlich sind.",
+      "sourceParentNode": "P:28",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "  ",
+      "sourceParentNode": "text:24",
+      "sourceParentTag": "text",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 15,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 16,
+      "text": "BeitrEntlKrG",
+      "sourceParentNode": "jurabk:31",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 17,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:32",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "Beitragsverminderung",
+      "sourceParentNode": "titel:33",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "(1) Die Beitragssätze nach den §§ 241 bis 243 des Fünften Buches Sozialgesetzbuch vermindern sich zum 1. Januar 1997 um 0,4 Beitragssatzpunkte.",
+      "sourceParentNode": "P:37",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "(2) Absatz 1 gilt für Beiträge, die in Beitragsklassen festgesetzt werden, entsprechend.",
+      "sourceParentNode": "P:38",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": " ",
+      "sourceParentNode": "text:35",
+      "sourceParentTag": "text",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 22,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "d47d0b4ae16b97caa920768691b5424832c4a3d88b501924abe7aad7c6301448",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-beitrentlkrg-20120625150342-d47d0b4ae16b.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "60cf596243fdd651bba93097e0c16c5ff3ac602f1801df6cfa11d1780c4e6c1f",
+    "rawSourceXmlSha256": "d47d0b4ae16b97caa920768691b5424832c4a3d88b501924abe7aad7c6301448",
+    "sourceTreeSha256": "391e7eb9d4298fc0ec4ce838def0c54bf85609272b7ca3e97ea7c7163917e0fc",
+    "retainedLeafSequenceSha256": "c8d344b487c7a9a68ed2a9908af5ff0c56b0b3ace01d4a8c68cf1ecf0fe56c80",
+    "retainedTextSha256": "2c350b2158dfc53f08c81fba9b5b818cf4eaf92ab2b42964bac31795bca18dd0",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch162-private-de-gii-beitrentlkrg-20120625150342-d47d0b4ae16b/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 10
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-beitrentlkrg-20120625150342-d47d0b4ae16b.html",
+    "httpStatus": 200,
+    "entitySha256": "37b5971c1413e251bf54cc79ddb8fa80d32c30281b500348bc92ce6f1ef1d2b8",
+    "originEquivalentSha256": "0d8626017b6767d06397467ded94173eca6fda6033253e54ce14e92a9ced90ab",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-15T17:21:21.442773+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}
