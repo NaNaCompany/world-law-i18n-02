@@ -1,0 +1,999 @@
+{
+  "passedPrivateSourceAndMeaningChecks": true,
+  "preparedAt": "2026-12-15T22:08:53.596856+00:00",
+  "release": "batch149-shard02",
+  "repository": "world-law-i18n-02",
+  "previousCompletedCommit": "8d7e7e00a4b230a1505ddbb306d1ceb212c018a4",
+  "newSourceDocuments": 48,
+  "newActualTranslations": 384,
+  "candidateSourceDocuments": 96,
+  "candidateActualTranslations": 768,
+  "globalCompletedBeforeRelease": 8624,
+  "publicCompletionPendingExactPagesAndFullHTTP": true,
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "humanReviewed": false,
+  "sourceOriginalsOrFirstShardOrSharedWrites": 0,
+  "groups": [
+    {
+      "privateGroup": 163,
+      "fullScopeReviewSha256": "8ecf3b7d0b62b355028b3109b1656572b17461188bc459847eecc3bcea098c0b",
+      "scopeModuleSha256": "6f59f480e2b531f5c11f74f0c8d11cca36135cd35012c6907c91da04e7e983b9",
+      "mappingAssemblySha256": "9f596fd71f694579476b9ee67a956bf61dde018da5251ffe85179ec77493149b",
+      "sourceCases": 24,
+      "newActualTranslations": 192
+    },
+    {
+      "privateGroup": 164,
+      "fullScopeReviewSha256": "5d924f24f4e747139552100acf5dbe8a1bff7e0c77b4b15902e66dc3fe8f8663",
+      "scopeModuleSha256": "3bbf28a06f04b344d5b48da2ee156e7636b66f54356368ea5d8139d1000c0b2b",
+      "mappingAssemblySha256": "f4ba4cf9201a952d0a2e620c3245dae5c2d817e66c757f735490cbbafa9dfa46",
+      "sourceCases": 24,
+      "newActualTranslations": 192
+    }
+  ],
+  "documents": [
+    {
+      "privateGroup": 163,
+      "sourceId": "de-gii-bvwakdverwano-20260506180005-efcd28017c7f",
+      "sourcePublishedCommit": "b9974edccd706e093effda0f9c98e960c4ee6b4e",
+      "sourceRepository": "world-law-de",
+      "sourceCaptureSha256": "3a88a31b03f74e41f4d6f6b50567e75acc2e8e3119b938da727b65933a0a3f5f",
+      "mappingSha256": "ecc69d9056aa2a9bbc7ee92c121de2157003778b09609f63c7b66e9ded1f67f6",
+      "sourceLeafCount": 22,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 163,
+      "sourceId": "de-gii-rkizustano-20260506175119-66604af79a0f",
+      "sourcePublishedCommit": "4c0c8cc241ab31d12386f0fd852c2f922571cd06",
+      "sourceRepository": "world-law-de-02",
+      "sourceCaptureSha256": "dbf51aef36f526739ecdcd14b3022f30ed301709c75b102ad23decbfe57d49a6",
+      "mappingSha256": "570b08a2c951a56718922010020212dcb9a749db9f634f31aad62e8ae34235f3",
+      "sourceLeafCount": 22,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 163,
+      "sourceId": "de-gii-wzbolbek-20200103213424-b7bee4bef27a",
+      "sourcePublishedCommit": "43de64a9e4f6c80ffb1b5b23f28e98bb0af055ee",
+      "sourceRepository": "world-law-de-03",
+      "sourceCaptureSha256": "40ee93988186712f0c3904c55fde243592adc09d64559b9bca50166f89690c9c",
+      "mappingSha256": "6740e8000afac56d4bcfd02dbde758f8b8fb39ec7c952032691fa5c85213de60",
+      "sourceLeafCount": 15,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 163,
+      "sourceId": "de-gii-bzgazustano-20260506175734-4f6c9073d700",
+      "sourcePublishedCommit": "b9974edccd706e093effda0f9c98e960c4ee6b4e",
+      "sourceRepository": "world-law-de",
+      "sourceCaptureSha256": "04c5c0a47ef581aaf8f0e8cd2d6af14f613b253a8ae23917ef047c379c6cbee1",
+      "mappingSha256": "512ff6ea7b11d962e7758c755780953d8a190a9de0c5f05ee87c45c63bc789e8",
+      "sourceLeafCount": 22,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 163,
+      "sourceId": "de-gii-feuerwehrkr-nderl-2011-20120625152631-04e05b96b627",
+      "sourcePublishedCommit": "faf96211d2b03d11e633f31cb628fa3a5b34d9c7",
+      "sourceRepository": "world-law-de",
+      "sourceCaptureSha256": "299668b398fb3d5f550a0b8110d61cabcf632c9b840a35e849895fda8e65989c",
+      "mappingSha256": "96f998b73f0a205575d318da5e4b1860450754ec3113316cc4ce287af4208868",
+      "sourceLeafCount": 23,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 163,
+      "sourceId": "de-gii-bkwid-bvtrano-20260506175335-192d7576d6dd",
+      "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+      "sourceRepository": "world-law-de",
+      "sourceCaptureSha256": "98325a48b4df014a972c3b3527eddfabb2ce01374af996d961b435018dd0f313",
+      "mappingSha256": "1c01717539080245ef147b000adaf27d9001a0d97cbac6287c55a3bc90640d73",
+      "sourceLeafCount": 22,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 163,
+      "sourceId": "de-gii-zr-v-20250923215502-e4982ac8e495",
+      "sourcePublishedCommit": "6b57be4ea7aaf632ca8ab000bcd91e31458a733a",
+      "sourceRepository": "world-law-de-03",
+      "sourceCaptureSha256": "9394168300b5527f7943a3e9b7753c8a1c77dc2a2b9a7866658ca41ae74e8a4f",
+      "mappingSha256": "dea1197016fed0c27233edc1d5c8970904c8007bbb7a5d8753e86df8d1cb805c",
+      "sourceLeafCount": 10,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 163,
+      "sourceId": "de-gii-m-nz2eurobek-2007-12-20260506175856-9adf4f87f397",
+      "sourcePublishedCommit": "bf725a810ee9653674461b31edce763728c63e5c",
+      "sourceRepository": "world-law-de-02",
+      "sourceCaptureSha256": "821a5b32e36b5713d5a7c3b9f2aff045fa041f5fe062bc7a8afad1f7812f6067",
+      "mappingSha256": "7e892c7496b871cc38732146961b9ed309d013749227b514d1e04d6fcd44b8fc",
+      "sourceLeafCount": 23,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 163,
+      "sourceId": "de-gii-stvoausnv-4-20120625152018-42e5647aa715",
+      "sourcePublishedCommit": "bc0a837f58ba03a2bdae9111a3abcee389f7fb33",
+      "sourceRepository": "world-law-de-03",
+      "sourceCaptureSha256": "8e696a4c62272fe18a2ad5803df931bd2836c02a6f178033009f25acaa2eb5c0",
+      "mappingSha256": "3749b15e3929abbdfb9410f72030aa9377c1b346e709cbf81d8132c1d04db8d3",
+      "sourceLeafCount": 19,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 163,
+      "sourceId": "de-gii-bergrv-ndv-20260506175715-ef669b64fb7a",
+      "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+      "sourceRepository": "world-law-de",
+      "sourceCaptureSha256": "5fa412a1f232db1ad2678fc68cb7e921d1ba42834f342343bdb2e8af15165998",
+      "mappingSha256": "c74d57fb93a90cad92496a09e25b24f43073ab72d04d9feddd655b3fb80da715",
+      "sourceLeafCount": 23,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 163,
+      "sourceId": "de-gii-m-nz2eurobek-2015-06-23-20260506175338-51cfb1304480",
+      "sourcePublishedCommit": "bf725a810ee9653674461b31edce763728c63e5c",
+      "sourceRepository": "world-law-de-02",
+      "sourceCaptureSha256": "10ade38d8e0674e36a38bb74c008d463093e93bfd4b6086fee3ee56a7f862969",
+      "mappingSha256": "d026883629cb077ad3f9e28d85a1d370cc9119fdccadc5b0d50f4c61042f3fd5",
+      "sourceLeafCount": 23,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 163,
+      "sourceId": "de-gii-fzulganwbek-20200721213010-472183d96fbb",
+      "sourcePublishedCommit": "d961bdde239c35b666b3f9f9c9413ec2359df8fe",
+      "sourceRepository": "world-law-de-02",
+      "sourceCaptureSha256": "4e2a3b02a7d5b1e916b9daf068c482c86ff24988ec6fdd3bdd9311eea5836133",
+      "mappingSha256": "84df67df14d46f9c068edf85405ac95a9ba39ad19b379bf7daf7c16f815ed4b5",
+      "sourceLeafCount": 16,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 163,
+      "sourceId": "de-gii-ggart91c-ndvtr2g-20260506175448-e4086ac1f1d7",
+      "sourcePublishedCommit": "d961bdde239c35b666b3f9f9c9413ec2359df8fe",
+      "sourceRepository": "world-law-de-02",
+      "sourceCaptureSha256": "c9ddedfcb304760af180b07bcdf8c57645a4ee7deb0b8cd268487ffe0d483690",
+      "mappingSha256": "8c1d118e5d59e4f16b40812444f4d698db1a31dbc53b2c8d94d2a98ba0791ea9",
+      "sourceLeafCount": 18,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 163,
+      "sourceId": "de-gii-walderhcokonjpdg-20260506175856-91416f3690c3",
+      "sourcePublishedCommit": "43de64a9e4f6c80ffb1b5b23f28e98bb0af055ee",
+      "sourceRepository": "world-law-de-03",
+      "sourceCaptureSha256": "bc450eb98ec82a85a459d090eebd224fd64f28e9160cb965b9bf8cbf8c6cb1ab",
+      "mappingSha256": "bbef7cfc618ad4a94dfaedac17ba12702aabe1af8614e924a466211fcd1fd957",
+      "sourceLeafCount": 18,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 163,
+      "sourceId": "de-gii-eubeitrvtrg-20260506175635-2b14c1dc785e",
+      "sourcePublishedCommit": "faf96211d2b03d11e633f31cb628fa3a5b34d9c7",
+      "sourceRepository": "world-law-de",
+      "sourceCaptureSha256": "3718e3dc251604fc393583fcdf8d08cd8bcdae0853ba0c7e501ae63f863cb23d",
+      "mappingSha256": "e84408a17c24ad5a6348014a4f690430e9ac3783a18294a46d9e4dedaddd46ca",
+      "sourceLeafCount": 24,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 163,
+      "sourceId": "de-gii-bbkg-20260506175159-5b0712e0241e",
+      "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+      "sourceRepository": "world-law-de",
+      "sourceCaptureSha256": "45606433a7a4e457d1a8efaaf3296802721eacf675454e489fd6ed834e00194b",
+      "mappingSha256": "9c76a4a7506adca4d54f54a381569f19b2183376cf01b58d19c0476eb15c5aba",
+      "sourceLeafCount": 19,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 163,
+      "sourceId": "de-gii-m-nz2pfbek-1950-20120625152440-b699c32c2169",
+      "sourcePublishedCommit": "bf725a810ee9653674461b31edce763728c63e5c",
+      "sourceRepository": "world-law-de-02",
+      "sourceCaptureSha256": "d3a7a06da2635939b59820300a72b2db13b1e42eda1214c78e9f37e061d0faf4",
+      "mappingSha256": "60a21ce7261d55c3f55a4e2999ac1a2ef3b2a53db899aaf4ead533d8318968cc",
+      "sourceLeafCount": 19,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 163,
+      "sourceId": "de-gii-opragebg-20200916213502-eb7b79255026",
+      "sourcePublishedCommit": "bf725a810ee9653674461b31edce763728c63e5c",
+      "sourceRepository": "world-law-de-02",
+      "sourceCaptureSha256": "4584a24a71362b1c2d28ddb3acb3fed3226dac0350d109ff6cd452ca91b839f9",
+      "mappingSha256": "4e8b469e93430117404d40a81d37ade1ffb587a7eb9c4d7a06f4b7294407947a",
+      "sourceLeafCount": 23,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 163,
+      "sourceId": "de-gii-m-nz2eurobek-2019-08-07-20190924212503-5bd24d64ee53",
+      "sourcePublishedCommit": "bf725a810ee9653674461b31edce763728c63e5c",
+      "sourceRepository": "world-law-de-02",
+      "sourceCaptureSha256": "7e2d6d9eb938ad3e03ada9242cce1515c67466f9a4d0850c1226626379704561",
+      "mappingSha256": "fad936dccb4544f9f9b810528c06404757d570f8d352c28ab6e806b9f71aedf1",
+      "sourceLeafCount": 22,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 163,
+      "sourceId": "de-gii-m-nz5-10pfbek-20120625145838-a5310f4787d3",
+      "sourcePublishedCommit": "bf725a810ee9653674461b31edce763728c63e5c",
+      "sourceRepository": "world-law-de-02",
+      "sourceCaptureSha256": "b7694ca6e9552fdb1d882b5b40016b860db5b4aeefb0aac79c336fbf1d0742cb",
+      "mappingSha256": "8ae1cb165e0d597df20c356e8edfd3eeaa3949871a29dac32b08c91efc36ec62",
+      "sourceLeafCount": 14,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 163,
+      "sourceId": "de-gii-m-nz2eurobek-2021-02-08-2-20210226212501-3d33cc2eff7d",
+      "sourcePublishedCommit": "bf725a810ee9653674461b31edce763728c63e5c",
+      "sourceRepository": "world-law-de-02",
+      "sourceCaptureSha256": "9fbdb06e1f691e98c0067695a742f9d9523a94e2654b876f3fc87ca996e6ecc8",
+      "mappingSha256": "317d2d3336453614f8217fc9789b3b409034f9aa5714b6edbfd49767c1538b64",
+      "sourceLeafCount": 22,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 163,
+      "sourceId": "de-gii-dimdizustano-20120625150706-f95244a1ca9a",
+      "sourcePublishedCommit": "faf96211d2b03d11e633f31cb628fa3a5b34d9c7",
+      "sourceRepository": "world-law-de",
+      "sourceCaptureSha256": "e63cc13be685aec361dbd4ee068412a73f45912277b8adb816d90b63a7e6b986",
+      "mappingSha256": "55a92e2f729086f926593dedb72b0a95da802cef8e37ddfd1cbe42bb839d1a08",
+      "sourceLeafCount": 22,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 163,
+      "sourceId": "de-gii-prostg-20170630220303-88162609229b",
+      "sourcePublishedCommit": "4c0c8cc241ab31d12386f0fd852c2f922571cd06",
+      "sourceRepository": "world-law-de-02",
+      "sourceCaptureSha256": "a5a3263710bd3d50ce3e9447dbae24a03647cd3e9dd21ae3d16c45af519fab96",
+      "mappingSha256": "af907eb2bf7e4dd3c09976f0ea79f9cd7849bb6f2945c5d18e4c6819ae097069",
+      "sourceLeafCount": 21,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 163,
+      "sourceId": "de-gii-konjausglrfrv-20260506175102-b75994847bdb",
+      "sourcePublishedCommit": "a22354d4d4dee206ec5ae4cb7592da95f920f6d3",
+      "sourceRepository": "world-law-de-02",
+      "sourceCaptureSha256": "996ce153d0ae11c291f8b6c665e3a9b3feedb368db3460132c93164de2cac5e0",
+      "mappingSha256": "60bc897c5be410cb3751f96a8d88f69408714546d195539a6174a66909c414fb",
+      "sourceLeafCount": 24,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 164,
+      "sourceId": "de-gii-genbeschlg-20120625145755-f6c6141c4a86",
+      "sourcePublishedCommit": "d961bdde239c35b666b3f9f9c9413ec2359df8fe",
+      "sourceRepository": "world-law-de-02",
+      "sourceCaptureSha256": "3e3f8af879752bd16274c4825ef595cafab069ef607f2397d43f44002390a5e0",
+      "mappingSha256": "2356a05a74b1fc6a62b3bfb5ea2a0950eb52e5142a2dd24e240765ece94588b8",
+      "sourceLeafCount": 27,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 164,
+      "sourceId": "de-gii-eurlv-ddr-20260506180034-ca0dbe3f4876",
+      "sourcePublishedCommit": "faf96211d2b03d11e633f31cb628fa3a5b34d9c7",
+      "sourceRepository": "world-law-de",
+      "sourceCaptureSha256": "196cee1870833d2eb4dc4f9d63286a135c8df62d88159068887db063951d1c25",
+      "mappingSha256": "080320b7770b2defa128594e9774ed4aee2b39e055e2e8e449103b979a1e36a6",
+      "sourceLeafCount": 25,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 164,
+      "sourceId": "de-gii-sg-ndg-12-20120625152013-7217f727de73",
+      "sourcePublishedCommit": "bc0a837f58ba03a2bdae9111a3abcee389f7fb33",
+      "sourceRepository": "world-law-de-03",
+      "sourceCaptureSha256": "0c3902123de3d5124f36d73806514cf4d47fee6bb789dda67791aeaedaff3733",
+      "mappingSha256": "bdbf3f2526c2aa836e61c83a63cb14c44fbaa0c42b1d60588285ab7562ec7abc",
+      "sourceLeafCount": 27,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 164,
+      "sourceId": "de-gii-seemg-ndg-20260506175732-68ea6c661a3d",
+      "sourcePublishedCommit": "bc0a837f58ba03a2bdae9111a3abcee389f7fb33",
+      "sourceRepository": "world-law-de-03",
+      "sourceCaptureSha256": "ea6abf02d3923ed986ef02d489ab965643e011a2e57831e9d032f964b276758e",
+      "mappingSha256": "0b260fa7f6df685fb1cd33802bea3b312f533d9567fbe3d44930a34c57b9a928",
+      "sourceLeafCount": 27,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 164,
+      "sourceId": "de-gii-bjagdg-ndg-20120803043413-b6fc3ec61db7",
+      "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+      "sourceRepository": "world-law-de",
+      "sourceCaptureSha256": "d45a4956ed3ca0f6fbe86a003ab405d495fec7f9feb826fe486c0dcecf81cf70",
+      "mappingSha256": "dd88c9f18780ab1f2eec140d4a75e5eb57038b0e0278d512cb03d73651114442",
+      "sourceLeafCount": 26,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 164,
+      "sourceId": "de-gii-saatartverzv-1985-20260506174959-e0ce8619f57a",
+      "sourcePublishedCommit": "bc0a837f58ba03a2bdae9111a3abcee389f7fb33",
+      "sourceRepository": "world-law-de-03",
+      "sourceCaptureSha256": "4ae5eb075eb907ddd42978ee3d61c71eb8e493d7ed7e3fb886d740d791c679d4",
+      "mappingSha256": "0d41fc939b575549577905108286ee671884b9bea02bbc644ff75d77cc1fb5a0",
+      "sourceLeafCount": 26,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 164,
+      "sourceId": "de-gii-bsv-1995-20260506175927-55dc123e205c",
+      "sourcePublishedCommit": "b9974edccd706e093effda0f9c98e960c4ee6b4e",
+      "sourceRepository": "world-law-de",
+      "sourceCaptureSha256": "c63e273da4ce65bd321a157a06986ab5494b6294247146eb987850aef2dd13f3",
+      "mappingSha256": "8790b96228f7d2b6848a352a1fc47b4a37d73e53b7b7ed959580b8a5b7f1b8aa",
+      "sourceLeafCount": 26,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 164,
+      "sourceId": "de-gii-agmahnvordrv-ndv-20260506175110-1228ff55dbf4",
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b",
+      "sourceRepository": "world-law-de",
+      "sourceCaptureSha256": "31bf824928ef38043ba11f09c70362105f51e942f95e89455bea8bed793805f2",
+      "mappingSha256": "a6b65fb801064de0d7e280fc4e3180592d055b256a43ce14cd90333c56141501",
+      "sourceLeafCount": 28,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 164,
+      "sourceId": "de-gii-ordenerl-2013-20260506175748-3cd178429533",
+      "sourcePublishedCommit": "bf725a810ee9653674461b31edce763728c63e5c",
+      "sourceRepository": "world-law-de-02",
+      "sourceCaptureSha256": "0097775f823e42b1946dbe8040ec930011cbb6c06e2e26e4dd9f85002e61fe90",
+      "mappingSha256": "12f2b12a0413f96fe031864b72d3d0ded4fa47f9b4ed2b9208b4dd4cb7d28da9",
+      "sourceLeafCount": 25,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 164,
+      "sourceId": "de-gii-jegmv-2031-2040-20260715215504-2d2f90f55604",
+      "sourcePublishedCommit": "a22354d4d4dee206ec5ae4cb7592da95f920f6d3",
+      "sourceRepository": "world-law-de-02",
+      "sourceCaptureSha256": "5b729bc48eee58531e754eeeb0cb8c7cb5b4b3d70cd588e64063c897e297da80",
+      "mappingSha256": "2ab1a0194f7d36892f8b0f2bd829439064c51aef965df9215b11b1a617a37b3f",
+      "sourceLeafCount": 27,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 164,
+      "sourceId": "de-gii-beglv-2003-20120625145811-8e1d36085b27",
+      "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+      "sourceRepository": "world-law-de",
+      "sourceCaptureSha256": "9a49b8dc72b51635a9dee2af905577e5a76aec79c0b0b405b06e3a6010dc62e4",
+      "mappingSha256": "c6857586860a01094858047325b6a1077d46ff252a72184073f19177046fb7ab",
+      "sourceLeafCount": 25,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 164,
+      "sourceId": "de-gii-j-dmilseelsg-20200908213517-4891210aa0ef",
+      "sourcePublishedCommit": "a22354d4d4dee206ec5ae4cb7592da95f920f6d3",
+      "sourceRepository": "world-law-de-02",
+      "sourceCaptureSha256": "143104ac0af13c6561fbb0665eb143e4b0e5f4fcde1d4be451355b5f019ce568",
+      "mappingSha256": "9e979f692036089da341bd152645b09c03a0e205866251f0023c027399a9fc23",
+      "sourceLeafCount": 25,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 164,
+      "sourceId": "de-gii-aug-1abs2bek-11-1987-20260506175031-2dece08482ff",
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b",
+      "sourceRepository": "world-law-de",
+      "sourceCaptureSha256": "b4f15d7b71366ea629ba4f356642f2e2f3d4afe9bb4ff949a4daf508bbf653f4",
+      "mappingSha256": "0c9293062296f61d723700e744fe94292c2f2b0bf0e0ce4691319571ff9a2b93",
+      "sourceLeafCount": 25,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 164,
+      "sourceId": "de-gii-svddrauflg-20120625151941-f47280971d42",
+      "sourcePublishedCommit": "bc3f064ad3476eba29597fd7449e49112af6f532",
+      "sourceRepository": "world-law-de-03",
+      "sourceCaptureSha256": "483b23d75b4f1eceb6bcd5dae6e0656c96302962e6367dfc68fd512811ebe1c6",
+      "mappingSha256": "eec5c3c0cd61b496b8e609301c765c03ceea9513afac1c81873a1e9e9f986c96",
+      "sourceLeafCount": 26,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 164,
+      "sourceId": "de-gii-anwzpvv-20260506175730-53ffa18ff28d",
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b",
+      "sourceRepository": "world-law-de",
+      "sourceCaptureSha256": "4c083eac8d985288610c8fe278e14ac662063e840e5a5a82aae32fc724b5f6c3",
+      "mappingSha256": "25686e461f8de517f7dfaae2844f8b01a486a0a7ea974f5d4da5a6f351482787",
+      "sourceLeafCount": 26,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 164,
+      "sourceId": "de-gii-ordenerl-8-20260506175944-b22e0aab7fcc",
+      "sourcePublishedCommit": "bf725a810ee9653674461b31edce763728c63e5c",
+      "sourceRepository": "world-law-de-02",
+      "sourceCaptureSha256": "c4c5879bace908175473e1e23550101b8841f6a141ed0adc8ae10918a39f47fb",
+      "mappingSha256": "658d01b7772c83eb9cf90f13c5d8d6ac8ab172b261dea69d287919a21dc872d0",
+      "sourceLeafCount": 27,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 164,
+      "sourceId": "de-gii-bbesg-78abs2bek-2019-20260506175854-59c6ebbe370d",
+      "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+      "sourceRepository": "world-law-de",
+      "sourceCaptureSha256": "0f95fae55ae67d7857dcf8d89ada92bba4d874d808cecc78d1964d3e852d5082",
+      "mappingSha256": "e51cc41892b3cbbd02185e0ee4171afad5018adb772855db050f19c2458a3fb7",
+      "sourceLeafCount": 28,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 164,
+      "sourceId": "de-gii-insogeldfestv-2017-20170101222415-24552d2fdc9f",
+      "sourcePublishedCommit": "a22354d4d4dee206ec5ae4cb7592da95f920f6d3",
+      "sourceRepository": "world-law-de-02",
+      "sourceCaptureSha256": "49ee941f626fea89d1c1eba0a405479137e4867519e92c1d5d95a069ce6ac0b3",
+      "mappingSha256": "8f2f44dc588dab213d804722c61b6f185f9460b63d8a217d6d7c171c2a61b593",
+      "sourceLeafCount": 26,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 164,
+      "sourceId": "de-gii-insogeldfestv-2022-20260506180016-1cc8bd094074",
+      "sourcePublishedCommit": "a22354d4d4dee206ec5ae4cb7592da95f920f6d3",
+      "sourceRepository": "world-law-de-02",
+      "sourceCaptureSha256": "71f20b743a3d520eafd11c6fe3b0574fa9ca1a17d7a20ea0baec61d08a0ffdfe",
+      "mappingSha256": "c6556940f927a958d533a48cb715b98954eb21bc79c437007425635863dcd95a",
+      "sourceLeafCount": 26,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 164,
+      "sourceId": "de-gii-insogeldfestv-2016-20160101220659-a26bf535d6d5",
+      "sourcePublishedCommit": "a22354d4d4dee206ec5ae4cb7592da95f920f6d3",
+      "sourceRepository": "world-law-de-02",
+      "sourceCaptureSha256": "2990750c94ea84f3806694f2da09840689e3783e5746ece69d6efc21c5ccaf91",
+      "mappingSha256": "460a383e6a8ae5344cd990ecc4275c49eb749a34c257e2d01fe6c754fb2cee99",
+      "sourceLeafCount": 28,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 164,
+      "sourceId": "de-gii-insogeldfestv-2020-20260506175443-3898a85cdc95",
+      "sourcePublishedCommit": "a22354d4d4dee206ec5ae4cb7592da95f920f6d3",
+      "sourceRepository": "world-law-de-02",
+      "sourceCaptureSha256": "7200cf369925daa235743a6416fd7fe7d0fb26701a498c933a2e406e48b0cfb2",
+      "mappingSha256": "9c1c7a718390531bf423afe1b3d25863592b832edf05c8987efa67daad124468",
+      "sourceLeafCount": 28,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 164,
+      "sourceId": "de-gii-kcanwisszustv-20241216222015-01c5e1a0e6f4",
+      "sourcePublishedCommit": "a22354d4d4dee206ec5ae4cb7592da95f920f6d3",
+      "sourceRepository": "world-law-de-02",
+      "sourceCaptureSha256": "d7d5038fd110e35074a57063bc3e42dd2de9002ddb1ed0113b6910bf1b955910",
+      "mappingSha256": "4997371eacd7f427f1cc18d1c6ecfe753d9499284c338559786c38f4524d3c0d",
+      "sourceLeafCount": 26,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 164,
+      "sourceId": "de-gii-usg2015-9abs1s3bek-2019-20190403212006-d2386f06f26b",
+      "sourcePublishedCommit": "bc3f064ad3476eba29597fd7449e49112af6f532",
+      "sourceRepository": "world-law-de-03",
+      "sourceCaptureSha256": "63ea81193c1bfc3cfe9c6d8771cc5392fea5c0c67fc62030e23f2b1c4affc37f",
+      "mappingSha256": "1f75be91dabd14f6600ef0f39fecfc987d104c1fecc95d1a2f57d68ba03eab2a",
+      "sourceLeafCount": 25,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    },
+    {
+      "privateGroup": 164,
+      "sourceId": "de-gii-aug-1abs2bek-02-1989-20260506174743-2b8011dc7aa2",
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b",
+      "sourceRepository": "world-law-de",
+      "sourceCaptureSha256": "6b6e60141f9842c698aeb5f6e0eb6c4205e31e8973bae19d2e5be877717b3af9",
+      "mappingSha256": "543ec7a952991e634ad00a8711e5e9556fc64b0fad7025b4a3a5a10f66fc3b43",
+      "sourceLeafCount": 25,
+      "targets": [
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "newActualTranslations": 8
+    }
+  ]
+}

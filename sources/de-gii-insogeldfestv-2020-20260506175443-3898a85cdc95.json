@@ -1,0 +1,474 @@
+{
+  "document": {
+    "id": "de-gii-insogeldfestv-2020-20260506175443-3898a85cdc95",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-02",
+    "documentLanguage": "de",
+    "title": "Verordnung zur Festsetzung des Umlagesatzes für das Insolvenzgeld für das Kalenderjahr 2020",
+    "inventoryTitle": "Verordnung zur Festsetzung des Umlagesatzes für das Insolvenzgeld für das Kalenderjahr 2020",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR141300019",
+    "sourceSlug": "insogeldfestv_2020",
+    "revisionIdentifier": "BJNR141300019_20260506175443_3898a85cdc95",
+    "sourcePage": "https://www.gesetze-im-internet.de/insogeldfestv_2020/",
+    "sourceData": "https://www.gesetze-im-internet.de/insogeldfestv_2020/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "3898a85cdc95bebacf87078540462888aed3aa73abd40fbce659583af3c46f8c",
+    "archiveSha256": "a2fa55df5612bbb27c96e224c2418aaeacffa7b94f79995148a63113862711d2",
+    "retrievedAt": "2026-12-13T16:37:19.190166+00:00",
+    "scopeAsOf": "2026-12-13T16:37:19.190166+00:00",
+    "originalExecutionDate": "2019-10-02",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175443",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175443; retrieved 2026-12-13T16:37:19.190166+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "3898a85cdc95bebacf87078540462888aed3aa73abd40fbce659583af3c46f8c",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; source execution/build/retrieval facts do not certify present legal force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T16:51:17.679925+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T16:51:18.532935+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/insogeldfestv_2020/",
+        "sourceNode": 12,
+        "subtreeSha256": "baf1373afbbdbc16ed878d14a3ea1b1092a5f488d8b50bf0be6d7113ce8043ff"
+      }
+    ],
+    "textSha256": "b1810488571c90385ab6564ad59f0f2a85f21425f2a8d8f20b17a9de4b351987",
+    "characters": 820,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "1c81f243c970e1f217379bd80ff9d9a54a8fbece6e758a7a40cf21ea862bd93f",
+      "sourceLeafSequenceSha256": "5a773b74e91cf18cd8333a39de6f3817bee56e727e268a72e598d3d13554b001",
+      "retainedLeafSequenceSha256": "464d69cb107db10edfc0c51577535e14c9e46d0b1c2e9a18241b80395cea0398",
+      "sourceTreeSha256": "399ecf0036c07edc3a9beeb757e79c137cccec5d6ea2d68333bc24b7d9143b4f",
+      "textSha256": "b1810488571c90385ab6564ad59f0f2a85f21425f2a8d8f20b17a9de4b351987",
+      "characters": 820,
+      "sourceLeafCount": 30,
+      "retainedLeafCount": 28,
+      "sourceNodeCount": 54,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "amtabk": 1,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "kurzue": 1,
+        "langue": 1,
+        "textdaten": 5,
+        "fussnoten": 1,
+        "Content": 5,
+        "P": 5,
+        "BR": 3,
+        "pre": 1,
+        "enbez": 4,
+        "text": 4,
+        "NB": 1,
+        "titel": 2
+      }
+    },
+    "localPath": "world-laws/de-gii-insogeldfestv-2020-20260506175443-3898a85cdc95.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-insogeldfestv-2020-20260506175443-3898a85cdc95.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 28,
+      "retainedNodes": 47,
+      "outermostOmissions": 1,
+      "sourceLeaves": 30,
+      "sourceNodes": 54
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "insogeldfestv_2020",
+      "title": "Verordnung zur Festsetzung des Umlagesatzes für das Insolvenzgeld für das Kalenderjahr 2020",
+      "sourceSha256": "3898a85cdc95bebacf87078540462888aed3aa73abd40fbce659583af3c46f8c",
+      "kind": "ordinance",
+      "method": "Reviewed own official form/promulgation, operative legal self-identification and actual parliamentary assent/publication where needed. No inference of present legal force.",
+      "evidence": [
+        {
+          "sourceSlug": "insogeldfestv_2020",
+          "sourceSha256": "3898a85cdc95bebacf87078540462888aed3aa73abd40fbce659583af3c46f8c",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Verordnung zur Festsetzung des Umlagesatzes für das Insolvenzgeld für das Kalenderjahr 2020",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "2019, 1413"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual official publication reviewed. A merely cited instrument does not establish the own legal form. All retained body leaves are independently projected."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "2019, 1413"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; source execution/build/retrieval facts do not certify present legal force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 496,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 425,
+    "retainedStatutoryBodySha256": "e8c28a2077207a81221b43cdd3d066f2adfb6c71ac7036d82b56c54604a30a3b",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-insogeldfestv-2020-20260506175443-3898a85cdc95.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 6,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "a22354d4d4dee206ec5ae4cb7592da95f920f6d3",
+  "sourceHtmlSha256": "a25d5e6627c17e6cd8170a086ebccb2341da4649aae13351c21dbf65b219c337",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung zur Festsetzung des Umlagesatzes für das Insolvenzgeld für das Kalenderjahr 2020</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175443; retrieved 2026-12-13T16:37:19.190166+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/insogeldfestv_2020/\">Official source</a></dd><dt>Edition</dt><dd>BJNR141300019_20260506175443_3898a85cdc95</dd><dt>XML build date</dt><dd>20260506175443</dd><dt>Retrieved</dt><dd>2026-12-13T16:37:19.190166+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2019-10-02</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>3898a85cdc95bebacf87078540462888aed3aa73abd40fbce659583af3c46f8c</dd><dt>Retained text SHA-256</dt><dd>b1810488571c90385ab6564ad59f0f2a85f21425f2a8d8f20b17a9de4b351987</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">InsoGeldFestV 2020</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">InsoGeldFestV 2020</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2019-10-02</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2019, 1413</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Insolvenzgeldumlagesatzverordnung 2020</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung zur Festsetzung des Umlagesatzes für das Insolvenzgeld für das Kalenderjahr 2020</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"12\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/insogeldfestv_2020/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:19\" data-da=\"{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019BJNE000100000&quot;}</small><div data-dn=\"metadaten:20\" data-da=\"{}\"><div data-dn=\"jurabk:21\" data-da=\"{}\"><span data-dl=\"10\">InsoGeldFestV 2020</span></div><div data-dn=\"enbez:22\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:23\" data-da=\"{}\"><div data-dn=\"text:24\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:25\" data-da=\"{}\"><div data-dn=\"P:26\" data-da=\"{}\"><span data-dl=\"12\">Auf Grund des § 361 Nummer 1 des Dritten Buches Sozialgesetzbuch </span><span data-dn=\"NB:27\" data-da=\"{}\"><span data-dl=\"13\">– Arbeitsförderung –,</span></span><span data-dl=\"14\"> der zuletzt durch Artikel 448 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist, verordnet das Bundesministerium für Arbeit und Soziales im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesministerium für Wirtschaft und Energie:</span></div></div></div></div></div><span data-dl=\"15\">&#10;</span><div data-dn=\"norm:28\" data-da=\"{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019BJNE000200000&quot;}</small><div data-dn=\"metadaten:29\" data-da=\"{}\"><div data-dn=\"jurabk:30\" data-da=\"{}\"><span data-dl=\"16\">InsoGeldFestV 2020</span></div><div data-dn=\"enbez:31\" data-da=\"{}\"><span data-dl=\"17\">§ 1</span></div><div data-dn=\"titel:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"18\">Umlagesatz</span></div></div><div data-dn=\"textdaten:33\" data-da=\"{}\"><div data-dn=\"text:34\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:35\" data-da=\"{}\"><div data-dn=\"P:36\" data-da=\"{}\"><span data-dl=\"19\">Der Umlagesatz für das Kalenderjahr 2020 beträgt 0,06 Prozent.</span></div></div></div></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:37\" data-da=\"{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019BJNE000300000&quot;}</small><div data-dn=\"metadaten:38\" data-da=\"{}\"><div data-dn=\"jurabk:39\" data-da=\"{}\"><span data-dl=\"21\">InsoGeldFestV 2020</span></div><div data-dn=\"enbez:40\" data-da=\"{}\"><span data-dl=\"22\">§ 2</span></div><div data-dn=\"titel:41\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"23\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:42\" data-da=\"{}\"><div data-dn=\"text:43\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:44\" data-da=\"{}\"><div data-dn=\"P:45\" data-da=\"{}\"><span data-dl=\"24\">Diese Verordnung tritt am 1. Januar 2020 in Kraft.</span></div></div></div></div></div><span data-dl=\"25\">&#10;</span><div data-dn=\"norm:46\" data-da=\"{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019BJNE000400000&quot;}</small><div data-dn=\"metadaten:47\" data-da=\"{}\"><div data-dn=\"jurabk:48\" data-da=\"{}\"><span data-dl=\"26\">InsoGeldFestV 2020</span></div><div data-dn=\"enbez:49\" data-da=\"{}\"><span data-dl=\"27\">Schlussformel</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"28\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"29\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">InsoGeldFestV 2020</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">InsoGeldFestV 2020</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2019-10-02</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2019, 1413</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Insolvenzgeldumlagesatzverordnung 2020</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung zur Festsetzung des Umlagesatzes für das Insolvenzgeld für das Kalenderjahr 2020</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"12\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/insogeldfestv_2020/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:19\" data-da=\"{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019BJNE000100000&quot;}</small><div data-dn=\"metadaten:20\" data-da=\"{}\"><div data-dn=\"jurabk:21\" data-da=\"{}\"><span data-dl=\"10\">InsoGeldFestV 2020</span></div><div data-dn=\"enbez:22\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:23\" data-da=\"{}\"><div data-dn=\"text:24\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:25\" data-da=\"{}\"><div data-dn=\"P:26\" data-da=\"{}\"><span data-dl=\"12\">Auf Grund des § 361 Nummer 1 des Dritten Buches Sozialgesetzbuch </span><span data-dn=\"NB:27\" data-da=\"{}\"><span data-dl=\"13\">– Arbeitsförderung –,</span></span><span data-dl=\"14\"> der zuletzt durch Artikel 448 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist, verordnet das Bundesministerium für Arbeit und Soziales im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesministerium für Wirtschaft und Energie:</span></div></div></div></div></div><span data-dl=\"15\">&#10;</span><div data-dn=\"norm:28\" data-da=\"{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019BJNE000200000&quot;}</small><div data-dn=\"metadaten:29\" data-da=\"{}\"><div data-dn=\"jurabk:30\" data-da=\"{}\"><span data-dl=\"16\">InsoGeldFestV 2020</span></div><div data-dn=\"enbez:31\" data-da=\"{}\"><span data-dl=\"17\">§ 1</span></div><div data-dn=\"titel:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"18\">Umlagesatz</span></div></div><div data-dn=\"textdaten:33\" data-da=\"{}\"><div data-dn=\"text:34\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:35\" data-da=\"{}\"><div data-dn=\"P:36\" data-da=\"{}\"><span data-dl=\"19\">Der Umlagesatz für das Kalenderjahr 2020 beträgt 0,06 Prozent.</span></div></div></div></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:37\" data-da=\"{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019BJNE000300000&quot;}</small><div data-dn=\"metadaten:38\" data-da=\"{}\"><div data-dn=\"jurabk:39\" data-da=\"{}\"><span data-dl=\"21\">InsoGeldFestV 2020</span></div><div data-dn=\"enbez:40\" data-da=\"{}\"><span data-dl=\"22\">§ 2</span></div><div data-dn=\"titel:41\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"23\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:42\" data-da=\"{}\"><div data-dn=\"text:43\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:44\" data-da=\"{}\"><div data-dn=\"P:45\" data-da=\"{}\"><span data-dl=\"24\">Diese Verordnung tritt am 1. Januar 2020 in Kraft.</span></div></div></div></div></div><span data-dl=\"25\">&#10;</span><div data-dn=\"norm:46\" data-da=\"{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019BJNE000400000&quot;}</small><div data-dn=\"metadaten:47\" data-da=\"{}\"><div data-dn=\"jurabk:48\" data-da=\"{}\"><span data-dl=\"26\">InsoGeldFestV 2020</span></div><div data-dn=\"enbez:49\" data-da=\"{}\"><span data-dl=\"27\">Schlussformel</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"28\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"29\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">InsoGeldFestV 2020</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">InsoGeldFestV 2020</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2019-10-02</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2019, 1413</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Insolvenzgeldumlagesatzverordnung 2020</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung zur Festsetzung des Umlagesatzes für das Insolvenzgeld für das Kalenderjahr 2020</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"12\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/insogeldfestv_2020/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:19\" data-da=\"{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019BJNE000100000&quot;}</small><div data-dn=\"metadaten:20\" data-da=\"{}\"><div data-dn=\"jurabk:21\" data-da=\"{}\"><span data-dl=\"10\">InsoGeldFestV 2020</span></div><div data-dn=\"enbez:22\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:23\" data-da=\"{}\"><div data-dn=\"text:24\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:25\" data-da=\"{}\"><div data-dn=\"P:26\" data-da=\"{}\"><span data-dl=\"12\">Auf Grund des § 361 Nummer 1 des Dritten Buches Sozialgesetzbuch </span><span data-dn=\"NB:27\" data-da=\"{}\"><span data-dl=\"13\">– Arbeitsförderung –,</span></span><span data-dl=\"14\"> der zuletzt durch Artikel 448 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist, verordnet das Bundesministerium für Arbeit und Soziales im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesministerium für Wirtschaft und Energie:</span></div></div></div></div></div><span data-dl=\"15\">&#10;</span><div data-dn=\"norm:28\" data-da=\"{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019BJNE000200000&quot;}</small><div data-dn=\"metadaten:29\" data-da=\"{}\"><div data-dn=\"jurabk:30\" data-da=\"{}\"><span data-dl=\"16\">InsoGeldFestV 2020</span></div><div data-dn=\"enbez:31\" data-da=\"{}\"><span data-dl=\"17\">§ 1</span></div><div data-dn=\"titel:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"18\">Umlagesatz</span></div></div><div data-dn=\"textdaten:33\" data-da=\"{}\"><div data-dn=\"text:34\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:35\" data-da=\"{}\"><div data-dn=\"P:36\" data-da=\"{}\"><span data-dl=\"19\">Der Umlagesatz für das Kalenderjahr 2020 beträgt 0,06 Prozent.</span></div></div></div></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:37\" data-da=\"{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019BJNE000300000&quot;}</small><div data-dn=\"metadaten:38\" data-da=\"{}\"><div data-dn=\"jurabk:39\" data-da=\"{}\"><span data-dl=\"21\">InsoGeldFestV 2020</span></div><div data-dn=\"enbez:40\" data-da=\"{}\"><span data-dl=\"22\">§ 2</span></div><div data-dn=\"titel:41\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"23\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:42\" data-da=\"{}\"><div data-dn=\"text:43\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:44\" data-da=\"{}\"><div data-dn=\"P:45\" data-da=\"{}\"><span data-dl=\"24\">Diese Verordnung tritt am 1. Januar 2020 in Kraft.</span></div></div></div></div></div><span data-dl=\"25\">&#10;</span><div data-dn=\"norm:46\" data-da=\"{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175443&quot;,&quot;doknr&quot;:&quot;BJNR141300019BJNE000400000&quot;}</small><div data-dn=\"metadaten:47\" data-da=\"{}\"><div data-dn=\"jurabk:48\" data-da=\"{}\"><span data-dl=\"26\">InsoGeldFestV 2020</span></div><div data-dn=\"enbez:49\" data-da=\"{}\"><span data-dl=\"27\">Schlussformel</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"28\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"29\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "InsoGeldFestV 2020",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "InsoGeldFestV 2020",
+      "sourceParentNode": "amtabk:4",
+      "sourceParentTag": "amtabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "2019-10-02",
+      "sourceParentNode": "ausfertigung-datum:5",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:7",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "2019, 1413",
+      "sourceParentNode": "zitstelle:8",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 5,
+      "text": "Insolvenzgeldumlagesatzverordnung 2020",
+      "sourceParentNode": "kurzue:9",
+      "sourceParentTag": "kurzue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "Verordnung zur Festsetzung des Umlagesatzes für das Insolvenzgeld für das Kalenderjahr 2020",
+      "sourceParentNode": "langue:10",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 10,
+      "text": "InsoGeldFestV 2020",
+      "sourceParentNode": "jurabk:21",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 11,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:22",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "Auf Grund des § 361 Nummer 1 des Dritten Buches Sozialgesetzbuch ",
+      "sourceParentNode": "P:26",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "– Arbeitsförderung –,",
+      "sourceParentNode": "NB:27",
+      "sourceParentTag": "NB",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": " der zuletzt durch Artikel 448 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist, verordnet das Bundesministerium für Arbeit und Soziales im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesministerium für Wirtschaft und Energie:",
+      "sourceParentNode": "P:26",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 16,
+      "text": "InsoGeldFestV 2020",
+      "sourceParentNode": "jurabk:30",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 17,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:31",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "Umlagesatz",
+      "sourceParentNode": "titel:32",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "Der Umlagesatz für das Kalenderjahr 2020 beträgt 0,06 Prozent.",
+      "sourceParentNode": "P:36",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 21,
+      "text": "InsoGeldFestV 2020",
+      "sourceParentNode": "jurabk:39",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 22,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:40",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "Inkrafttreten",
+      "sourceParentNode": "titel:41",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "Diese Verordnung tritt am 1. Januar 2020 in Kraft.",
+      "sourceParentNode": "P:45",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 26,
+      "text": "InsoGeldFestV 2020",
+      "sourceParentNode": "jurabk:48",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 27,
+      "text": "Schlussformel",
+      "sourceParentNode": "enbez:49",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 28,
+      "text": "Der Bundesrat hat zugestimmt.",
+      "sourceParentNode": "P:53",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 29,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "3898a85cdc95bebacf87078540462888aed3aa73abd40fbce659583af3c46f8c",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; source execution/build/retrieval facts do not certify present legal force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T16:51:17.679925+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T16:51:18.532935+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-insogeldfestv-2020-20260506175443-3898a85cdc95.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "1c81f243c970e1f217379bd80ff9d9a54a8fbece6e758a7a40cf21ea862bd93f",
+    "rawSourceXmlSha256": "3898a85cdc95bebacf87078540462888aed3aa73abd40fbce659583af3c46f8c",
+    "sourceTreeSha256": "399ecf0036c07edc3a9beeb757e79c137cccec5d6ea2d68333bc24b7d9143b4f",
+    "retainedLeafSequenceSha256": "464d69cb107db10edfc0c51577535e14c9e46d0b1c2e9a18241b80395cea0398",
+    "retainedTextSha256": "b1810488571c90385ab6564ad59f0f2a85f21425f2a8d8f20b17a9de4b351987",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch164-private-de-gii-insogeldfestv-2020-20260506175443-3898a85cdc95/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 14
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-insogeldfestv-2020-20260506175443-3898a85cdc95.html",
+    "httpStatus": 200,
+    "entitySha256": "eb58da2449aab2e592cf7a9220a79ad853ecbda6738d587494e9e02df5893984",
+    "originEquivalentSha256": "a25d5e6627c17e6cd8170a086ebccb2341da4649aae13351c21dbf65b219c337",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-15T21:17:17.950025+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

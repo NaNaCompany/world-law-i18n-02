@@ -1,0 +1,493 @@
+{
+  "document": {
+    "id": "de-gii-bsv-1995-20260506175927-55dc123e205c",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Verordnung zur Bestimmung der Beitragssätze in der gesetzlichen\nRentenversicherung für 1995",
+    "inventoryTitle": "Verordnung zur Bestimmung der Beitragssätze in der gesetzlichen Rentenversicherung für 1995",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR343800994",
+    "sourceSlug": "bsv_1995",
+    "revisionIdentifier": "BJNR343800994_20260506175927_55dc123e205c",
+    "sourcePage": "https://www.gesetze-im-internet.de/bsv_1995/",
+    "sourceData": "https://www.gesetze-im-internet.de/bsv_1995/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "55dc123e205c8ba0bdd28ea0890296911ff00d9e2e7a32865ee843b6a3f999f3",
+    "archiveSha256": "8629977743ee693ac88ea5439ca1d963fd18e356edf5f006a4c28c8afc656156",
+    "retrievedAt": "2026-12-13T13:47:48.028995+00:00",
+    "scopeAsOf": "2026-12-13T13:47:48.028995+00:00",
+    "originalExecutionDate": "1994-11-14",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175927",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175927; retrieved 2026-12-13T13:47:48.028995+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "55dc123e205c8ba0bdd28ea0890296911ff00d9e2e7a32865ee843b6a3f999f3",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gg/art_40.html",
+          "sha256": "1338063a7a75ce4fd8487c84e927ab0c4c2ace7ce7a595eb3df371cf7f1c2afd",
+          "retrievedAt": "2026-12-13T13:53:08.463842+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gg/art_52.html",
+          "sha256": "60730ae4768676c8978acc64c198469aecac62d823c3e85c6bcf54265844c972",
+          "retrievedAt": "2026-12-13T13:53:09.305328+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/bverfgg/__1.html",
+          "sha256": "56cbecd5e926acd93a033a70a2e1e391326da4e7395164a4e910e995b5560e0e",
+          "retrievedAt": "2026-12-13T13:53:10.159789+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/btgo_2025/",
+          "sha256": "9f7539aae0664ef886d5135dfae2c45b70a9b215b2384941f20bb82005a3757e",
+          "retrievedAt": "2026-12-13T13:53:11.031384+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T13:53:11.890388+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T13:53:12.747040+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/bsv_1995/",
+        "sourceNode": 15,
+        "subtreeSha256": "156a12b5734666e5ce96ed7af83fe988f366cc71b375b11b31046adcf6a303bd"
+      }
+    ],
+    "textSha256": "4342d250675ed2dc14e16d2999256cc7197daaec4f407ec1c4c70f028639531e",
+    "characters": 731,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "4ebadbc75220c559233a299edff7871c77546c50324e5906cf0571aaac7b3525",
+      "sourceLeafSequenceSha256": "1f64af19cdebcc146fc2d8b6b10670a51e0f56020198c7c173aef6553b75dfcc",
+      "retainedLeafSequenceSha256": "0b789585e1db36819b68c80b3b1d29b3d2ae84a99d3e4c41d5626cf6a74922a3",
+      "sourceTreeSha256": "1bb6aee9928990a690b841339c76550922985c185e738d881f634ea2050943c5",
+      "textSha256": "4342d250675ed2dc14e16d2999256cc7197daaec4f407ec1c4c70f028639531e",
+      "characters": 731,
+      "sourceLeafCount": 27,
+      "retainedLeafCount": 26,
+      "sourceNodeCount": 52,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "amtabk": 1,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "kurzue": 1,
+        "langue": 1,
+        "textdaten": 5,
+        "text": 5,
+        "Content": 6,
+        "P": 6,
+        "fussnoten": 1,
+        "enbez": 4,
+        "titel": 2
+      }
+    },
+    "localPath": "world-laws/de-gii-bsv-1995-20260506175927-55dc123e205c.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bsv-1995-20260506175927-55dc123e205c.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 26,
+      "retainedNodes": 49,
+      "outermostOmissions": 1,
+      "sourceLeaves": 27,
+      "sourceNodes": 52
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "bsv_1995",
+      "title": "Verordnung zur Bestimmung der Beitragssätze in der gesetzlichen\nRentenversicherung für 1995",
+      "sourceSha256": "55dc123e205c8ba0bdd28ea0890296911ff00d9e2e7a32865ee843b6a3f999f3",
+      "kind": "ordinance",
+      "method": "Reviewed actual instrument title, official promulgation citation, operative/adopting wording and constitutional/statutory authority where needed; not an API legal-type enumeration. Bibliographic-only exceptions cannot be promoted to normative full text.",
+      "evidence": [
+        {
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Verordnung zur Bestimmung der Beitragssätze in der gesetzlichen\nRentenversicherung für 1995",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "1994, 3438"
+            }
+          ],
+          "scope": "Official instrument form from its own title; cited legal forms do not replace the leading instrument form. Original XML body is independently projected separately."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "1994, 3438"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 450,
+    "officialSourceExcerpt": false,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 387,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "retainedStatutoryBodySha256": "caa1cd63732c879440991f3a862f7da5683a18a7a6c439c0c1b0037a1da2c309",
+    "html": "world-laws/de-gii-bsv-1995-20260506175927-55dc123e205c.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 6,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "b9974edccd706e093effda0f9c98e960c4ee6b4e",
+  "sourceHtmlSha256": "c9e890a21245d8381ccdb7d51e3819af0bf2bbeb322293df6854df7a79c1ebb0",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung zur Bestimmung der Beitragssätze in der gesetzlichen&#10;Rentenversicherung für 1995</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175927; retrieved 2026-12-13T13:47:48.028995+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/bsv_1995/\">Official source</a></dd><dt>Edition</dt><dd>BJNR343800994_20260506175927_55dc123e205c</dd><dt>XML build date</dt><dd>20260506175927</dd><dt>Retrieved</dt><dd>2026-12-13T13:47:48.028995+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1994-11-14</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>55dc123e205c8ba0bdd28ea0890296911ff00d9e2e7a32865ee843b6a3f999f3</dd><dt>Retained text SHA-256</dt><dd>4342d250675ed2dc14e16d2999256cc7197daaec4f407ec1c4c70f028639531e</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BSV 1995</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">BSV 1995</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">1994-11-14</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">1994, 3438</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Beitragssatzverordnung 1995</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung zur Bestimmung der Beitragssätze in der gesetzlichen&#10;Rentenversicherung für 1995</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><div data-dn=\"text:12\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:13\" data-da=\"{}\"><div data-dn=\"P:14\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"15\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bsv_1995/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:18\" data-da=\"{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994BJNE000100000&quot;}</small><div data-dn=\"metadaten:19\" data-da=\"{}\"><div data-dn=\"jurabk:20\" data-da=\"{}\"><span data-dl=\"9\">BSV 1995</span></div><div data-dn=\"enbez:21\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:22\" data-da=\"{}\"><div data-dn=\"text:23\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:24\" data-da=\"{}\"><div data-dn=\"P:25\" data-da=\"{}\"><span data-dl=\"11\">Auf Grund des § 160 des Sechsten Buches Sozialgesetzbuch - Gesetzliche Rentenversicherung - (Artikel 1 des Gesetzes vom 18. Dezember 1989, BGBl. I S. 2261) verordnet die Bundesregierung:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:26\" data-da=\"{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994BJNE000200000&quot;}</small><div data-dn=\"metadaten:27\" data-da=\"{}\"><div data-dn=\"jurabk:28\" data-da=\"{}\"><span data-dl=\"13\">BSV 1995</span></div><div data-dn=\"enbez:29\" data-da=\"{}\"><span data-dl=\"14\">§ 1</span></div><div data-dn=\"titel:30\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"15\">Beitragssätze in der Rentenversicherung</span></div></div><div data-dn=\"textdaten:31\" data-da=\"{}\"><div data-dn=\"text:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:33\" data-da=\"{}\"><div data-dn=\"P:34\" data-da=\"{}\"><span data-dl=\"16\">Der Beitragssatz für das Jahr 1995 beträgt in der Rentenversicherung der Arbeiter und der Angestellten 18,6 vom Hundert und in der knappschaftlichen Rentenversicherung 24,7 vom Hundert.</span></div></div></div></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:35\" data-da=\"{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994BJNE000300000&quot;}</small><div data-dn=\"metadaten:36\" data-da=\"{}\"><div data-dn=\"jurabk:37\" data-da=\"{}\"><span data-dl=\"18\">BSV 1995</span></div><div data-dn=\"enbez:38\" data-da=\"{}\"><span data-dl=\"19\">§ 2</span></div><div data-dn=\"titel:39\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"20\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:40\" data-da=\"{}\"><div data-dn=\"text:41\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:42\" data-da=\"{}\"><div data-dn=\"P:43\" data-da=\"{}\"><span data-dl=\"21\">Diese Verordnung tritt am 1. Januar 1995 in Kraft.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:44\" data-da=\"{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994BJNE000400000&quot;}</small><div data-dn=\"metadaten:45\" data-da=\"{}\"><div data-dn=\"jurabk:46\" data-da=\"{}\"><span data-dl=\"23\">BSV 1995</span></div><div data-dn=\"enbez:47\" data-da=\"{}\"><span data-dl=\"24\">Schlußformel</span></div></div><div data-dn=\"textdaten:48\" data-da=\"{}\"><div data-dn=\"text:49\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:50\" data-da=\"{}\"><div data-dn=\"P:51\" data-da=\"{}\"><span data-dl=\"25\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"26\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BSV 1995</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">BSV 1995</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">1994-11-14</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">1994, 3438</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Beitragssatzverordnung 1995</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung zur Bestimmung der Beitragssätze in der gesetzlichen&#10;Rentenversicherung für 1995</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><div data-dn=\"text:12\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:13\" data-da=\"{}\"><div data-dn=\"P:14\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"15\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bsv_1995/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:18\" data-da=\"{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994BJNE000100000&quot;}</small><div data-dn=\"metadaten:19\" data-da=\"{}\"><div data-dn=\"jurabk:20\" data-da=\"{}\"><span data-dl=\"9\">BSV 1995</span></div><div data-dn=\"enbez:21\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:22\" data-da=\"{}\"><div data-dn=\"text:23\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:24\" data-da=\"{}\"><div data-dn=\"P:25\" data-da=\"{}\"><span data-dl=\"11\">Auf Grund des § 160 des Sechsten Buches Sozialgesetzbuch - Gesetzliche Rentenversicherung - (Artikel 1 des Gesetzes vom 18. Dezember 1989, BGBl. I S. 2261) verordnet die Bundesregierung:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:26\" data-da=\"{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994BJNE000200000&quot;}</small><div data-dn=\"metadaten:27\" data-da=\"{}\"><div data-dn=\"jurabk:28\" data-da=\"{}\"><span data-dl=\"13\">BSV 1995</span></div><div data-dn=\"enbez:29\" data-da=\"{}\"><span data-dl=\"14\">§ 1</span></div><div data-dn=\"titel:30\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"15\">Beitragssätze in der Rentenversicherung</span></div></div><div data-dn=\"textdaten:31\" data-da=\"{}\"><div data-dn=\"text:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:33\" data-da=\"{}\"><div data-dn=\"P:34\" data-da=\"{}\"><span data-dl=\"16\">Der Beitragssatz für das Jahr 1995 beträgt in der Rentenversicherung der Arbeiter und der Angestellten 18,6 vom Hundert und in der knappschaftlichen Rentenversicherung 24,7 vom Hundert.</span></div></div></div></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:35\" data-da=\"{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994BJNE000300000&quot;}</small><div data-dn=\"metadaten:36\" data-da=\"{}\"><div data-dn=\"jurabk:37\" data-da=\"{}\"><span data-dl=\"18\">BSV 1995</span></div><div data-dn=\"enbez:38\" data-da=\"{}\"><span data-dl=\"19\">§ 2</span></div><div data-dn=\"titel:39\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"20\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:40\" data-da=\"{}\"><div data-dn=\"text:41\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:42\" data-da=\"{}\"><div data-dn=\"P:43\" data-da=\"{}\"><span data-dl=\"21\">Diese Verordnung tritt am 1. Januar 1995 in Kraft.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:44\" data-da=\"{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994BJNE000400000&quot;}</small><div data-dn=\"metadaten:45\" data-da=\"{}\"><div data-dn=\"jurabk:46\" data-da=\"{}\"><span data-dl=\"23\">BSV 1995</span></div><div data-dn=\"enbez:47\" data-da=\"{}\"><span data-dl=\"24\">Schlußformel</span></div></div><div data-dn=\"textdaten:48\" data-da=\"{}\"><div data-dn=\"text:49\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:50\" data-da=\"{}\"><div data-dn=\"P:51\" data-da=\"{}\"><span data-dl=\"25\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"26\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BSV 1995</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">BSV 1995</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">1994-11-14</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">1994, 3438</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Beitragssatzverordnung 1995</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung zur Bestimmung der Beitragssätze in der gesetzlichen&#10;Rentenversicherung für 1995</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><div data-dn=\"text:12\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:13\" data-da=\"{}\"><div data-dn=\"P:14\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"15\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bsv_1995/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:18\" data-da=\"{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994BJNE000100000&quot;}</small><div data-dn=\"metadaten:19\" data-da=\"{}\"><div data-dn=\"jurabk:20\" data-da=\"{}\"><span data-dl=\"9\">BSV 1995</span></div><div data-dn=\"enbez:21\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:22\" data-da=\"{}\"><div data-dn=\"text:23\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:24\" data-da=\"{}\"><div data-dn=\"P:25\" data-da=\"{}\"><span data-dl=\"11\">Auf Grund des § 160 des Sechsten Buches Sozialgesetzbuch - Gesetzliche Rentenversicherung - (Artikel 1 des Gesetzes vom 18. Dezember 1989, BGBl. I S. 2261) verordnet die Bundesregierung:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:26\" data-da=\"{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994BJNE000200000&quot;}</small><div data-dn=\"metadaten:27\" data-da=\"{}\"><div data-dn=\"jurabk:28\" data-da=\"{}\"><span data-dl=\"13\">BSV 1995</span></div><div data-dn=\"enbez:29\" data-da=\"{}\"><span data-dl=\"14\">§ 1</span></div><div data-dn=\"titel:30\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"15\">Beitragssätze in der Rentenversicherung</span></div></div><div data-dn=\"textdaten:31\" data-da=\"{}\"><div data-dn=\"text:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:33\" data-da=\"{}\"><div data-dn=\"P:34\" data-da=\"{}\"><span data-dl=\"16\">Der Beitragssatz für das Jahr 1995 beträgt in der Rentenversicherung der Arbeiter und der Angestellten 18,6 vom Hundert und in der knappschaftlichen Rentenversicherung 24,7 vom Hundert.</span></div></div></div></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:35\" data-da=\"{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994BJNE000300000&quot;}</small><div data-dn=\"metadaten:36\" data-da=\"{}\"><div data-dn=\"jurabk:37\" data-da=\"{}\"><span data-dl=\"18\">BSV 1995</span></div><div data-dn=\"enbez:38\" data-da=\"{}\"><span data-dl=\"19\">§ 2</span></div><div data-dn=\"titel:39\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"20\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:40\" data-da=\"{}\"><div data-dn=\"text:41\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:42\" data-da=\"{}\"><div data-dn=\"P:43\" data-da=\"{}\"><span data-dl=\"21\">Diese Verordnung tritt am 1. Januar 1995 in Kraft.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:44\" data-da=\"{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175927&quot;,&quot;doknr&quot;:&quot;BJNR343800994BJNE000400000&quot;}</small><div data-dn=\"metadaten:45\" data-da=\"{}\"><div data-dn=\"jurabk:46\" data-da=\"{}\"><span data-dl=\"23\">BSV 1995</span></div><div data-dn=\"enbez:47\" data-da=\"{}\"><span data-dl=\"24\">Schlußformel</span></div></div><div data-dn=\"textdaten:48\" data-da=\"{}\"><div data-dn=\"text:49\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:50\" data-da=\"{}\"><div data-dn=\"P:51\" data-da=\"{}\"><span data-dl=\"25\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"26\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "BSV 1995",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "BSV 1995",
+      "sourceParentNode": "amtabk:4",
+      "sourceParentTag": "amtabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "1994-11-14",
+      "sourceParentNode": "ausfertigung-datum:5",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:7",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "1994, 3438",
+      "sourceParentNode": "zitstelle:8",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 5,
+      "text": "Beitragssatzverordnung 1995",
+      "sourceParentNode": "kurzue:9",
+      "sourceParentTag": "kurzue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "Verordnung zur Bestimmung der Beitragssätze in der gesetzlichen\nRentenversicherung für 1995",
+      "sourceParentNode": "langue:10",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 8,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 9,
+      "text": "BSV 1995",
+      "sourceParentNode": "jurabk:20",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 10,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:21",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "Auf Grund des § 160 des Sechsten Buches Sozialgesetzbuch - Gesetzliche Rentenversicherung - (Artikel 1 des Gesetzes vom 18. Dezember 1989, BGBl. I S. 2261) verordnet die Bundesregierung:",
+      "sourceParentNode": "P:25",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 13,
+      "text": "BSV 1995",
+      "sourceParentNode": "jurabk:28",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 14,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:29",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "Beitragssätze in der Rentenversicherung",
+      "sourceParentNode": "titel:30",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "Der Beitragssatz für das Jahr 1995 beträgt in der Rentenversicherung der Arbeiter und der Angestellten 18,6 vom Hundert und in der knappschaftlichen Rentenversicherung 24,7 vom Hundert.",
+      "sourceParentNode": "P:34",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 18,
+      "text": "BSV 1995",
+      "sourceParentNode": "jurabk:37",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 19,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:38",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "Inkrafttreten",
+      "sourceParentNode": "titel:39",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "Diese Verordnung tritt am 1. Januar 1995 in Kraft.",
+      "sourceParentNode": "P:43",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 23,
+      "text": "BSV 1995",
+      "sourceParentNode": "jurabk:46",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 24,
+      "text": "Schlußformel",
+      "sourceParentNode": "enbez:47",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "Der Bundesrat hat zugestimmt.",
+      "sourceParentNode": "P:51",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "55dc123e205c8ba0bdd28ea0890296911ff00d9e2e7a32865ee843b6a3f999f3",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_40.html",
+        "sha256": "1338063a7a75ce4fd8487c84e927ab0c4c2ace7ce7a595eb3df371cf7f1c2afd",
+        "retrievedAt": "2026-12-13T13:53:08.463842+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_52.html",
+        "sha256": "60730ae4768676c8978acc64c198469aecac62d823c3e85c6bcf54265844c972",
+        "retrievedAt": "2026-12-13T13:53:09.305328+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/bverfgg/__1.html",
+        "sha256": "56cbecd5e926acd93a033a70a2e1e391326da4e7395164a4e910e995b5560e0e",
+        "retrievedAt": "2026-12-13T13:53:10.159789+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/btgo_2025/",
+        "sha256": "9f7539aae0664ef886d5135dfae2c45b70a9b215b2384941f20bb82005a3757e",
+        "retrievedAt": "2026-12-13T13:53:11.031384+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T13:53:11.890388+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T13:53:12.747040+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-bsv-1995-20260506175927-55dc123e205c.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "4ebadbc75220c559233a299edff7871c77546c50324e5906cf0571aaac7b3525",
+    "rawSourceXmlSha256": "55dc123e205c8ba0bdd28ea0890296911ff00d9e2e7a32865ee843b6a3f999f3",
+    "sourceTreeSha256": "1bb6aee9928990a690b841339c76550922985c185e738d881f634ea2050943c5",
+    "retainedLeafSequenceSha256": "0b789585e1db36819b68c80b3b1d29b3d2ae84a99d3e4c41d5626cf6a74922a3",
+    "retainedTextSha256": "4342d250675ed2dc14e16d2999256cc7197daaec4f407ec1c4c70f028639531e",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch164-private-de-gii-bsv-1995-20260506175927-55dc123e205c/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 12
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-bsv-1995-20260506175927-55dc123e205c.html",
+    "httpStatus": 200,
+    "entitySha256": "6a0bbdba37a81a33398813b35917f5587336b245eaf3f81a559f67aa5abd8e9c",
+    "originEquivalentSha256": "c9e890a21245d8381ccdb7d51e3819af0bf2bbeb322293df6854df7a79c1ebb0",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-15T21:16:19.222139+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

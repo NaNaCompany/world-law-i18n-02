@@ -1,0 +1,466 @@
+{
+  "sourceId": "de-gii-bbkg-20260506175159-5b0712e0241e",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "translations": {
+    "ko": [
+      "BBKG",
+      "BBKG",
+      "2004-04-27",
+      "BGBl I",
+      "2004, 630",
+      "연방주민보호·재난지원청 설치에 관한 법률",
+      "\n",
+      "BBKG",
+      "제1조",
+      "연방청의 설치",
+      "연방은 연방주민보호·재난지원청을 연방상급행정청으로 설치한다. 이 청은 연방내무·건설·향토부 소속이다.",
+      "\n",
+      "BBKG",
+      "제2조",
+      "연방청의 임무",
+      "(1) 연방청은 주민보호 및 재난지원 분야에서, 민방위·재난지원법 또는 다른 연방법에 의하여 또는 이들 법률에 근거하여 부여되는 연방의 임무, 또는 연방내무·건설·향토부가 수행을 위탁하거나 그 동의를 받아 해당 분야를 관할하는 다른 연방최고행정청이 수행을 위탁하는 임무를 맡는다. 다만 법률에 의하여 또는 법률에 근거하여 다른 관할이 정하여져 있지 않아야 한다.",
+      "(2) 연방청은 제1항에서 정한 분야에서 연방내무·건설·향토부를 지원하며, 그 동의를 받아 해당 분야를 관할하는 연방최고행정청을 지원한다.",
+      "(3) 연방청이 연방내무·건설·향토부의 업무영역 이외의 영역에서 임무를 수행하는 범위에서는 해당 연방최고행정청의 업무감독을 받는다.",
+      "\n"
+    ],
+    "en": [
+      "BBKG",
+      "BBKG",
+      "2004-04-27",
+      "BGBl I",
+      "2004, 630",
+      "Act establishing the Federal Office of Civil Protection and Disaster Assistance",
+      "\n",
+      "BBKG",
+      "Section 1",
+      "Establishment of the Federal Office",
+      "The Federation establishes the Federal Office of Civil Protection and Disaster Assistance as a higher federal authority. It is subordinate to the Federal Ministry of the Interior, Building and Community.",
+      "\n",
+      "BBKG",
+      "Section 2",
+      "Tasks of the Federal Office",
+      "(1) The Federal Office performs federal tasks in the fields of civil protection and disaster assistance which are assigned to it by or under the Civil Protection and Disaster Assistance Act or other federal laws, or which it is commissioned to carry out by the Federal Ministry of the Interior, Building and Community or, with that Ministry’s consent, by other supreme federal authorities with the relevant subject-matter competence, insofar as no other competence is established by or under a law.",
+      "(2) The Federal Office supports the Federal Ministry of the Interior, Building and Community in the fields specified in subsection 1 and, with that Ministry’s consent, the supreme federal authorities with the relevant subject-matter competence.",
+      "(3) Insofar as the Federal Office performs tasks within a portfolio other than that of the Federal Ministry of the Interior, Building and Community, it is subject to the technical supervision of the competent supreme federal authority.",
+      "\n"
+    ],
+    "ja": [
+      "BBKG",
+      "BBKG",
+      "2004-04-27",
+      "BGBl I",
+      "2004, 630",
+      "連邦住民保護・災害支援庁の設置に関する法律",
+      "\n",
+      "BBKG",
+      "第1条",
+      "連邦庁の設置",
+      "連邦は、連邦住民保護・災害支援庁を連邦上級行政庁として設置する。同庁は連邦内務・建設・郷土省に属する。",
+      "\n",
+      "BBKG",
+      "第2条",
+      "連邦庁の任務",
+      "(1) 連邦庁は、住民保護及び災害支援の分野において、民間防衛・災害支援法若しくはその他の連邦法により若しくはこれらの法律に基づき付与される連邦の任務、又は連邦内務・建設・郷土省が実施を委託し、若しくは同省の同意を得て当該事項を所管する他の連邦最高行政庁が実施を委託する連邦の任務を遂行する。ただし、法律により又は法律に基づき他の管轄が定められていない場合に限る。",
+      "(2) 連邦庁は、第1項に掲げる分野について連邦内務・建設・郷土省を支援し、同省の同意を得て当該事項を所管する連邦最高行政庁を支援する。",
+      "(3) 連邦庁が連邦内務・建設・郷土省以外の所管分野における任務を遂行する限りにおいて、同庁は所管の連邦最高行政庁による専門的監督を受ける。",
+      "\n"
+    ],
+    "zh": [
+      "BBKG",
+      "BBKG",
+      "2004-04-27",
+      "BGBl I",
+      "2004, 630",
+      "关于设立联邦居民保护和灾害援助局的法律",
+      "\n",
+      "BBKG",
+      "第1条",
+      "联邦局的设立",
+      "联邦设立联邦居民保护和灾害援助局，作为联邦高级行政机关。该局隶属于联邦内政、建设和家园部。",
+      "\n",
+      "BBKG",
+      "第2条",
+      "联邦局的任务",
+      "(1) 联邦局承担居民保护和灾害援助领域的联邦任务：由《民防和灾害援助法》或其他联邦法律规定或者依据这些法律交付该局的任务，以及由联邦内政、建设和家园部委托实施，或者经该部同意由其他主管相关事项的联邦最高行政机关委托实施的任务，但以法律或依据法律未规定其他管辖权为限。",
+      "(2) 联邦局在第1款所述领域支持联邦内政、建设和家园部，并经该部同意，支持主管相关事项的联邦最高行政机关。",
+      "(3) 联邦局承担联邦内政、建设和家园部职掌范围以外的任务时，接受有管辖权的联邦最高行政机关的业务监督。",
+      "\n"
+    ],
+    "es": [
+      "BBKG",
+      "BBKG",
+      "2004-04-27",
+      "BGBl I",
+      "2004, 630",
+      "Ley de creación de la Oficina Federal de Protección Civil y Ayuda en Catástrofes",
+      "\n",
+      "BBKG",
+      "Artículo 1",
+      "Creación de la Oficina Federal",
+      "La Federación crea la Oficina Federal de Protección Civil y Ayuda en Catástrofes como autoridad federal superior. Depende del Ministerio Federal del Interior, Construcción y Comunidad.",
+      "\n",
+      "BBKG",
+      "Artículo 2",
+      "Funciones de la Oficina Federal",
+      "(1) La Oficina Federal desempeña las funciones federales en materia de protección civil y ayuda en catástrofes que le sean atribuidas por la Ley de Protección Civil y Ayuda en Catástrofes o por otras leyes federales, o en virtud de estas, o cuya ejecución le encomiende el Ministerio Federal del Interior, Construcción y Comunidad o, con su consentimiento, otras autoridades federales supremas competentes por razón de la materia, siempre que no se establezca otra competencia por ley o en virtud de una ley.",
+      "(2) La Oficina Federal presta apoyo al Ministerio Federal del Interior, Construcción y Comunidad en los ámbitos mencionados en el apartado 1 y, con el consentimiento de este, a las autoridades federales supremas competentes por razón de la materia.",
+      "(3) En la medida en que la Oficina Federal desempeñe funciones de un ámbito distinto del correspondiente al Ministerio Federal del Interior, Construcción y Comunidad, estará sujeta a la supervisión técnica de la autoridad federal suprema competente.",
+      "\n"
+    ],
+    "fr": [
+      "BBKG",
+      "BBKG",
+      "2004-04-27",
+      "BGBl I",
+      "2004, 630",
+      "Loi portant création de l’Office fédéral de la protection civile et de l’aide en cas de catastrophe",
+      "\n",
+      "BBKG",
+      "Article 1",
+      "Création de l’Office fédéral",
+      "La Fédération crée l’Office fédéral de la protection civile et de l’aide en cas de catastrophe en tant qu’autorité fédérale supérieure. Il relève du ministère fédéral de l’Intérieur, de la Construction et du Territoire.",
+      "\n",
+      "BBKG",
+      "Article 2",
+      "Missions de l’Office fédéral",
+      "(1) L’Office fédéral exerce les missions fédérales dans les domaines de la protection civile et de l’aide en cas de catastrophe qui lui sont confiées par la loi sur la protection civile et l’aide en cas de catastrophe ou par d’autres lois fédérales, ou sur leur fondement, ou dont l’exécution lui est confiée par le ministère fédéral de l’Intérieur, de la Construction et du Territoire ou, avec l’accord de celui-ci, par d’autres autorités fédérales suprêmes compétentes en la matière, dans la mesure où aucune autre compétence n’est fixée par la loi ou sur le fondement d’une loi.",
+      "(2) L’Office fédéral apporte son concours au ministère fédéral de l’Intérieur, de la Construction et du Territoire dans les domaines mentionnés au paragraphe 1 et, avec l’accord de celui-ci, aux autorités fédérales suprêmes compétentes en la matière.",
+      "(3) Dans la mesure où l’Office fédéral exerce des missions relevant d’un autre département que celui du ministère fédéral de l’Intérieur, de la Construction et du Territoire, il est soumis au contrôle technique de l’autorité fédérale suprême compétente.",
+      "\n"
+    ],
+    "ru": [
+      "BBKG",
+      "BBKG",
+      "2004-04-27",
+      "BGBl I",
+      "2004, 630",
+      "Закон об учреждении Федерального ведомства защиты населения и помощи при катастрофах",
+      "\n",
+      "BBKG",
+      "Параграф 1",
+      "Учреждение Федерального ведомства",
+      "Федерация учреждает Федеральное ведомство защиты населения и помощи при катастрофах в качестве федерального органа верхнего звена. Оно подчиняется Федеральному министерству внутренних дел, строительства и родины.",
+      "\n",
+      "BBKG",
+      "Параграф 2",
+      "Задачи Федерального ведомства",
+      "(1) Федеральное ведомство выполняет задачи Федерации в областях защиты населения и помощи при катастрофах, возложенные на него Законом о гражданской защите и помощи при катастрофах или иными федеральными законами либо на основании этих законов, а также задачи, исполнение которых ему поручает Федеральное министерство внутренних дел, строительства и родины либо, с его согласия, другие компетентные по соответствующим вопросам высшие федеральные органы, поскольку законом или на основании закона не установлена иная компетенция.",
+      "(2) Федеральное ведомство оказывает содействие Федеральному министерству внутренних дел, строительства и родины в областях, указанных в абзаце 1, и, с его согласия, компетентным по соответствующим вопросам высшим федеральным органам.",
+      "(3) В той мере, в какой Федеральное ведомство выполняет задачи, относящиеся к сфере ведения, отличной от сферы ведения Федерального министерства внутренних дел, строительства и родины, оно подлежит специальному надзору компетентного высшего федерального органа.",
+      "\n"
+    ],
+    "pt": [
+      "BBKG",
+      "BBKG",
+      "2004-04-27",
+      "BGBl I",
+      "2004, 630",
+      "Lei de criação do Serviço Federal de Proteção Civil e Assistência em Catástrofes",
+      "\n",
+      "BBKG",
+      "Artigo 1",
+      "Criação do Serviço Federal",
+      "A Federação cria o Serviço Federal de Proteção Civil e Assistência em Catástrofes como autoridade federal superior. Este está subordinado ao Ministério Federal do Interior, da Construção e da Comunidade.",
+      "\n",
+      "BBKG",
+      "Artigo 2",
+      "Atribuições do Serviço Federal",
+      "(1) O Serviço Federal exerce as atribuições federais nos domínios da proteção civil e da assistência em catástrofes que lhe sejam conferidas pela Lei de Proteção Civil e Assistência em Catástrofes ou por outras leis federais, ou ao abrigo dessas leis, ou cuja execução lhe seja confiada pelo Ministério Federal do Interior, da Construção e da Comunidade ou, com o seu consentimento, por outras autoridades federais supremas competentes em razão da matéria, na medida em que não seja estabelecida outra competência por lei ou ao abrigo de uma lei.",
+      "(2) O Serviço Federal apoia o Ministério Federal do Interior, da Construção e da Comunidade nos domínios referidos no n.º 1 e, com o seu consentimento, as autoridades federais supremas competentes em razão da matéria.",
+      "(3) Na medida em que o Serviço Federal exerça atribuições de uma área governativa diferente da do Ministério Federal do Interior, da Construção e da Comunidade, fica sujeito à supervisão técnica da autoridade federal suprema competente.",
+      "\n"
+    ]
+  },
+  "editionNoticeTranslations": {
+    "ko": "독일 공식 포털의 비인증 통합문 스냅샷을 번역했습니다. 원 작성일 2004-04-27, XML 빌드 20260506175159, 수집 2026-12-13T13:04:21.495004+00:00은 서로 다른 정보이며 시행일이 아닙니다. 현재 법적 효력과 완전성을 인증하지 않습니다. 원문의 편집 주석 생략 고지는 해당 위치에 유지합니다.",
+    "en": "Translation of a non-authentic consolidated snapshot from the official German portal. Original execution 2004-04-27, XML build 20260506175159 and retrieval 2026-12-13T13:04:21.495004+00:00 are distinct facts, not commencement dates. Current legal force and completeness are not certified. The source editorial-note omissions remain at their original positions.",
+    "ja": "ドイツ公式ポータルの真正性を認証しない統合文スナップショットの翻訳です。原作成日2004-04-27、XMLビルド20260506175159、取得2026-12-13T13:04:21.495004+00:00は別の情報であり、施行日ではありません。現在の法的効力や完全性を保証しません。原文の編集注記省略告知は元の位置に保持しています。",
+    "zh": "本译文依据德国官方门户的非认证合并文本快照。原签署日期2004-04-27、XML构建时间20260506175159及获取时间2026-12-13T13:04:21.495004+00:00是不同信息，均不等同于施行日期。不认证当前法律效力或完整性，原文编辑注释的省略说明保留在原位置。",
+    "es": "Traducción de una instantánea consolidada no auténtica del portal oficial alemán. La fecha de formalización original 2004-04-27, la compilación XML 20260506175159 y la obtención 2026-12-13T13:04:21.495004+00:00 son datos distintos, no fechas de entrada en vigor. No se certifican vigencia actual ni integridad. Los avisos de omisión de notas editoriales se conservan en sus posiciones originales.",
+    "fr": "Traduction d’un instantané consolidé non authentique du portail officiel allemand. La date d’établissement initiale 2004-04-27, la construction XML 20260506175159 et la collecte 2026-12-13T13:04:21.495004+00:00 sont des données distinctes, non des dates d’entrée en vigueur. La validité actuelle et l’exhaustivité ne sont pas certifiées. Les avis d’omission de notes éditoriales restent à leur emplacement d’origine.",
+    "ru": "Перевод неаутентичного консолидированного снимка официального германского портала. Дата первоначального оформления 2004-04-27, сборка XML 20260506175159 и получение 2026-12-13T13:04:21.495004+00:00 являются разными сведениями, а не датами вступления в силу. Нынешняя юридическая сила и полнота не удостоверяются. Уведомления об исключённых редакционных примечаниях сохранены на исходных местах.",
+    "pt": "Tradução de uma versão consolidada não autêntica do portal oficial alemão. A data de formalização original 2004-04-27, a compilação XML 20260506175159 e a recolha 2026-12-13T13:04:21.495004+00:00 são dados distintos, não datas de entrada em vigor. Não se certificam a vigência atual nem a integridade. Os avisos de omissão de notas editoriais mantêm-se nas posições originais."
+  },
+  "omissionTranslations": {
+    "ko": {
+      "titlePrefix": "원문 생략",
+      "types": {
+        "fussnoten": "편집 주석",
+        "kommentar": "편집 주석",
+        "preformatted table": "ASCII 표·상자형 다중 셀 서식",
+        "standangabe": "판본 상태 정보"
+      },
+      "body": "이 위치에 명시된 원문 부분 전체와 그 안의 텍스트를 생략했습니다. 범위 밖의 인접 원문은 유지했습니다. 이 안내는 법령 본문이 아닙니다.",
+      "officialSourceLabel": "공식 원문"
+    },
+    "en": {
+      "titlePrefix": "Source omission",
+      "types": {
+        "fussnoten": "Editorial notes",
+        "kommentar": "Editorial notes",
+        "preformatted table": "ASCII table or boxed multi-cell form",
+        "standangabe": "Version-status information"
+      },
+      "body": "The entire source portion identified here, including its text, is omitted. Adjacent source wording outside that portion is retained. This notice is not statutory text.",
+      "officialSourceLabel": "Official original"
+    },
+    "ja": {
+      "titlePrefix": "原文の省略",
+      "types": {
+        "fussnoten": "編集注記",
+        "kommentar": "編集注記",
+        "preformatted table": "ASCII表・枠付き複数セル様式",
+        "standangabe": "版の状態情報"
+      },
+      "body": "この位置で示された原文部分全体と、その中の文章を省略しています。範囲外の隣接する原文は保持しています。この告知は法令本文ではありません。",
+      "officialSourceLabel": "公式原文"
+    },
+    "zh": {
+      "titlePrefix": "原文省略",
+      "types": {
+        "fussnoten": "编辑注释",
+        "kommentar": "编辑注释",
+        "preformatted table": "ASCII表格或带框多单元格表单",
+        "standangabe": "版本状态信息"
+      },
+      "body": "已省略此处标明的整段原文及其内部文本；该范围外相邻的原文予以保留。本说明并非法令正文。",
+      "officialSourceLabel": "官方原文"
+    },
+    "es": {
+      "titlePrefix": "Omisión del original",
+      "types": {
+        "fussnoten": "Notas editoriales",
+        "kommentar": "Notas editoriales",
+        "preformatted table": "Tabla ASCII o formulario multicelda enmarcado",
+        "standangabe": "Información sobre el estado de la versión"
+      },
+      "body": "Se omite íntegramente la parte original identificada aquí, incluido su texto. Se conserva el texto original adyacente fuera de ese ámbito. Este aviso no forma parte del texto normativo.",
+      "officialSourceLabel": "Original oficial"
+    },
+    "fr": {
+      "titlePrefix": "Omission de l’original",
+      "types": {
+        "fussnoten": "Notes éditoriales",
+        "kommentar": "Notes éditoriales",
+        "preformatted table": "Tableau ASCII ou formulaire encadré à plusieurs cellules",
+        "standangabe": "Informations sur l’état de la version"
+      },
+      "body": "La partie originale indiquée ici est omise dans son intégralité, y compris son texte. Le texte original adjacent hors de cette partie est conservé. Cet avis ne fait pas partie du texte législatif.",
+      "officialSourceLabel": "Original officiel"
+    },
+    "ru": {
+      "titlePrefix": "Исключено из оригинала",
+      "types": {
+        "fussnoten": "Редакционные примечания",
+        "kommentar": "Редакционные примечания",
+        "preformatted table": "ASCII-таблица или рамочная многоячеечная форма",
+        "standangabe": "Сведения о состоянии редакции"
+      },
+      "body": "Указанная здесь часть оригинала опущена полностью, включая её текст. Прилегающий текст оригинала за пределами этой части сохранён. Это уведомление не является нормативным текстом.",
+      "officialSourceLabel": "Официальный оригинал"
+    },
+    "pt": {
+      "titlePrefix": "Omissão do original",
+      "types": {
+        "fussnoten": "Notas editoriais",
+        "kommentar": "Notas editoriais",
+        "preformatted table": "Tabela ASCII ou formulário em caixa com várias células",
+        "standangabe": "Informação sobre o estado da versão"
+      },
+      "body": "A parte original aqui identificada é omitida na íntegra, incluindo o seu texto. O texto original adjacente fora dessa parte é conservado. Este aviso não faz parte do texto normativo.",
+      "officialSourceLabel": "Original oficial"
+    }
+  },
+  "expectedNumericReferences": [
+    [],
+    [],
+    [
+      2004,
+      4,
+      27
+    ],
+    [],
+    [
+      2004,
+      630
+    ],
+    [],
+    [],
+    [],
+    [
+      1
+    ],
+    [],
+    [],
+    [],
+    [],
+    [
+      2
+    ],
+    [],
+    [
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      3
+    ],
+    []
+  ],
+  "sourceStructuralMarkers": {},
+  "sourceQuantityChecks": [],
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 19,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 5,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 5,
+      "en": 5,
+      "ja": 5,
+      "zh": 5,
+      "es": 5,
+      "fr": 5,
+      "ru": 5,
+      "pt": 5
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "preservedAlreadyTargetLanguageFragmentCounts": {
+      "ko": 0,
+      "en": 0,
+      "ja": 0,
+      "zh": 0,
+      "es": 0,
+      "fr": 0,
+      "ru": 0,
+      "pt": 0
+    },
+    "sourceStructuralMarkersNotLexicalTranslation": 0,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "preservedStandaloneNumericAmountFragmentsNotLexicalTranslation": 0,
+    "preservedOfficialAbbreviationFragmentsNotLexicalTranslation": 0,
+    "translatedStructuralLabelsNotLexicalTranslation": 4,
+    "actualPrivateDraftVerificationAt": "2026-12-15T21:06:22.802197+00:00",
+    "reviewScope": "Complete retained text of24 independently captured immutable published German source snapshots, exactly eight non-German language families. Every source tree/node/attribute/leaf/numbering/omission position, original official source, citation, execution/build/retrieval and published revision binding remains intact. Source references do not license or reconstruct underlying private coin designs, images, association charters, trademark registrations, personal data, administrative case files, evaluation plans, contracts, forest-owner records, omitted tables or treaty appendices. All retained lexical wording is actually translated. Bare Roman/Arabic list labels and XXXX source placeholders remain nonlexical; original journal identifiers, statutory codes, inscriptions, artist names and official entity names are source-bound inside translated prose. No general unchanged-prose permission or current-force/human-review claim.\n\nCases0/1/3/5/21 are distinct historical administrative orders. Case0 traces recognised conscientious objectors under the stated reporting duties and Interior consent/request conditions; conscript-evasion procedure applies correspondingly, with records retained until END of the calendar quarter in which THREEyears after FIRST listing elapsed. Printed Bundesamt is not expanded to an unprinted present agency. Publication is Bundesanzeiger, not Bundesgesetzblatt. Case1 RKI decides objections only where it WAS competent to issue the act or reject the claim and represents the HealthMinistry; BZgA/DIMDI cases3/21 instead represent the FederalRepublic, with no added competence condition. Only Ministry court-representation reservation, not unprinted objection-decision reservation. Dates2005-09-01/2006-06-01/2008-01-01 and historical agency names remain. Case5 Chancellery delegation covers RELOCATION, printed authority126(3)no2 has no sentence2, and only prior-filed objections/actions are excluded at1999-05-01; no travel-law actor/individual reservation is imported.\n\nCase2 is GermanReich-Bolivia1925 trademark reciprocity, not present FederalRepublic certification. Notes20February1925 versus effect21May1925, SIX months after denunciation, national-treatment/formalities, respective treasury registration fees, residence OR industrial/commercial establishment condition are distinct. Italic sechs is translated as a written word, not inserted Arabic6. Case4 approves FireCross award ONLY bronze grade, distinct from Medal/SilverPin; presidential approval versus Council2011decision and1953/1974charter and1982/2004guidelines dates preserved. Article1 heading has no invented body. Referenced private statutes/conditions/illustrations not reproduced.\n\nCase6 food-additives transitional manufacture/treatment/label until28October1998, oldlaw until6February1998, and stock depletion.1984MarketingOrd/1993amendment applies only WHERE1998Ord sets NO purity requirements; separate nontechnological-use route refers5February1998 until other federal rules. Case8 traffic-sign exception concerns signs MANUFACTURED BEFORE1July1992, permitted ordering/installation UNTIL1July1994, with hearing not consent of supreme Land authorities; no invented current permission or images. Case9 mining already-begun procedures finish under OLDlaw. Ministerial agreement conditions and continental/coastal transport case preserved;57c twice, general next-day except Articles5/6 effective14March1999; original ellipsis and Articles1to5 omitted-position heading remain unfilled. Case11 research allowance exemption initial SIXmonths versus SIXmonths AFTER amended AGVO validity expires; no absolute expiry or current aid entitlement invented.2020Commission decision announcement and further loss/applicability notices distinct.\n\nCases7/10/18/20 are four distinct2Euro coin notices for Hamburg2008/Hessen2015/Bundesrat2019/Sachsen-Anhalt2021, not amendments merged into one source.30MILLION COINS is not a euro face-value amount; only latter3 restrict this to circulation quality. Issue dates versus execution/build facts not harmonised. Motto EINIGKEIT UND RECHT UND FREIHEIT plus unofficial translated gloss, quoted mint codesA/D/F/G/J and actual country marks preserved. Hamburg has full BUNDESREPUBLIK DEUTSCHLAND, no printed12stars, incuse edge, printed initials OE(not EO), artist ErichOttMunich. Other3 have countryD, written twelve stars and only generic artist initials; HeinzHoyerBerlin forHessen, MichaelOttoRodenbach forBundesrat/Sachsen-Anhalt. Bundesrat means federal council, not citySenat. No inferred artist initials/coin art/mintages beyond source. Cases16/19 historical Pfennig notices remain distinct:2Pfennig steel-core/copper BOTH-sides cladding19.25mm2.9g;5/10Pfennig iron/Tombak BOTH-sides cladding18.5mm3g and21.5mm4g respectively. Printed1950Gazette has no partI insertion. PFENNIG/Antiqua versus Pfennig/Balkenschrift and BUNDESREPUBLIK DEUTSCHLAND versus BANK DEUTSCHER LAENDER source lettering exact, not substituted Bundesbank. Single ears versus sheaves and oak with horizontal bar ONLY2Pfennig. Year/amount/artists/alloy ratios/current Euro conversion unprinted and not invented.\n\nCase12 consents to SecondITAmendingInterstateTreaty between Federation and all16Laender, preserving all17full names/statuses/order. Second treaty published below does not supply omitted treaty text. Act next-day commencement is distinct from Interior/Community ministry announcement of treaty Art3(1)sentence1 entry, sentence2 becoming without object(gegenstandslos), OR baseTreaty section12(2) expiry; no Building portfolio or absolute date invented. Paragraph(2) source marker retained. Case13 forest-stimulus premium delegation is limited public-law entrustment to exact Fachagentur Nachwachsende Rohstoffe e.V. in ownname, nonrepayable area premium, ministry supervision; source physical NBSP in e.NBSPV.versus e.spaceV. is preserved.31December2022 then every THREEyears is reporting, not sunset.\n\nCase14 historical1994EU accession treaty includes Norway among all4named countries without claiming currentmembership; Corfu24June1994 and FINALACT/declarations(not additionalprotocol). Multiple voting AND multiple candidacies excluded, no added simultaneity qualifier. Enactment with Bundesrat consent differs implementation ordinance WITHOUT consent; Act nextday distinct treaty Germany-entryArticle2(2) announcement, no invented1995entry. Case15 BBK higher federal authority differs supreme federal authorities; historical InteriorBuildingCommunity and by/underlaw OR ministry commission OR other authorities with ministryconsent preserved, subject to no different statutory competence. Support differs technical supervision.\n\nCase17 historical higher-state-exam fees MAY be charged, max200DeutscheMark per individual exam, not EUR/current amount. Agreement of InteriorBuildingCommunity differs consultation with Board. Deferral/remission/refund may depart1970CostsAct.1936law and implementing provisions repealed ONLYinsofar became federal law. Case22 claims after sexual acts OR availability for agreedperiod/fee, nonassignable/ownname, full versus partialnonperformance defences, performance362/limitation retained and otherdefences excluded. Directions whether/kind/extent impermissible; limiteddirection does not exclude social-insurance employment, without automatic status or compulsion to provide service. Case23 reserves1969/1970 relate distinct formationordinances24July1969/21April1970. Government hears EconomicPolicyCouncil and requires Bundesratconsent. Source amounts-table omitted entirely, no DM/amount/zero fabricated. Bundesbank specialaccounts, Federation/Laender heading retained, directBerlin application under section14ThirdTransitionAct and section32StabilityGrowthAct, no opt-in condition. General next-day remains relative."
+  },
+  "generatedAt": "2026-12-15T21:07:20.774013+00:00",
+  "preservedNumericListLabels": {},
+  "sourcePhysicalQuantityChecks": [],
+  "literalSourceReferenceChecks": [],
+  "assignedDesignationTranslationChecks": {
+    "ko": [],
+    "en": [],
+    "ja": [],
+    "zh": [],
+    "es": [],
+    "fr": [],
+    "ru": [],
+    "pt": []
+  },
+  "preservedTerritorialProperNameChecks": {
+    "ko": [],
+    "en": [],
+    "ja": [],
+    "zh": [],
+    "es": [],
+    "fr": [],
+    "ru": [],
+    "pt": []
+  },
+  "sourceAssignedOfficialTitleLiteralAndGlossChecks": {
+    "ko": [],
+    "en": [],
+    "ja": [],
+    "zh": [],
+    "es": [],
+    "fr": [],
+    "ru": [],
+    "pt": []
+  },
+  "sourceStructuralLabelTranslations": {
+    "13": {
+      "sourceText": "§ 1",
+      "sourceParentTag": "enbez",
+      "targets": {
+        "ko": "제1조",
+        "en": "Section 1",
+        "ja": "第1条",
+        "zh": "第1条",
+        "es": "Artículo 1",
+        "fr": "Article 1",
+        "ru": "Параграф 1",
+        "pt": "Artigo 1"
+      }
+    },
+    "14": {
+      "sourceText": "Errichtung des Bundesamtes",
+      "sourceParentTag": "titel",
+      "targets": {
+        "ko": "연방청의 설치",
+        "en": "Establishment of the Federal Office",
+        "ja": "連邦庁の設置",
+        "zh": "联邦局的设立",
+        "es": "Creación de la Oficina Federal",
+        "fr": "Création de l’Office fédéral",
+        "ru": "Учреждение Федерального ведомства",
+        "pt": "Criação do Serviço Federal"
+      }
+    },
+    "18": {
+      "sourceText": "§ 2",
+      "sourceParentTag": "enbez",
+      "targets": {
+        "ko": "제2조",
+        "en": "Section 2",
+        "ja": "第2条",
+        "zh": "第2条",
+        "es": "Artículo 2",
+        "fr": "Article 2",
+        "ru": "Параграф 2",
+        "pt": "Artigo 2"
+      }
+    },
+    "19": {
+      "sourceText": "Aufgaben des Bundesamtes",
+      "sourceParentTag": "titel",
+      "targets": {
+        "ko": "연방청의 임무",
+        "en": "Tasks of the Federal Office",
+        "ja": "連邦庁の任務",
+        "zh": "联邦局的任务",
+        "es": "Funciones de la Oficina Federal",
+        "fr": "Missions de l’Office fédéral",
+        "ru": "Задачи Федерального ведомства",
+        "pt": "Atribuições do Serviço Federal"
+      }
+    }
+  },
+  "actualSourceFactBindings": {
+    "sourceCaseIndex": 15,
+    "retainedSourceOnlyNotUnderlyingMediaOrDocuments": true,
+    "exactHistoricalJurisdictionsAndAuthorityRetained": true,
+    "sourceScopeReview": "Complete retained text of24 independently captured immutable published German source snapshots, exactly eight non-German language families. Every source tree/node/attribute/leaf/numbering/omission position, original official source, citation, execution/build/retrieval and published revision binding remains intact. Source references do not license or reconstruct underlying private coin designs, images, association charters, trademark registrations, personal data, administrative case files, evaluation plans, contracts, forest-owner records, omitted tables or treaty appendices. All retained lexical wording is actually translated. Bare Roman/Arabic list labels and XXXX source placeholders remain nonlexical; original journal identifiers, statutory codes, inscriptions, artist names and official entity names are source-bound inside translated prose. No general unchanged-prose permission or current-force/human-review claim.\n\nCases0/1/3/5/21 are distinct historical administrative orders. Case0 traces recognised conscientious objectors under the stated reporting duties and Interior consent/request conditions; conscript-evasion procedure applies correspondingly, with records retained until END of the calendar quarter in which THREEyears after FIRST listing elapsed. Printed Bundesamt is not expanded to an unprinted present agency. Publication is Bundesanzeiger, not Bundesgesetzblatt. Case1 RKI decides objections only where it WAS competent to issue the act or reject the claim and represents the HealthMinistry; BZgA/DIMDI cases3/21 instead represent the FederalRepublic, with no added competence condition. Only Ministry court-representation reservation, not unprinted objection-decision reservation. Dates2005-09-01/2006-06-01/2008-01-01 and historical agency names remain. Case5 Chancellery delegation covers RELOCATION, printed authority126(3)no2 has no sentence2, and only prior-filed objections/actions are excluded at1999-05-01; no travel-law actor/individual reservation is imported.\n\nCase2 is GermanReich-Bolivia1925 trademark reciprocity, not present FederalRepublic certification. Notes20February1925 versus effect21May1925, SIX months after denunciation, national-treatment/formalities, respective treasury registration fees, residence OR industrial/commercial establishment condition are distinct. Italic sechs is translated as a written word, not inserted Arabic6. Case4 approves FireCross award ONLY bronze grade, distinct from Medal/SilverPin; presidential approval versus Council2011decision and1953/1974charter and1982/2004guidelines dates preserved. Article1 heading has no invented body. Referenced private statutes/conditions/illustrations not reproduced.\n\nCase6 food-additives transitional manufacture/treatment/label until28October1998, oldlaw until6February1998, and stock depletion.1984MarketingOrd/1993amendment applies only WHERE1998Ord sets NO purity requirements; separate nontechnological-use route refers5February1998 until other federal rules. Case8 traffic-sign exception concerns signs MANUFACTURED BEFORE1July1992, permitted ordering/installation UNTIL1July1994, with hearing not consent of supreme Land authorities; no invented current permission or images. Case9 mining already-begun procedures finish under OLDlaw. Ministerial agreement conditions and continental/coastal transport case preserved;57c twice, general next-day except Articles5/6 effective14March1999; original ellipsis and Articles1to5 omitted-position heading remain unfilled. Case11 research allowance exemption initial SIXmonths versus SIXmonths AFTER amended AGVO validity expires; no absolute expiry or current aid entitlement invented.2020Commission decision announcement and further loss/applicability notices distinct.\n\nCases7/10/18/20 are four distinct2Euro coin notices for Hamburg2008/Hessen2015/Bundesrat2019/Sachsen-Anhalt2021, not amendments merged into one source.30MILLION COINS is not a euro face-value amount; only latter3 restrict this to circulation quality. Issue dates versus execution/build facts not harmonised. Motto EINIGKEIT UND RECHT UND FREIHEIT plus unofficial translated gloss, quoted mint codesA/D/F/G/J and actual country marks preserved. Hamburg has full BUNDESREPUBLIK DEUTSCHLAND, no printed12stars, incuse edge, printed initials OE(not EO), artist ErichOttMunich. Other3 have countryD, written twelve stars and only generic artist initials; HeinzHoyerBerlin forHessen, MichaelOttoRodenbach forBundesrat/Sachsen-Anhalt. Bundesrat means federal council, not citySenat. No inferred artist initials/coin art/mintages beyond source. Cases16/19 historical Pfennig notices remain distinct:2Pfennig steel-core/copper BOTH-sides cladding19.25mm2.9g;5/10Pfennig iron/Tombak BOTH-sides cladding18.5mm3g and21.5mm4g respectively. Printed1950Gazette has no partI insertion. PFENNIG/Antiqua versus Pfennig/Balkenschrift and BUNDESREPUBLIK DEUTSCHLAND versus BANK DEUTSCHER LAENDER source lettering exact, not substituted Bundesbank. Single ears versus sheaves and oak with horizontal bar ONLY2Pfennig. Year/amount/artists/alloy ratios/current Euro conversion unprinted and not invented.\n\nCase12 consents to SecondITAmendingInterstateTreaty between Federation and all16Laender, preserving all17full names/statuses/order. Second treaty published below does not supply omitted treaty text. Act next-day commencement is distinct from Interior/Community ministry announcement of treaty Art3(1)sentence1 entry, sentence2 becoming without object(gegenstandslos), OR baseTreaty section12(2) expiry; no Building portfolio or absolute date invented. Paragraph(2) source marker retained. Case13 forest-stimulus premium delegation is limited public-law entrustment to exact Fachagentur Nachwachsende Rohstoffe e.V. in ownname, nonrepayable area premium, ministry supervision; source physical NBSP in e.NBSPV.versus e.spaceV. is preserved.31December2022 then every THREEyears is reporting, not sunset.\n\nCase14 historical1994EU accession treaty includes Norway among all4named countries without claiming currentmembership; Corfu24June1994 and FINALACT/declarations(not additionalprotocol). Multiple voting AND multiple candidacies excluded, no added simultaneity qualifier. Enactment with Bundesrat consent differs implementation ordinance WITHOUT consent; Act nextday distinct treaty Germany-entryArticle2(2) announcement, no invented1995entry. Case15 BBK higher federal authority differs supreme federal authorities; historical InteriorBuildingCommunity and by/underlaw OR ministry commission OR other authorities with ministryconsent preserved, subject to no different statutory competence. Support differs technical supervision.\n\nCase17 historical higher-state-exam fees MAY be charged, max200DeutscheMark per individual exam, not EUR/current amount. Agreement of InteriorBuildingCommunity differs consultation with Board. Deferral/remission/refund may depart1970CostsAct.1936law and implementing provisions repealed ONLYinsofar became federal law. Case22 claims after sexual acts OR availability for agreedperiod/fee, nonassignable/ownname, full versus partialnonperformance defences, performance362/limitation retained and otherdefences excluded. Directions whether/kind/extent impermissible; limiteddirection does not exclude social-insurance employment, without automatic status or compulsion to provide service. Case23 reserves1969/1970 relate distinct formationordinances24July1969/21April1970. Government hears EconomicPolicyCouncil and requires Bundesratconsent. Source amounts-table omitted entirely, no DM/amount/zero fabricated. Bundesbank specialaccounts, Federation/Laender heading retained, directBerlin application under section14ThirdTransitionAct and section32StabilityGrowthAct, no opt-in condition. General next-day remains relative.",
+    "standaloneNumericAmountFragments": {},
+    "numericAmountFragmentsAreNotListNumbering": true,
+    "alreadyTargetLanguageSourceFragments": {
+      "ko": [],
+      "en": [],
+      "ja": [],
+      "zh": [],
+      "es": [],
+      "fr": [],
+      "ru": [],
+      "pt": []
+    },
+    "alreadyTargetLanguageFragmentsNotClaimedAsNewlyTranslatedWording": true,
+    "standaloneOfficialAbbreviationFragments": {},
+    "officialAbbreviationsAreNotTranslatedWordsOrNumbering": true
+  }
+}

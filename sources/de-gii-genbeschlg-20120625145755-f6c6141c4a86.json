@@ -1,0 +1,502 @@
+{
+  "document": {
+    "id": "de-gii-genbeschlg-20120625145755-f6c6141c4a86",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-02",
+    "documentLanguage": "de",
+    "title": "Gesetz zur Beschleunigung von\nGenehmigungsverfahren",
+    "inventoryTitle": "Gesetz zur Beschleunigung von Genehmigungsverfahren",
+    "kind": "act",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR135400996",
+    "sourceSlug": "genbeschlg",
+    "revisionIdentifier": "BJNR135400996_20120625145755_f6c6141c4a86",
+    "sourcePage": "https://www.gesetze-im-internet.de/genbeschlg/",
+    "sourceData": "https://www.gesetze-im-internet.de/genbeschlg/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "f6c6141c4a866d0d03f72b386c78ae80a185306adcd15fc0aeca60fbe3df2d92",
+    "archiveSha256": "5c82c14b86c772df5c4e5e0297f846f6b5adc35ae92cbb5879264f78ef3a86c8",
+    "retrievedAt": "2026-12-13T15:48:38.774490+00:00",
+    "scopeAsOf": "2026-12-13T15:48:38.774490+00:00",
+    "originalExecutionDate": "1996-09-12",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20120625145755",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625145755; retrieved 2026-12-13T15:48:38.774490+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "f6c6141c4a866d0d03f72b386c78ae80a185306adcd15fc0aeca60fbe3df2d92",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T15:54:12.732812+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T15:54:13.596672+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gg/art_53a.html",
+          "sha256": "d536d73a2149fa1a05c2d0334374ccef22e512f2364bf97babc6db2490d1412e",
+          "retrievedAt": "2026-12-13T15:54:14.442742+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gg/art_115d.html",
+          "sha256": "58d7c263dc0cd6764c01b467bd12ad013c22a583f6d7014abb5d8a81cd783359",
+          "retrievedAt": "2026-12-13T15:54:15.300449+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/seearbg/__108.html",
+          "sha256": "df715904d2907f0bd0c6cb6ad10774d594dd88968473264cb712a877715ffecd",
+          "retrievedAt": "2026-12-13T15:54:16.158511+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/genbeschlg/",
+        "sourceNode": 15,
+        "subtreeSha256": "9a7b3ee4adaca632c41eebf1a1ba0f993dd9e6fbb2573ae5d6caaebbe2ae0159"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/4/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/genbeschlg/",
+        "sourceNode": 35,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "8ca8b6ce07de3cc514cf2999715af17ce5c31500dcb70951fc0a90f001202f2f",
+    "characters": 534,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "7f559b51ba5e78f0ad400d3a02043e007ba40de76339ce459f45641cecdd7f52",
+      "sourceLeafSequenceSha256": "da5931365091cc81153ec7cbd3d34a9147fec830b43344e1083bbba4fef99530",
+      "retainedLeafSequenceSha256": "a2fe58f58714f3d21dd5eaaf2a128f9ff511c4985b0f62a018c32927c94afde7",
+      "sourceTreeSha256": "bfeb4aa81653b4bd19e0fb04360d41c8b9c97ba69fe3baaec8c84406b8c030a4",
+      "textSha256": "8ca8b6ce07de3cc514cf2999715af17ce5c31500dcb70951fc0a90f001202f2f",
+      "characters": 534,
+      "sourceLeafCount": 28,
+      "retainedLeafCount": 27,
+      "sourceNodeCount": 54,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "amtabk": 1,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "kurzue": 1,
+        "langue": 1,
+        "textdaten": 5,
+        "text": 5,
+        "Content": 6,
+        "P": 6,
+        "fussnoten": 2,
+        "enbez": 4,
+        "titel": 3
+      }
+    },
+    "localPath": "world-laws/de-gii-genbeschlg-20120625145755-f6c6141c4a86.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-genbeschlg-20120625145755-f6c6141c4a86.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 27,
+      "retainedNodes": 50,
+      "outermostOmissions": 2,
+      "sourceLeaves": 28,
+      "sourceNodes": 54
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "genbeschlg",
+      "title": "Gesetz zur Beschleunigung von\nGenehmigungsverfahren",
+      "sourceSha256": "f6c6141c4a866d0d03f72b386c78ae80a185306adcd15fc0aeca60fbe3df2d92",
+      "kind": "act",
+      "method": "Reviewed actual official own title, promulgation, statutory/constitutional adoption and government announcement/approval where needed; not an API type enum or a cited-word classifier.",
+      "evidence": [
+        {
+          "sourceSlug": "genbeschlg",
+          "sourceSha256": "f6c6141c4a866d0d03f72b386c78ae80a185306adcd15fc0aeca60fbe3df2d92",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Gesetz zur Beschleunigung von\nGenehmigungsverfahren",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "1996, 1354"
+            }
+          ],
+          "scope": "Own official instrument title/form and actual promulgation citation reviewed; a cited Gesetz/Verordnung/Bekanntmachung does not replace the own leading form. Normative body independently projected."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "1996, 1354"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 264,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 233,
+    "retainedStatutoryBodySha256": "3213e23857e4efe51f72ca23c0bc8d64e846b489a950375000bf5c5e56e16bcd",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-genbeschlg-20120625145755-f6c6141c4a86.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 6,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "d961bdde239c35b666b3f9f9c9413ec2359df8fe",
+  "sourceHtmlSha256": "3677562c206f243f470490daef3920853c5bf2e8e6c2504394d1ec0b14081c25",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">act</p><h1>Gesetz zur Beschleunigung von&#10;Genehmigungsverfahren</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20120625145755; retrieved 2026-12-13T15:48:38.774490+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/genbeschlg/\">Official source</a></dd><dt>Edition</dt><dd>BJNR135400996_20120625145755_f6c6141c4a86</dd><dt>XML build date</dt><dd>20120625145755</dd><dt>Retrieved</dt><dd>2026-12-13T15:48:38.774490+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1996-09-12</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>f6c6141c4a866d0d03f72b386c78ae80a185306adcd15fc0aeca60fbe3df2d92</dd><dt>Retained text SHA-256</dt><dd>8ca8b6ce07de3cc514cf2999715af17ce5c31500dcb70951fc0a90f001202f2f</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">GenBeschlG</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">GenBeschlG</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">1996-09-12</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">1996, 1354</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Genehmigungsverfahrensbeschleunigungsgesetz</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Gesetz zur Beschleunigung von&#10;Genehmigungsverfahren</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><div data-dn=\"text:12\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:13\" data-da=\"{}\"><div data-dn=\"P:14\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"15\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/genbeschlg/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:18\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996BJNE000100307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996BJNE000100307&quot;}</small><div data-dn=\"metadaten:19\" data-da=\"{}\"><div data-dn=\"jurabk:20\" data-da=\"{}\"><span data-dl=\"9\">GenBeschlG</span></div><div data-dn=\"enbez:21\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:22\" data-da=\"{}\"><div data-dn=\"text:23\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:24\" data-da=\"{}\"><div data-dn=\"P:25\" data-da=\"{}\"><span data-dl=\"11\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:26\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996BJNE000200307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996BJNE000200307&quot;}</small><div data-dn=\"metadaten:27\" data-da=\"{}\"><div data-dn=\"jurabk:28\" data-da=\"{}\"><span data-dl=\"13\">GenBeschlG</span></div><div data-dn=\"enbez:29\" data-da=\"{}\"><span data-dl=\"14\">(XXXX) Art 1 bis 5</span></div><div data-dn=\"titel:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"15\">(weggefallen)</span></div></div><div data-dn=\"textdaten:31\" data-da=\"{}\"><div data-dn=\"text:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:33\" data-da=\"{}\"><div data-dn=\"P:34\" data-da=\"{}\"><span data-dl=\"16\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"35\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/genbeschlg/\">Official source</a></aside></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:36\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996BJNE000300307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996BJNE000300307&quot;}</small><div data-dn=\"metadaten:37\" data-da=\"{}\"><div data-dn=\"jurabk:38\" data-da=\"{}\"><span data-dl=\"18\">GenBeschlG</span></div><div data-dn=\"enbez:39\" data-da=\"{}\"><span data-dl=\"19\">Art 6</span></div><div data-dn=\"titel:40\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"20\">Übergangsregelung</span></div></div><div data-dn=\"textdaten:41\" data-da=\"{}\"><div data-dn=\"text:42\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:43\" data-da=\"{}\"><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"21\">Vor Inkrafttreten dieses Gesetzes begonnene Genehmigungsverfahren werden nach den Vorschriften dieses Gesetzes weitergeführt.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:45\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996BJNE000400307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996BJNE000400307&quot;}</small><div data-dn=\"metadaten:46\" data-da=\"{}\"><div data-dn=\"jurabk:47\" data-da=\"{}\"><span data-dl=\"23\">GenBeschlG</span></div><div data-dn=\"enbez:48\" data-da=\"{}\"><span data-dl=\"24\">Art 7</span></div><div data-dn=\"titel:49\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"25\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"26\">Dieses Gesetz tritt am Tage nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"27\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">GenBeschlG</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">GenBeschlG</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">1996-09-12</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">1996, 1354</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Genehmigungsverfahrensbeschleunigungsgesetz</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Gesetz zur Beschleunigung von&#10;Genehmigungsverfahren</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><div data-dn=\"text:12\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:13\" data-da=\"{}\"><div data-dn=\"P:14\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"15\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/genbeschlg/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:18\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996BJNE000100307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996BJNE000100307&quot;}</small><div data-dn=\"metadaten:19\" data-da=\"{}\"><div data-dn=\"jurabk:20\" data-da=\"{}\"><span data-dl=\"9\">GenBeschlG</span></div><div data-dn=\"enbez:21\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:22\" data-da=\"{}\"><div data-dn=\"text:23\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:24\" data-da=\"{}\"><div data-dn=\"P:25\" data-da=\"{}\"><span data-dl=\"11\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:26\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996BJNE000200307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996BJNE000200307&quot;}</small><div data-dn=\"metadaten:27\" data-da=\"{}\"><div data-dn=\"jurabk:28\" data-da=\"{}\"><span data-dl=\"13\">GenBeschlG</span></div><div data-dn=\"enbez:29\" data-da=\"{}\"><span data-dl=\"14\">(XXXX) Art 1 bis 5</span></div><div data-dn=\"titel:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"15\">(weggefallen)</span></div></div><div data-dn=\"textdaten:31\" data-da=\"{}\"><div data-dn=\"text:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:33\" data-da=\"{}\"><div data-dn=\"P:34\" data-da=\"{}\"><span data-dl=\"16\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"35\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/genbeschlg/\">Official source</a></aside></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:36\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996BJNE000300307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996BJNE000300307&quot;}</small><div data-dn=\"metadaten:37\" data-da=\"{}\"><div data-dn=\"jurabk:38\" data-da=\"{}\"><span data-dl=\"18\">GenBeschlG</span></div><div data-dn=\"enbez:39\" data-da=\"{}\"><span data-dl=\"19\">Art 6</span></div><div data-dn=\"titel:40\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"20\">Übergangsregelung</span></div></div><div data-dn=\"textdaten:41\" data-da=\"{}\"><div data-dn=\"text:42\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:43\" data-da=\"{}\"><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"21\">Vor Inkrafttreten dieses Gesetzes begonnene Genehmigungsverfahren werden nach den Vorschriften dieses Gesetzes weitergeführt.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:45\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996BJNE000400307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996BJNE000400307&quot;}</small><div data-dn=\"metadaten:46\" data-da=\"{}\"><div data-dn=\"jurabk:47\" data-da=\"{}\"><span data-dl=\"23\">GenBeschlG</span></div><div data-dn=\"enbez:48\" data-da=\"{}\"><span data-dl=\"24\">Art 7</span></div><div data-dn=\"titel:49\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"25\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"26\">Dieses Gesetz tritt am Tage nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"27\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">GenBeschlG</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">GenBeschlG</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">1996-09-12</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">1996, 1354</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Genehmigungsverfahrensbeschleunigungsgesetz</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Gesetz zur Beschleunigung von&#10;Genehmigungsverfahren</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><div data-dn=\"text:12\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:13\" data-da=\"{}\"><div data-dn=\"P:14\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"15\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/genbeschlg/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:18\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996BJNE000100307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996BJNE000100307&quot;}</small><div data-dn=\"metadaten:19\" data-da=\"{}\"><div data-dn=\"jurabk:20\" data-da=\"{}\"><span data-dl=\"9\">GenBeschlG</span></div><div data-dn=\"enbez:21\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:22\" data-da=\"{}\"><div data-dn=\"text:23\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:24\" data-da=\"{}\"><div data-dn=\"P:25\" data-da=\"{}\"><span data-dl=\"11\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:26\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996BJNE000200307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996BJNE000200307&quot;}</small><div data-dn=\"metadaten:27\" data-da=\"{}\"><div data-dn=\"jurabk:28\" data-da=\"{}\"><span data-dl=\"13\">GenBeschlG</span></div><div data-dn=\"enbez:29\" data-da=\"{}\"><span data-dl=\"14\">(XXXX) Art 1 bis 5</span></div><div data-dn=\"titel:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"15\">(weggefallen)</span></div></div><div data-dn=\"textdaten:31\" data-da=\"{}\"><div data-dn=\"text:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:33\" data-da=\"{}\"><div data-dn=\"P:34\" data-da=\"{}\"><span data-dl=\"16\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"35\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/genbeschlg/\">Official source</a></aside></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:36\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996BJNE000300307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996BJNE000300307&quot;}</small><div data-dn=\"metadaten:37\" data-da=\"{}\"><div data-dn=\"jurabk:38\" data-da=\"{}\"><span data-dl=\"18\">GenBeschlG</span></div><div data-dn=\"enbez:39\" data-da=\"{}\"><span data-dl=\"19\">Art 6</span></div><div data-dn=\"titel:40\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"20\">Übergangsregelung</span></div></div><div data-dn=\"textdaten:41\" data-da=\"{}\"><div data-dn=\"text:42\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:43\" data-da=\"{}\"><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"21\">Vor Inkrafttreten dieses Gesetzes begonnene Genehmigungsverfahren werden nach den Vorschriften dieses Gesetzes weitergeführt.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:45\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996BJNE000400307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR135400996BJNE000400307&quot;}</small><div data-dn=\"metadaten:46\" data-da=\"{}\"><div data-dn=\"jurabk:47\" data-da=\"{}\"><span data-dl=\"23\">GenBeschlG</span></div><div data-dn=\"enbez:48\" data-da=\"{}\"><span data-dl=\"24\">Art 7</span></div><div data-dn=\"titel:49\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"25\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"26\">Dieses Gesetz tritt am Tage nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"27\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "GenBeschlG",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "GenBeschlG",
+      "sourceParentNode": "amtabk:4",
+      "sourceParentTag": "amtabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "1996-09-12",
+      "sourceParentNode": "ausfertigung-datum:5",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:7",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "1996, 1354",
+      "sourceParentNode": "zitstelle:8",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 5,
+      "text": "Genehmigungsverfahrensbeschleunigungsgesetz",
+      "sourceParentNode": "kurzue:9",
+      "sourceParentTag": "kurzue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "Gesetz zur Beschleunigung von\nGenehmigungsverfahren",
+      "sourceParentNode": "langue:10",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 8,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 9,
+      "text": "GenBeschlG",
+      "sourceParentNode": "jurabk:20",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 10,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:21",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:",
+      "sourceParentNode": "P:25",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 13,
+      "text": "GenBeschlG",
+      "sourceParentNode": "jurabk:28",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 14,
+      "text": "(XXXX) Art 1 bis 5",
+      "sourceParentNode": "enbez:29",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "(weggefallen)",
+      "sourceParentNode": "titel:30",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "-",
+      "sourceParentNode": "P:34",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 18,
+      "text": "GenBeschlG",
+      "sourceParentNode": "jurabk:38",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 19,
+      "text": "Art 6",
+      "sourceParentNode": "enbez:39",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "Übergangsregelung",
+      "sourceParentNode": "titel:40",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "Vor Inkrafttreten dieses Gesetzes begonnene Genehmigungsverfahren werden nach den Vorschriften dieses Gesetzes weitergeführt.",
+      "sourceParentNode": "P:44",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 23,
+      "text": "GenBeschlG",
+      "sourceParentNode": "jurabk:47",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 24,
+      "text": "Art 7",
+      "sourceParentNode": "enbez:48",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "Inkrafttreten",
+      "sourceParentNode": "titel:49",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "Dieses Gesetz tritt am Tage nach der Verkündung in Kraft.",
+      "sourceParentNode": "P:53",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "f6c6141c4a866d0d03f72b386c78ae80a185306adcd15fc0aeca60fbe3df2d92",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T15:54:12.732812+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T15:54:13.596672+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_53a.html",
+        "sha256": "d536d73a2149fa1a05c2d0334374ccef22e512f2364bf97babc6db2490d1412e",
+        "retrievedAt": "2026-12-13T15:54:14.442742+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_115d.html",
+        "sha256": "58d7c263dc0cd6764c01b467bd12ad013c22a583f6d7014abb5d8a81cd783359",
+        "retrievedAt": "2026-12-13T15:54:15.300449+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/seearbg/__108.html",
+        "sha256": "df715904d2907f0bd0c6cb6ad10774d594dd88968473264cb712a877715ffecd",
+        "retrievedAt": "2026-12-13T15:54:16.158511+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-genbeschlg-20120625145755-f6c6141c4a86.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "7f559b51ba5e78f0ad400d3a02043e007ba40de76339ce459f45641cecdd7f52",
+    "rawSourceXmlSha256": "f6c6141c4a866d0d03f72b386c78ae80a185306adcd15fc0aeca60fbe3df2d92",
+    "sourceTreeSha256": "bfeb4aa81653b4bd19e0fb04360d41c8b9c97ba69fe3baaec8c84406b8c030a4",
+    "retainedLeafSequenceSha256": "a2fe58f58714f3d21dd5eaaf2a128f9ff511c4985b0f62a018c32927c94afde7",
+    "retainedTextSha256": "8ca8b6ce07de3cc514cf2999715af17ce5c31500dcb70951fc0a90f001202f2f",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch164-private-de-gii-genbeschlg-20120625145755-f6c6141c4a86/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 13
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-genbeschlg-20120625145755-f6c6141c4a86.html",
+    "httpStatus": 200,
+    "entitySha256": "f4ae51d1dedb3ae1486fe14303ae4a0a93982f38da3caa03343fd495d5114207",
+    "originEquivalentSha256": "3677562c206f243f470490daef3920853c5bf2e8e6c2504394d1ec0b14081c25",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-15T21:15:52.538226+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

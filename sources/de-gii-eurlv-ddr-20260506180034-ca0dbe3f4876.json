@@ -1,0 +1,495 @@
+{
+  "document": {
+    "id": "de-gii-eurlv-ddr-20260506180034-ca0dbe3f4876",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Verordnung über den Erholungsurlaub",
+    "inventoryTitle": "Verordnung über den Erholungsurlaub",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "DDNR003650978",
+    "sourceSlug": "eurlv_ddr",
+    "revisionIdentifier": "DDNR003650978_20260506180034_ca0dbe3f4876",
+    "sourcePage": "https://www.gesetze-im-internet.de/eurlv_ddr/",
+    "sourceData": "https://www.gesetze-im-internet.de/eurlv_ddr/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "ca0dbe3f48760f264c6ba6a48af1d8ff56a7a98e4fe34b28a9a1ea750cd7d932",
+    "archiveSha256": "d2ef308b8cd1d90b7fd7c091e6e59c6976dc9ab0af1df43b46be60122ab708bc",
+    "retrievedAt": "2026-12-13T14:26:45.968789+00:00",
+    "scopeAsOf": "2026-12-13T14:26:45.968789+00:00",
+    "originalExecutionDate": "1978-09-28",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506180034",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506180034; retrieved 2026-12-13T14:26:45.968789+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "ca0dbe3f48760f264c6ba6a48af1d8ff56a7a98e4fe34b28a9a1ea750cd7d932",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1); editorial notes, media, external files and private referenced standards excluded. The non-authentic portal snapshot does not certify present force or authenticity of a promulgated original.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T15:17:48.004780+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T15:17:48.857441+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/einigvtrvbg/BJNR212390990.html",
+          "sha256": "e4d182a76060df855fb456bce2e4c6af12a42ab1bef9f07aca51b17ae4ac8f94",
+          "retrievedAt": "2026-12-13T15:17:50.275675+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/festlsockelprok/----.html",
+          "sha256": "de96cbf02b0529497358dee26c8df7e8e6cdc04bcbea30e970a163198ee4dd63",
+          "retrievedAt": "2026-12-13T15:20:32.832175+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/eurlv_ddr/",
+        "sourceNode": 16,
+        "subtreeSha256": "7d0f5f9e1c32f8236ffe5b8f264446101d28fe4d0a0d680b5e4f1311c8ccc062"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/2/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/eurlv_ddr/",
+        "sourceNode": 30,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/6/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/eurlv_ddr/",
+        "sourceNode": 49,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "e84a69ac2271b524c09ba31c63487d7e965bb641c082b8fbf1d9cb748584d44b",
+    "characters": 603,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "aac7e0c4dcbaff38f6a3451facc9efa82615971f9513a65acb87f97db08647de",
+      "sourceLeafSequenceSha256": "27f7f01adbeeb18197e499697a63c9baa11bd45d19aa8cea850c5d2eb8e2aab9",
+      "retainedLeafSequenceSha256": "98c93dac9982a30983a493fd2b83f80695ec074b174a77781ead112a9ac6419d",
+      "sourceTreeSha256": "9aed4ee8bf954b716d9e841346ad5b62ba39ed53474abe7f12329dc3e4264574",
+      "textSha256": "e84a69ac2271b524c09ba31c63487d7e965bb641c082b8fbf1d9cb748584d44b",
+      "characters": 603,
+      "sourceLeafCount": 27,
+      "retainedLeafCount": 25,
+      "sourceNodeCount": 59,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "ausfertigung-datum": 1,
+        "fundstelle": 2,
+        "periodikum": 2,
+        "zitstelle": 2,
+        "langue": 1,
+        "textdaten": 5,
+        "text": 5,
+        "Content": 6,
+        "P": 7,
+        "fussnoten": 3,
+        "BR": 1,
+        "enbez": 4,
+        "titel": 3,
+        "B": 1
+      }
+    },
+    "localPath": "world-laws/de-gii-eurlv-ddr-20260506180034-ca0dbe3f4876.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-eurlv-ddr-20260506180034-ca0dbe3f4876.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 25,
+      "retainedNodes": 52,
+      "outermostOmissions": 3,
+      "sourceLeaves": 27,
+      "sourceNodes": 59
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "eurlv_ddr",
+      "title": "Verordnung über den Erholungsurlaub",
+      "sourceSha256": "ca0dbe3f48760f264c6ba6a48af1d8ff56a7a98e4fe34b28a9a1ea750cd7d932",
+      "kind": "ordinance",
+      "method": "Actual official title, promulgation and source-bound operative/adopting evidence; not an API type enumeration.",
+      "evidence": [
+        {
+          "sourceSlug": "eurlv_ddr",
+          "sourceSha256": "ca0dbe3f48760f264c6ba6a48af1d8ff56a7a98e4fe34b28a9a1ea750cd7d932",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Verordnung über den Erholungsurlaub",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "GBl DDR I",
+              "citation": "1978, 365"
+            },
+            {
+              "type": "amtlich",
+              "periodical": "GBl DDR I",
+              "citation": "1978, Nr 33, 365"
+            }
+          ],
+          "scope": "Own official title and promulgation citation, not a legal-form word occurring only in a cited instrument. Normative source body independently projected."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "GBl DDR I",
+          "citation": "1978, 365"
+        },
+        {
+          "type": "amtlich",
+          "periodical": "GBl DDR I",
+          "citation": "1978, Nr 33, 365"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1); editorial notes, media, external files and private referenced standards excluded. The non-authentic portal snapshot does not certify present force or authenticity of a promulgated original.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 312,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 277,
+    "retainedStatutoryBodySha256": "df003bbe30de0f4827a7df78600b55e651dfda55e7ad75f309fc14cc1a5a0ce6",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-eurlv-ddr-20260506180034-ca0dbe3f4876.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 6,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "faf96211d2b03d11e633f31cb628fa3a5b34d9c7",
+  "sourceHtmlSha256": "2a65e13ee4faa8b6477fdbd630788c18d2d032a19d71ba6865fcc655b5d6e935",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung über den Erholungsurlaub</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506180034; retrieved 2026-12-13T14:26:45.968789+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/eurlv_ddr/\">Official source</a></dd><dt>Edition</dt><dd>DDNR003650978_20260506180034_ca0dbe3f4876</dd><dt>XML build date</dt><dd>20260506180034</dd><dt>Retrieved</dt><dd>2026-12-13T14:26:45.968789+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1978-09-28</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>ca0dbe3f48760f264c6ba6a48af1d8ff56a7a98e4fe34b28a9a1ea750cd7d932</dd><dt>Retained text SHA-256</dt><dd>e84a69ac2271b524c09ba31c63487d7e965bb641c082b8fbf1d9cb748584d44b</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">EUrlV DDR</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1978-09-28</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">GBl DDR I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1978, 365</span></div></div><div data-dn=\"fundstelle:8\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:9\" data-da=\"{}\"><span data-dl=\"4\">GBl DDR I</span></div><div data-dn=\"zitstelle:10\" data-da=\"{}\"><span data-dl=\"5\">1978, Nr 33, 365</span></div></div><div data-dn=\"langue:11\" data-da=\"{}\"><span data-dl=\"6\">Verordnung über den Erholungsurlaub</span></div></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><div data-dn=\"text:13\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:14\" data-da=\"{}\"><div data-dn=\"P:15\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"16\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/eurlv_ddr/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:21\" data-da=\"{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978BJNE000100314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978BJNE000100314&quot;}</small><div data-dn=\"metadaten:22\" data-da=\"{}\"><div data-dn=\"jurabk:23\" data-da=\"{}\"><span data-dl=\"10\">EUrlV DDR</span></div><div data-dn=\"enbez:24\" data-da=\"{}\"><span data-dl=\"11\">(XXXX) §§ 1 bis 7</span></div><div data-dn=\"titel:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"12\">(weggefallen)</span></div></div><div data-dn=\"textdaten:26\" data-da=\"{}\"><div data-dn=\"text:27\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:28\" data-da=\"{}\"><div data-dn=\"P:29\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"30\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/eurlv_ddr/\">Official source</a></aside></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978BJNE000200314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978BJNE000200314&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"14\">EUrlV DDR</span></div><div data-dn=\"enbez:34\" data-da=\"{}\"><span data-dl=\"15\">§ 8</span></div><div data-dn=\"titel:35\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"16\">Erholungsurlaub für Kämpfer gegen den Faschismus&#10;und Verfolgte des Faschismus</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"17\">Kämpfer gegen den Faschismus und Verfolgte des Faschismus erhalten einen jährlichen Erholungsurlaub von 27 Arbeitstagen. Alle Arten von Zusatzurlaub, mit Ausnahme des arbeitsbedingten Zusatzurlaubs, werden bei Vorliegen der Voraussetzungen zusätzlich gewährt.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978BJNE000300314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978BJNE000300314&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"19\">EUrlV DDR</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"20\">(XXXX) §§ 9 bis 13</span></div><div data-dn=\"titel:44\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"21\">(weggefallen)</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"49\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/eurlv_ddr/\">Official source</a></aside></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:50\" data-da=\"{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978BJNE000400314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978BJNE000400314&quot;}</small><div data-dn=\"metadaten:51\" data-da=\"{}\"><div data-dn=\"jurabk:52\" data-da=\"{}\"><span data-dl=\"23\">EUrlV DDR</span></div><div data-dn=\"enbez:53\" data-da=\"{}\"><span data-dl=\"24\">Schlußformel</span></div></div><div data-dn=\"textdaten:54\" data-da=\"{}\"><div data-dn=\"text:55\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:56\" data-da=\"{}\"><div data-dn=\"P:57\" data-da=\"{}\"><span data-dn=\"B:58\" data-da=\"{}\"><span data-dl=\"25\">Der Ministerrat der Deutschen Demokratischen Republik</span></span></div></div></div></div></div><span data-dl=\"26\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">EUrlV DDR</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1978-09-28</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">GBl DDR I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1978, 365</span></div></div><div data-dn=\"fundstelle:8\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:9\" data-da=\"{}\"><span data-dl=\"4\">GBl DDR I</span></div><div data-dn=\"zitstelle:10\" data-da=\"{}\"><span data-dl=\"5\">1978, Nr 33, 365</span></div></div><div data-dn=\"langue:11\" data-da=\"{}\"><span data-dl=\"6\">Verordnung über den Erholungsurlaub</span></div></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><div data-dn=\"text:13\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:14\" data-da=\"{}\"><div data-dn=\"P:15\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"16\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/eurlv_ddr/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:21\" data-da=\"{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978BJNE000100314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978BJNE000100314&quot;}</small><div data-dn=\"metadaten:22\" data-da=\"{}\"><div data-dn=\"jurabk:23\" data-da=\"{}\"><span data-dl=\"10\">EUrlV DDR</span></div><div data-dn=\"enbez:24\" data-da=\"{}\"><span data-dl=\"11\">(XXXX) §§ 1 bis 7</span></div><div data-dn=\"titel:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"12\">(weggefallen)</span></div></div><div data-dn=\"textdaten:26\" data-da=\"{}\"><div data-dn=\"text:27\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:28\" data-da=\"{}\"><div data-dn=\"P:29\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"30\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/eurlv_ddr/\">Official source</a></aside></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978BJNE000200314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978BJNE000200314&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"14\">EUrlV DDR</span></div><div data-dn=\"enbez:34\" data-da=\"{}\"><span data-dl=\"15\">§ 8</span></div><div data-dn=\"titel:35\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"16\">Erholungsurlaub für Kämpfer gegen den Faschismus&#10;und Verfolgte des Faschismus</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"17\">Kämpfer gegen den Faschismus und Verfolgte des Faschismus erhalten einen jährlichen Erholungsurlaub von 27 Arbeitstagen. Alle Arten von Zusatzurlaub, mit Ausnahme des arbeitsbedingten Zusatzurlaubs, werden bei Vorliegen der Voraussetzungen zusätzlich gewährt.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978BJNE000300314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978BJNE000300314&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"19\">EUrlV DDR</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"20\">(XXXX) §§ 9 bis 13</span></div><div data-dn=\"titel:44\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"21\">(weggefallen)</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"49\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/eurlv_ddr/\">Official source</a></aside></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:50\" data-da=\"{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978BJNE000400314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978BJNE000400314&quot;}</small><div data-dn=\"metadaten:51\" data-da=\"{}\"><div data-dn=\"jurabk:52\" data-da=\"{}\"><span data-dl=\"23\">EUrlV DDR</span></div><div data-dn=\"enbez:53\" data-da=\"{}\"><span data-dl=\"24\">Schlußformel</span></div></div><div data-dn=\"textdaten:54\" data-da=\"{}\"><div data-dn=\"text:55\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:56\" data-da=\"{}\"><div data-dn=\"P:57\" data-da=\"{}\"><span data-dn=\"B:58\" data-da=\"{}\"><span data-dl=\"25\">Der Ministerrat der Deutschen Demokratischen Republik</span></span></div></div></div></div></div><span data-dl=\"26\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">EUrlV DDR</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1978-09-28</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">GBl DDR I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1978, 365</span></div></div><div data-dn=\"fundstelle:8\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:9\" data-da=\"{}\"><span data-dl=\"4\">GBl DDR I</span></div><div data-dn=\"zitstelle:10\" data-da=\"{}\"><span data-dl=\"5\">1978, Nr 33, 365</span></div></div><div data-dn=\"langue:11\" data-da=\"{}\"><span data-dl=\"6\">Verordnung über den Erholungsurlaub</span></div></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><div data-dn=\"text:13\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:14\" data-da=\"{}\"><div data-dn=\"P:15\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"16\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/eurlv_ddr/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:21\" data-da=\"{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978BJNE000100314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978BJNE000100314&quot;}</small><div data-dn=\"metadaten:22\" data-da=\"{}\"><div data-dn=\"jurabk:23\" data-da=\"{}\"><span data-dl=\"10\">EUrlV DDR</span></div><div data-dn=\"enbez:24\" data-da=\"{}\"><span data-dl=\"11\">(XXXX) §§ 1 bis 7</span></div><div data-dn=\"titel:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"12\">(weggefallen)</span></div></div><div data-dn=\"textdaten:26\" data-da=\"{}\"><div data-dn=\"text:27\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:28\" data-da=\"{}\"><div data-dn=\"P:29\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"30\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/eurlv_ddr/\">Official source</a></aside></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978BJNE000200314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978BJNE000200314&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"14\">EUrlV DDR</span></div><div data-dn=\"enbez:34\" data-da=\"{}\"><span data-dl=\"15\">§ 8</span></div><div data-dn=\"titel:35\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"16\">Erholungsurlaub für Kämpfer gegen den Faschismus&#10;und Verfolgte des Faschismus</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"17\">Kämpfer gegen den Faschismus und Verfolgte des Faschismus erhalten einen jährlichen Erholungsurlaub von 27 Arbeitstagen. Alle Arten von Zusatzurlaub, mit Ausnahme des arbeitsbedingten Zusatzurlaubs, werden bei Vorliegen der Voraussetzungen zusätzlich gewährt.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978BJNE000300314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978BJNE000300314&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"19\">EUrlV DDR</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"20\">(XXXX) §§ 9 bis 13</span></div><div data-dn=\"titel:44\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"21\">(weggefallen)</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"49\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/eurlv_ddr/\">Official source</a></aside></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:50\" data-da=\"{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978BJNE000400314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180034&quot;,&quot;doknr&quot;:&quot;DDNR003650978BJNE000400314&quot;}</small><div data-dn=\"metadaten:51\" data-da=\"{}\"><div data-dn=\"jurabk:52\" data-da=\"{}\"><span data-dl=\"23\">EUrlV DDR</span></div><div data-dn=\"enbez:53\" data-da=\"{}\"><span data-dl=\"24\">Schlußformel</span></div></div><div data-dn=\"textdaten:54\" data-da=\"{}\"><div data-dn=\"text:55\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:56\" data-da=\"{}\"><div data-dn=\"P:57\" data-da=\"{}\"><span data-dn=\"B:58\" data-da=\"{}\"><span data-dl=\"25\">Der Ministerrat der Deutschen Demokratischen Republik</span></span></div></div></div></div></div><span data-dl=\"26\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "EUrlV DDR",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1978-09-28",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "GBl DDR I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1978, 365",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "GBl DDR I",
+      "sourceParentNode": "periodikum:9",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 5,
+      "text": "1978, Nr 33, 365",
+      "sourceParentNode": "zitstelle:10",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 6,
+      "text": "Verordnung über den Erholungsurlaub",
+      "sourceParentNode": "langue:11",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 10,
+      "text": "EUrlV DDR",
+      "sourceParentNode": "jurabk:23",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 11,
+      "text": "(XXXX) §§ 1 bis 7",
+      "sourceParentNode": "enbez:24",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "(weggefallen)",
+      "sourceParentNode": "titel:25",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 14,
+      "text": "EUrlV DDR",
+      "sourceParentNode": "jurabk:33",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 15,
+      "text": "§ 8",
+      "sourceParentNode": "enbez:34",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "Erholungsurlaub für Kämpfer gegen den Faschismus\nund Verfolgte des Faschismus",
+      "sourceParentNode": "titel:35",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "Kämpfer gegen den Faschismus und Verfolgte des Faschismus erhalten einen jährlichen Erholungsurlaub von 27 Arbeitstagen. Alle Arten von Zusatzurlaub, mit Ausnahme des arbeitsbedingten Zusatzurlaubs, werden bei Vorliegen der Voraussetzungen zusätzlich gewährt.",
+      "sourceParentNode": "P:39",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 19,
+      "text": "EUrlV DDR",
+      "sourceParentNode": "jurabk:42",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 20,
+      "text": "(XXXX) §§ 9 bis 13",
+      "sourceParentNode": "enbez:43",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "(weggefallen)",
+      "sourceParentNode": "titel:44",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 23,
+      "text": "EUrlV DDR",
+      "sourceParentNode": "jurabk:52",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 24,
+      "text": "Schlußformel",
+      "sourceParentNode": "enbez:53",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "Der Ministerrat der Deutschen Demokratischen Republik",
+      "sourceParentNode": "B:58",
+      "sourceParentTag": "B",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "ca0dbe3f48760f264c6ba6a48af1d8ff56a7a98e4fe34b28a9a1ea750cd7d932",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1); editorial notes, media, external files and private referenced standards excluded. The non-authentic portal snapshot does not certify present force or authenticity of a promulgated original.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T15:17:48.004780+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T15:17:48.857441+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/einigvtrvbg/BJNR212390990.html",
+        "sha256": "e4d182a76060df855fb456bce2e4c6af12a42ab1bef9f07aca51b17ae4ac8f94",
+        "retrievedAt": "2026-12-13T15:17:50.275675+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/festlsockelprok/----.html",
+        "sha256": "de96cbf02b0529497358dee26c8df7e8e6cdc04bcbea30e970a163198ee4dd63",
+        "retrievedAt": "2026-12-13T15:20:32.832175+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-eurlv-ddr-20260506180034-ca0dbe3f4876.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "aac7e0c4dcbaff38f6a3451facc9efa82615971f9513a65acb87f97db08647de",
+    "rawSourceXmlSha256": "ca0dbe3f48760f264c6ba6a48af1d8ff56a7a98e4fe34b28a9a1ea750cd7d932",
+    "sourceTreeSha256": "9aed4ee8bf954b716d9e841346ad5b62ba39ed53474abe7f12329dc3e4264574",
+    "retainedLeafSequenceSha256": "98c93dac9982a30983a493fd2b83f80695ec074b174a77781ead112a9ac6419d",
+    "retainedTextSha256": "e84a69ac2271b524c09ba31c63487d7e965bb641c082b8fbf1d9cb748584d44b",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch164-private-de-gii-eurlv-ddr-20260506180034-ca0dbe3f4876/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 10
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-eurlv-ddr-20260506180034-ca0dbe3f4876.html",
+    "httpStatus": 200,
+    "entitySha256": "427487bc410b757dbcb1da1627fc9ad693020a5ce564cac5c52164f93f23038d",
+    "originEquivalentSha256": "2a65e13ee4faa8b6477fdbd630788c18d2d032a19d71ba6865fcc655b5d6e935",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-15T21:15:58.555704+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

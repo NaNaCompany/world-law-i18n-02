@@ -1,0 +1,10 @@
+# Translate only existing, exactly bound published omission labels. No new source exclusion or generic tag permission.
+import hashlib,json
+BIND={'de-gii-saatartverzv-1985-20260506174959-e0ce8619f57a': {'sourceCaptureCanonicalSha256': 'f40796a91caa9c2c6ecac26a070bf6f3e2be9f2b584b4ff57750833b1768f539', 'sourcePublishedCommit': 'bc0a837f58ba03a2bdae9111a3abcee389f7fb33', 'sourceSha256': 'e0ce8619f57a2cade74498077c4896a4d1fbd109e7c4859c5a91f0aaa6850ad0', 'sourceTreeSha256': '928e85437729de4610a5fe9ee81b0ac0cc70e51630e303f91500815e50170c0d', 'kinds': ['Footnotes']}, 'de-gii-usg2015-9abs1s3bek-2019-20190403212006-d2386f06f26b': {'sourceCaptureCanonicalSha256': 'a7b62fa9b1818026861875b50e8de2fdc4636d4bf1ba9a825a0693d4f0b59b32', 'sourcePublishedCommit': 'bc3f064ad3476eba29597fd7449e49112af6f532', 'sourceSha256': 'd2386f06f26bd1e0cbdadfdc87d1c1b2402fe3ae17f7a931be71aa707f38ee37', 'sourceTreeSha256': '366b32d2bbc939c625b10da8636b58e6bae1bda64cc1431d5afd8e20978b2c90', 'kinds': ['FnArea', 'Footnotes']}}
+LABELS={'ko': {'Footnotes': '편집 주석', 'FnArea': '주석 참조'}, 'en': {'Footnotes': 'Editorial notes', 'FnArea': 'Note reference'}, 'ja': {'Footnotes': '編集注', 'FnArea': '注への参照'}, 'zh': {'Footnotes': '编辑注释', 'FnArea': '注释引用'}, 'es': {'Footnotes': 'Notas editoriales', 'FnArea': 'Referencia a una nota'}, 'fr': {'Footnotes': 'Notes éditoriales', 'FnArea': 'Renvoi à une note'}, 'ru': {'Footnotes': 'Редакционные примечания', 'FnArea': 'Ссылка на примечание'}, 'pt': {'Footnotes': 'Notas editoriais', 'FnArea': 'Referência a uma nota'}}
+def extra_labels(source,lang):
+ sid=source['document']['id']
+ if sid not in BIND:return {}
+ p=BIND[sid];assert hashlib.sha256(json.dumps(source,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()==p['sourceCaptureCanonicalSha256']
+ assert source['sourcePublishedCommit']==p['sourcePublishedCommit'] and source['document']['sourceSha256']==p['sourceSha256'] and source['adapterVerification']['sourceTreeSha256']==p['sourceTreeSha256']
+ return {k:LABELS[lang][k] for k in p['kinds']}

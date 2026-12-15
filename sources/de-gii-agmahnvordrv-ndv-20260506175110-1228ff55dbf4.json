@@ -1,0 +1,427 @@
+{
+  "document": {
+    "id": "de-gii-agmahnvordrv-ndv-20260506175110-1228ff55dbf4",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Verordnung zur Änderung von Vordrucken für das arbeitsgerichtliche\nMahnverfahren",
+    "inventoryTitle": "Verordnung zur Änderung von Vordrucken für das arbeitsgerichtliche Mahnverfahren",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR036300001",
+    "sourceSlug": "agmahnvordrv_ndv",
+    "revisionIdentifier": "BJNR036300001_20260506175110_1228ff55dbf4",
+    "sourcePage": "https://www.gesetze-im-internet.de/agmahnvordrv_ndv/",
+    "sourceData": "https://www.gesetze-im-internet.de/agmahnvordrv_ndv/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "1228ff55dbf4d9a3df63cf8ef3a554efded056f2ad0546a7b3ecba88c87068c6",
+    "archiveSha256": "325111ec85a6d0f494ad72de95a27f3a8e70f3cc10f9457b7722af676199ccef",
+    "retrievedAt": "2026-12-13T12:18:47.485527+00:00",
+    "scopeAsOf": "2026-12-13T12:18:47.485527+00:00",
+    "originalExecutionDate": "2001-03-07",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175110",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175110; retrieved 2026-12-13T12:18:47.485527+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "1228ff55dbf4d9a3df63cf8ef3a554efded056f2ad0546a7b3ecba88c87068c6",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/agmahnvordrv_ndv/",
+        "sourceNode": 13,
+        "subtreeSha256": "77f9ffebba547304100d26c9adeb019af2a2db0bd16ca9d70610806b67054fb6"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/4/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/agmahnvordrv_ndv/",
+        "sourceNode": 32,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "6c5c866bc8d0f085f4cbd5a6d94b478138d689bd7f67e0b9c85c97d0f7da2ae5",
+    "characters": 747,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "b4c215260b9fb0cef72516241634bfcb4d106e6c80a5318745436dae88f4ae66",
+      "sourceLeafSequenceSha256": "83368398cec82f03559bd6bc2b386cea4e8ca8981f91fb0b95faf090df194171",
+      "retainedLeafSequenceSha256": "e241889d4f9d3c5185f00b33d81bd3cca97bef4b75f6eb4b7ccce8670557775d",
+      "sourceTreeSha256": "c95d3165c40dfcfadf04769965692544a654cf2aba5d00fefe1ca6a429d116c4",
+      "textSha256": "6c5c866bc8d0f085f4cbd5a6d94b478138d689bd7f67e0b9c85c97d0f7da2ae5",
+      "characters": 747,
+      "sourceLeafCount": 29,
+      "retainedLeafCount": 28,
+      "sourceNodeCount": 59,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 6,
+        "metadaten": 6,
+        "jurabk": 6,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 6,
+        "text": 6,
+        "Content": 7,
+        "P": 7,
+        "fussnoten": 2,
+        "enbez": 5,
+        "titel": 2
+      }
+    },
+    "localPath": "world-laws/de-gii-agmahnvordrv-ndv-20260506175110-1228ff55dbf4.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-agmahnvordrv-ndv-20260506175110-1228ff55dbf4.html",
+    "editionIntent": "new-law",
+    "norms": 6,
+    "projection": {
+      "retainedLeaves": 28,
+      "retainedNodes": 55,
+      "outermostOmissions": 2,
+      "sourceLeaves": 29,
+      "sourceNodes": 59
+    },
+    "sourceLawTypeReview": {
+      "method": "Reviewed statutory/ordinance/official-notice title and official XML body; not an API legal-type enumeration",
+      "title": "Verordnung zur Änderung von Vordrucken für das arbeitsgerichtliche\nMahnverfahren",
+      "sourceSha256": "1228ff55dbf4d9a3df63cf8ef3a554efded056f2ad0546a7b3ecba88c87068c6"
+    },
+    "retainedStatutoryBodyCharacters": 463,
+    "officialSourceExcerpt": false,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 396,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-agmahnvordrv-ndv-20260506175110-1228ff55dbf4.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b",
+  "sourceHtmlSha256": "e9b015e217c6648b21411d8f0459681cf246722867b0ccea38e97c2159f05045",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung zur Änderung von Vordrucken für das arbeitsgerichtliche&#10;Mahnverfahren</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175110; retrieved 2026-12-13T12:18:47.485527+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/agmahnvordrv_ndv/\">Official source</a></dd><dt>Edition</dt><dd>BJNR036300001_20260506175110_1228ff55dbf4</dd><dt>XML build date</dt><dd>20260506175110</dd><dt>Retrieved</dt><dd>2026-12-13T12:18:47.485527+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2001-03-07</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>1228ff55dbf4d9a3df63cf8ef3a554efded056f2ad0546a7b3ecba88c87068c6</dd><dt>Retained text SHA-256</dt><dd>6c5c866bc8d0f085f4cbd5a6d94b478138d689bd7f67e0b9c85c97d0f7da2ae5</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">AGMahnVordrVÄndV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2001-03-07</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2001, 363</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Änderung von Vordrucken für das arbeitsgerichtliche&#10;Mahnverfahren</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/agmahnvordrv_ndv/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000100305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000100305&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">AGMahnVordrVÄndV</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des § 46a Abs. 8 des Arbeitsgerichtsgesetzes, der durch Artikel 2 Nr. 01 des Gesetzes vom 29. Juni 1998 (BGBl. I S. 1694) neu gefasst wurde, verordnet das Bundesministerium für Arbeit und Sozialordnung:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000200305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000200305&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">AGMahnVordrVÄndV</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">Art 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"13\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"32\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/agmahnvordrv_ndv/\">Official source</a></aside></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000300305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000300305&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"15\">AGMahnVordrVÄndV</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"16\">Art 2</span></div><div data-dn=\"titel:37\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"17\">Überleitungsvorschrift</span></div></div><div data-dn=\"textdaten:38\" data-da=\"{}\"><div data-dn=\"text:39\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:40\" data-da=\"{}\"><div data-dn=\"P:41\" data-da=\"{}\"><span data-dl=\"18\">Für das Mahnverfahren sind die bisherigen Vordrucke zu verwenden, wenn der Antrag auf Erlass eines Mahnbescheids vor Inkrafttreten dieser Verordnung eingereicht worden ist.</span></div></div></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000400305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000400305&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"20\">AGMahnVordrVÄndV</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"21\">Art 3</span></div><div data-dn=\"titel:46\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"22\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:47\" data-da=\"{}\"><div data-dn=\"text:48\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:49\" data-da=\"{}\"><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"23\">Diese Verordnung tritt am 1. April 2001 in Kraft.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:51\" data-da=\"{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000500305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000500305&quot;}</small><div data-dn=\"metadaten:52\" data-da=\"{}\"><div data-dn=\"jurabk:53\" data-da=\"{}\"><span data-dl=\"25\">AGMahnVordrVÄndV</span></div><div data-dn=\"enbez:54\" data-da=\"{}\"><span data-dl=\"26\">Schlussformel</span></div></div><div data-dn=\"textdaten:55\" data-da=\"{}\"><div data-dn=\"text:56\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:57\" data-da=\"{}\"><div data-dn=\"P:58\" data-da=\"{}\"><span data-dl=\"27\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">AGMahnVordrVÄndV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2001-03-07</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2001, 363</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Änderung von Vordrucken für das arbeitsgerichtliche&#10;Mahnverfahren</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/agmahnvordrv_ndv/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000100305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000100305&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">AGMahnVordrVÄndV</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des § 46a Abs. 8 des Arbeitsgerichtsgesetzes, der durch Artikel 2 Nr. 01 des Gesetzes vom 29. Juni 1998 (BGBl. I S. 1694) neu gefasst wurde, verordnet das Bundesministerium für Arbeit und Sozialordnung:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000200305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000200305&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">AGMahnVordrVÄndV</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">Art 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"13\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"32\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/agmahnvordrv_ndv/\">Official source</a></aside></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000300305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000300305&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"15\">AGMahnVordrVÄndV</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"16\">Art 2</span></div><div data-dn=\"titel:37\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"17\">Überleitungsvorschrift</span></div></div><div data-dn=\"textdaten:38\" data-da=\"{}\"><div data-dn=\"text:39\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:40\" data-da=\"{}\"><div data-dn=\"P:41\" data-da=\"{}\"><span data-dl=\"18\">Für das Mahnverfahren sind die bisherigen Vordrucke zu verwenden, wenn der Antrag auf Erlass eines Mahnbescheids vor Inkrafttreten dieser Verordnung eingereicht worden ist.</span></div></div></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000400305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000400305&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"20\">AGMahnVordrVÄndV</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"21\">Art 3</span></div><div data-dn=\"titel:46\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"22\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:47\" data-da=\"{}\"><div data-dn=\"text:48\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:49\" data-da=\"{}\"><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"23\">Diese Verordnung tritt am 1. April 2001 in Kraft.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:51\" data-da=\"{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000500305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000500305&quot;}</small><div data-dn=\"metadaten:52\" data-da=\"{}\"><div data-dn=\"jurabk:53\" data-da=\"{}\"><span data-dl=\"25\">AGMahnVordrVÄndV</span></div><div data-dn=\"enbez:54\" data-da=\"{}\"><span data-dl=\"26\">Schlussformel</span></div></div><div data-dn=\"textdaten:55\" data-da=\"{}\"><div data-dn=\"text:56\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:57\" data-da=\"{}\"><div data-dn=\"P:58\" data-da=\"{}\"><span data-dl=\"27\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">AGMahnVordrVÄndV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2001-03-07</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2001, 363</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Änderung von Vordrucken für das arbeitsgerichtliche&#10;Mahnverfahren</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/agmahnvordrv_ndv/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000100305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000100305&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">AGMahnVordrVÄndV</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des § 46a Abs. 8 des Arbeitsgerichtsgesetzes, der durch Artikel 2 Nr. 01 des Gesetzes vom 29. Juni 1998 (BGBl. I S. 1694) neu gefasst wurde, verordnet das Bundesministerium für Arbeit und Sozialordnung:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000200305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000200305&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">AGMahnVordrVÄndV</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">Art 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"13\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"32\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/agmahnvordrv_ndv/\">Official source</a></aside></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000300305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000300305&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"15\">AGMahnVordrVÄndV</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"16\">Art 2</span></div><div data-dn=\"titel:37\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"17\">Überleitungsvorschrift</span></div></div><div data-dn=\"textdaten:38\" data-da=\"{}\"><div data-dn=\"text:39\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:40\" data-da=\"{}\"><div data-dn=\"P:41\" data-da=\"{}\"><span data-dl=\"18\">Für das Mahnverfahren sind die bisherigen Vordrucke zu verwenden, wenn der Antrag auf Erlass eines Mahnbescheids vor Inkrafttreten dieser Verordnung eingereicht worden ist.</span></div></div></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000400305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000400305&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"20\">AGMahnVordrVÄndV</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"21\">Art 3</span></div><div data-dn=\"titel:46\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"22\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:47\" data-da=\"{}\"><div data-dn=\"text:48\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:49\" data-da=\"{}\"><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"23\">Diese Verordnung tritt am 1. April 2001 in Kraft.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:51\" data-da=\"{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000500305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175110&quot;,&quot;doknr&quot;:&quot;BJNR036300001BJNE000500305&quot;}</small><div data-dn=\"metadaten:52\" data-da=\"{}\"><div data-dn=\"jurabk:53\" data-da=\"{}\"><span data-dl=\"25\">AGMahnVordrVÄndV</span></div><div data-dn=\"enbez:54\" data-da=\"{}\"><span data-dl=\"26\">Schlussformel</span></div></div><div data-dn=\"textdaten:55\" data-da=\"{}\"><div data-dn=\"text:56\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:57\" data-da=\"{}\"><div data-dn=\"P:58\" data-da=\"{}\"><span data-dl=\"27\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "AGMahnVordrVÄndV",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "2001-03-07",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "2001, 363",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Verordnung zur Änderung von Vordrucken für das arbeitsgerichtliche\nMahnverfahren",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 7,
+      "text": "AGMahnVordrVÄndV",
+      "sourceParentNode": "jurabk:18",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 8,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:19",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "Auf Grund des § 46a Abs. 8 des Arbeitsgerichtsgesetzes, der durch Artikel 2 Nr. 01 des Gesetzes vom 29. Juni 1998 (BGBl. I S. 1694) neu gefasst wurde, verordnet das Bundesministerium für Arbeit und Sozialordnung:",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 11,
+      "text": "AGMahnVordrVÄndV",
+      "sourceParentNode": "jurabk:26",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 12,
+      "text": "Art 1",
+      "sourceParentNode": "enbez:27",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "-",
+      "sourceParentNode": "P:31",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 15,
+      "text": "AGMahnVordrVÄndV",
+      "sourceParentNode": "jurabk:35",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 16,
+      "text": "Art 2",
+      "sourceParentNode": "enbez:36",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "Überleitungsvorschrift",
+      "sourceParentNode": "titel:37",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "Für das Mahnverfahren sind die bisherigen Vordrucke zu verwenden, wenn der Antrag auf Erlass eines Mahnbescheids vor Inkrafttreten dieser Verordnung eingereicht worden ist.",
+      "sourceParentNode": "P:41",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 20,
+      "text": "AGMahnVordrVÄndV",
+      "sourceParentNode": "jurabk:44",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 21,
+      "text": "Art 3",
+      "sourceParentNode": "enbez:45",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "Inkrafttreten",
+      "sourceParentNode": "titel:46",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "Diese Verordnung tritt am 1. April 2001 in Kraft.",
+      "sourceParentNode": "P:50",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 25,
+      "text": "AGMahnVordrVÄndV",
+      "sourceParentNode": "jurabk:53",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 26,
+      "text": "Schlussformel",
+      "sourceParentNode": "enbez:54",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "Der Bundesrat hat zugestimmt.",
+      "sourceParentNode": "P:58",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 28,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "1228ff55dbf4d9a3df63cf8ef3a554efded056f2ad0546a7b3ecba88c87068c6",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-agmahnvordrv-ndv-20260506175110-1228ff55dbf4.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "b4c215260b9fb0cef72516241634bfcb4d106e6c80a5318745436dae88f4ae66",
+    "rawSourceXmlSha256": "1228ff55dbf4d9a3df63cf8ef3a554efded056f2ad0546a7b3ecba88c87068c6",
+    "sourceTreeSha256": "c95d3165c40dfcfadf04769965692544a654cf2aba5d00fefe1ca6a429d116c4",
+    "retainedLeafSequenceSha256": "e241889d4f9d3c5185f00b33d81bd3cca97bef4b75f6eb4b7ccce8670557775d",
+    "retainedTextSha256": "6c5c866bc8d0f085f4cbd5a6d94b478138d689bd7f67e0b9c85c97d0f7da2ae5",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch164-private-de-gii-agmahnvordrv-ndv-20260506175110-1228ff55dbf4/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 13
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-agmahnvordrv-ndv-20260506175110-1228ff55dbf4.html",
+    "httpStatus": 200,
+    "entitySha256": "f008a75b9cbca93423d5f1dc72c3c3a017e9327d0e563ec924294db3e216b6d2",
+    "originEquivalentSha256": "e9b015e217c6648b21411d8f0459681cf246722867b0ccea38e97c2159f05045",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-15T21:16:24.893930+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-15T22:05:54.078447+00:00",
+  "scopeModuleSha256": "3bbf28a06f04b344d5b48da2ee156e7636b66f54356368ea5d8139d1000c0b2b",
+  "omissionLabelHelperSha256": "2babe540b6c5cf735eb67dbb1e376db9602968811f937ece2540bcc48c0d1772",
+  "sourceCases": 24,
+  "actualTargetMappings": 192,
+  "positiveChecks": {
+    "boundExistingOmissionLabelMappings": 24,
+    "classificationCodeChecks": 32,
+    "properNameIdentityChecks": 28,
+    "predecessorSourceNoExtraPermissionChecks": 4408
+  },
+  "negativeChecks": {
+    "leading-zero-structural-classification-code-normalized": 32,
+    "omission-label-source-pin-rawxml-or-tree-corruption": 48,
+    "omission-label-exact-position-or-subtree-corruption": 32,
+    "omission-label-unapproved-projection-change": 16,
+    "omission-label-source-language-target-rejected": 16,
+    "exact-preserved-proper-geographical-name-substitution": 28,
+    "predecessor-source-not-admitted-to-new-scope": 1102
+  },
+  "totalRejections": 1274,
+  "predecessorSourceIdsNotAdmitted": 1102,
+  "predecessorSourceIdSetSha256": "edc1578aea42991c7b99da3b033ac163a8bed7478e1917ef80dd768dfcd71cdb",
+  "allSourceAndMappingInputBytesUnchanged": true,
+  "newGenericCopyOrOmissionTagPermissions": 0,
+  "newSourceExclusions": 0,
+  "repositoryWrites": 0,
+  "sharedWrites": 0,
+  "newPublicCompletedTranslations": 0
+}

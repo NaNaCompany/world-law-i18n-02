@@ -1,0 +1,474 @@
+{
+  "document": {
+    "id": "de-gii-svddrauflg-20120625151941-f47280971d42",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-03",
+    "documentLanguage": "de",
+    "title": "Gesetz über die Auflösung der Staatlichen Versicherung der Deutschen Demokratischen Republik in Abwicklung",
+    "inventoryTitle": "Gesetz über die Auflösung der Staatlichen Versicherung der Deutschen Demokratischen Republik in Abwicklung",
+    "kind": "act",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR255300005",
+    "sourceSlug": "svddrauflg",
+    "revisionIdentifier": "BJNR255300005_20120625151941_f47280971d42",
+    "sourcePage": "https://www.gesetze-im-internet.de/svddrauflg/",
+    "sourceData": "https://www.gesetze-im-internet.de/svddrauflg/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "f47280971d4231f576da6653d74996ebd825f29ab32dd1f50e49149353f735dc",
+    "archiveSha256": "a41bffe695cac556166bd84f3332ecdee4dcf64058aded0bb28658e86a27db0a",
+    "retrievedAt": "2026-12-13T21:09:02.611534+00:00",
+    "scopeAsOf": "2026-12-13T21:09:02.611534+00:00",
+    "originalExecutionDate": "2005-08-29",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20120625151941",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625151941; retrieved 2026-12-13T21:09:02.611534+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "f47280971d4231f576da6653d74996ebd825f29ab32dd1f50e49149353f735dc",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only own officially promulgated law,ordinance,governmental decree/decision/notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation; source execution/build/retrieval facts do not certify commencement or present force. Editorial annotations,external files,referenced private standards,figures,tables,formulas and individually reviewed compound pre layouts excluded with source-position notices.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T21:12:24.154604+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T21:12:25.004494+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "source-annotation",
+        "position": "/dokumente/children/0/children/1/children/0/children/0/children/0/children/0",
+        "scope": "Entire official noindex subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: noindex omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/svddrauflg/",
+        "sourceNode": 13,
+        "subtreeSha256": "73463ce5a66ba282f7a662deb749812de00c0e022b663bf105347544fe6f080e"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/svddrauflg/",
+        "sourceNode": 14,
+        "subtreeSha256": "0e7c272b5c238aaa11784776fa29315f23c4e88b04f13e24eb3e6fb313f2c6bc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/8/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/svddrauflg/",
+        "sourceNode": 60,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "7096336326e3a01f0162386ded56deaa81e56173832eeccad9b58c4fe4e12322",
+    "characters": 747,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "ac98ac5d3b0f651eed38084a63a93707eadc93af13ef47d0d4e86e373336c8f1",
+      "sourceLeafSequenceSha256": "318d4ad2a61e5fe84703248b457a42a0d1522cf58a4bd46c3906c92f454e234f",
+      "retainedLeafSequenceSha256": "7990ff2c87c9206509f85e48701196c4d4176ff11ed52853828209c53e5880ab",
+      "sourceTreeSha256": "9279230ac0f0ee3444154a4404222fcae53758921ef6f3354c89e5e98e086abe",
+      "textSha256": "7096336326e3a01f0162386ded56deaa81e56173832eeccad9b58c4fe4e12322",
+      "characters": 747,
+      "sourceLeafCount": 33,
+      "retainedLeafCount": 26,
+      "sourceNodeCount": 61,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 5,
+        "text": 5,
+        "Content": 6,
+        "P": 6,
+        "noindex": 1,
+        "fussnoten": 2,
+        "BR": 6,
+        "pre": 1,
+        "enbez": 4,
+        "titel": 4
+      }
+    },
+    "localPath": "world-laws/de-gii-svddrauflg-20120625151941-f47280971d42.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-svddrauflg-20120625151941-f47280971d42.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 26,
+      "retainedNodes": 49,
+      "outermostOmissions": 3,
+      "sourceLeaves": 33,
+      "sourceNodes": 61
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "svddrauflg",
+      "title": "Gesetz über die Auflösung der Staatlichen Versicherung der Deutschen Demokratischen Republik in Abwicklung",
+      "sourceSha256": "f47280971d4231f576da6653d74996ebd825f29ab32dd1f50e49149353f735dc",
+      "kind": "act",
+      "method": "Actual own official form/promulgation and source-bound operative issuing/adoption/application evidence for every exception.",
+      "evidence": [
+        {
+          "sourceSlug": "svddrauflg",
+          "sourceSha256": "f47280971d4231f576da6653d74996ebd825f29ab32dd1f50e49149353f735dc",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Gesetz über die Auflösung der Staatlichen Versicherung der Deutschen Demokratischen Republik in Abwicklung",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "2005, 2546, 2553"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual own promulgation,not a merely cited parent. Supplied bodies independently projected and missing bodies separately labelled."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "2005, 2546, 2553"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only own officially promulgated law,ordinance,governmental decree/decision/notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation; source execution/build/retrieval facts do not certify commencement or present force. Editorial annotations,external files,referenced private standards,figures,tables,formulas and individually reviewed compound pre layouts excluded with source-position notices.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 478,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 414,
+    "retainedStatutoryBodySha256": "c6b09d2b70bf9b5160cd808c2b2f3f03a33a4b4414ccf37ea42228ceea4ef31e",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-svddrauflg-20120625151941-f47280971d42.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "bc3f064ad3476eba29597fd7449e49112af6f532",
+  "sourceHtmlSha256": "3768ff907607a64ecc84d96430f9b3a91b73200fa8330f0dfbc8b55a02f684fa",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">act</p><h1>Gesetz über die Auflösung der Staatlichen Versicherung der Deutschen Demokratischen Republik in Abwicklung</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20120625151941; retrieved 2026-12-13T21:09:02.611534+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/svddrauflg/\">Official source</a></dd><dt>Edition</dt><dd>BJNR255300005_20120625151941_f47280971d42</dd><dt>XML build date</dt><dd>20120625151941</dd><dt>Retrieved</dt><dd>2026-12-13T21:09:02.611534+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2005-08-29</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>f47280971d4231f576da6653d74996ebd825f29ab32dd1f50e49149353f735dc</dd><dt>Retained text SHA-256</dt><dd>7096336326e3a01f0162386ded56deaa81e56173832eeccad9b58c4fe4e12322</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">SVDDRAuflG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2005-08-29</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2005, 2546, 2553</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz über die Auflösung der Staatlichen Versicherung der Deutschen Demokratischen Republik in Abwicklung</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — noindex</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0/children/0/children/0/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/svddrauflg/\">Official source</a></aside></div></div></div><aside class=\"de-omission\" data-omitted-node=\"14\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/svddrauflg/\">Official source</a></aside></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005BJNE000100000&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"13\">SVDDRAuflG</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"14\">§ 1</span></div><div data-dn=\"titel:28\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"15\">Auflösung der Anstalt</span></div></div><div data-dn=\"textdaten:29\" data-da=\"{}\"><div data-dn=\"text:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:31\" data-da=\"{}\"><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"16\">Die Staatliche Versicherung der Deutschen Demokratischen Republik in Abwicklung - Anstalt des öffentlichen Rechts - (Anstalt) wird mit Ablauf des 31. Dezember 2007 aufgelöst.</span></div></div></div></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005BJNE000200000&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"18\">SVDDRAuflG</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"19\">§ 2</span></div><div data-dn=\"titel:37\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"20\">Gesamtrechtsnachfolge</span></div></div><div data-dn=\"textdaten:38\" data-da=\"{}\"><div data-dn=\"text:39\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:40\" data-da=\"{}\"><div data-dn=\"P:41\" data-da=\"{}\"><span data-dl=\"21\">Die Kreditanstalt für Wiederaufbau tritt mit Wirkung vom 1. Januar 2008 in die Rechte und Pflichten der Anstalt ein.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005BJNE000300000&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"23\">SVDDRAuflG</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"24\">§ 3</span></div><div data-dn=\"titel:46\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"25\">Kosten</span></div></div><div data-dn=\"textdaten:47\" data-da=\"{}\"><div data-dn=\"text:48\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:49\" data-da=\"{}\"><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"26\">Die aus § 2 folgenden Kosten der Abwicklung der auf die Kreditanstalt für Wiederaufbau übergegangenen Rechte und Pflichten trägt die Bundesanstalt für vereinigungsbedingte Sonderaufgaben.</span></div></div></div></div></div><span data-dl=\"27\">&#10;</span><div data-dn=\"norm:51\" data-da=\"{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005BJNE000400000&quot;}</small><div data-dn=\"metadaten:52\" data-da=\"{}\"><div data-dn=\"jurabk:53\" data-da=\"{}\"><span data-dl=\"28\">SVDDRAuflG</span></div><div data-dn=\"enbez:54\" data-da=\"{}\"><span data-dl=\"29\">§ 4</span></div><div data-dn=\"titel:55\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"30\">Außerkrafttreten</span></div></div><div data-dn=\"textdaten:56\" data-da=\"{}\"><div data-dn=\"text:57\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:58\" data-da=\"{}\"><div data-dn=\"P:59\" data-da=\"{}\"><span data-dl=\"31\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"60\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/svddrauflg/\">Official source</a></aside></div></div><span data-dl=\"32\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">SVDDRAuflG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2005-08-29</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2005, 2546, 2553</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz über die Auflösung der Staatlichen Versicherung der Deutschen Demokratischen Republik in Abwicklung</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — noindex</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0/children/0/children/0/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/svddrauflg/\">Official source</a></aside></div></div></div><aside class=\"de-omission\" data-omitted-node=\"14\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/svddrauflg/\">Official source</a></aside></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005BJNE000100000&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"13\">SVDDRAuflG</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"14\">§ 1</span></div><div data-dn=\"titel:28\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"15\">Auflösung der Anstalt</span></div></div><div data-dn=\"textdaten:29\" data-da=\"{}\"><div data-dn=\"text:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:31\" data-da=\"{}\"><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"16\">Die Staatliche Versicherung der Deutschen Demokratischen Republik in Abwicklung - Anstalt des öffentlichen Rechts - (Anstalt) wird mit Ablauf des 31. Dezember 2007 aufgelöst.</span></div></div></div></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005BJNE000200000&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"18\">SVDDRAuflG</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"19\">§ 2</span></div><div data-dn=\"titel:37\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"20\">Gesamtrechtsnachfolge</span></div></div><div data-dn=\"textdaten:38\" data-da=\"{}\"><div data-dn=\"text:39\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:40\" data-da=\"{}\"><div data-dn=\"P:41\" data-da=\"{}\"><span data-dl=\"21\">Die Kreditanstalt für Wiederaufbau tritt mit Wirkung vom 1. Januar 2008 in die Rechte und Pflichten der Anstalt ein.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005BJNE000300000&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"23\">SVDDRAuflG</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"24\">§ 3</span></div><div data-dn=\"titel:46\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"25\">Kosten</span></div></div><div data-dn=\"textdaten:47\" data-da=\"{}\"><div data-dn=\"text:48\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:49\" data-da=\"{}\"><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"26\">Die aus § 2 folgenden Kosten der Abwicklung der auf die Kreditanstalt für Wiederaufbau übergegangenen Rechte und Pflichten trägt die Bundesanstalt für vereinigungsbedingte Sonderaufgaben.</span></div></div></div></div></div><span data-dl=\"27\">&#10;</span><div data-dn=\"norm:51\" data-da=\"{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005BJNE000400000&quot;}</small><div data-dn=\"metadaten:52\" data-da=\"{}\"><div data-dn=\"jurabk:53\" data-da=\"{}\"><span data-dl=\"28\">SVDDRAuflG</span></div><div data-dn=\"enbez:54\" data-da=\"{}\"><span data-dl=\"29\">§ 4</span></div><div data-dn=\"titel:55\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"30\">Außerkrafttreten</span></div></div><div data-dn=\"textdaten:56\" data-da=\"{}\"><div data-dn=\"text:57\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:58\" data-da=\"{}\"><div data-dn=\"P:59\" data-da=\"{}\"><span data-dl=\"31\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"60\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/svddrauflg/\">Official source</a></aside></div></div><span data-dl=\"32\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">SVDDRAuflG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2005-08-29</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2005, 2546, 2553</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz über die Auflösung der Staatlichen Versicherung der Deutschen Demokratischen Republik in Abwicklung</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — noindex</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0/children/0/children/0/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/svddrauflg/\">Official source</a></aside></div></div></div><aside class=\"de-omission\" data-omitted-node=\"14\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/svddrauflg/\">Official source</a></aside></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005BJNE000100000&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"13\">SVDDRAuflG</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"14\">§ 1</span></div><div data-dn=\"titel:28\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"15\">Auflösung der Anstalt</span></div></div><div data-dn=\"textdaten:29\" data-da=\"{}\"><div data-dn=\"text:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:31\" data-da=\"{}\"><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"16\">Die Staatliche Versicherung der Deutschen Demokratischen Republik in Abwicklung - Anstalt des öffentlichen Rechts - (Anstalt) wird mit Ablauf des 31. Dezember 2007 aufgelöst.</span></div></div></div></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005BJNE000200000&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"18\">SVDDRAuflG</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"19\">§ 2</span></div><div data-dn=\"titel:37\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"20\">Gesamtrechtsnachfolge</span></div></div><div data-dn=\"textdaten:38\" data-da=\"{}\"><div data-dn=\"text:39\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:40\" data-da=\"{}\"><div data-dn=\"P:41\" data-da=\"{}\"><span data-dl=\"21\">Die Kreditanstalt für Wiederaufbau tritt mit Wirkung vom 1. Januar 2008 in die Rechte und Pflichten der Anstalt ein.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005BJNE000300000&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"23\">SVDDRAuflG</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"24\">§ 3</span></div><div data-dn=\"titel:46\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"25\">Kosten</span></div></div><div data-dn=\"textdaten:47\" data-da=\"{}\"><div data-dn=\"text:48\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:49\" data-da=\"{}\"><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"26\">Die aus § 2 folgenden Kosten der Abwicklung der auf die Kreditanstalt für Wiederaufbau übergegangenen Rechte und Pflichten trägt die Bundesanstalt für vereinigungsbedingte Sonderaufgaben.</span></div></div></div></div></div><span data-dl=\"27\">&#10;</span><div data-dn=\"norm:51\" data-da=\"{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151941&quot;,&quot;doknr&quot;:&quot;BJNR255300005BJNE000400000&quot;}</small><div data-dn=\"metadaten:52\" data-da=\"{}\"><div data-dn=\"jurabk:53\" data-da=\"{}\"><span data-dl=\"28\">SVDDRAuflG</span></div><div data-dn=\"enbez:54\" data-da=\"{}\"><span data-dl=\"29\">§ 4</span></div><div data-dn=\"titel:55\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"30\">Außerkrafttreten</span></div></div><div data-dn=\"textdaten:56\" data-da=\"{}\"><div data-dn=\"text:57\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:58\" data-da=\"{}\"><div data-dn=\"P:59\" data-da=\"{}\"><span data-dl=\"31\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"60\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/svddrauflg/\">Official source</a></aside></div></div><span data-dl=\"32\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "SVDDRAuflG",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "2005-08-29",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "2005, 2546, 2553",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Gesetz über die Auflösung der Staatlichen Versicherung der Deutschen Demokratischen Republik in Abwicklung",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 13,
+      "text": "SVDDRAuflG",
+      "sourceParentNode": "jurabk:26",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 14,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:27",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "Auflösung der Anstalt",
+      "sourceParentNode": "titel:28",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "Die Staatliche Versicherung der Deutschen Demokratischen Republik in Abwicklung - Anstalt des öffentlichen Rechts - (Anstalt) wird mit Ablauf des 31. Dezember 2007 aufgelöst.",
+      "sourceParentNode": "P:32",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 18,
+      "text": "SVDDRAuflG",
+      "sourceParentNode": "jurabk:35",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 19,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:36",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "Gesamtrechtsnachfolge",
+      "sourceParentNode": "titel:37",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "Die Kreditanstalt für Wiederaufbau tritt mit Wirkung vom 1. Januar 2008 in die Rechte und Pflichten der Anstalt ein.",
+      "sourceParentNode": "P:41",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 23,
+      "text": "SVDDRAuflG",
+      "sourceParentNode": "jurabk:44",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 24,
+      "text": "§ 3",
+      "sourceParentNode": "enbez:45",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "Kosten",
+      "sourceParentNode": "titel:46",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "Die aus § 2 folgenden Kosten der Abwicklung der auf die Kreditanstalt für Wiederaufbau übergegangenen Rechte und Pflichten trägt die Bundesanstalt für vereinigungsbedingte Sonderaufgaben.",
+      "sourceParentNode": "P:50",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 28,
+      "text": "SVDDRAuflG",
+      "sourceParentNode": "jurabk:53",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 29,
+      "text": "§ 4",
+      "sourceParentNode": "enbez:54",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 30,
+      "text": "Außerkrafttreten",
+      "sourceParentNode": "titel:55",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 31,
+      "text": "-",
+      "sourceParentNode": "P:59",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 32,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "f47280971d4231f576da6653d74996ebd825f29ab32dd1f50e49149353f735dc",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated law,ordinance,governmental decree/decision/notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation; source execution/build/retrieval facts do not certify commencement or present force. Editorial annotations,external files,referenced private standards,figures,tables,formulas and individually reviewed compound pre layouts excluded with source-position notices.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T21:12:24.154604+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T21:12:25.004494+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-svddrauflg-20120625151941-f47280971d42.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "ac98ac5d3b0f651eed38084a63a93707eadc93af13ef47d0d4e86e373336c8f1",
+    "rawSourceXmlSha256": "f47280971d4231f576da6653d74996ebd825f29ab32dd1f50e49149353f735dc",
+    "sourceTreeSha256": "9279230ac0f0ee3444154a4404222fcae53758921ef6f3354c89e5e98e086abe",
+    "retainedLeafSequenceSha256": "7990ff2c87c9206509f85e48701196c4d4176ff11ed52853828209c53e5880ab",
+    "retainedTextSha256": "7096336326e3a01f0162386ded56deaa81e56173832eeccad9b58c4fe4e12322",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch164-private-de-gii-svddrauflg-20120625151941-f47280971d42/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 13
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-svddrauflg-20120625151941-f47280971d42.html",
+    "httpStatus": 200,
+    "entitySha256": "52ffd3a752f664f4f6b30bb71abee2a8f238f4426ba360a0aabe499d3f206e0e",
+    "originEquivalentSha256": "3768ff907607a64ecc84d96430f9b3a91b73200fa8330f0dfbc8b55a02f684fa",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-15T21:16:49.573178+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

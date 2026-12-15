@@ -1,0 +1,493 @@
+{
+  "document": {
+    "id": "de-gii-jegmv-2031-2040-20260715215504-2d2f90f55604",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-02",
+    "documentLanguage": "de",
+    "title": "Verordnung zur Überführung der jährlichen Minderungsziele in Jahresemissionsgesamtmengen für die Jahre 2031 bis 2040",
+    "inventoryTitle": "Verordnung zur Überführung der jährlichen Minderungsziele in Jahresemissionsgesamtmengen für die Jahre 2031 bis 2040",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR0CA0A0026",
+    "sourceSlug": "jegmv_2031-2040",
+    "revisionIdentifier": "BJNR0CA0A0026_20260715215504_2d2f90f55604",
+    "sourcePage": "https://www.gesetze-im-internet.de/jegmv_2031-2040/",
+    "sourceData": "https://www.gesetze-im-internet.de/jegmv_2031-2040/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "2d2f90f55604efe75d516ce0d6f6f026c93aaa33bb5a09cdf444eeb9b55794f2",
+    "archiveSha256": "b41f3c5a03ee008997dbfdc1594c4d854de2b70a542ef82565b7776fb17d0f12",
+    "retrievedAt": "2026-12-13T16:37:49.929430+00:00",
+    "scopeAsOf": "2026-12-13T16:37:49.929430+00:00",
+    "originalExecutionDate": "2026-07-10",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260715215504",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260715215504; retrieved 2026-12-13T16:37:49.929430+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "2d2f90f55604efe75d516ce0d6f6f026c93aaa33bb5a09cdf444eeb9b55794f2",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; source execution/build/retrieval facts do not certify present legal force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T16:51:17.679925+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T16:51:18.532935+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/jegmv_2031-2040/",
+        "sourceNode": 12,
+        "subtreeSha256": "308b81dc867356c6197704754540e87da9c87eb023a8383ba585ee6ece73dc39"
+      },
+      {
+        "type": "source-annotation",
+        "position": "/dokumente/children/8/children/1/children/0/children/0/children/0/children/0",
+        "scope": "Entire official noindex subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: noindex omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/jegmv_2031-2040/",
+        "sourceNode": 55,
+        "subtreeSha256": "6049485dae1b623cf3036c9a1cc2bea506c4e5ac6176a207f9ba1145e8932ce2"
+      },
+      {
+        "type": "table",
+        "position": "/dokumente/children/8/children/1/children/0/children/0/children/1/children/0",
+        "scope": "Entire official table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: table omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/jegmv_2031-2040/",
+        "sourceNode": 58,
+        "subtreeSha256": "5c95341d972d21d87e6a1200bf096b60910358e8f8f8b6d2266b5f2dfbf1c247"
+      }
+    ],
+    "textSha256": "25c2b3b8c0eeb16b4f90f4cda45699063cf1a27bad075dab32728421f05ece18",
+    "characters": 939,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "07c76cd8d0ee376867d315397c3083c7373429914fa26b4419937f6ca5830b27",
+      "sourceLeafSequenceSha256": "7b34c16c7322c4aa1a4e079c37dc57662a6e80497ccfc91192668c207c31425c",
+      "retainedLeafSequenceSha256": "b34bf78ce6db6ec0fbe7fe7547b25932909f897dc5556d58fd109ef17a9dde36",
+      "sourceTreeSha256": "9bd7c14c5a92c5cbdc97b3f60f447306ef800a96a6049c7fa4f2363f139c3c14",
+      "textSha256": "25c2b3b8c0eeb16b4f90f4cda45699063cf1a27bad075dab32728421f05ece18",
+      "characters": 939,
+      "sourceLeafCount": 56,
+      "retainedLeafCount": 27,
+      "sourceNodeCount": 101,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "amtabk": 1,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "kurzue": 1,
+        "langue": 1,
+        "textdaten": 5,
+        "fussnoten": 1,
+        "Content": 5,
+        "P": 6,
+        "BR": 7,
+        "pre": 1,
+        "enbez": 4,
+        "text": 4,
+        "titel": 3,
+        "noindex": 1,
+        "kommentar": 1,
+        "table": 1,
+        "tgroup": 1,
+        "colspec": 11,
+        "thead": 1,
+        "row": 2,
+        "entry": 22,
+        "tbody": 1,
+        "SUB": 1
+      }
+    },
+    "localPath": "world-laws/de-gii-jegmv-2031-2040-20260715215504-2d2f90f55604.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-jegmv-2031-2040-20260715215504-2d2f90f55604.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 27,
+      "retainedNodes": 49,
+      "outermostOmissions": 3,
+      "sourceLeaves": 56,
+      "sourceNodes": 101
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "jegmv_2031-2040",
+      "title": "Verordnung zur Überführung der jährlichen Minderungsziele in Jahresemissionsgesamtmengen für die Jahre 2031 bis 2040",
+      "sourceSha256": "2d2f90f55604efe75d516ce0d6f6f026c93aaa33bb5a09cdf444eeb9b55794f2",
+      "kind": "ordinance",
+      "method": "Reviewed own official form/promulgation, operative legal self-identification and actual parliamentary assent/publication where needed. No inference of present legal force.",
+      "evidence": [
+        {
+          "sourceSlug": "jegmv_2031-2040",
+          "sourceSha256": "2d2f90f55604efe75d516ce0d6f6f026c93aaa33bb5a09cdf444eeb9b55794f2",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Verordnung zur Überführung der jährlichen Minderungsziele in Jahresemissionsgesamtmengen für die Jahre 2031 bis 2040",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl. I",
+              "citation": "2026, Nr. 202"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual official publication reviewed. A merely cited instrument does not establish the own legal form. All retained body leaves are independently projected."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl. I",
+          "citation": "2026, Nr. 202"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; source execution/build/retrieval facts do not certify present legal force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 475,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 402,
+    "retainedStatutoryBodySha256": "0181359d84e1149c7eb105be7c0b08a64e16e6e406184626f75275a6dedbedb8",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-jegmv-2031-2040-20260715215504-2d2f90f55604.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 6,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "a22354d4d4dee206ec5ae4cb7592da95f920f6d3",
+  "sourceHtmlSha256": "72784f921fcd70c055c6869f8fee017bf2ba25d6e91ef6b443b7e4cfeb7dbfda",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung zur Überführung der jährlichen Minderungsziele in Jahresemissionsgesamtmengen für die Jahre 2031 bis 2040</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260715215504; retrieved 2026-12-13T16:37:49.929430+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/jegmv_2031-2040/\">Official source</a></dd><dt>Edition</dt><dd>BJNR0CA0A0026_20260715215504_2d2f90f55604</dd><dt>XML build date</dt><dd>20260715215504</dd><dt>Retrieved</dt><dd>2026-12-13T16:37:49.929430+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2026-07-10</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>2d2f90f55604efe75d516ce0d6f6f026c93aaa33bb5a09cdf444eeb9b55794f2</dd><dt>Retained text SHA-256</dt><dd>25c2b3b8c0eeb16b4f90f4cda45699063cf1a27bad075dab32728421f05ece18</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">JEGMV 2031-2040</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">JEGMV 2031-2040</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2026-07-10</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl. I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2026, Nr. 202</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Jahresemissionsgesamtmengen-Verordnung 2031-2040</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung zur Überführung der jährlichen Minderungsziele in Jahresemissionsgesamtmengen für die Jahre 2031 bis 2040</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"12\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/jegmv_2031-2040/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:19\" data-da=\"{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026BJNE000100000&quot;}</small><div data-dn=\"metadaten:20\" data-da=\"{}\"><div data-dn=\"jurabk:21\" data-da=\"{}\"><span data-dl=\"10\">JEGMV 2031-2040</span></div><div data-dn=\"enbez:22\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:23\" data-da=\"{}\"><div data-dn=\"text:24\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:25\" data-da=\"{}\"><div data-dn=\"P:26\" data-da=\"{}\"><span data-dl=\"12\">Die Bundesregierung verordnet aufgrund des § 4 Absatz 4 Satz 1 des Bundes-Klimaschutzgesetzes vom 12. Dezember 2019 (BGBl. I S. 2513), das zuletzt durch Artikel 1 des Gesetzes vom 15. Juli 2024 (BGBl. 2024 I Nr. 235) geändert worden ist:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:27\" data-da=\"{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026BJNE000200000&quot;}</small><div data-dn=\"metadaten:28\" data-da=\"{}\"><div data-dn=\"jurabk:29\" data-da=\"{}\"><span data-dl=\"14\">JEGMV 2031-2040</span></div><div data-dn=\"enbez:30\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div><div data-dn=\"titel:31\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"16\">Jahresemissionsgesamtmengen für die Jahre 2031 bis 2040</span></div></div><div data-dn=\"textdaten:32\" data-da=\"{}\"><div data-dn=\"text:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:34\" data-da=\"{}\"><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"17\">Die Jahresemissionsgesamtmengen nach § 4 Absatz 4 des Bundes-Klimaschutzgesetzes für den Zeitraum ab dem Jahr 2031 bis einschließlich des Jahres 2040 richten sich nach der Anlage.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:36\" data-da=\"{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026BJNE000300000&quot;}</small><div data-dn=\"metadaten:37\" data-da=\"{}\"><div data-dn=\"jurabk:38\" data-da=\"{}\"><span data-dl=\"19\">JEGMV 2031-2040</span></div><div data-dn=\"enbez:39\" data-da=\"{}\"><span data-dl=\"20\">§ 2</span></div><div data-dn=\"titel:40\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"21\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:41\" data-da=\"{}\"><div data-dn=\"text:42\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:43\" data-da=\"{}\"><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"22\">Diese Verordnung tritt am Tag nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:45\" data-da=\"{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026BJNE000400000&quot;}</small><div data-dn=\"metadaten:46\" data-da=\"{}\"><div data-dn=\"jurabk:47\" data-da=\"{}\"><span data-dl=\"24\">JEGMV 2031-2040</span></div><div data-dn=\"enbez:48\" data-da=\"{}\"><span data-dl=\"25\">Anlage</span></div><div data-dn=\"titel:49\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"26\">(zu § 1)</span><div data-dn=\"BR:50\" data-da=\"{}\"></div><span data-dl=\"27\">Jahresemissionsgesamtmengen für die Jahre ab 2031 bis einschließlich 2040</span></div></div><div data-dn=\"textdaten:51\" data-da=\"{}\"><div data-dn=\"text:52\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:53\" data-da=\"{}\"><div data-dn=\"P:54\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"55\"><strong>Portal omission — noindex</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/0/children/0/children/0/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/jegmv_2031-2040/\">Official source</a></aside></div><div data-dn=\"P:57\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"58\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/0/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/jegmv_2031-2040/\">Official source</a></aside></div></div></div></div></div><span data-dl=\"55\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">JEGMV 2031-2040</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">JEGMV 2031-2040</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2026-07-10</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl. I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2026, Nr. 202</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Jahresemissionsgesamtmengen-Verordnung 2031-2040</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung zur Überführung der jährlichen Minderungsziele in Jahresemissionsgesamtmengen für die Jahre 2031 bis 2040</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"12\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/jegmv_2031-2040/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:19\" data-da=\"{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026BJNE000100000&quot;}</small><div data-dn=\"metadaten:20\" data-da=\"{}\"><div data-dn=\"jurabk:21\" data-da=\"{}\"><span data-dl=\"10\">JEGMV 2031-2040</span></div><div data-dn=\"enbez:22\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:23\" data-da=\"{}\"><div data-dn=\"text:24\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:25\" data-da=\"{}\"><div data-dn=\"P:26\" data-da=\"{}\"><span data-dl=\"12\">Die Bundesregierung verordnet aufgrund des § 4 Absatz 4 Satz 1 des Bundes-Klimaschutzgesetzes vom 12. Dezember 2019 (BGBl. I S. 2513), das zuletzt durch Artikel 1 des Gesetzes vom 15. Juli 2024 (BGBl. 2024 I Nr. 235) geändert worden ist:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:27\" data-da=\"{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026BJNE000200000&quot;}</small><div data-dn=\"metadaten:28\" data-da=\"{}\"><div data-dn=\"jurabk:29\" data-da=\"{}\"><span data-dl=\"14\">JEGMV 2031-2040</span></div><div data-dn=\"enbez:30\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div><div data-dn=\"titel:31\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"16\">Jahresemissionsgesamtmengen für die Jahre 2031 bis 2040</span></div></div><div data-dn=\"textdaten:32\" data-da=\"{}\"><div data-dn=\"text:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:34\" data-da=\"{}\"><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"17\">Die Jahresemissionsgesamtmengen nach § 4 Absatz 4 des Bundes-Klimaschutzgesetzes für den Zeitraum ab dem Jahr 2031 bis einschließlich des Jahres 2040 richten sich nach der Anlage.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:36\" data-da=\"{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026BJNE000300000&quot;}</small><div data-dn=\"metadaten:37\" data-da=\"{}\"><div data-dn=\"jurabk:38\" data-da=\"{}\"><span data-dl=\"19\">JEGMV 2031-2040</span></div><div data-dn=\"enbez:39\" data-da=\"{}\"><span data-dl=\"20\">§ 2</span></div><div data-dn=\"titel:40\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"21\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:41\" data-da=\"{}\"><div data-dn=\"text:42\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:43\" data-da=\"{}\"><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"22\">Diese Verordnung tritt am Tag nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:45\" data-da=\"{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026BJNE000400000&quot;}</small><div data-dn=\"metadaten:46\" data-da=\"{}\"><div data-dn=\"jurabk:47\" data-da=\"{}\"><span data-dl=\"24\">JEGMV 2031-2040</span></div><div data-dn=\"enbez:48\" data-da=\"{}\"><span data-dl=\"25\">Anlage</span></div><div data-dn=\"titel:49\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"26\">(zu § 1)</span><div data-dn=\"BR:50\" data-da=\"{}\"></div><span data-dl=\"27\">Jahresemissionsgesamtmengen für die Jahre ab 2031 bis einschließlich 2040</span></div></div><div data-dn=\"textdaten:51\" data-da=\"{}\"><div data-dn=\"text:52\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:53\" data-da=\"{}\"><div data-dn=\"P:54\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"55\"><strong>Portal omission — noindex</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/0/children/0/children/0/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/jegmv_2031-2040/\">Official source</a></aside></div><div data-dn=\"P:57\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"58\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/0/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/jegmv_2031-2040/\">Official source</a></aside></div></div></div></div></div><span data-dl=\"55\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">JEGMV 2031-2040</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">JEGMV 2031-2040</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2026-07-10</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl. I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2026, Nr. 202</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Jahresemissionsgesamtmengen-Verordnung 2031-2040</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung zur Überführung der jährlichen Minderungsziele in Jahresemissionsgesamtmengen für die Jahre 2031 bis 2040</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"12\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/jegmv_2031-2040/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:19\" data-da=\"{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026BJNE000100000&quot;}</small><div data-dn=\"metadaten:20\" data-da=\"{}\"><div data-dn=\"jurabk:21\" data-da=\"{}\"><span data-dl=\"10\">JEGMV 2031-2040</span></div><div data-dn=\"enbez:22\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:23\" data-da=\"{}\"><div data-dn=\"text:24\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:25\" data-da=\"{}\"><div data-dn=\"P:26\" data-da=\"{}\"><span data-dl=\"12\">Die Bundesregierung verordnet aufgrund des § 4 Absatz 4 Satz 1 des Bundes-Klimaschutzgesetzes vom 12. Dezember 2019 (BGBl. I S. 2513), das zuletzt durch Artikel 1 des Gesetzes vom 15. Juli 2024 (BGBl. 2024 I Nr. 235) geändert worden ist:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:27\" data-da=\"{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026BJNE000200000&quot;}</small><div data-dn=\"metadaten:28\" data-da=\"{}\"><div data-dn=\"jurabk:29\" data-da=\"{}\"><span data-dl=\"14\">JEGMV 2031-2040</span></div><div data-dn=\"enbez:30\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div><div data-dn=\"titel:31\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"16\">Jahresemissionsgesamtmengen für die Jahre 2031 bis 2040</span></div></div><div data-dn=\"textdaten:32\" data-da=\"{}\"><div data-dn=\"text:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:34\" data-da=\"{}\"><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"17\">Die Jahresemissionsgesamtmengen nach § 4 Absatz 4 des Bundes-Klimaschutzgesetzes für den Zeitraum ab dem Jahr 2031 bis einschließlich des Jahres 2040 richten sich nach der Anlage.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:36\" data-da=\"{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026BJNE000300000&quot;}</small><div data-dn=\"metadaten:37\" data-da=\"{}\"><div data-dn=\"jurabk:38\" data-da=\"{}\"><span data-dl=\"19\">JEGMV 2031-2040</span></div><div data-dn=\"enbez:39\" data-da=\"{}\"><span data-dl=\"20\">§ 2</span></div><div data-dn=\"titel:40\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"21\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:41\" data-da=\"{}\"><div data-dn=\"text:42\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:43\" data-da=\"{}\"><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"22\">Diese Verordnung tritt am Tag nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:45\" data-da=\"{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260715215504&quot;,&quot;doknr&quot;:&quot;BJNR0CA0A0026BJNE000400000&quot;}</small><div data-dn=\"metadaten:46\" data-da=\"{}\"><div data-dn=\"jurabk:47\" data-da=\"{}\"><span data-dl=\"24\">JEGMV 2031-2040</span></div><div data-dn=\"enbez:48\" data-da=\"{}\"><span data-dl=\"25\">Anlage</span></div><div data-dn=\"titel:49\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"26\">(zu § 1)</span><div data-dn=\"BR:50\" data-da=\"{}\"></div><span data-dl=\"27\">Jahresemissionsgesamtmengen für die Jahre ab 2031 bis einschließlich 2040</span></div></div><div data-dn=\"textdaten:51\" data-da=\"{}\"><div data-dn=\"text:52\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:53\" data-da=\"{}\"><div data-dn=\"P:54\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"55\"><strong>Portal omission — noindex</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/0/children/0/children/0/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/jegmv_2031-2040/\">Official source</a></aside></div><div data-dn=\"P:57\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"58\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/0/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/jegmv_2031-2040/\">Official source</a></aside></div></div></div></div></div><span data-dl=\"55\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "JEGMV 2031-2040",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "JEGMV 2031-2040",
+      "sourceParentNode": "amtabk:4",
+      "sourceParentTag": "amtabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "2026-07-10",
+      "sourceParentNode": "ausfertigung-datum:5",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "BGBl. I",
+      "sourceParentNode": "periodikum:7",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "2026, Nr. 202",
+      "sourceParentNode": "zitstelle:8",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 5,
+      "text": "Jahresemissionsgesamtmengen-Verordnung 2031-2040",
+      "sourceParentNode": "kurzue:9",
+      "sourceParentTag": "kurzue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "Verordnung zur Überführung der jährlichen Minderungsziele in Jahresemissionsgesamtmengen für die Jahre 2031 bis 2040",
+      "sourceParentNode": "langue:10",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 10,
+      "text": "JEGMV 2031-2040",
+      "sourceParentNode": "jurabk:21",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 11,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:22",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "Die Bundesregierung verordnet aufgrund des § 4 Absatz 4 Satz 1 des Bundes-Klimaschutzgesetzes vom 12. Dezember 2019 (BGBl. I S. 2513), das zuletzt durch Artikel 1 des Gesetzes vom 15. Juli 2024 (BGBl. 2024 I Nr. 235) geändert worden ist:",
+      "sourceParentNode": "P:26",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 14,
+      "text": "JEGMV 2031-2040",
+      "sourceParentNode": "jurabk:29",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 15,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:30",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "Jahresemissionsgesamtmengen für die Jahre 2031 bis 2040",
+      "sourceParentNode": "titel:31",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "Die Jahresemissionsgesamtmengen nach § 4 Absatz 4 des Bundes-Klimaschutzgesetzes für den Zeitraum ab dem Jahr 2031 bis einschließlich des Jahres 2040 richten sich nach der Anlage.",
+      "sourceParentNode": "P:35",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 19,
+      "text": "JEGMV 2031-2040",
+      "sourceParentNode": "jurabk:38",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 20,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:39",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "Inkrafttreten",
+      "sourceParentNode": "titel:40",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "Diese Verordnung tritt am Tag nach der Verkündung in Kraft.",
+      "sourceParentNode": "P:44",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 24,
+      "text": "JEGMV 2031-2040",
+      "sourceParentNode": "jurabk:47",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 25,
+      "text": "Anlage",
+      "sourceParentNode": "enbez:48",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "(zu § 1)",
+      "sourceParentNode": "titel:49",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "Jahresemissionsgesamtmengen für die Jahre ab 2031 bis einschließlich 2040",
+      "sourceParentNode": "titel:49",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 55,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "2d2f90f55604efe75d516ce0d6f6f026c93aaa33bb5a09cdf444eeb9b55794f2",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; source execution/build/retrieval facts do not certify present legal force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T16:51:17.679925+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T16:51:18.532935+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-jegmv-2031-2040-20260715215504-2d2f90f55604.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "07c76cd8d0ee376867d315397c3083c7373429914fa26b4419937f6ca5830b27",
+    "rawSourceXmlSha256": "2d2f90f55604efe75d516ce0d6f6f026c93aaa33bb5a09cdf444eeb9b55794f2",
+    "sourceTreeSha256": "9bd7c14c5a92c5cbdc97b3f60f447306ef800a96a6049c7fa4f2363f139c3c14",
+    "retainedLeafSequenceSha256": "b34bf78ce6db6ec0fbe7fe7547b25932909f897dc5556d58fd109ef17a9dde36",
+    "retainedTextSha256": "25c2b3b8c0eeb16b4f90f4cda45699063cf1a27bad075dab32728421f05ece18",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch164-private-de-gii-jegmv-2031-2040-20260715215504-2d2f90f55604/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 13
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-jegmv-2031-2040-20260715215504-2d2f90f55604.html",
+    "httpStatus": 200,
+    "entitySha256": "1f34ea47cfc40dca8c105bbdbb8bfe23c880ce8f4609ae244f93a9dea920a4bb",
+    "originEquivalentSha256": "72784f921fcd70c055c6869f8fee017bf2ba25d6e91ef6b443b7e4cfeb7dbfda",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-15T21:16:34.067268+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

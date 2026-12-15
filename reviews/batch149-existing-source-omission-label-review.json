@@ -1,0 +1,113 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-15T21:54:34.334256+00:00",
+  "initialMappingPreparationExitCode": 1,
+  "actualFailure": "AssertionError: unregistered existing omission label Footnotes/FnArea",
+  "initialSuccessfulPrivateMappingsPreserved": [
+    {
+      "name": "de-gii-bjagdg-ndg-20120803043413-b6fc3ec61db7.json",
+      "sha256": "dd88c9f18780ab1f2eec140d4a75e5eb57038b0e0278d512cb03d73651114442"
+    },
+    {
+      "name": "de-gii-eurlv-ddr-20260506180034-ca0dbe3f4876.json",
+      "sha256": "080320b7770b2defa128594e9774ed4aee2b39e055e2e8e449103b979a1e36a6"
+    },
+    {
+      "name": "de-gii-genbeschlg-20120625145755-f6c6141c4a86.json",
+      "sha256": "2356a05a74b1fc6a62b3bfb5ea2a0950eb52e5142a2dd24e240765ece94588b8"
+    },
+    {
+      "name": "de-gii-seemg-ndg-20260506175732-68ea6c661a3d.json",
+      "sha256": "0b260fa7f6df685fb1cd33802bea3b312f533d9567fbe3d44930a34c57b9a928"
+    },
+    {
+      "name": "de-gii-sg-ndg-12-20120625152013-7217f727de73.json",
+      "sha256": "bdbf3f2526c2aa836e61c83a63cb14c44fbaa0c42b1d60588285ab7562ec7abc"
+    }
+  ],
+  "existingSourceOmissionIndicatorsReviewed": 4,
+  "newSourceExclusions": 0,
+  "sourceOrTargetBodyChanges": 0,
+  "scope": "Translate existing published source-omission labels only. Their full rawXML/tree/path/node/subtree hashes and no-retained-leaf overlap independently verified. No descendant text supplied or exclusion widened. Unknown sources receive no extra labels.",
+  "newBoundHelperSha256": "2babe540b6c5cf735eb67dbb1e376db9602968811f937ece2540bcc48c0d1772",
+  "documents": [
+    {
+      "sourceCaseIndex": 5,
+      "sourceId": "de-gii-saatartverzv-1985-20260506174959-e0ce8619f57a",
+      "sourceCaptureCanonicalSha256": "f40796a91caa9c2c6ecac26a070bf6f3e2be9f2b584b4ff57750833b1768f539",
+      "sourcePublishedCommit": "bc0a837f58ba03a2bdae9111a3abcee389f7fb33",
+      "sourceSha256": "e0ce8619f57a2cade74498077c4896a4d1fbd109e7c4859c5a91f0aaa6850ad0",
+      "sourceTreeSha256": "928e85437729de4610a5fe9ee81b0ac0cc70e51630e303f91500815e50170c0d",
+      "kinds": [
+        "Footnotes"
+      ],
+      "existingOmissions": [
+        {
+          "tag": "Footnotes",
+          "sourceXPath": "/dokumente/children/10/children/1/children/0/children/1",
+          "sourceNode": 1086,
+          "subtreeSha256": "a68f0b0ce50b5f3c0bd54d6e2345313003e4528d88e7f96a1f01bed34e69e811",
+          "originalPublishedOmissionType": "editorial-note",
+          "omittedLeafIdInterval": [
+            723,
+            724
+          ],
+          "retainedLeafOverlap": 0
+        }
+      ]
+    },
+    {
+      "sourceCaseIndex": 22,
+      "sourceId": "de-gii-usg2015-9abs1s3bek-2019-20190403212006-d2386f06f26b",
+      "sourceCaptureCanonicalSha256": "a7b62fa9b1818026861875b50e8de2fdc4636d4bf1ba9a825a0693d4f0b59b32",
+      "sourcePublishedCommit": "bc3f064ad3476eba29597fd7449e49112af6f532",
+      "sourceSha256": "d2386f06f26bd1e0cbdadfdc87d1c1b2402fe3ae17f7a931be71aa707f38ee37",
+      "sourceTreeSha256": "366b32d2bbc939c625b10da8636b58e6bae1bda64cc1431d5afd8e20978b2c90",
+      "kinds": [
+        "FnArea",
+        "Footnotes"
+      ],
+      "existingOmissions": [
+        {
+          "tag": "FnArea",
+          "sourceXPath": "/dokumente/children/6/children/1/children/0/children/0/children/11/children/1",
+          "sourceNode": 192,
+          "subtreeSha256": "f2260c45a24af1a798b79d8b5205b78bf4dc9f234e8e6f41fe0356654a05777b",
+          "originalPublishedOmissionType": "note-reference",
+          "omittedLeafIdInterval": [
+            128,
+            128
+          ],
+          "retainedLeafOverlap": 0
+        },
+        {
+          "tag": "FnArea",
+          "sourceXPath": "/dokumente/children/6/children/1/children/0/children/0/children/24/children/1",
+          "sourceNode": 344,
+          "subtreeSha256": "aeb102103004689d1cda332126fdb2f66d317a975a5c1ba5df65a990c7a59531",
+          "originalPublishedOmissionType": "note-reference",
+          "omittedLeafIdInterval": [
+            237,
+            237
+          ],
+          "retainedLeafOverlap": 0
+        },
+        {
+          "tag": "Footnotes",
+          "sourceXPath": "/dokumente/children/6/children/1/children/0/children/1",
+          "sourceNode": 346,
+          "subtreeSha256": "9fca31f07f6ecc48b5177ca000a022ff6fcc38a7cfd458da53af037a59897374",
+          "originalPublishedOmissionType": "editorial-note",
+          "omittedLeafIdInterval": [
+            237,
+            241
+          ],
+          "retainedLeafOverlap": 0
+        }
+      ]
+    }
+  ],
+  "repositoryWrites": 0,
+  "sharedWrites": 0,
+  "newPublicCompletedTranslations": 0
+}

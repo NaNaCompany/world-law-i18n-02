@@ -1,14 +1,17 @@
-"""Two exactly bound reviewed groups. Unknown sources receive no new preservation permission."""
+# Four exactly bound groups. Unknown sources receive no new preservation permission.
 import collections,re
 import german_shard02_authority_allowances_historical_scope as authority
 import german_shard02_transitions_authorities_consent_scope as transitions
-MODULES=(authority,transitions)
-SCOPE=set(authority.BIND)|set(transitions.BIND)
-assert len(SCOPE)==48 and not set(authority.BIND)&set(transitions.BIND)
+import german_shard02_historical_authority_coins_treaties_scope as history
+import german_shard02_historical_transitions_rates_jurisdictions_scope as jurisdictions
+MODULES=(authority,transitions,history,jurisdictions)
+SCOPE=set().union(*(set(m.BIND) for m in MODULES))
+assert len(SCOPE)==96 and sum(len(m.BIND) for m in MODULES)==96
+
 def selected(source,mapping,lang):
  sid=mapping['sourceId'];assert sid in SCOPE
- module=authority if sid in authority.BIND else transitions
- module.bind(source,mapping,lang);return module
+ matches=[m for m in MODULES if sid in m.BIND];assert len(matches)==1
+ module=matches[0];module.bind(source,mapping,lang);return module
 
 def preserved_proper_names(source,mapping,lang,values):
  if mapping.get('sourceId') not in SCOPE:return {}
@@ -23,6 +26,7 @@ def preserved_reviewed_nonlexical(source,mapping,lang,values):
  module=selected(source,mapping,lang);module.integrity(source,mapping,lang,values)
  out=module.preserved_historical_address_contact_facts(source,mapping,lang,values)
  if module is transitions:out.update(module.preserved_already_target_language_fragments(source,mapping,lang,values))
+ if module is jurisdictions:out.update(module.preserved_reviewed_nonlexical_fragments(source,mapping,lang,values))
  pos={str(x['id']):i for i,x in enumerate(source['leaves'])}
  for key,value in mapping['preservedNumericListLabels'].items():
   if re.fullmatch(r'[IVXLCDM]+\.',value):

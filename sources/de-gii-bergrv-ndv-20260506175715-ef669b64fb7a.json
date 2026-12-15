@@ -1,0 +1,413 @@
+{
+  "document": {
+    "id": "de-gii-bergrv-ndv-20260506175715-ef669b64fb7a",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Verordnung zur Änderung bergrechtlicher Verordnungen",
+    "inventoryTitle": "Verordnung zur Änderung bergrechtlicher Verordnungen",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR209300998",
+    "sourceSlug": "bergrv_ndv",
+    "revisionIdentifier": "BJNR209300998_20260506175715_ef669b64fb7a",
+    "sourcePage": "https://www.gesetze-im-internet.de/bergrv_ndv/",
+    "sourceData": "https://www.gesetze-im-internet.de/bergrv_ndv/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "ef669b64fb7a0e4fe954d4b7b91915a4c941b1ee81234a402d6007adb36887e6",
+    "archiveSha256": "816271ea648bd19698907b3372a547f051e840e26eb23e325b808e8e35ca4444",
+    "retrievedAt": "2026-12-13T13:04:55.823101+00:00",
+    "scopeAsOf": "2026-12-13T13:04:55.823101+00:00",
+    "originalExecutionDate": "1998-08-10",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175715",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175715; retrieved 2026-12-13T13:04:55.823101+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "ef669b64fb7a0e4fe954d4b7b91915a4c941b1ee81234a402d6007adb36887e6",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "source-annotation",
+        "position": "/dokumente/children/0/children/1/children/0/children/0/children/0/children/0",
+        "scope": "Entire official noindex subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: noindex omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/bergrv_ndv/",
+        "sourceNode": 13,
+        "subtreeSha256": "d080788bd0e81403f1edd33d3ec2b7efbd37735104edb402a3a1f6cb93a6f805"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/bergrv_ndv/",
+        "sourceNode": 21,
+        "subtreeSha256": "5609607bfd04dad00f1a6ce8391db208b4e14eda969425ccab332e5c18cae15f"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/4/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/bergrv_ndv/",
+        "sourceNode": 48,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/8/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/bergrv_ndv/",
+        "sourceNode": 67,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "4b0811fec6592e9c6c617b0c8e42dc61d43366a0dd478ee05665bcdaa4e69d2d",
+    "characters": 1363,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "13c701fa9e9d38ca7e9b549b54cc1c18f919608614e5e503ff6096f6c6a8a91b",
+      "sourceLeafSequenceSha256": "c103511eb5a7b58b1ce430e3757eed7f7e089d8beb7086c26f798f76eb65f5d8",
+      "retainedLeafSequenceSha256": "b9307003142f1da0e2a28bed7277a0ba49a8bbc61a81cb61f6e303c0bed72446",
+      "sourceTreeSha256": "8afadb47d65735fb23ff65a60d74789a1663fef2f88737cd1b1c00958724c685",
+      "textSha256": "4b0811fec6592e9c6c617b0c8e42dc61d43366a0dd478ee05665bcdaa4e69d2d",
+      "characters": 1363,
+      "sourceLeafCount": 35,
+      "retainedLeafCount": 23,
+      "sourceNodeCount": 68,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 5,
+        "text": 5,
+        "Content": 6,
+        "P": 6,
+        "noindex": 1,
+        "DL": 1,
+        "DT": 2,
+        "DD": 2,
+        "LA": 2,
+        "fussnoten": 3,
+        "BR": 7,
+        "pre": 1,
+        "enbez": 4,
+        "titel": 2
+      }
+    },
+    "localPath": "world-laws/de-gii-bergrv-ndv-20260506175715-ef669b64fb7a.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bergrv-ndv-20260506175715-ef669b64fb7a.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 23,
+      "retainedNodes": 47,
+      "outermostOmissions": 4,
+      "sourceLeaves": 35,
+      "sourceNodes": 68
+    },
+    "sourceLawTypeReview": {
+      "method": "Reviewed statutory/ordinance/official-notice title and official XML body; not an API legal-type enumeration",
+      "title": "Verordnung zur Änderung bergrechtlicher Verordnungen",
+      "sourceSha256": "ef669b64fb7a0e4fe954d4b7b91915a4c941b1ee81234a402d6007adb36887e6"
+    },
+    "retainedStatutoryBodyCharacters": 1143,
+    "officialSourceExcerpt": false,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 953,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "retainedStatutoryBodySha256": "dc647610c0fc3fd1d24152878bfd78905d50dffeb82cc2afec60462c48b18222",
+    "html": "world-laws/de-gii-bergrv-ndv-20260506175715-ef669b64fb7a.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+  "sourceHtmlSha256": "7f035d35f581c6e936867839b090c065bc981e29d93952ad6df9469d1991291c",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung zur Änderung bergrechtlicher Verordnungen</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175715; retrieved 2026-12-13T13:04:55.823101+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/bergrv_ndv/\">Official source</a></dd><dt>Edition</dt><dd>BJNR209300998_20260506175715_ef669b64fb7a</dd><dt>XML build date</dt><dd>20260506175715</dd><dt>Retrieved</dt><dd>2026-12-13T13:04:55.823101+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1998-08-10</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>ef669b64fb7a0e4fe954d4b7b91915a4c941b1ee81234a402d6007adb36887e6</dd><dt>Retained text SHA-256</dt><dd>4b0811fec6592e9c6c617b0c8e42dc61d43366a0dd478ee05665bcdaa4e69d2d</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BergRVÄndV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1998-08-10</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1998, 2093</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Änderung bergrechtlicher Verordnungen</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — noindex</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0/children/0/children/0/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bergrv_ndv/\">Official source</a></aside></div></div></div><aside class=\"de-omission\" data-omitted-node=\"21\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bergrv_ndv/\">Official source</a></aside></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:32\" data-da=\"{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998BJNE000100311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998BJNE000100311&quot;}</small><div data-dn=\"metadaten:33\" data-da=\"{}\"><div data-dn=\"jurabk:34\" data-da=\"{}\"><span data-dl=\"18\">BergRVÄndV</span></div><div data-dn=\"enbez:35\" data-da=\"{}\"><span data-dl=\"19\">Eingangsformel</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"20\">Auf Grund der § 57c und 66 Satz 1 Nr. 1 Buchstabe b, Nr. 2, 3, 5, 6, 9, 10 und Satz 3, des § 67 Nr. 1 und 8 und des § 68 Abs. 2, in Verbindung mit § 126 Abs. 1 Satz 1 und Abs. 3 und den §§ 128 und 129 des Bundesberggesetzes vom 13. August 1980 (BGBl. I S. 1310), zuletzt geändert durch Artikel 23 des Gesetzes vom 18. Juni 1997 (BGBl. I S. 1430), verordnet das Bundesministerium für Wirtschaft im Einvernehmen mit dem Bundesministerium für Umwelt, Naturschutz und Reaktorsicherheit, soweit Vorschriften auf § 57c des Bundesberggesetzes beruhen, sowie im übrigen im Einvernehmen mit dem Bundesministerium für Arbeit und Sozialordnung und für den Bereich des Festlandsockels und der Küstengewässer im Einvernehmen mit dem Bundesministerium für Verkehr:</span></div></div></div></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998BJNE000200311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998BJNE000200311&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"22\">BergRVÄndV</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"23\">(XXXX) Art 1 bis 5</span></div></div><div data-dn=\"textdaten:44\" data-da=\"{}\"><div data-dn=\"text:45\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:46\" data-da=\"{}\"><div data-dn=\"P:47\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"48\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bergrv_ndv/\">Official source</a></aside></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:49\" data-da=\"{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998BJNE000300311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998BJNE000300311&quot;}</small><div data-dn=\"metadaten:50\" data-da=\"{}\"><div data-dn=\"jurabk:51\" data-da=\"{}\"><span data-dl=\"25\">BergRVÄndV</span></div><div data-dn=\"enbez:52\" data-da=\"{}\"><span data-dl=\"26\">Art 6</span></div><div data-dn=\"titel:53\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"27\">Übergangsvorschrift zu Artikel 5</span></div></div><div data-dn=\"textdaten:54\" data-da=\"{}\"><div data-dn=\"text:55\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:56\" data-da=\"{}\"><div data-dn=\"P:57\" data-da=\"{}\"><span data-dl=\"28\">Die bei Inkrafttreten dieser Verordnung bereits begonnenen Verfahren betreffend betriebsplanpflichtige Vorhaben im Sinne des § 1 der in Artikel 5 genannten Verordnung sind nach den bisher geltenden Vorschriften zu Ende zu führen.</span></div></div></div></div></div><span data-dl=\"29\">&#10;</span><div data-dn=\"norm:58\" data-da=\"{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998BJNE000400311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998BJNE000400311&quot;}</small><div data-dn=\"metadaten:59\" data-da=\"{}\"><div data-dn=\"jurabk:60\" data-da=\"{}\"><span data-dl=\"30\">BergRVÄndV</span></div><div data-dn=\"enbez:61\" data-da=\"{}\"><span data-dl=\"31\">Art 7</span></div><div data-dn=\"titel:62\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"32\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:63\" data-da=\"{}\"><div data-dn=\"text:64\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:65\" data-da=\"{}\"><div data-dn=\"P:66\" data-da=\"{}\"><span data-dl=\"33\">Diese Verordnung tritt am Tage nach der Verkündung in Kraft, soweit in Satz 2 nichts anderes bestimmt ist. ... die Artikel 5 und 6 treten am 14. März 1999 in Kraft.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"67\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bergrv_ndv/\">Official source</a></aside></div></div><span data-dl=\"34\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BergRVÄndV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1998-08-10</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1998, 2093</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Änderung bergrechtlicher Verordnungen</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — noindex</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0/children/0/children/0/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bergrv_ndv/\">Official source</a></aside></div></div></div><aside class=\"de-omission\" data-omitted-node=\"21\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bergrv_ndv/\">Official source</a></aside></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:32\" data-da=\"{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998BJNE000100311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998BJNE000100311&quot;}</small><div data-dn=\"metadaten:33\" data-da=\"{}\"><div data-dn=\"jurabk:34\" data-da=\"{}\"><span data-dl=\"18\">BergRVÄndV</span></div><div data-dn=\"enbez:35\" data-da=\"{}\"><span data-dl=\"19\">Eingangsformel</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"20\">Auf Grund der § 57c und 66 Satz 1 Nr. 1 Buchstabe b, Nr. 2, 3, 5, 6, 9, 10 und Satz 3, des § 67 Nr. 1 und 8 und des § 68 Abs. 2, in Verbindung mit § 126 Abs. 1 Satz 1 und Abs. 3 und den §§ 128 und 129 des Bundesberggesetzes vom 13. August 1980 (BGBl. I S. 1310), zuletzt geändert durch Artikel 23 des Gesetzes vom 18. Juni 1997 (BGBl. I S. 1430), verordnet das Bundesministerium für Wirtschaft im Einvernehmen mit dem Bundesministerium für Umwelt, Naturschutz und Reaktorsicherheit, soweit Vorschriften auf § 57c des Bundesberggesetzes beruhen, sowie im übrigen im Einvernehmen mit dem Bundesministerium für Arbeit und Sozialordnung und für den Bereich des Festlandsockels und der Küstengewässer im Einvernehmen mit dem Bundesministerium für Verkehr:</span></div></div></div></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998BJNE000200311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998BJNE000200311&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"22\">BergRVÄndV</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"23\">(XXXX) Art 1 bis 5</span></div></div><div data-dn=\"textdaten:44\" data-da=\"{}\"><div data-dn=\"text:45\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:46\" data-da=\"{}\"><div data-dn=\"P:47\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"48\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bergrv_ndv/\">Official source</a></aside></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:49\" data-da=\"{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998BJNE000300311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998BJNE000300311&quot;}</small><div data-dn=\"metadaten:50\" data-da=\"{}\"><div data-dn=\"jurabk:51\" data-da=\"{}\"><span data-dl=\"25\">BergRVÄndV</span></div><div data-dn=\"enbez:52\" data-da=\"{}\"><span data-dl=\"26\">Art 6</span></div><div data-dn=\"titel:53\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"27\">Übergangsvorschrift zu Artikel 5</span></div></div><div data-dn=\"textdaten:54\" data-da=\"{}\"><div data-dn=\"text:55\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:56\" data-da=\"{}\"><div data-dn=\"P:57\" data-da=\"{}\"><span data-dl=\"28\">Die bei Inkrafttreten dieser Verordnung bereits begonnenen Verfahren betreffend betriebsplanpflichtige Vorhaben im Sinne des § 1 der in Artikel 5 genannten Verordnung sind nach den bisher geltenden Vorschriften zu Ende zu führen.</span></div></div></div></div></div><span data-dl=\"29\">&#10;</span><div data-dn=\"norm:58\" data-da=\"{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998BJNE000400311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998BJNE000400311&quot;}</small><div data-dn=\"metadaten:59\" data-da=\"{}\"><div data-dn=\"jurabk:60\" data-da=\"{}\"><span data-dl=\"30\">BergRVÄndV</span></div><div data-dn=\"enbez:61\" data-da=\"{}\"><span data-dl=\"31\">Art 7</span></div><div data-dn=\"titel:62\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"32\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:63\" data-da=\"{}\"><div data-dn=\"text:64\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:65\" data-da=\"{}\"><div data-dn=\"P:66\" data-da=\"{}\"><span data-dl=\"33\">Diese Verordnung tritt am Tage nach der Verkündung in Kraft, soweit in Satz 2 nichts anderes bestimmt ist. ... die Artikel 5 und 6 treten am 14. März 1999 in Kraft.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"67\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bergrv_ndv/\">Official source</a></aside></div></div><span data-dl=\"34\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BergRVÄndV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1998-08-10</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1998, 2093</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Änderung bergrechtlicher Verordnungen</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — noindex</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0/children/0/children/0/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bergrv_ndv/\">Official source</a></aside></div></div></div><aside class=\"de-omission\" data-omitted-node=\"21\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bergrv_ndv/\">Official source</a></aside></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:32\" data-da=\"{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998BJNE000100311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998BJNE000100311&quot;}</small><div data-dn=\"metadaten:33\" data-da=\"{}\"><div data-dn=\"jurabk:34\" data-da=\"{}\"><span data-dl=\"18\">BergRVÄndV</span></div><div data-dn=\"enbez:35\" data-da=\"{}\"><span data-dl=\"19\">Eingangsformel</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"20\">Auf Grund der § 57c und 66 Satz 1 Nr. 1 Buchstabe b, Nr. 2, 3, 5, 6, 9, 10 und Satz 3, des § 67 Nr. 1 und 8 und des § 68 Abs. 2, in Verbindung mit § 126 Abs. 1 Satz 1 und Abs. 3 und den §§ 128 und 129 des Bundesberggesetzes vom 13. August 1980 (BGBl. I S. 1310), zuletzt geändert durch Artikel 23 des Gesetzes vom 18. Juni 1997 (BGBl. I S. 1430), verordnet das Bundesministerium für Wirtschaft im Einvernehmen mit dem Bundesministerium für Umwelt, Naturschutz und Reaktorsicherheit, soweit Vorschriften auf § 57c des Bundesberggesetzes beruhen, sowie im übrigen im Einvernehmen mit dem Bundesministerium für Arbeit und Sozialordnung und für den Bereich des Festlandsockels und der Küstengewässer im Einvernehmen mit dem Bundesministerium für Verkehr:</span></div></div></div></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998BJNE000200311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998BJNE000200311&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"22\">BergRVÄndV</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"23\">(XXXX) Art 1 bis 5</span></div></div><div data-dn=\"textdaten:44\" data-da=\"{}\"><div data-dn=\"text:45\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:46\" data-da=\"{}\"><div data-dn=\"P:47\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"48\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bergrv_ndv/\">Official source</a></aside></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:49\" data-da=\"{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998BJNE000300311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998BJNE000300311&quot;}</small><div data-dn=\"metadaten:50\" data-da=\"{}\"><div data-dn=\"jurabk:51\" data-da=\"{}\"><span data-dl=\"25\">BergRVÄndV</span></div><div data-dn=\"enbez:52\" data-da=\"{}\"><span data-dl=\"26\">Art 6</span></div><div data-dn=\"titel:53\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"27\">Übergangsvorschrift zu Artikel 5</span></div></div><div data-dn=\"textdaten:54\" data-da=\"{}\"><div data-dn=\"text:55\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:56\" data-da=\"{}\"><div data-dn=\"P:57\" data-da=\"{}\"><span data-dl=\"28\">Die bei Inkrafttreten dieser Verordnung bereits begonnenen Verfahren betreffend betriebsplanpflichtige Vorhaben im Sinne des § 1 der in Artikel 5 genannten Verordnung sind nach den bisher geltenden Vorschriften zu Ende zu führen.</span></div></div></div></div></div><span data-dl=\"29\">&#10;</span><div data-dn=\"norm:58\" data-da=\"{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998BJNE000400311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175715&quot;,&quot;doknr&quot;:&quot;BJNR209300998BJNE000400311&quot;}</small><div data-dn=\"metadaten:59\" data-da=\"{}\"><div data-dn=\"jurabk:60\" data-da=\"{}\"><span data-dl=\"30\">BergRVÄndV</span></div><div data-dn=\"enbez:61\" data-da=\"{}\"><span data-dl=\"31\">Art 7</span></div><div data-dn=\"titel:62\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"32\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:63\" data-da=\"{}\"><div data-dn=\"text:64\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:65\" data-da=\"{}\"><div data-dn=\"P:66\" data-da=\"{}\"><span data-dl=\"33\">Diese Verordnung tritt am Tage nach der Verkündung in Kraft, soweit in Satz 2 nichts anderes bestimmt ist. ... die Artikel 5 und 6 treten am 14. März 1999 in Kraft.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"67\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bergrv_ndv/\">Official source</a></aside></div></div><span data-dl=\"34\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "BergRVÄndV",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1998-08-10",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1998, 2093",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Verordnung zur Änderung bergrechtlicher Verordnungen",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 18,
+      "text": "BergRVÄndV",
+      "sourceParentNode": "jurabk:34",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 19,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:35",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "Auf Grund der § 57c und 66 Satz 1 Nr. 1 Buchstabe b, Nr. 2, 3, 5, 6, 9, 10 und Satz 3, des § 67 Nr. 1 und 8 und des § 68 Abs. 2, in Verbindung mit § 126 Abs. 1 Satz 1 und Abs. 3 und den §§ 128 und 129 des Bundesberggesetzes vom 13. August 1980 (BGBl. I S. 1310), zuletzt geändert durch Artikel 23 des Gesetzes vom 18. Juni 1997 (BGBl. I S. 1430), verordnet das Bundesministerium für Wirtschaft im Einvernehmen mit dem Bundesministerium für Umwelt, Naturschutz und Reaktorsicherheit, soweit Vorschriften auf § 57c des Bundesberggesetzes beruhen, sowie im übrigen im Einvernehmen mit dem Bundesministerium für Arbeit und Sozialordnung und für den Bereich des Festlandsockels und der Küstengewässer im Einvernehmen mit dem Bundesministerium für Verkehr:",
+      "sourceParentNode": "P:39",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 22,
+      "text": "BergRVÄndV",
+      "sourceParentNode": "jurabk:42",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 23,
+      "text": "(XXXX) Art 1 bis 5",
+      "sourceParentNode": "enbez:43",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 25,
+      "text": "BergRVÄndV",
+      "sourceParentNode": "jurabk:51",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 26,
+      "text": "Art 6",
+      "sourceParentNode": "enbez:52",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "Übergangsvorschrift zu Artikel 5",
+      "sourceParentNode": "titel:53",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 28,
+      "text": "Die bei Inkrafttreten dieser Verordnung bereits begonnenen Verfahren betreffend betriebsplanpflichtige Vorhaben im Sinne des § 1 der in Artikel 5 genannten Verordnung sind nach den bisher geltenden Vorschriften zu Ende zu führen.",
+      "sourceParentNode": "P:57",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 29,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 30,
+      "text": "BergRVÄndV",
+      "sourceParentNode": "jurabk:60",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 31,
+      "text": "Art 7",
+      "sourceParentNode": "enbez:61",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 32,
+      "text": "Inkrafttreten",
+      "sourceParentNode": "titel:62",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 33,
+      "text": "Diese Verordnung tritt am Tage nach der Verkündung in Kraft, soweit in Satz 2 nichts anderes bestimmt ist. ... die Artikel 5 und 6 treten am 14. März 1999 in Kraft.",
+      "sourceParentNode": "P:66",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 34,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "ef669b64fb7a0e4fe954d4b7b91915a4c941b1ee81234a402d6007adb36887e6",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-bergrv-ndv-20260506175715-ef669b64fb7a.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "13c701fa9e9d38ca7e9b549b54cc1c18f919608614e5e503ff6096f6c6a8a91b",
+    "rawSourceXmlSha256": "ef669b64fb7a0e4fe954d4b7b91915a4c941b1ee81234a402d6007adb36887e6",
+    "sourceTreeSha256": "8afadb47d65735fb23ff65a60d74789a1663fef2f88737cd1b1c00958724c685",
+    "retainedLeafSequenceSha256": "b9307003142f1da0e2a28bed7277a0ba49a8bbc61a81cb61f6e303c0bed72446",
+    "retainedTextSha256": "4b0811fec6592e9c6c617b0c8e42dc61d43366a0dd478ee05665bcdaa4e69d2d",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch163-private-de-gii-bergrv-ndv-20260506175715-ef669b64fb7a/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 10
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-bergrv-ndv-20260506175715-ef669b64fb7a.html",
+    "httpStatus": 200,
+    "entitySha256": "820fa1c2542f2323ad9815923ada50d94a55406a3e5f1dedef8e299e8ed4977b",
+    "originEquivalentSha256": "7f035d35f581c6e936867839b090c065bc981e29d93952ad6df9469d1991291c",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-15T19:33:33.210922+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

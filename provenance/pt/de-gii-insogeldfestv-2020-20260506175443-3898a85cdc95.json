@@ -1,0 +1,160 @@
+{
+  "sourceId": "de-gii-insogeldfestv-2020-20260506175443-3898a85cdc95",
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "a22354d4d4dee206ec5ae4cb7592da95f920f6d3",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-insogeldfestv-2020-20260506175443-3898a85cdc95.html",
+  "sourceHtmlSha256": "a25d5e6627c17e6cd8170a086ebccb2341da4649aae13351c21dbf65b219c337",
+  "sourceSha256": "3898a85cdc95bebacf87078540462888aed3aa73abd40fbce659583af3c46f8c",
+  "sourceTextSha256": "b1810488571c90385ab6564ad59f0f2a85f21425f2a8d8f20b17a9de4b351987",
+  "sourceLanguage": "de",
+  "targetLanguage": "pt",
+  "revisionIdentifier": "BJNR141300019_20260506175443_3898a85cdc95",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175443; retrieved 2026-12-13T16:37:19.190166+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "2019-10-02",
+  "sourceXmlBuildDate": "20260506175443",
+  "sourceRetrievalAt": "2026-12-13T16:37:19.190166+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "3898a85cdc95bebacf87078540462888aed3aa73abd40fbce659583af3c46f8c",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; source execution/build/retrieval facts do not certify present legal force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T16:51:17.679925+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T16:51:18.532935+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-insogeldfestv-2020-20260506175443-3898a85cdc95.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "02cbe7eab9734dbd3ecc2a9a284baa0af3349f244098040b6589615a5726284a",
+  "sourceLeafCount": 28,
+  "translatedLeafCount": 28,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-15T21:55:30.423840+00:00",
+  "verifiedAt": "2026-12-15T22:09:11.727690+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 28,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 8,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 8,
+      "en": 8,
+      "ja": 8,
+      "zh": 8,
+      "es": 8,
+      "fr": 8,
+      "ru": 8,
+      "pt": 8
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "preservedAlreadyTargetLanguageFragmentCounts": {
+      "ko": 0,
+      "en": 0,
+      "ja": 0,
+      "zh": 0,
+      "es": 0,
+      "fr": 0,
+      "ru": 0,
+      "pt": 0
+    },
+    "sourceStructuralMarkersNotLexicalTranslation": 0,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "preservedStandaloneNumericAmountFragmentsNotLexicalTranslation": 0,
+    "preservedOfficialAbbreviationFragmentsNotLexicalTranslation": 0,
+    "translatedStructuralLabelsNotLexicalTranslation": 6,
+    "actualPrivateDraftVerificationAt": "2026-12-15T21:52:07.430871+00:00",
+    "actualFinalTextDraftWrittenAt": "2026-12-15T21:25:46.657106+00:00",
+    "actualIndividualSourceDraftVerifiedAt": "2026-12-15T21:26:45.323640+00:00",
+    "preservedExactSourceClassificationCodeCount": 0,
+    "reviewScope": "Complete retained text of24 independently captured immutable published German instruments in exactly eight non-German language families. Every original tree/node/attribute/leaf, code, list label, source omission position, source URL/creator/reuse basis, version, execution/build/retrieval fact remains bound. Human review and current legal force are not certified. Private underlying images/designs, agreements, medical or tax/personal files, evaluation data, contracts and omitted tables/annex material are not reconstructed or licensed. Same original geographical names in some targets are bound and excluded from newly translated prose. Four leading-zero gliederungskennzahl classification codes are exact structural identifiers, not numeric amounts or list numbers.\n\nPermit procedures begun before entry continue under THIS Act, not old law; promulgation next day and deletion markers unchanged. Historical GDR leave27workingdays with conditional additional leave EXCEPT work-related additional leave; CouncilofMinisters/GDR identity not modernised.\n\nCareer soldier appointed BEFORE enactment AND study OR specialisedtraining completed by31March1978 receives OLDprovisions; general commencement firstdayofNEXTcalendarMONTH. Prior sea-service-fitness examinations deemed under81; standalone(2) has no invented paragraph body. Hunting leases validlyconcluded contraryArticleI5 beforeentry remain only untilcontractualexpiry; communal-district PARTS retained. ThirdTransitionAct13(1),historicalBerlin and different1October/1April1961dates remain, not present force certification. Four leading-zero gliederungskennzahl sourceclassification identifiers and dash/standaloneparagraph markers are exactly bound, never translated prose; no generic copy permission.\n\nSeedMarketing species(notcultivar)list uses annexwording. Underlagen means rootstocks, not documents; othervegetablespecies/hybrids rootstocks/parts deemedlisted ONLYifgraftedORintendedtobegrafted with materialfromlistedAnnex2species/hybrids, preserving both2references. No specieslist filled,2adeletion and3commencementheading not suppliedwithinventeddate. Annualclimateemissiontotal2031THROUGH2040INCLUSIVE governedannex, not reductionpercentage or sectorallocation.2019Act/2024amendingAct/2026snapshot distinct; originalomittedtablequantities/units not reconstructed; nextdayentry relative.\n\n1995statutorypensioninsuranceworkers/salariedemployees18.6PERCENT versusMINERS24.7PERCENT, not percentage-pointchange/currentrate;1995Jan1entry and1989SocialCodeVIenactment distinct. Courtpayment-orderprocedure uses OLDforms if APPLICATIONFILEDbeforeentry, not orderissuedbefore;2001Apr1, LabourSOCIALORDERministry(not modernSocialAffairs),46a(8)/1998article2no01 retainleadingzero. ActconsentsBerlin20Dec2019treatyGermany/CentralCouncilJews(public-lawcorporation) forJewishmilitarychaplaincy; treatyAMENDMENTS needBundestagconsent as FEDERALACT, notmere resolution, originalenactingformula has no addedBundesratconsent. Treaty-published-below clause does not supply omittedtreaty/private religiousrecords; Actnextday not inventedtreatycommencement.\n\nDifferent2002Eighthdecree and2013decree approve jointInterior/Defencegovernmental decrees instituting service medals, not privatecharitablefoundations. ActualFluthilfe2002/2013designations kept onceperoriginalleaf with unofficial translated FloodReliefgloss. Law3(1)/GazetteIII1132-1 and nextdayrelative commencement remain.2002Annex title and seeFluthilfeMedErl are only retainedreference/title, not reconstructed underlyingdecree/images;2013Annex heading not filled. No individual award or privateworks license certified.\n\nCertification applies to ALLauthorities withinVwVfG1(1)no1, not allunqualifiedentities;33/34scope and33(1)sent2/(4),34(1)sent1/(4)with(5)authority intact. EffectiveFROM1Feb2003 distinct23Jan2003publishedversion; cessationheading does not invent repealed provision. Scientific-purpose consumer cannabis licensing belongsFederalOfficeAgricultureFood, notBfArM/medicalcannabisagency. Grantpermission2(4)sentence1 ANDsupervise/implementsentences3to5, while enabling6 separate. MinistryFoodAgriculture issuesordinance, agencyadministers; no scientificresearchprotocol/privatefile/permitdata reproduced or individualpermission/currentforcecertified.\n\nSeparate historical1987notice and1989Sixthnotice under1986ForeignMaintenanceAct1(2), not armed-forcesMaintenanceSecurityAct. USstateGeorgia not countryGeorgia, six namedUSstates+Yukonterritory+SouthAfrica first; NewMexico/Pennsylvania/Vermont then b)ONLYchildmaintenanceWisconsin, CanadaBritishColumbia/NewfoundlandLabrador second. All originalenumerations/regions/order and1987July20GazetteII420 versus1988September27GazetteI1784 priornotices remain; no currentreciprocity/individualmaintenancejudgment certification. Whole-source proper geographical names unchanged in some targets are exactly bound and excluded from newly translated wording, never blanket unchanged-prose permission.\n\nPublic-law GDRinsuranceinstitution inliquidation dissolves atEND31Dec2007;KreditanstaltfuerWiederaufbau universalrights/dutiessuccessorFROM1Jan2008. Winding-upcostsof transferredrights/duties under2 borne by UnificationSpecialTasksFederalAgency, not successorbank. Originalfullinstitutionalnames bound in translated prose; no charter/contracts/insurancepersonalfiles reconstructed.4cessationheading/bodydash has no invented operativecontent. Tax5bfirstelectronicbalanceANDprofitloss for FINANCIALyears STARTINGSTRICTLYAFTER31Dec2011, statutory derogation52(15a),authority51(4)1c.2009sourceversionpublication notentry; next-daycommencement distinct firstapplication. No calendar-year limitation/newfilingdeadline/taxexemption inferred.\n\n2019FederalPayAct78(2)notice announces office/postallowances for CIVILSERVANTS at postal-successorcompanies, not allprivateworkers.1Jan2020 and1Mar2020 distinct despite same numericdateinventory; AnnexIX/BBesG originals and InteriorBuildingCommunityminister preserved. MaintenanceSecurityAct9(1)sentence3notice is distinctfromforeignmaintenance reciprocity; daily NOTmonthly rates,1Apr2019 and1Mar2020 distinct,2015authority/2017amendment separately retained. All originaltableomissions and headings remain, no omittedamount/EUR0/paymententitlement/currentrates invented; statutoryordering not amountsort.\n\nFour different historical annual insolvency-benefit levy instruments:2017/2022each0.09percent,2016at0.12percent,2020at0.06percent. Rate levels, not percentage-point changes; no present levy rate/currentforce certification. Jan1ofeachyear versus31Aug2015amendingauthority distinct. LabourSocialAffairs acts in AGREEMENT with Finance AND EconomyEnergy ministries; Bundesratconsent retained separately.361no1ThirdBookEmploymentPromotion,448amendment/GazetteI1474 and inline subtitle splits unchanged. Separatesource IDs/dates/versions preserved despite shared translated clauses."
+  },
+  "sourceOmissionCount": 1,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {},
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "4": "source-identifier",
+    "9": "structural-whitespace",
+    "10": "source-identifier",
+    "15": "structural-whitespace",
+    "16": "source-identifier",
+    "20": "structural-whitespace",
+    "21": "source-identifier",
+    "25": "structural-whitespace",
+    "26": "source-identifier",
+    "29": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 14,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "Omissão do original",
+    "types": {
+      "fussnoten": "Notas editoriais",
+      "kommentar": "Notas editoriais",
+      "preformatted table": "Tabela ASCII ou formulário em caixa com várias células"
+    },
+    "body": "A parte original aqui identificada é omitida na íntegra, incluindo o seu texto. O texto original adjacente fora dessa parte é conservado. Este aviso não faz parte do texto normativo.",
+    "officialSourceLabel": "Original oficial"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-02/pt/de-gii-insogeldfestv-2020-20260506175443-3898a85cdc95.html",
+  "html": "pt/de-gii-insogeldfestv-2020-20260506175443-3898a85cdc95.html",
+  "sourceBoundNewShardNonlexicalLeaves": {},
+  "sourceBoundNewShardScopeChecks": {
+    "editionDateFields": 3,
+    "actualTranslatedLexicalLeafOccurrences": 8,
+    "sourceLeafNumericReferenceMultisets": 28,
+    "sourceBoundDetailedAuthorityDateQuantityAndReferenceChecks": 1,
+    "exactStructuralClassificationCodeOccurrences": 0,
+    "preservedGeographicalNameOccurrencesNotNewWording": 0,
+    "sourceBoundLegalMeaningChecks": 1,
+    "preservedTerritorialProperNamesNotNewlyTranslated": 0,
+    "sourceBoundNonlexicalPreservationOccurrences": 0
+  },
+  "actualTranslatedLexicalLeafCount": 8,
+  "htmlSha256": "812be773ac73d9c4d0faa61fa6f3e3e612c0974f33ecf1afdd680536e2c7a180"
+}
