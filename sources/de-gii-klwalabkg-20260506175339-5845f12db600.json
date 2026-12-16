@@ -1,0 +1,468 @@
+{
+  "document": {
+    "id": "de-gii-klwalabkg-20260506175339-5845f12db600",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-02",
+    "documentLanguage": "de",
+    "title": "Gesetz zu dem Abkommen vom 31. März 1992 zur Erhaltung der Kleinwale in der Nord- und Ostsee",
+    "inventoryTitle": "Gesetz zu dem Abkommen vom 31. März 1992 zur Erhaltung der Kleinwale in der Nord- und Ostsee",
+    "kind": "act",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR111320993",
+    "sourceSlug": "klwalabkg",
+    "revisionIdentifier": "BJNR111320993_20260506175339_5845f12db600",
+    "sourcePage": "https://www.gesetze-im-internet.de/klwalabkg/",
+    "sourceData": "https://www.gesetze-im-internet.de/klwalabkg/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "5845f12db60086d5abead16f0cd7e0fc7344608158bb3ac113bf406509c78897",
+    "archiveSha256": "e019d1a706bdd5fe79800f428efdbbd7c43516e689e7b78541f36af55a991ef0",
+    "retrievedAt": "2026-12-13T16:38:35.136242+00:00",
+    "scopeAsOf": "2026-12-13T16:38:35.136242+00:00",
+    "originalExecutionDate": "1993-07-21",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175339",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175339; retrieved 2026-12-13T16:38:35.136242+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "5845f12db60086d5abead16f0cd7e0fc7344608158bb3ac113bf406509c78897",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; source execution/build/retrieval facts do not certify present legal force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T16:51:17.679925+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T16:51:18.532935+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-version-note",
+        "position": "/dokumente/children/0/children/0/children/4",
+        "scope": "Entire official standangabe subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: standangabe omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/klwalabkg/",
+        "sourceNode": 9,
+        "subtreeSha256": "1463f99a86fb5e2398bbc24247ce5e1ae886d1c85e3f692d738611cdd6cd7ae2"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/klwalabkg/",
+        "sourceNode": 13,
+        "subtreeSha256": "49719bbc4127fbbc29986f9a5e4fce67dccf6344e658e295d5933178901bc25e"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/4/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/klwalabkg/",
+        "sourceNode": 36,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/6/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/klwalabkg/",
+        "sourceNode": 45,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "f3b0ed119513856d43736fdf9af90d61b1d7a7e274209d91421c1ae47d350ee9",
+    "characters": 1461,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "95412117b00796de9ca89f3837d9ab02774a8add165bfd4d9eee5b519220e7f4",
+      "sourceLeafSequenceSha256": "234390bea3ab4c6e659dd71abb5dc29476809a90f473ab1ea99d3b324a746180",
+      "retainedLeafSequenceSha256": "79a969c9dd6e0028581dfced8ab8e547e406416848215704324a4af028f8361b",
+      "sourceTreeSha256": "4561be31f2215a75e911012b095e8588bc8766834f781b6d575cc2cb0ec41929",
+      "textSha256": "f3b0ed119513856d43736fdf9af90d61b1d7a7e274209d91421c1ae47d350ee9",
+      "characters": 1461,
+      "sourceLeafCount": 28,
+      "retainedLeafCount": 24,
+      "sourceNodeCount": 55,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "standangabe": 1,
+        "standtyp": 1,
+        "standkommentar": 1,
+        "textdaten": 5,
+        "fussnoten": 3,
+        "Content": 5,
+        "P": 6,
+        "BR": 3,
+        "pre": 1,
+        "enbez": 4,
+        "text": 4
+      }
+    },
+    "localPath": "world-laws/de-gii-klwalabkg-20260506175339-5845f12db600.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-klwalabkg-20260506175339-5845f12db600.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 24,
+      "retainedNodes": 43,
+      "outermostOmissions": 4,
+      "sourceLeaves": 28,
+      "sourceNodes": 55
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "klwalabkg",
+      "title": "Gesetz zu dem Abkommen vom 31. März 1992 zur Erhaltung der Kleinwale in der Nord- und Ostsee",
+      "sourceSha256": "5845f12db60086d5abead16f0cd7e0fc7344608158bb3ac113bf406509c78897",
+      "kind": "act",
+      "method": "Reviewed own official form/promulgation, operative legal self-identification and actual parliamentary assent/publication where needed. No inference of present legal force.",
+      "evidence": [
+        {
+          "sourceSlug": "klwalabkg",
+          "sourceSha256": "5845f12db60086d5abead16f0cd7e0fc7344608158bb3ac113bf406509c78897",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Gesetz zu dem Abkommen vom 31. März 1992 zur Erhaltung der Kleinwale in der Nord- und Ostsee",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl II",
+              "citation": "1993, 1113"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual official publication reviewed. A merely cited instrument does not establish the own legal form. All retained body leaves are independently projected."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl II",
+          "citation": "1993, 1113"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; source execution/build/retrieval facts do not certify present legal force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1272,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 1092,
+    "retainedStatutoryBodySha256": "63f2a84383a412c951d9bd0aed53e9491c526f3242cb9e1d0956dbc7a38c458b",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-klwalabkg-20260506175339-5845f12db600.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "a22354d4d4dee206ec5ae4cb7592da95f920f6d3",
+  "sourceHtmlSha256": "31cf71e904bfacc83adc3e876e11d994fdfb60a2a1a1f4c6c876f58591ed51f4",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">act</p><h1>Gesetz zu dem Abkommen vom 31. März 1992 zur Erhaltung der Kleinwale in der Nord- und Ostsee</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175339; retrieved 2026-12-13T16:38:35.136242+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/klwalabkg/\">Official source</a></dd><dt>Edition</dt><dd>BJNR111320993_20260506175339_5845f12db600</dd><dt>XML build date</dt><dd>20260506175339</dd><dt>Retrieved</dt><dd>2026-12-13T16:38:35.136242+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1993-07-21</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>5845f12db60086d5abead16f0cd7e0fc7344608158bb3ac113bf406509c78897</dd><dt>Retained text SHA-256</dt><dd>f3b0ed119513856d43736fdf9af90d61b1d7a7e274209d91421c1ae47d350ee9</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">KlWalAbkG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1993-07-21</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1993, 1113</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu dem Abkommen vom 31. März 1992 zur Erhaltung der Kleinwale in der Nord- und Ostsee</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/klwalabkg/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/klwalabkg/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:20\" data-da=\"{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993BJNE000200307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993BJNE000200307&quot;}</small><div data-dn=\"metadaten:21\" data-da=\"{}\"><div data-dn=\"jurabk:22\" data-da=\"{}\"><span data-dl=\"10\">KlWalAbkG</span></div><div data-dn=\"enbez:23\" data-da=\"{}\"><span data-dl=\"11\">Art 1</span></div></div><div data-dn=\"textdaten:24\" data-da=\"{}\"><div data-dn=\"text:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:26\" data-da=\"{}\"><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"12\">Dem in New York am 9. April 1992 von der Bundesrepublik Deutschland unterzeichneten Abkommen vom 31. März 1992 zur Erhaltung der Kleinwale in der Nord- und Ostsee wird zugestimmt. Das Abkommen wird nachstehend veröffentlicht.</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:28\" data-da=\"{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993BJNE000303377&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993BJNE000303377&quot;}</small><div data-dn=\"metadaten:29\" data-da=\"{}\"><div data-dn=\"jurabk:30\" data-da=\"{}\"><span data-dl=\"14\">KlWalAbkG</span></div><div data-dn=\"enbez:31\" data-da=\"{}\"><span data-dl=\"15\">Art 2</span></div></div><div data-dn=\"textdaten:32\" data-da=\"{}\"><div data-dn=\"text:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:34\" data-da=\"{}\"><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"16\">Das Bundesamt für Naturschutz kann auf Antrag abweichend von § 45 Absatz 7 des Bundesnaturschutzgesetzes für Forschungszwecke Ausnahmen von den Verboten des § 44 Absatz 1 Nummer 1 des Bundesnaturschutzgesetzes zulassen, wenn Kleinwale im Sinne von Nummer 1.2 Buchstabe a des Abkommens von einem Schiff aus, das berechtigt ist, die Bundesflagge zu führen, außerhalb der nationalen Hoheitsgewässer der Natur entnommen werden sollen. Die Ausnahmen sind räumlich und zeitlich zu beschränken und dürfen die Erhaltung der betreffenden Art nicht gefährden. Zu Forschungszwecken gefangene Tiere sind nach Abschluß der Forschungen in die Freiheit zu entlassen, sobald sie sich dort selbständig erhalten können.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"36\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/klwalabkg/\">Official source</a></aside></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:37\" data-da=\"{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993BJNE000402119&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993BJNE000402119&quot;}</small><div data-dn=\"metadaten:38\" data-da=\"{}\"><div data-dn=\"jurabk:39\" data-da=\"{}\"><span data-dl=\"18\">KlWalAbkG</span></div><div data-dn=\"enbez:40\" data-da=\"{}\"><span data-dl=\"19\">Art 3</span></div></div><div data-dn=\"textdaten:41\" data-da=\"{}\"><div data-dn=\"text:42\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:43\" data-da=\"{}\"><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"20\">Koordinierungsbehörde im Sinne der Nummer 2.3 des Abkommens ist das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"45\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/klwalabkg/\">Official source</a></aside></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:46\" data-da=\"{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993BJNE000500307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993BJNE000500307&quot;}</small><div data-dn=\"metadaten:47\" data-da=\"{}\"><div data-dn=\"jurabk:48\" data-da=\"{}\"><span data-dl=\"22\">KlWalAbkG</span></div><div data-dn=\"enbez:49\" data-da=\"{}\"><span data-dl=\"23\">Art 4</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"24\">(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:54\" data-da=\"{}\"><span data-dl=\"25\">(2) Der Tag, an dem das Abkommen nach seiner Nummer 8.5 für die Bundesrepublik Deutschland in Kraft tritt, ist im Bundesgesetzblatt bekanntzugeben.</span></div></div><span data-dl=\"26\"> </span></div></div></div><span data-dl=\"27\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">KlWalAbkG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1993-07-21</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1993, 1113</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu dem Abkommen vom 31. März 1992 zur Erhaltung der Kleinwale in der Nord- und Ostsee</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/klwalabkg/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/klwalabkg/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:20\" data-da=\"{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993BJNE000200307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993BJNE000200307&quot;}</small><div data-dn=\"metadaten:21\" data-da=\"{}\"><div data-dn=\"jurabk:22\" data-da=\"{}\"><span data-dl=\"10\">KlWalAbkG</span></div><div data-dn=\"enbez:23\" data-da=\"{}\"><span data-dl=\"11\">Art 1</span></div></div><div data-dn=\"textdaten:24\" data-da=\"{}\"><div data-dn=\"text:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:26\" data-da=\"{}\"><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"12\">Dem in New York am 9. April 1992 von der Bundesrepublik Deutschland unterzeichneten Abkommen vom 31. März 1992 zur Erhaltung der Kleinwale in der Nord- und Ostsee wird zugestimmt. Das Abkommen wird nachstehend veröffentlicht.</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:28\" data-da=\"{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993BJNE000303377&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993BJNE000303377&quot;}</small><div data-dn=\"metadaten:29\" data-da=\"{}\"><div data-dn=\"jurabk:30\" data-da=\"{}\"><span data-dl=\"14\">KlWalAbkG</span></div><div data-dn=\"enbez:31\" data-da=\"{}\"><span data-dl=\"15\">Art 2</span></div></div><div data-dn=\"textdaten:32\" data-da=\"{}\"><div data-dn=\"text:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:34\" data-da=\"{}\"><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"16\">Das Bundesamt für Naturschutz kann auf Antrag abweichend von § 45 Absatz 7 des Bundesnaturschutzgesetzes für Forschungszwecke Ausnahmen von den Verboten des § 44 Absatz 1 Nummer 1 des Bundesnaturschutzgesetzes zulassen, wenn Kleinwale im Sinne von Nummer 1.2 Buchstabe a des Abkommens von einem Schiff aus, das berechtigt ist, die Bundesflagge zu führen, außerhalb der nationalen Hoheitsgewässer der Natur entnommen werden sollen. Die Ausnahmen sind räumlich und zeitlich zu beschränken und dürfen die Erhaltung der betreffenden Art nicht gefährden. Zu Forschungszwecken gefangene Tiere sind nach Abschluß der Forschungen in die Freiheit zu entlassen, sobald sie sich dort selbständig erhalten können.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"36\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/klwalabkg/\">Official source</a></aside></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:37\" data-da=\"{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993BJNE000402119&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993BJNE000402119&quot;}</small><div data-dn=\"metadaten:38\" data-da=\"{}\"><div data-dn=\"jurabk:39\" data-da=\"{}\"><span data-dl=\"18\">KlWalAbkG</span></div><div data-dn=\"enbez:40\" data-da=\"{}\"><span data-dl=\"19\">Art 3</span></div></div><div data-dn=\"textdaten:41\" data-da=\"{}\"><div data-dn=\"text:42\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:43\" data-da=\"{}\"><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"20\">Koordinierungsbehörde im Sinne der Nummer 2.3 des Abkommens ist das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"45\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/klwalabkg/\">Official source</a></aside></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:46\" data-da=\"{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993BJNE000500307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993BJNE000500307&quot;}</small><div data-dn=\"metadaten:47\" data-da=\"{}\"><div data-dn=\"jurabk:48\" data-da=\"{}\"><span data-dl=\"22\">KlWalAbkG</span></div><div data-dn=\"enbez:49\" data-da=\"{}\"><span data-dl=\"23\">Art 4</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"24\">(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:54\" data-da=\"{}\"><span data-dl=\"25\">(2) Der Tag, an dem das Abkommen nach seiner Nummer 8.5 für die Bundesrepublik Deutschland in Kraft tritt, ist im Bundesgesetzblatt bekanntzugeben.</span></div></div><span data-dl=\"26\"> </span></div></div></div><span data-dl=\"27\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">KlWalAbkG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1993-07-21</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1993, 1113</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu dem Abkommen vom 31. März 1992 zur Erhaltung der Kleinwale in der Nord- und Ostsee</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/klwalabkg/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/klwalabkg/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:20\" data-da=\"{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993BJNE000200307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993BJNE000200307&quot;}</small><div data-dn=\"metadaten:21\" data-da=\"{}\"><div data-dn=\"jurabk:22\" data-da=\"{}\"><span data-dl=\"10\">KlWalAbkG</span></div><div data-dn=\"enbez:23\" data-da=\"{}\"><span data-dl=\"11\">Art 1</span></div></div><div data-dn=\"textdaten:24\" data-da=\"{}\"><div data-dn=\"text:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:26\" data-da=\"{}\"><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"12\">Dem in New York am 9. April 1992 von der Bundesrepublik Deutschland unterzeichneten Abkommen vom 31. März 1992 zur Erhaltung der Kleinwale in der Nord- und Ostsee wird zugestimmt. Das Abkommen wird nachstehend veröffentlicht.</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:28\" data-da=\"{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993BJNE000303377&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993BJNE000303377&quot;}</small><div data-dn=\"metadaten:29\" data-da=\"{}\"><div data-dn=\"jurabk:30\" data-da=\"{}\"><span data-dl=\"14\">KlWalAbkG</span></div><div data-dn=\"enbez:31\" data-da=\"{}\"><span data-dl=\"15\">Art 2</span></div></div><div data-dn=\"textdaten:32\" data-da=\"{}\"><div data-dn=\"text:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:34\" data-da=\"{}\"><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"16\">Das Bundesamt für Naturschutz kann auf Antrag abweichend von § 45 Absatz 7 des Bundesnaturschutzgesetzes für Forschungszwecke Ausnahmen von den Verboten des § 44 Absatz 1 Nummer 1 des Bundesnaturschutzgesetzes zulassen, wenn Kleinwale im Sinne von Nummer 1.2 Buchstabe a des Abkommens von einem Schiff aus, das berechtigt ist, die Bundesflagge zu führen, außerhalb der nationalen Hoheitsgewässer der Natur entnommen werden sollen. Die Ausnahmen sind räumlich und zeitlich zu beschränken und dürfen die Erhaltung der betreffenden Art nicht gefährden. Zu Forschungszwecken gefangene Tiere sind nach Abschluß der Forschungen in die Freiheit zu entlassen, sobald sie sich dort selbständig erhalten können.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"36\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/klwalabkg/\">Official source</a></aside></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:37\" data-da=\"{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993BJNE000402119&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993BJNE000402119&quot;}</small><div data-dn=\"metadaten:38\" data-da=\"{}\"><div data-dn=\"jurabk:39\" data-da=\"{}\"><span data-dl=\"18\">KlWalAbkG</span></div><div data-dn=\"enbez:40\" data-da=\"{}\"><span data-dl=\"19\">Art 3</span></div></div><div data-dn=\"textdaten:41\" data-da=\"{}\"><div data-dn=\"text:42\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:43\" data-da=\"{}\"><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"20\">Koordinierungsbehörde im Sinne der Nummer 2.3 des Abkommens ist das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"45\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/klwalabkg/\">Official source</a></aside></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:46\" data-da=\"{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993BJNE000500307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175339&quot;,&quot;doknr&quot;:&quot;BJNR111320993BJNE000500307&quot;}</small><div data-dn=\"metadaten:47\" data-da=\"{}\"><div data-dn=\"jurabk:48\" data-da=\"{}\"><span data-dl=\"22\">KlWalAbkG</span></div><div data-dn=\"enbez:49\" data-da=\"{}\"><span data-dl=\"23\">Art 4</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"24\">(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:54\" data-da=\"{}\"><span data-dl=\"25\">(2) Der Tag, an dem das Abkommen nach seiner Nummer 8.5 für die Bundesrepublik Deutschland in Kraft tritt, ist im Bundesgesetzblatt bekanntzugeben.</span></div></div><span data-dl=\"26\"> </span></div></div></div><span data-dl=\"27\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "KlWalAbkG",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1993-07-21",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl II",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1993, 1113",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Gesetz zu dem Abkommen vom 31. März 1992 zur Erhaltung der Kleinwale in der Nord- und Ostsee",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 10,
+      "text": "KlWalAbkG",
+      "sourceParentNode": "jurabk:22",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 11,
+      "text": "Art 1",
+      "sourceParentNode": "enbez:23",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "Dem in New York am 9. April 1992 von der Bundesrepublik Deutschland unterzeichneten Abkommen vom 31. März 1992 zur Erhaltung der Kleinwale in der Nord- und Ostsee wird zugestimmt. Das Abkommen wird nachstehend veröffentlicht.",
+      "sourceParentNode": "P:27",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 14,
+      "text": "KlWalAbkG",
+      "sourceParentNode": "jurabk:30",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 15,
+      "text": "Art 2",
+      "sourceParentNode": "enbez:31",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "Das Bundesamt für Naturschutz kann auf Antrag abweichend von § 45 Absatz 7 des Bundesnaturschutzgesetzes für Forschungszwecke Ausnahmen von den Verboten des § 44 Absatz 1 Nummer 1 des Bundesnaturschutzgesetzes zulassen, wenn Kleinwale im Sinne von Nummer 1.2 Buchstabe a des Abkommens von einem Schiff aus, das berechtigt ist, die Bundesflagge zu führen, außerhalb der nationalen Hoheitsgewässer der Natur entnommen werden sollen. Die Ausnahmen sind räumlich und zeitlich zu beschränken und dürfen die Erhaltung der betreffenden Art nicht gefährden. Zu Forschungszwecken gefangene Tiere sind nach Abschluß der Forschungen in die Freiheit zu entlassen, sobald sie sich dort selbständig erhalten können.",
+      "sourceParentNode": "P:35",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 18,
+      "text": "KlWalAbkG",
+      "sourceParentNode": "jurabk:39",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 19,
+      "text": "Art 3",
+      "sourceParentNode": "enbez:40",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "Koordinierungsbehörde im Sinne der Nummer 2.3 des Abkommens ist das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit.",
+      "sourceParentNode": "P:44",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 22,
+      "text": "KlWalAbkG",
+      "sourceParentNode": "jurabk:48",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 23,
+      "text": "Art 4",
+      "sourceParentNode": "enbez:49",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.",
+      "sourceParentNode": "P:53",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "(2) Der Tag, an dem das Abkommen nach seiner Nummer 8.5 für die Bundesrepublik Deutschland in Kraft tritt, ist im Bundesgesetzblatt bekanntzugeben.",
+      "sourceParentNode": "P:54",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": " ",
+      "sourceParentNode": "text:51",
+      "sourceParentTag": "text",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 27,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "5845f12db60086d5abead16f0cd7e0fc7344608158bb3ac113bf406509c78897",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; source execution/build/retrieval facts do not certify present legal force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T16:51:17.679925+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T16:51:18.532935+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-klwalabkg-20260506175339-5845f12db600.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "95412117b00796de9ca89f3837d9ab02774a8add165bfd4d9eee5b519220e7f4",
+    "rawSourceXmlSha256": "5845f12db60086d5abead16f0cd7e0fc7344608158bb3ac113bf406509c78897",
+    "sourceTreeSha256": "4561be31f2215a75e911012b095e8588bc8766834f781b6d575cc2cb0ec41929",
+    "retainedLeafSequenceSha256": "79a969c9dd6e0028581dfced8ab8e547e406416848215704324a4af028f8361b",
+    "retainedTextSha256": "f3b0ed119513856d43736fdf9af90d61b1d7a7e274209d91421c1ae47d350ee9",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch174-private-de-gii-klwalabkg-20260506175339-5845f12db600/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 10
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-klwalabkg-20260506175339-5845f12db600.html",
+    "httpStatus": 200,
+    "entitySha256": "9b6a61d4c6013c8f036f16e398721108fdcb0504c67be415d54a7041b8ccee93",
+    "originEquivalentSha256": "31cf71e904bfacc83adc3e876e11d994fdfb60a2a1a1f4c6c876f58591ed51f4",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T10:10:09.300558+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

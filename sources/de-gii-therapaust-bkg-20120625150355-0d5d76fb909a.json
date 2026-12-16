@@ -1,0 +1,475 @@
+{
+  "document": {
+    "id": "de-gii-therapaust-bkg-20120625150355-0d5d76fb909a",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-03",
+    "documentLanguage": "de",
+    "title": "Gesetz zu dem Europäischen Übereinkommen vom 15. Dezember 1958 über den\nAustausch therapeutischer Substanzen menschlichen Ursprungs",
+    "inventoryTitle": "Gesetz zu dem Europäischen Übereinkommen vom 15. Dezember 1958 über den Austausch therapeutischer Substanzen menschlichen Ursprungs",
+    "kind": "act",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR214420962",
+    "sourceSlug": "therapaust_bkg",
+    "revisionIdentifier": "BJNR214420962_20120625150355_0d5d76fb909a",
+    "sourcePage": "https://www.gesetze-im-internet.de/therapaust_bkg/",
+    "sourceData": "https://www.gesetze-im-internet.de/therapaust_bkg/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "0d5d76fb909a6a4c04bf9169b757f0c7e5c5c0d0fb99145a7beed888c6da20a1",
+    "archiveSha256": "4aff23c41d4f14d144572e64ba9879ee5835cf6ec91755b4e9a975217c6f7ff5",
+    "retrievedAt": "2026-12-13T21:09:28.952406+00:00",
+    "scopeAsOf": "2026-12-13T21:09:28.952406+00:00",
+    "originalExecutionDate": "1962-10-03",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20120625150355",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625150355; retrieved 2026-12-13T21:09:28.952406+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "0d5d76fb909a6a4c04bf9169b757f0c7e5c5c0d0fb99145a7beed888c6da20a1",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only own officially promulgated law,ordinance,governmental decree/decision/notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation; source execution/build/retrieval facts do not certify commencement or present force. Editorial annotations,external files,referenced private standards,figures,tables,formulas and individually reviewed compound pre layouts excluded with source-position notices.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T21:12:24.154604+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T21:12:25.004494+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-version-note",
+        "position": "/dokumente/children/0/children/0/children/4",
+        "scope": "Entire official standangabe subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: standangabe omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/therapaust_bkg/",
+        "sourceNode": 9,
+        "subtreeSha256": "bca0a02120bbc18fb16b2a3c8777e49457d8deafc34662575131615bd4c09219"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/therapaust_bkg/",
+        "sourceNode": 13,
+        "subtreeSha256": "d3e3bdabf0bb9046b09f85cb88158ac4e8d16c8e9c6053a0edeadee927a07103"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/2/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/therapaust_bkg/",
+        "sourceNode": 24,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/4/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/therapaust_bkg/",
+        "sourceNode": 33,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/8/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/therapaust_bkg/",
+        "sourceNode": 51,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "9929313156555cf2576851955b558844f49e1aaad95afe52d2b2e2aeec66ceaa",
+    "characters": 1475,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "67d688eeb374df61533565c92545f88e463d63458c32d3b450f7ed8234243d4b",
+      "sourceLeafSequenceSha256": "2eb1dcb700aa5d5f9853c0fc488f08de21af3d0958017d96e013fa4934c3b0e3",
+      "retainedLeafSequenceSha256": "5d2f0b3c56decdc440e58c60b97ead5de778894ad695ad311cf0940990463d6d",
+      "sourceTreeSha256": "d77b57174d044f888da17b2e2711bea77bda733c1022c2404b06ab15618480c3",
+      "textSha256": "9929313156555cf2576851955b558844f49e1aaad95afe52d2b2e2aeec66ceaa",
+      "characters": 1475,
+      "sourceLeafCount": 27,
+      "retainedLeafCount": 24,
+      "sourceNodeCount": 52,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "standangabe": 1,
+        "standtyp": 1,
+        "standkommentar": 1,
+        "textdaten": 5,
+        "fussnoten": 4,
+        "Content": 5,
+        "P": 6,
+        "enbez": 4,
+        "text": 4
+      }
+    },
+    "localPath": "world-laws/de-gii-therapaust-bkg-20120625150355-0d5d76fb909a.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-therapaust-bkg-20120625150355-0d5d76fb909a.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 24,
+      "retainedNodes": 43,
+      "outermostOmissions": 5,
+      "sourceLeaves": 27,
+      "sourceNodes": 52
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "therapaust_bkg",
+      "title": "Gesetz zu dem Europäischen Übereinkommen vom 15. Dezember 1958 über den\nAustausch therapeutischer Substanzen menschlichen Ursprungs",
+      "sourceSha256": "0d5d76fb909a6a4c04bf9169b757f0c7e5c5c0d0fb99145a7beed888c6da20a1",
+      "kind": "act",
+      "method": "Actual own official form/promulgation and source-bound operative issuing/adoption/application evidence for every exception.",
+      "evidence": [
+        {
+          "sourceSlug": "therapaust_bkg",
+          "sourceSha256": "0d5d76fb909a6a4c04bf9169b757f0c7e5c5c0d0fb99145a7beed888c6da20a1",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Gesetz zu dem Europäischen Übereinkommen vom 15. Dezember 1958 über den\nAustausch therapeutischer Substanzen menschlichen Ursprungs",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl II",
+              "citation": "1962, 1442"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual own promulgation,not a merely cited parent. Supplied bodies independently projected and missing bodies separately labelled."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl II",
+          "citation": "1962, 1442"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only own officially promulgated law,ordinance,governmental decree/decision/notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation; source execution/build/retrieval facts do not certify commencement or present force. Editorial annotations,external files,referenced private standards,figures,tables,formulas and individually reviewed compound pre layouts excluded with source-position notices.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1222,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 1065,
+    "retainedStatutoryBodySha256": "74edc890e20630ec6636776af155effd593fbcc4532240f5459fec0e67d9553f",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-therapaust-bkg-20120625150355-0d5d76fb909a.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "bc3f064ad3476eba29597fd7449e49112af6f532",
+  "sourceHtmlSha256": "e8074b5e1455dbcbc39f73cd32e94dd1dd4503cb5114d0b628062358210290fe",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">act</p><h1>Gesetz zu dem Europäischen Übereinkommen vom 15. Dezember 1958 über den&#10;Austausch therapeutischer Substanzen menschlichen Ursprungs</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20120625150355; retrieved 2026-12-13T21:09:28.952406+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/therapaust_bkg/\">Official source</a></dd><dt>Edition</dt><dd>BJNR214420962_20120625150355_0d5d76fb909a</dd><dt>XML build date</dt><dd>20120625150355</dd><dt>Retrieved</dt><dd>2026-12-13T21:09:28.952406+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1962-10-03</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>0d5d76fb909a6a4c04bf9169b757f0c7e5c5c0d0fb99145a7beed888c6da20a1</dd><dt>Retained text SHA-256</dt><dd>9929313156555cf2576851955b558844f49e1aaad95afe52d2b2e2aeec66ceaa</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">TherapAustÜbkG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1962-10-03</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1962, 1442</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu dem Europäischen Übereinkommen vom 15. Dezember 1958 über den&#10;Austausch therapeutischer Substanzen menschlichen Ursprungs</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/therapaust_bkg/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/therapaust_bkg/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962BJNE000100303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962BJNE000100303&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"9\">TherapAustÜbkG</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"10\">Art 1</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"11\">Dem in Paris am 15. Dezember 1958 von der Bundesrepublik Deutschland unterzeichneten Europäischen Übereinkommen über den Austausch therapeutischer Substanzen menschlichen Ursprungs wird zugestimmt. Das Übereinkommen wird nachstehend veröffentlicht.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"24\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/therapaust_bkg/\">Official source</a></aside></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:25\" data-da=\"{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962BJNE000202308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962BJNE000202308&quot;}</small><div data-dn=\"metadaten:26\" data-da=\"{}\"><div data-dn=\"jurabk:27\" data-da=\"{}\"><span data-dl=\"13\">TherapAustÜbkG</span></div><div data-dn=\"enbez:28\" data-da=\"{}\"><span data-dl=\"14\">Art 2</span></div></div><div data-dn=\"textdaten:29\" data-da=\"{}\"><div data-dn=\"text:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:31\" data-da=\"{}\"><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"15\">Therapeutische Substanzen menschlichen Ursprungs in Sendungen, die unter die Bestimmungen des Übereinkommens fallen, sind frei von Eingangsabgaben. Die Bundesministerien für Gesundheit und der Finanzen werden ermächtigt, im Wege der Rechtsverordnung auch therapeutische Substanzen menschlichen Ursprungs, die nicht unter Artikel 1 Abs. 1 des Übereinkommens fallen, nach Maßgabe von Briefwechseln im Sinne von Artikel 1 Abs. 2 des Übereinkommens, an denen die Bundesrepublik beteiligt ist, den Bestimmungen des Übereinkommens zu unterwerfen und von Eingangsabgaben freizustellen. Die Rechtsverordnungen bedürfen nicht der Zustimmung des Bundesrates.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"33\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/therapaust_bkg/\">Official source</a></aside></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:34\" data-da=\"{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962BJNE000300303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962BJNE000300303&quot;}</small><div data-dn=\"metadaten:35\" data-da=\"{}\"><div data-dn=\"jurabk:36\" data-da=\"{}\"><span data-dl=\"17\">TherapAustÜbkG</span></div><div data-dn=\"enbez:37\" data-da=\"{}\"><span data-dl=\"18\">Art 3</span></div></div><div data-dn=\"textdaten:38\" data-da=\"{}\"><div data-dn=\"text:39\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:40\" data-da=\"{}\"><div data-dn=\"P:41\" data-da=\"{}\"><span data-dl=\"19\">Dieses Gesetz gilt auch im Land Berlin, sofern das Land Berlin die Anwendung dieses Gesetzes feststellt.</span></div></div></div></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962BJNE000400303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962BJNE000400303&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"21\">TherapAustÜbkG</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"22\">Art 4</span></div></div><div data-dn=\"textdaten:46\" data-da=\"{}\"><div data-dn=\"text:47\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:48\" data-da=\"{}\"><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"23\">(1) Dieses Gesetz tritt am Tag nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"24\">(2) Der Tag, an dem das Übereinkommen nach seinem Artikel 8 Abs. 2 für die Bundesrepublik Deutschland in Kraft tritt, ist im Bundesgesetzblatt bekanntzugeben.</span></div></div><span data-dl=\"25\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"51\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/therapaust_bkg/\">Official source</a></aside></div></div><span data-dl=\"26\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">TherapAustÜbkG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1962-10-03</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1962, 1442</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu dem Europäischen Übereinkommen vom 15. Dezember 1958 über den&#10;Austausch therapeutischer Substanzen menschlichen Ursprungs</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/therapaust_bkg/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/therapaust_bkg/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962BJNE000100303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962BJNE000100303&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"9\">TherapAustÜbkG</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"10\">Art 1</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"11\">Dem in Paris am 15. Dezember 1958 von der Bundesrepublik Deutschland unterzeichneten Europäischen Übereinkommen über den Austausch therapeutischer Substanzen menschlichen Ursprungs wird zugestimmt. Das Übereinkommen wird nachstehend veröffentlicht.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"24\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/therapaust_bkg/\">Official source</a></aside></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:25\" data-da=\"{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962BJNE000202308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962BJNE000202308&quot;}</small><div data-dn=\"metadaten:26\" data-da=\"{}\"><div data-dn=\"jurabk:27\" data-da=\"{}\"><span data-dl=\"13\">TherapAustÜbkG</span></div><div data-dn=\"enbez:28\" data-da=\"{}\"><span data-dl=\"14\">Art 2</span></div></div><div data-dn=\"textdaten:29\" data-da=\"{}\"><div data-dn=\"text:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:31\" data-da=\"{}\"><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"15\">Therapeutische Substanzen menschlichen Ursprungs in Sendungen, die unter die Bestimmungen des Übereinkommens fallen, sind frei von Eingangsabgaben. Die Bundesministerien für Gesundheit und der Finanzen werden ermächtigt, im Wege der Rechtsverordnung auch therapeutische Substanzen menschlichen Ursprungs, die nicht unter Artikel 1 Abs. 1 des Übereinkommens fallen, nach Maßgabe von Briefwechseln im Sinne von Artikel 1 Abs. 2 des Übereinkommens, an denen die Bundesrepublik beteiligt ist, den Bestimmungen des Übereinkommens zu unterwerfen und von Eingangsabgaben freizustellen. Die Rechtsverordnungen bedürfen nicht der Zustimmung des Bundesrates.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"33\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/therapaust_bkg/\">Official source</a></aside></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:34\" data-da=\"{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962BJNE000300303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962BJNE000300303&quot;}</small><div data-dn=\"metadaten:35\" data-da=\"{}\"><div data-dn=\"jurabk:36\" data-da=\"{}\"><span data-dl=\"17\">TherapAustÜbkG</span></div><div data-dn=\"enbez:37\" data-da=\"{}\"><span data-dl=\"18\">Art 3</span></div></div><div data-dn=\"textdaten:38\" data-da=\"{}\"><div data-dn=\"text:39\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:40\" data-da=\"{}\"><div data-dn=\"P:41\" data-da=\"{}\"><span data-dl=\"19\">Dieses Gesetz gilt auch im Land Berlin, sofern das Land Berlin die Anwendung dieses Gesetzes feststellt.</span></div></div></div></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962BJNE000400303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962BJNE000400303&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"21\">TherapAustÜbkG</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"22\">Art 4</span></div></div><div data-dn=\"textdaten:46\" data-da=\"{}\"><div data-dn=\"text:47\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:48\" data-da=\"{}\"><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"23\">(1) Dieses Gesetz tritt am Tag nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"24\">(2) Der Tag, an dem das Übereinkommen nach seinem Artikel 8 Abs. 2 für die Bundesrepublik Deutschland in Kraft tritt, ist im Bundesgesetzblatt bekanntzugeben.</span></div></div><span data-dl=\"25\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"51\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/therapaust_bkg/\">Official source</a></aside></div></div><span data-dl=\"26\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">TherapAustÜbkG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1962-10-03</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1962, 1442</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu dem Europäischen Übereinkommen vom 15. Dezember 1958 über den&#10;Austausch therapeutischer Substanzen menschlichen Ursprungs</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/therapaust_bkg/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/therapaust_bkg/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962BJNE000100303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962BJNE000100303&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"9\">TherapAustÜbkG</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"10\">Art 1</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"11\">Dem in Paris am 15. Dezember 1958 von der Bundesrepublik Deutschland unterzeichneten Europäischen Übereinkommen über den Austausch therapeutischer Substanzen menschlichen Ursprungs wird zugestimmt. Das Übereinkommen wird nachstehend veröffentlicht.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"24\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/therapaust_bkg/\">Official source</a></aside></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:25\" data-da=\"{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962BJNE000202308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962BJNE000202308&quot;}</small><div data-dn=\"metadaten:26\" data-da=\"{}\"><div data-dn=\"jurabk:27\" data-da=\"{}\"><span data-dl=\"13\">TherapAustÜbkG</span></div><div data-dn=\"enbez:28\" data-da=\"{}\"><span data-dl=\"14\">Art 2</span></div></div><div data-dn=\"textdaten:29\" data-da=\"{}\"><div data-dn=\"text:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:31\" data-da=\"{}\"><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"15\">Therapeutische Substanzen menschlichen Ursprungs in Sendungen, die unter die Bestimmungen des Übereinkommens fallen, sind frei von Eingangsabgaben. Die Bundesministerien für Gesundheit und der Finanzen werden ermächtigt, im Wege der Rechtsverordnung auch therapeutische Substanzen menschlichen Ursprungs, die nicht unter Artikel 1 Abs. 1 des Übereinkommens fallen, nach Maßgabe von Briefwechseln im Sinne von Artikel 1 Abs. 2 des Übereinkommens, an denen die Bundesrepublik beteiligt ist, den Bestimmungen des Übereinkommens zu unterwerfen und von Eingangsabgaben freizustellen. Die Rechtsverordnungen bedürfen nicht der Zustimmung des Bundesrates.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"33\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/therapaust_bkg/\">Official source</a></aside></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:34\" data-da=\"{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962BJNE000300303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962BJNE000300303&quot;}</small><div data-dn=\"metadaten:35\" data-da=\"{}\"><div data-dn=\"jurabk:36\" data-da=\"{}\"><span data-dl=\"17\">TherapAustÜbkG</span></div><div data-dn=\"enbez:37\" data-da=\"{}\"><span data-dl=\"18\">Art 3</span></div></div><div data-dn=\"textdaten:38\" data-da=\"{}\"><div data-dn=\"text:39\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:40\" data-da=\"{}\"><div data-dn=\"P:41\" data-da=\"{}\"><span data-dl=\"19\">Dieses Gesetz gilt auch im Land Berlin, sofern das Land Berlin die Anwendung dieses Gesetzes feststellt.</span></div></div></div></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962BJNE000400303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150355&quot;,&quot;doknr&quot;:&quot;BJNR214420962BJNE000400303&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"21\">TherapAustÜbkG</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"22\">Art 4</span></div></div><div data-dn=\"textdaten:46\" data-da=\"{}\"><div data-dn=\"text:47\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:48\" data-da=\"{}\"><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"23\">(1) Dieses Gesetz tritt am Tag nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"24\">(2) Der Tag, an dem das Übereinkommen nach seinem Artikel 8 Abs. 2 für die Bundesrepublik Deutschland in Kraft tritt, ist im Bundesgesetzblatt bekanntzugeben.</span></div></div><span data-dl=\"25\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"51\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/therapaust_bkg/\">Official source</a></aside></div></div><span data-dl=\"26\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "TherapAustÜbkG",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1962-10-03",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl II",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1962, 1442",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Gesetz zu dem Europäischen Übereinkommen vom 15. Dezember 1958 über den\nAustausch therapeutischer Substanzen menschlichen Ursprungs",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 8,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 9,
+      "text": "TherapAustÜbkG",
+      "sourceParentNode": "jurabk:18",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 10,
+      "text": "Art 1",
+      "sourceParentNode": "enbez:19",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "Dem in Paris am 15. Dezember 1958 von der Bundesrepublik Deutschland unterzeichneten Europäischen Übereinkommen über den Austausch therapeutischer Substanzen menschlichen Ursprungs wird zugestimmt. Das Übereinkommen wird nachstehend veröffentlicht.",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 13,
+      "text": "TherapAustÜbkG",
+      "sourceParentNode": "jurabk:27",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 14,
+      "text": "Art 2",
+      "sourceParentNode": "enbez:28",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "Therapeutische Substanzen menschlichen Ursprungs in Sendungen, die unter die Bestimmungen des Übereinkommens fallen, sind frei von Eingangsabgaben. Die Bundesministerien für Gesundheit und der Finanzen werden ermächtigt, im Wege der Rechtsverordnung auch therapeutische Substanzen menschlichen Ursprungs, die nicht unter Artikel 1 Abs. 1 des Übereinkommens fallen, nach Maßgabe von Briefwechseln im Sinne von Artikel 1 Abs. 2 des Übereinkommens, an denen die Bundesrepublik beteiligt ist, den Bestimmungen des Übereinkommens zu unterwerfen und von Eingangsabgaben freizustellen. Die Rechtsverordnungen bedürfen nicht der Zustimmung des Bundesrates.",
+      "sourceParentNode": "P:32",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 17,
+      "text": "TherapAustÜbkG",
+      "sourceParentNode": "jurabk:36",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 18,
+      "text": "Art 3",
+      "sourceParentNode": "enbez:37",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "Dieses Gesetz gilt auch im Land Berlin, sofern das Land Berlin die Anwendung dieses Gesetzes feststellt.",
+      "sourceParentNode": "P:41",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 21,
+      "text": "TherapAustÜbkG",
+      "sourceParentNode": "jurabk:44",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 22,
+      "text": "Art 4",
+      "sourceParentNode": "enbez:45",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "(1) Dieses Gesetz tritt am Tag nach seiner Verkündung in Kraft.",
+      "sourceParentNode": "P:49",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "(2) Der Tag, an dem das Übereinkommen nach seinem Artikel 8 Abs. 2 für die Bundesrepublik Deutschland in Kraft tritt, ist im Bundesgesetzblatt bekanntzugeben.",
+      "sourceParentNode": "P:50",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": " ",
+      "sourceParentNode": "text:47",
+      "sourceParentTag": "text",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 26,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "0d5d76fb909a6a4c04bf9169b757f0c7e5c5c0d0fb99145a7beed888c6da20a1",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated law,ordinance,governmental decree/decision/notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation; source execution/build/retrieval facts do not certify commencement or present force. Editorial annotations,external files,referenced private standards,figures,tables,formulas and individually reviewed compound pre layouts excluded with source-position notices.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T21:12:24.154604+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T21:12:25.004494+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-therapaust-bkg-20120625150355-0d5d76fb909a.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "67d688eeb374df61533565c92545f88e463d63458c32d3b450f7ed8234243d4b",
+    "rawSourceXmlSha256": "0d5d76fb909a6a4c04bf9169b757f0c7e5c5c0d0fb99145a7beed888c6da20a1",
+    "sourceTreeSha256": "d77b57174d044f888da17b2e2711bea77bda733c1022c2404b06ab15618480c3",
+    "retainedLeafSequenceSha256": "5d2f0b3c56decdc440e58c60b97ead5de778894ad695ad311cf0940990463d6d",
+    "retainedTextSha256": "9929313156555cf2576851955b558844f49e1aaad95afe52d2b2e2aeec66ceaa",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch173-private-de-gii-therapaust-bkg-20120625150355-0d5d76fb909a/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 10
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-therapaust-bkg-20120625150355-0d5d76fb909a.html",
+    "httpStatus": 200,
+    "entitySha256": "ed7f9a9124c2b59216fa73bdf32e7a4ed307def8316edfaeccf6ce28262ba7ea",
+    "originEquivalentSha256": "e8074b5e1455dbcbc39f73cd32e94dd1dd4503cb5114d0b628062358210290fe",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T08:17:31.019348+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

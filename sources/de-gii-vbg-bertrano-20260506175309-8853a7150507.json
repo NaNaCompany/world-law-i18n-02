@@ -1,0 +1,451 @@
+{
+  "document": {
+    "id": "de-gii-vbg-bertrano-20260506175309-8853a7150507",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-03",
+    "documentLanguage": "de",
+    "title": "Anordnung über die Übertragung von Befugnissen auf dem Gebiet des Disziplinarrechts im Bereich der Verwaltungs-Berufsgenossenschaft (VBG)",
+    "inventoryTitle": "Anordnung über die Übertragung von Befugnissen auf dem Gebiet des Disziplinarrechts im Bereich der Verwaltungs-Berufsgenossenschaft (VBG)",
+    "kind": "official-decree",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR0DA0B0025",
+    "sourceSlug": "vbg_bertrano",
+    "revisionIdentifier": "BJNR0DA0B0025_20260506175309_8853a7150507",
+    "sourcePage": "https://www.gesetze-im-internet.de/vbg_bertrano/",
+    "sourceData": "https://www.gesetze-im-internet.de/vbg_bertrano/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "8853a7150507ac8207dad5ba9232a53c32133feac296745d8e4331770ab8225a",
+    "archiveSha256": "e9cb75761fe617d71c71baa740c0ae0e3ec17e37692190b40ae08938f65e270b",
+    "retrievedAt": "2026-12-13T21:10:41.350670+00:00",
+    "scopeAsOf": "2026-12-13T21:10:41.350670+00:00",
+    "originalExecutionDate": "2023-06-01",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175309",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175309; retrieved 2026-12-13T21:10:41.350670+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "8853a7150507ac8207dad5ba9232a53c32133feac296745d8e4331770ab8225a",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only own officially promulgated law,ordinance,governmental decree/decision/notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation; source execution/build/retrieval facts do not certify commencement or present force. Editorial annotations,external files,referenced private standards,figures,tables,formulas and individually reviewed compound pre layouts excluded with source-position notices. Exact own governmental administrative delegation or historical DDR regulatory order,not merely a cited parent law or licence for independent private materials.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T21:12:24.154604+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T21:12:25.004494+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/vbg_bertrano/",
+        "sourceNode": 10,
+        "subtreeSha256": "6bb79572988832840f43eaec035aaf14e454cab8181cb06e2e16c8e1a9f23de4"
+      }
+    ],
+    "textSha256": "059c01b6c7f30d2ea351a9759fefa59e07557b74dedbd35b94772ba8dff9bc52",
+    "characters": 1545,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "8d4ffb91c4778a4cccf7fd6c2360b4bceaf352a776565da660766edcd43b0278",
+      "sourceLeafSequenceSha256": "4e0de25b755366717a28c98b95a36c4f7b1e3adac623273ea1ca2929a59c55a0",
+      "retainedLeafSequenceSha256": "9acee807ab2227c61fa46c251acf9149eee8b65ef03b0dd41fa5db7ab21e5bb4",
+      "sourceTreeSha256": "3eafb61fd6a2aad95c56db6cdbc03bf42f86f62502f6ada0180057d13d944198",
+      "textSha256": "059c01b6c7f30d2ea351a9759fefa59e07557b74dedbd35b94772ba8dff9bc52",
+      "characters": 1545,
+      "sourceLeafCount": 29,
+      "retainedLeafCount": 26,
+      "sourceNodeCount": 56,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 5,
+        "fussnoten": 1,
+        "Content": 5,
+        "P": 6,
+        "BR": 5,
+        "pre": 1,
+        "enbez": 4,
+        "text": 4,
+        "titel": 2,
+        "SP": 2
+      }
+    },
+    "localPath": "world-laws/de-gii-vbg-bertrano-20260506175309-8853a7150507.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-vbg-bertrano-20260506175309-8853a7150507.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 26,
+      "retainedNodes": 48,
+      "outermostOmissions": 1,
+      "sourceLeaves": 29,
+      "sourceNodes": 56
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "vbg_bertrano",
+      "title": "Anordnung über die Übertragung von Befugnissen auf dem Gebiet des Disziplinarrechts im Bereich der Verwaltungs-Berufsgenossenschaft (VBG)",
+      "sourceSha256": "8853a7150507ac8207dad5ba9232a53c32133feac296745d8e4331770ab8225a",
+      "kind": "official-decree",
+      "method": "Actual own official form/promulgation and source-bound operative issuing/adoption/application evidence for every exception.",
+      "evidence": [
+        {
+          "sourceSlug": "vbg_bertrano",
+          "sourceSha256": "8853a7150507ac8207dad5ba9232a53c32133feac296745d8e4331770ab8225a",
+          "retrievedAt": "2026-12-13T21:10:41.350670+00:00",
+          "normIdentifier": "BJNR0DA0B0025BJNE000100000",
+          "normLabel": "Eingangsformel",
+          "exactMarker": "wird folgende Anordnung erlassen",
+          "normTextSha256": "d3ce8151670a109b4c81b3b1d893e0a56a08423e23b303c81bd44d252ea1dc21"
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl. I",
+          "citation": "2025, Nr. 218, 2"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only own officially promulgated law,ordinance,governmental decree/decision/notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation; source execution/build/retrieval facts do not certify commencement or present force. Editorial annotations,external files,referenced private standards,figures,tables,formulas and individually reviewed compound pre layouts excluded with source-position notices. Exact own governmental administrative delegation or historical DDR regulatory order,not merely a cited parent law or licence for independent private materials.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1238,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 1087,
+    "retainedStatutoryBodySha256": "9ff134e64ffc04e76a93e692d31244d8f5d0aaa532c83e3d8f8348db225e0c14",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-vbg-bertrano-20260506175309-8853a7150507.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "bc3f064ad3476eba29597fd7449e49112af6f532",
+  "sourceHtmlSha256": "aff4e265a3baeeb2ee1143bdeed7f1ac4f8cd87cbc7ddd4942cb3bd7079882fb",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">official-decree</p><h1>Anordnung über die Übertragung von Befugnissen auf dem Gebiet des Disziplinarrechts im Bereich der Verwaltungs-Berufsgenossenschaft (VBG)</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175309; retrieved 2026-12-13T21:10:41.350670+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/vbg_bertrano/\">Official source</a></dd><dt>Edition</dt><dd>BJNR0DA0B0025_20260506175309_8853a7150507</dd><dt>XML build date</dt><dd>20260506175309</dd><dt>Retrieved</dt><dd>2026-12-13T21:10:41.350670+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2023-06-01</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>8853a7150507ac8207dad5ba9232a53c32133feac296745d8e4331770ab8225a</dd><dt>Retained text SHA-256</dt><dd>059c01b6c7f30d2ea351a9759fefa59e07557b74dedbd35b94772ba8dff9bc52</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">VBGÜbertrAnO</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2023-06-01</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl. I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2025, Nr. 218, 2</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Anordnung über die Übertragung von Befugnissen auf dem Gebiet des Disziplinarrechts im Bereich der Verwaltungs-Berufsgenossenschaft (VBG)</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/vbg_bertrano/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:18\" data-da=\"{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025BJNE000100000&quot;}</small><div data-dn=\"metadaten:19\" data-da=\"{}\"><div data-dn=\"jurabk:20\" data-da=\"{}\"><span data-dl=\"9\">VBGÜbertrAnO</span></div><div data-dn=\"enbez:21\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:22\" data-da=\"{}\"><div data-dn=\"text:23\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:24\" data-da=\"{}\"><div data-dn=\"P:25\" data-da=\"{}\"><span data-dl=\"11\">Auf Grund des § 83 Absatz 1 des Bundesdisziplinargesetzes vom 9. Juli 2001 (BGBl. I S. 1510) in Verbindung mit § 1 Nummer 7 der Verordnung zur Durchführung des Bundesdisziplinargesetzes bei den bundesunmittelbaren Körperschaften mit Dienstherrnfähigkeit im Geschäftsbereich des Bundesministeriums für Arbeit und Soziales vom 13. Juli 2006 (BGBl. I S. 1584) wird folgende Anordnung erlassen:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:26\" data-da=\"{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025BJNE000200000&quot;}</small><div data-dn=\"metadaten:27\" data-da=\"{}\"><div data-dn=\"jurabk:28\" data-da=\"{}\"><span data-dl=\"13\">VBGÜbertrAnO</span></div><div data-dn=\"enbez:29\" data-da=\"{}\"><span data-dl=\"14\">I.</span></div><div data-dn=\"titel:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"15\">Übertragung von Befugnissen</span></div></div><div data-dn=\"textdaten:31\" data-da=\"{}\"><div data-dn=\"text:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:33\" data-da=\"{}\"><div data-dn=\"P:34\" data-da=\"{}\"><span data-dl=\"16\">Gemäß § 1 Nummer 7 der Verordnung zur Durchführung des Bundesdisziplinargesetzes bei den bundesunmittelbaren Körperschaften mit Dienstherrnfähigkeit im Geschäftsbereich des Bundesministeriums für Arbeit und Soziales wird beschlossen:</span></div><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"17\">Der Vorstand überträgt dem Hauptgeschäftsführer / der Hauptgeschäftsführerin die Befugnisse der obersten Dienstbehörde im Sinne des Bundesdisziplinargesetzes bis einschließlich der Besoldungsgruppe A14, und ab der Besoldungsgruppe A15 soweit ein Verweis, eine Geldbuße oder eine Gehaltskürzung in Betracht kommt. Dies gilt nicht für die Befugnis in disziplinarischen Angelegenheiten des Hauptgeschäftsführers / der Hauptgeschäftsführerin und seiner / ihrer Stellvertretung.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:36\" data-da=\"{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025BJNE000300000&quot;}</small><div data-dn=\"metadaten:37\" data-da=\"{}\"><div data-dn=\"jurabk:38\" data-da=\"{}\"><span data-dl=\"19\">VBGÜbertrAnO</span></div><div data-dn=\"enbez:39\" data-da=\"{}\"><span data-dl=\"20\">II.</span></div><div data-dn=\"titel:40\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"21\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:41\" data-da=\"{}\"><div data-dn=\"text:42\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:43\" data-da=\"{}\"><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"22\">Die vorstehende Anordnung tritt am Tage nach ihrer Bekanntmachung in Kraft.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:45\" data-da=\"{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025BJNE000400000&quot;}</small><div data-dn=\"metadaten:46\" data-da=\"{}\"><div data-dn=\"jurabk:47\" data-da=\"{}\"><span data-dl=\"24\">VBGÜbertrAnO</span></div><div data-dn=\"enbez:48\" data-da=\"{}\"><span data-dl=\"25\">Schlussformel</span></div></div><div data-dn=\"textdaten:49\" data-da=\"{}\"><div data-dn=\"text:50\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:51\" data-da=\"{}\"><div data-dn=\"P:52\" data-da=\"{}\"><span data-dn=\"SP:53\" data-da=\"{}\"><span data-dl=\"26\">Verwaltungs-Berufsgenossenschaft (VBG)</span></span><div data-dn=\"BR:54\" data-da=\"{}\"></div><span data-dn=\"SP:55\" data-da=\"{}\"><span data-dl=\"27\">Der Vorsitzende des Vorstands</span></span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">VBGÜbertrAnO</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2023-06-01</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl. I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2025, Nr. 218, 2</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Anordnung über die Übertragung von Befugnissen auf dem Gebiet des Disziplinarrechts im Bereich der Verwaltungs-Berufsgenossenschaft (VBG)</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/vbg_bertrano/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:18\" data-da=\"{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025BJNE000100000&quot;}</small><div data-dn=\"metadaten:19\" data-da=\"{}\"><div data-dn=\"jurabk:20\" data-da=\"{}\"><span data-dl=\"9\">VBGÜbertrAnO</span></div><div data-dn=\"enbez:21\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:22\" data-da=\"{}\"><div data-dn=\"text:23\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:24\" data-da=\"{}\"><div data-dn=\"P:25\" data-da=\"{}\"><span data-dl=\"11\">Auf Grund des § 83 Absatz 1 des Bundesdisziplinargesetzes vom 9. Juli 2001 (BGBl. I S. 1510) in Verbindung mit § 1 Nummer 7 der Verordnung zur Durchführung des Bundesdisziplinargesetzes bei den bundesunmittelbaren Körperschaften mit Dienstherrnfähigkeit im Geschäftsbereich des Bundesministeriums für Arbeit und Soziales vom 13. Juli 2006 (BGBl. I S. 1584) wird folgende Anordnung erlassen:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:26\" data-da=\"{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025BJNE000200000&quot;}</small><div data-dn=\"metadaten:27\" data-da=\"{}\"><div data-dn=\"jurabk:28\" data-da=\"{}\"><span data-dl=\"13\">VBGÜbertrAnO</span></div><div data-dn=\"enbez:29\" data-da=\"{}\"><span data-dl=\"14\">I.</span></div><div data-dn=\"titel:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"15\">Übertragung von Befugnissen</span></div></div><div data-dn=\"textdaten:31\" data-da=\"{}\"><div data-dn=\"text:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:33\" data-da=\"{}\"><div data-dn=\"P:34\" data-da=\"{}\"><span data-dl=\"16\">Gemäß § 1 Nummer 7 der Verordnung zur Durchführung des Bundesdisziplinargesetzes bei den bundesunmittelbaren Körperschaften mit Dienstherrnfähigkeit im Geschäftsbereich des Bundesministeriums für Arbeit und Soziales wird beschlossen:</span></div><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"17\">Der Vorstand überträgt dem Hauptgeschäftsführer / der Hauptgeschäftsführerin die Befugnisse der obersten Dienstbehörde im Sinne des Bundesdisziplinargesetzes bis einschließlich der Besoldungsgruppe A14, und ab der Besoldungsgruppe A15 soweit ein Verweis, eine Geldbuße oder eine Gehaltskürzung in Betracht kommt. Dies gilt nicht für die Befugnis in disziplinarischen Angelegenheiten des Hauptgeschäftsführers / der Hauptgeschäftsführerin und seiner / ihrer Stellvertretung.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:36\" data-da=\"{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025BJNE000300000&quot;}</small><div data-dn=\"metadaten:37\" data-da=\"{}\"><div data-dn=\"jurabk:38\" data-da=\"{}\"><span data-dl=\"19\">VBGÜbertrAnO</span></div><div data-dn=\"enbez:39\" data-da=\"{}\"><span data-dl=\"20\">II.</span></div><div data-dn=\"titel:40\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"21\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:41\" data-da=\"{}\"><div data-dn=\"text:42\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:43\" data-da=\"{}\"><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"22\">Die vorstehende Anordnung tritt am Tage nach ihrer Bekanntmachung in Kraft.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:45\" data-da=\"{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025BJNE000400000&quot;}</small><div data-dn=\"metadaten:46\" data-da=\"{}\"><div data-dn=\"jurabk:47\" data-da=\"{}\"><span data-dl=\"24\">VBGÜbertrAnO</span></div><div data-dn=\"enbez:48\" data-da=\"{}\"><span data-dl=\"25\">Schlussformel</span></div></div><div data-dn=\"textdaten:49\" data-da=\"{}\"><div data-dn=\"text:50\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:51\" data-da=\"{}\"><div data-dn=\"P:52\" data-da=\"{}\"><span data-dn=\"SP:53\" data-da=\"{}\"><span data-dl=\"26\">Verwaltungs-Berufsgenossenschaft (VBG)</span></span><div data-dn=\"BR:54\" data-da=\"{}\"></div><span data-dn=\"SP:55\" data-da=\"{}\"><span data-dl=\"27\">Der Vorsitzende des Vorstands</span></span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">VBGÜbertrAnO</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2023-06-01</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl. I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2025, Nr. 218, 2</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Anordnung über die Übertragung von Befugnissen auf dem Gebiet des Disziplinarrechts im Bereich der Verwaltungs-Berufsgenossenschaft (VBG)</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/vbg_bertrano/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:18\" data-da=\"{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025BJNE000100000&quot;}</small><div data-dn=\"metadaten:19\" data-da=\"{}\"><div data-dn=\"jurabk:20\" data-da=\"{}\"><span data-dl=\"9\">VBGÜbertrAnO</span></div><div data-dn=\"enbez:21\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:22\" data-da=\"{}\"><div data-dn=\"text:23\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:24\" data-da=\"{}\"><div data-dn=\"P:25\" data-da=\"{}\"><span data-dl=\"11\">Auf Grund des § 83 Absatz 1 des Bundesdisziplinargesetzes vom 9. Juli 2001 (BGBl. I S. 1510) in Verbindung mit § 1 Nummer 7 der Verordnung zur Durchführung des Bundesdisziplinargesetzes bei den bundesunmittelbaren Körperschaften mit Dienstherrnfähigkeit im Geschäftsbereich des Bundesministeriums für Arbeit und Soziales vom 13. Juli 2006 (BGBl. I S. 1584) wird folgende Anordnung erlassen:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:26\" data-da=\"{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025BJNE000200000&quot;}</small><div data-dn=\"metadaten:27\" data-da=\"{}\"><div data-dn=\"jurabk:28\" data-da=\"{}\"><span data-dl=\"13\">VBGÜbertrAnO</span></div><div data-dn=\"enbez:29\" data-da=\"{}\"><span data-dl=\"14\">I.</span></div><div data-dn=\"titel:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"15\">Übertragung von Befugnissen</span></div></div><div data-dn=\"textdaten:31\" data-da=\"{}\"><div data-dn=\"text:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:33\" data-da=\"{}\"><div data-dn=\"P:34\" data-da=\"{}\"><span data-dl=\"16\">Gemäß § 1 Nummer 7 der Verordnung zur Durchführung des Bundesdisziplinargesetzes bei den bundesunmittelbaren Körperschaften mit Dienstherrnfähigkeit im Geschäftsbereich des Bundesministeriums für Arbeit und Soziales wird beschlossen:</span></div><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"17\">Der Vorstand überträgt dem Hauptgeschäftsführer / der Hauptgeschäftsführerin die Befugnisse der obersten Dienstbehörde im Sinne des Bundesdisziplinargesetzes bis einschließlich der Besoldungsgruppe A14, und ab der Besoldungsgruppe A15 soweit ein Verweis, eine Geldbuße oder eine Gehaltskürzung in Betracht kommt. Dies gilt nicht für die Befugnis in disziplinarischen Angelegenheiten des Hauptgeschäftsführers / der Hauptgeschäftsführerin und seiner / ihrer Stellvertretung.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:36\" data-da=\"{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025BJNE000300000&quot;}</small><div data-dn=\"metadaten:37\" data-da=\"{}\"><div data-dn=\"jurabk:38\" data-da=\"{}\"><span data-dl=\"19\">VBGÜbertrAnO</span></div><div data-dn=\"enbez:39\" data-da=\"{}\"><span data-dl=\"20\">II.</span></div><div data-dn=\"titel:40\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"21\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:41\" data-da=\"{}\"><div data-dn=\"text:42\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:43\" data-da=\"{}\"><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"22\">Die vorstehende Anordnung tritt am Tage nach ihrer Bekanntmachung in Kraft.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:45\" data-da=\"{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175309&quot;,&quot;doknr&quot;:&quot;BJNR0DA0B0025BJNE000400000&quot;}</small><div data-dn=\"metadaten:46\" data-da=\"{}\"><div data-dn=\"jurabk:47\" data-da=\"{}\"><span data-dl=\"24\">VBGÜbertrAnO</span></div><div data-dn=\"enbez:48\" data-da=\"{}\"><span data-dl=\"25\">Schlussformel</span></div></div><div data-dn=\"textdaten:49\" data-da=\"{}\"><div data-dn=\"text:50\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:51\" data-da=\"{}\"><div data-dn=\"P:52\" data-da=\"{}\"><span data-dn=\"SP:53\" data-da=\"{}\"><span data-dl=\"26\">Verwaltungs-Berufsgenossenschaft (VBG)</span></span><div data-dn=\"BR:54\" data-da=\"{}\"></div><span data-dn=\"SP:55\" data-da=\"{}\"><span data-dl=\"27\">Der Vorsitzende des Vorstands</span></span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "VBGÜbertrAnO",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "2023-06-01",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl. I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "2025, Nr. 218, 2",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Anordnung über die Übertragung von Befugnissen auf dem Gebiet des Disziplinarrechts im Bereich der Verwaltungs-Berufsgenossenschaft (VBG)",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 8,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 9,
+      "text": "VBGÜbertrAnO",
+      "sourceParentNode": "jurabk:20",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 10,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:21",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "Auf Grund des § 83 Absatz 1 des Bundesdisziplinargesetzes vom 9. Juli 2001 (BGBl. I S. 1510) in Verbindung mit § 1 Nummer 7 der Verordnung zur Durchführung des Bundesdisziplinargesetzes bei den bundesunmittelbaren Körperschaften mit Dienstherrnfähigkeit im Geschäftsbereich des Bundesministeriums für Arbeit und Soziales vom 13. Juli 2006 (BGBl. I S. 1584) wird folgende Anordnung erlassen:",
+      "sourceParentNode": "P:25",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 13,
+      "text": "VBGÜbertrAnO",
+      "sourceParentNode": "jurabk:28",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 14,
+      "text": "I.",
+      "sourceParentNode": "enbez:29",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "Übertragung von Befugnissen",
+      "sourceParentNode": "titel:30",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "Gemäß § 1 Nummer 7 der Verordnung zur Durchführung des Bundesdisziplinargesetzes bei den bundesunmittelbaren Körperschaften mit Dienstherrnfähigkeit im Geschäftsbereich des Bundesministeriums für Arbeit und Soziales wird beschlossen:",
+      "sourceParentNode": "P:34",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "Der Vorstand überträgt dem Hauptgeschäftsführer / der Hauptgeschäftsführerin die Befugnisse der obersten Dienstbehörde im Sinne des Bundesdisziplinargesetzes bis einschließlich der Besoldungsgruppe A14, und ab der Besoldungsgruppe A15 soweit ein Verweis, eine Geldbuße oder eine Gehaltskürzung in Betracht kommt. Dies gilt nicht für die Befugnis in disziplinarischen Angelegenheiten des Hauptgeschäftsführers / der Hauptgeschäftsführerin und seiner / ihrer Stellvertretung.",
+      "sourceParentNode": "P:35",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 19,
+      "text": "VBGÜbertrAnO",
+      "sourceParentNode": "jurabk:38",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 20,
+      "text": "II.",
+      "sourceParentNode": "enbez:39",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "Inkrafttreten",
+      "sourceParentNode": "titel:40",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "Die vorstehende Anordnung tritt am Tage nach ihrer Bekanntmachung in Kraft.",
+      "sourceParentNode": "P:44",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 24,
+      "text": "VBGÜbertrAnO",
+      "sourceParentNode": "jurabk:47",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 25,
+      "text": "Schlussformel",
+      "sourceParentNode": "enbez:48",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "Verwaltungs-Berufsgenossenschaft (VBG)",
+      "sourceParentNode": "SP:53",
+      "sourceParentTag": "SP",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "Der Vorsitzende des Vorstands",
+      "sourceParentNode": "SP:55",
+      "sourceParentTag": "SP",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 28,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "8853a7150507ac8207dad5ba9232a53c32133feac296745d8e4331770ab8225a",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated law,ordinance,governmental decree/decision/notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation; source execution/build/retrieval facts do not certify commencement or present force. Editorial annotations,external files,referenced private standards,figures,tables,formulas and individually reviewed compound pre layouts excluded with source-position notices. Exact own governmental administrative delegation or historical DDR regulatory order,not merely a cited parent law or licence for independent private materials.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T21:12:24.154604+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T21:12:25.004494+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-vbg-bertrano-20260506175309-8853a7150507.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "8d4ffb91c4778a4cccf7fd6c2360b4bceaf352a776565da660766edcd43b0278",
+    "rawSourceXmlSha256": "8853a7150507ac8207dad5ba9232a53c32133feac296745d8e4331770ab8225a",
+    "sourceTreeSha256": "3eafb61fd6a2aad95c56db6cdbc03bf42f86f62502f6ada0180057d13d944198",
+    "retainedLeafSequenceSha256": "9acee807ab2227c61fa46c251acf9149eee8b65ef03b0dd41fa5db7ab21e5bb4",
+    "retainedTextSha256": "059c01b6c7f30d2ea351a9759fefa59e07557b74dedbd35b94772ba8dff9bc52",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch173-private-de-gii-vbg-bertrano-20260506175309-8853a7150507/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 13
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-vbg-bertrano-20260506175309-8853a7150507.html",
+    "httpStatus": 200,
+    "entitySha256": "6a0a510b27eb1d3cbad663950f5c6ad91101c6f2c6cb69b37bd6aec25110e392",
+    "originEquivalentSha256": "aff4e265a3baeeb2ee1143bdeed7f1ac4f8cd87cbc7ddd4942cb3bd7079882fb",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T08:18:29.492642+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

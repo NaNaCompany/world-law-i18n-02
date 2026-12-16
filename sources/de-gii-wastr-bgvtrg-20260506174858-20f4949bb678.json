@@ -1,0 +1,351 @@
+{
+  "document": {
+    "id": "de-gii-wastr-bgvtrg-20260506174858-20f4949bb678",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-03",
+    "documentLanguage": "de",
+    "title": "Gesetz über den Staatsvertrag betreffend den Übergang der Wasserstraßen\nvon den Ländern auf das Reich (Anhang zum Gesetz über die vermögensrechtlichen\nVerhältnisse der Bundeswasserstraßen)",
+    "inventoryTitle": "Gesetz über den Staatsvertrag betreffend den Übergang der Wasserstraßen von den Ländern auf das Reich (Anhang zum Gesetz über die vermögensrechtlichen Verhältnisse der Bundeswasserstraßen)",
+    "kind": "act",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR009610921",
+    "sourceSlug": "wastr_bgvtrg",
+    "revisionIdentifier": "BJNR009610921_20260506174858_20f4949bb678",
+    "sourcePage": "https://www.gesetze-im-internet.de/wastr_bgvtrg/",
+    "sourceData": "https://www.gesetze-im-internet.de/wastr_bgvtrg/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "20f4949bb678cb1f420099a5cd15afd1a0c0735d437140126f92f4ba306ac99b",
+    "archiveSha256": "549b474c78419c9a868fabfcc89adf93d7704ad4bc6ff3ca1cf49e370a65a822",
+    "retrievedAt": "2026-12-13T22:56:34.843238+00:00",
+    "scopeAsOf": "2026-12-13T22:56:34.843238+00:00",
+    "originalExecutionDate": "1921-07-29",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506174858",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506174858; retrieved 2026-12-13T22:56:34.843238+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "20f4949bb678cb1f420099a5cd15afd1a0c0735d437140126f92f4ba306ac99b",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only own officially promulgated governmental law,ordinance,decree,decision/notice and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation. Execution,signature,governmental consent,source XML build/retrieval and commencement are distinct facts;present force not certified. Editorial annotations,external files,referenced private standards,figures,tables,formulas and reviewed compound pre layouts excluded at their source positions.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T22:57:43.157342+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T22:57:43.993160+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/wastr_bgvtrg/",
+        "sourceNode": 13,
+        "subtreeSha256": "6ff5a1051c1f0efadd95bcc204868d9f2bde05702ff449bec46fb3860cf9ad13"
+      }
+    ],
+    "textSha256": "0f190c99a4088a48cfe22f8131a4d2c1d6d47e65c98b7b2a62c76dc26ff0a3cb",
+    "characters": 1472,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "503d4f017d17fd1c9577c14ddeaaed9e7699710bd895c25d6d42c95cc18c064e",
+      "sourceLeafSequenceSha256": "3553efe007bd472f55daab59278daf36067558d6377abc8e0cd8a6768b5dfaa9",
+      "retainedLeafSequenceSha256": "8906d34e93f2675a1ad5a7366e64f401d247c7d1dec22ce84a78a45bf481a574",
+      "sourceTreeSha256": "83dfdd3cdcfee4e401ec35ab6da3ae14410310f7362087ee6488df059aa0b3b5",
+      "textSha256": "0f190c99a4088a48cfe22f8131a4d2c1d6d47e65c98b7b2a62c76dc26ff0a3cb",
+      "characters": 1472,
+      "sourceLeafCount": 19,
+      "retainedLeafCount": 13,
+      "sourceNodeCount": 33,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 2,
+        "metadaten": 2,
+        "jurabk": 2,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 2,
+        "text": 2,
+        "Content": 3,
+        "P": 5,
+        "fussnoten": 1,
+        "SP": 1,
+        "BR": 6,
+        "enbez": 1
+      }
+    },
+    "localPath": "world-laws/de-gii-wastr-bgvtrg-20260506174858-20f4949bb678.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-wastr-bgvtrg-20260506174858-20f4949bb678.html",
+    "editionIntent": "new-law",
+    "norms": 2,
+    "projection": {
+      "retainedLeaves": 13,
+      "retainedNodes": 24,
+      "outermostOmissions": 1,
+      "sourceLeaves": 19,
+      "sourceNodes": 33
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "wastr_bgvtrg",
+      "title": "Gesetz über den Staatsvertrag betreffend den Übergang der Wasserstraßen\nvon den Ländern auf das Reich (Anhang zum Gesetz über die vermögensrechtlichen\nVerhältnisse der Bundeswasserstraßen)",
+      "sourceSha256": "20f4949bb678cb1f420099a5cd15afd1a0c0735d437140126f92f4ba306ac99b",
+      "kind": "act",
+      "method": "Actual own official form/promulgation and source-bound operative issuing/dated consent/approval/publication for each exception.",
+      "evidence": [
+        {
+          "sourceSlug": "wastr_bgvtrg",
+          "sourceSha256": "20f4949bb678cb1f420099a5cd15afd1a0c0735d437140126f92f4ba306ac99b",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Gesetz über den Staatsvertrag betreffend den Übergang der Wasserstraßen\nvon den Ländern auf das Reich (Anhang zum Gesetz über die vermögensrechtlichen\nVerhältnisse der Bundeswasserstraßen)",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "RGBl",
+              "citation": "1921, 961"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual own promulgation,not a merely cited parent instrument. Body independently projected;missing or policy-excluded bodies differentiated separately."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "RGBl",
+          "citation": "1921, 961"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only own officially promulgated governmental law,ordinance,decree,decision/notice and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation. Execution,signature,governmental consent,source XML build/retrieval and commencement are distinct facts;present force not certified. Editorial annotations,external files,referenced private standards,figures,tables,formulas and reviewed compound pre layouts excluded at their source positions.",
+      "factualHeadingNotice": null,
+      "partialHistoricalSourceNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1229,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 1075,
+    "retainedStatutoryBodySha256": "df2801a27ca9fc99502bdd31ae57068d1f066eccf590b501c2fac769d3f7960c",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-wastr-bgvtrg-20260506174858-20f4949bb678.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "43de64a9e4f6c80ffb1b5b23f28e98bb0af055ee",
+  "sourceHtmlSha256": "5a4df4302010511630ed9d3b80bd59eb71a7d1396bf6bb0a569b074dad40bfd8",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">act</p><h1>Gesetz über den Staatsvertrag betreffend den Übergang der Wasserstraßen&#10;von den Ländern auf das Reich (Anhang zum Gesetz über die vermögensrechtlichen&#10;Verhältnisse der Bundeswasserstraßen)</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506174858; retrieved 2026-12-13T22:56:34.843238+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/wastr_bgvtrg/\">Official source</a></dd><dt>Edition</dt><dd>BJNR009610921_20260506174858_20f4949bb678</dd><dt>XML build date</dt><dd>20260506174858</dd><dt>Retrieved</dt><dd>2026-12-13T22:56:34.843238+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1921-07-29</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>20f4949bb678cb1f420099a5cd15afd1a0c0735d437140126f92f4ba306ac99b</dd><dt>Retained text SHA-256</dt><dd>0f190c99a4088a48cfe22f8131a4d2c1d6d47e65c98b7b2a62c76dc26ff0a3cb</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506174858&quot;,&quot;doknr&quot;:&quot;BJNR009610921&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174858&quot;,&quot;doknr&quot;:&quot;BJNR009610921&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506174858&quot;,&quot;doknr&quot;:&quot;BJNR009610921&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174858&quot;,&quot;doknr&quot;:&quot;BJNR009610921&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">WaStrÜbgVtrG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1921-07-29</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">RGBl</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1921, 961</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz über den Staatsvertrag betreffend den Übergang der Wasserstraßen&#10;von den Ländern auf das Reich (Anhang zum Gesetz über die vermögensrechtlichen&#10;Verhältnisse der Bundeswasserstraßen)</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wastr_bgvtrg/\">Official source</a></aside></div></div><span data-dl=\"11\">&#10;</span><div data-dn=\"norm:22\" data-da=\"{&quot;builddate&quot;:&quot;20260506174858&quot;,&quot;doknr&quot;:&quot;BJNR009610921BJNE000100308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174858&quot;,&quot;doknr&quot;:&quot;BJNR009610921BJNE000100308&quot;}</small><div data-dn=\"metadaten:23\" data-da=\"{}\"><div data-dn=\"jurabk:24\" data-da=\"{}\"><span data-dl=\"12\">WaStrÜbgVtrG</span></div><div data-dn=\"enbez:25\" data-da=\"{}\"><span data-dl=\"13\">(XXXX)</span></div></div><div data-dn=\"textdaten:26\" data-da=\"{}\"><div data-dn=\"text:27\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:28\" data-da=\"{}\"><div data-dn=\"P:29\" data-da=\"{}\"><span data-dl=\"14\">Der Reichstag hat das folgende Gesetz beschlossen, das mit Zustimmung des Reichsrats hiermit verkündet wird: </span><div data-dn=\"BR:30\" data-da=\"{}\"></div><span data-dl=\"15\">Der nachfolgende Staatsvertrag über den Übergang der Wasserstraßen von den Ländern auf das Reich wird genehmigt und tritt - unbeschadet seiner Eigenschaft als Vertrag - mit Wirkung vom 1. April 1921 als Gesetz in Kraft.</span><div data-dn=\"BR:31\" data-da=\"{}\"></div><span data-dl=\"16\">Die Behörden der Länder sind verpflichtet, dem Rechnungshof des Deutschen Reichs zum Zwecke der Prüfung der Rechnungen über die Verwaltung ihrer auf das Reich übergegangenen Wasserstraßen jede Auskunft zu erteilen und alle Unterlagen vorzulegen sowie für die Erledigung der Erinnerungen des Rechnungshofs Sorge zu tragen. Die Art und Durchführung der Rechnungsprüfung bleibt der Vereinbarung zwischen dem Reiche und den Ländern vorbehalten.</span><div data-dn=\"BR:32\" data-da=\"{}\"></div><span data-dl=\"17\">Die Reichsregierung wird ermächtigt, wegen Ausführung schwebender Wasserstraßenpläne mit den beteiligten Landesregierungen Verträge vorbehaltlich der Bereitstellung der erforderlichen Geldmittel durch den Reichshaushaltsplan abzuschließen. Sie wird gleichzeitig ermächtigt, für Schuldverschreibungen von gemischtwirtschaftlichen Unternehmungen, welche zur Ausführung der Wasserstraßenpläne unter Beteiligung des Reichs gebildet werden, Bürgschaft zu übernehmen.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506174858&quot;,&quot;doknr&quot;:&quot;BJNR009610921&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174858&quot;,&quot;doknr&quot;:&quot;BJNR009610921&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506174858&quot;,&quot;doknr&quot;:&quot;BJNR009610921&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174858&quot;,&quot;doknr&quot;:&quot;BJNR009610921&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">WaStrÜbgVtrG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1921-07-29</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">RGBl</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1921, 961</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz über den Staatsvertrag betreffend den Übergang der Wasserstraßen&#10;von den Ländern auf das Reich (Anhang zum Gesetz über die vermögensrechtlichen&#10;Verhältnisse der Bundeswasserstraßen)</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wastr_bgvtrg/\">Official source</a></aside></div></div><span data-dl=\"11\">&#10;</span><div data-dn=\"norm:22\" data-da=\"{&quot;builddate&quot;:&quot;20260506174858&quot;,&quot;doknr&quot;:&quot;BJNR009610921BJNE000100308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174858&quot;,&quot;doknr&quot;:&quot;BJNR009610921BJNE000100308&quot;}</small><div data-dn=\"metadaten:23\" data-da=\"{}\"><div data-dn=\"jurabk:24\" data-da=\"{}\"><span data-dl=\"12\">WaStrÜbgVtrG</span></div><div data-dn=\"enbez:25\" data-da=\"{}\"><span data-dl=\"13\">(XXXX)</span></div></div><div data-dn=\"textdaten:26\" data-da=\"{}\"><div data-dn=\"text:27\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:28\" data-da=\"{}\"><div data-dn=\"P:29\" data-da=\"{}\"><span data-dl=\"14\">Der Reichstag hat das folgende Gesetz beschlossen, das mit Zustimmung des Reichsrats hiermit verkündet wird: </span><div data-dn=\"BR:30\" data-da=\"{}\"></div><span data-dl=\"15\">Der nachfolgende Staatsvertrag über den Übergang der Wasserstraßen von den Ländern auf das Reich wird genehmigt und tritt - unbeschadet seiner Eigenschaft als Vertrag - mit Wirkung vom 1. April 1921 als Gesetz in Kraft.</span><div data-dn=\"BR:31\" data-da=\"{}\"></div><span data-dl=\"16\">Die Behörden der Länder sind verpflichtet, dem Rechnungshof des Deutschen Reichs zum Zwecke der Prüfung der Rechnungen über die Verwaltung ihrer auf das Reich übergegangenen Wasserstraßen jede Auskunft zu erteilen und alle Unterlagen vorzulegen sowie für die Erledigung der Erinnerungen des Rechnungshofs Sorge zu tragen. Die Art und Durchführung der Rechnungsprüfung bleibt der Vereinbarung zwischen dem Reiche und den Ländern vorbehalten.</span><div data-dn=\"BR:32\" data-da=\"{}\"></div><span data-dl=\"17\">Die Reichsregierung wird ermächtigt, wegen Ausführung schwebender Wasserstraßenpläne mit den beteiligten Landesregierungen Verträge vorbehaltlich der Bereitstellung der erforderlichen Geldmittel durch den Reichshaushaltsplan abzuschließen. Sie wird gleichzeitig ermächtigt, für Schuldverschreibungen von gemischtwirtschaftlichen Unternehmungen, welche zur Ausführung der Wasserstraßenpläne unter Beteiligung des Reichs gebildet werden, Bürgschaft zu übernehmen.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506174858&quot;,&quot;doknr&quot;:&quot;BJNR009610921&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174858&quot;,&quot;doknr&quot;:&quot;BJNR009610921&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506174858&quot;,&quot;doknr&quot;:&quot;BJNR009610921&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174858&quot;,&quot;doknr&quot;:&quot;BJNR009610921&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">WaStrÜbgVtrG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1921-07-29</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">RGBl</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1921, 961</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz über den Staatsvertrag betreffend den Übergang der Wasserstraßen&#10;von den Ländern auf das Reich (Anhang zum Gesetz über die vermögensrechtlichen&#10;Verhältnisse der Bundeswasserstraßen)</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wastr_bgvtrg/\">Official source</a></aside></div></div><span data-dl=\"11\">&#10;</span><div data-dn=\"norm:22\" data-da=\"{&quot;builddate&quot;:&quot;20260506174858&quot;,&quot;doknr&quot;:&quot;BJNR009610921BJNE000100308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174858&quot;,&quot;doknr&quot;:&quot;BJNR009610921BJNE000100308&quot;}</small><div data-dn=\"metadaten:23\" data-da=\"{}\"><div data-dn=\"jurabk:24\" data-da=\"{}\"><span data-dl=\"12\">WaStrÜbgVtrG</span></div><div data-dn=\"enbez:25\" data-da=\"{}\"><span data-dl=\"13\">(XXXX)</span></div></div><div data-dn=\"textdaten:26\" data-da=\"{}\"><div data-dn=\"text:27\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:28\" data-da=\"{}\"><div data-dn=\"P:29\" data-da=\"{}\"><span data-dl=\"14\">Der Reichstag hat das folgende Gesetz beschlossen, das mit Zustimmung des Reichsrats hiermit verkündet wird: </span><div data-dn=\"BR:30\" data-da=\"{}\"></div><span data-dl=\"15\">Der nachfolgende Staatsvertrag über den Übergang der Wasserstraßen von den Ländern auf das Reich wird genehmigt und tritt - unbeschadet seiner Eigenschaft als Vertrag - mit Wirkung vom 1. April 1921 als Gesetz in Kraft.</span><div data-dn=\"BR:31\" data-da=\"{}\"></div><span data-dl=\"16\">Die Behörden der Länder sind verpflichtet, dem Rechnungshof des Deutschen Reichs zum Zwecke der Prüfung der Rechnungen über die Verwaltung ihrer auf das Reich übergegangenen Wasserstraßen jede Auskunft zu erteilen und alle Unterlagen vorzulegen sowie für die Erledigung der Erinnerungen des Rechnungshofs Sorge zu tragen. Die Art und Durchführung der Rechnungsprüfung bleibt der Vereinbarung zwischen dem Reiche und den Ländern vorbehalten.</span><div data-dn=\"BR:32\" data-da=\"{}\"></div><span data-dl=\"17\">Die Reichsregierung wird ermächtigt, wegen Ausführung schwebender Wasserstraßenpläne mit den beteiligten Landesregierungen Verträge vorbehaltlich der Bereitstellung der erforderlichen Geldmittel durch den Reichshaushaltsplan abzuschließen. Sie wird gleichzeitig ermächtigt, für Schuldverschreibungen von gemischtwirtschaftlichen Unternehmungen, welche zur Ausführung der Wasserstraßenpläne unter Beteiligung des Reichs gebildet werden, Bürgschaft zu übernehmen.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "WaStrÜbgVtrG",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1921-07-29",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "RGBl",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1921, 961",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Gesetz über den Staatsvertrag betreffend den Übergang der Wasserstraßen\nvon den Ländern auf das Reich (Anhang zum Gesetz über die vermögensrechtlichen\nVerhältnisse der Bundeswasserstraßen)",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 12,
+      "text": "WaStrÜbgVtrG",
+      "sourceParentNode": "jurabk:24",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 13,
+      "text": "(XXXX)",
+      "sourceParentNode": "enbez:25",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "Der Reichstag hat das folgende Gesetz beschlossen, das mit Zustimmung des Reichsrats hiermit verkündet wird: ",
+      "sourceParentNode": "P:29",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "Der nachfolgende Staatsvertrag über den Übergang der Wasserstraßen von den Ländern auf das Reich wird genehmigt und tritt - unbeschadet seiner Eigenschaft als Vertrag - mit Wirkung vom 1. April 1921 als Gesetz in Kraft.",
+      "sourceParentNode": "P:29",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "Die Behörden der Länder sind verpflichtet, dem Rechnungshof des Deutschen Reichs zum Zwecke der Prüfung der Rechnungen über die Verwaltung ihrer auf das Reich übergegangenen Wasserstraßen jede Auskunft zu erteilen und alle Unterlagen vorzulegen sowie für die Erledigung der Erinnerungen des Rechnungshofs Sorge zu tragen. Die Art und Durchführung der Rechnungsprüfung bleibt der Vereinbarung zwischen dem Reiche und den Ländern vorbehalten.",
+      "sourceParentNode": "P:29",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "Die Reichsregierung wird ermächtigt, wegen Ausführung schwebender Wasserstraßenpläne mit den beteiligten Landesregierungen Verträge vorbehaltlich der Bereitstellung der erforderlichen Geldmittel durch den Reichshaushaltsplan abzuschließen. Sie wird gleichzeitig ermächtigt, für Schuldverschreibungen von gemischtwirtschaftlichen Unternehmungen, welche zur Ausführung der Wasserstraßenpläne unter Beteiligung des Reichs gebildet werden, Bürgschaft zu übernehmen.",
+      "sourceParentNode": "P:29",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "20f4949bb678cb1f420099a5cd15afd1a0c0735d437140126f92f4ba306ac99b",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated governmental law,ordinance,decree,decision/notice and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation. Execution,signature,governmental consent,source XML build/retrieval and commencement are distinct facts;present force not certified. Editorial annotations,external files,referenced private standards,figures,tables,formulas and reviewed compound pre layouts excluded at their source positions.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T22:57:43.157342+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T22:57:43.993160+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-wastr-bgvtrg-20260506174858-20f4949bb678.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "503d4f017d17fd1c9577c14ddeaaed9e7699710bd895c25d6d42c95cc18c064e",
+    "rawSourceXmlSha256": "20f4949bb678cb1f420099a5cd15afd1a0c0735d437140126f92f4ba306ac99b",
+    "sourceTreeSha256": "83dfdd3cdcfee4e401ec35ab6da3ae14410310f7362087ee6488df059aa0b3b5",
+    "retainedLeafSequenceSha256": "8906d34e93f2675a1ad5a7366e64f401d247c7d1dec22ce84a78a45bf481a574",
+    "retainedTextSha256": "0f190c99a4088a48cfe22f8131a4d2c1d6d47e65c98b7b2a62c76dc26ff0a3cb",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch173-private-de-gii-wastr-bgvtrg-20260506174858-20f4949bb678/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 6
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-wastr-bgvtrg-20260506174858-20f4949bb678.html",
+    "httpStatus": 200,
+    "entitySha256": "9c72719c46a4eb9dd864f3e29402ce0cb2ea3709e687320ddbc5cb059f500d37",
+    "originEquivalentSha256": "5a4df4302010511630ed9d3b80bd59eb71a7d1396bf6bb0a569b074dad40bfd8",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T08:18:00.299998+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

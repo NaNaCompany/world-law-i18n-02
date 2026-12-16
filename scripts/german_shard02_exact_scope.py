@@ -1,4 +1,4 @@
-# Twelve exactly bound groups. Unknown sources receive no new preservation permission.
+# Fourteen exactly bound groups. Unknown sources receive no new preservation permission.
 import collections,re
 import german_shard02_authority_allowances_historical_scope as authority
 import german_shard02_transitions_authorities_consent_scope as transitions
@@ -12,9 +12,11 @@ import german_shard02_historical_duties_tax_treaty_scope as historical_169
 import german_shard02_historical_claims_names_capital_scope as historical_170
 import german_shard02_historical_delegations_treaties_coins_scope as historical_171
 import german_shard02_historical_offices_boundaries_coins_scope as historical_172
-MODULES=(authority,transitions,history,jurisdictions,administrative,fiscal,historical_new,calendar_new,historical_169,historical_170,historical_171,historical_172)
+import german_shard02_group173_historical_transitions_jurisdictions_scope as historical_173
+import german_shard02_group174_historical_pensions_publications_coins_scope as historical_174
+MODULES=(authority,transitions,history,jurisdictions,administrative,fiscal,historical_new,calendar_new,historical_169,historical_170,historical_171,historical_172,historical_173,historical_174)
 SCOPE=set().union(*(set(m.BIND) for m in MODULES))
-assert len(SCOPE)==288 and sum(len(m.BIND) for m in MODULES)==288
+assert len(SCOPE)==336 and sum(len(m.BIND) for m in MODULES)==336
 
 def selected(source,mapping,lang):
  sid=mapping['sourceId'];assert sid in SCOPE
@@ -34,7 +36,7 @@ def preserved_reviewed_nonlexical(source,mapping,lang,values):
  module=selected(source,mapping,lang);module.integrity(source,mapping,lang,values)
  out=module.preserved_historical_address_contact_facts(source,mapping,lang,values)
  if module is transitions:out.update(module.preserved_already_target_language_fragments(source,mapping,lang,values))
- if module in (jurisdictions,fiscal,historical_new,calendar_new,historical_169,historical_170,historical_171,historical_172):out.update(module.preserved_reviewed_nonlexical_fragments(source,mapping,lang,values))
+ if module in (jurisdictions,fiscal,historical_new,calendar_new,historical_169,historical_170,historical_171,historical_172,historical_173,historical_174):out.update(module.preserved_reviewed_nonlexical_fragments(source,mapping,lang,values))
  pos={str(x['id']):i for i,x in enumerate(source['leaves'])}
  for key,value in mapping['preservedNumericListLabels'].items():
   if re.fullmatch(r'[IVXLCDM]+\.',value):

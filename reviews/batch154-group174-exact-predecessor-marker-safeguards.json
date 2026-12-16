@@ -1,0 +1,39 @@
+{
+  "selectedPrivateModuleBoundToExistingNonlexicalInterfaceBranchOnlyForCompatibilityTest": true,
+  "productionNewScopeRegistrationStillPending": true,
+  "passed": true,
+  "verifiedAt": "2026-12-16T11:22:06.575597+00:00",
+  "scopeModuleSha256": "f646339dbb1a97feeea0a3de92f0960966a353d433581ad80995a9a2c3f3994b",
+  "sourceCases": 24,
+  "actualTargetMappings": 192,
+  "positiveChecks": {
+    "existingOmissionLabelSetCoveredWithoutNewTagPermission": 192,
+    "onlyExactBoundNonlexicalPermissionChecks": 192,
+    "exactSourceClassificationCodeOccurrencesNotNewWording": 8,
+    "publishedDispatcherExactRomanLabelOccurrences": 48,
+    "exactStructuralNumericRomanOrPlaceholderOccurrencesNotNewWording": 312,
+    "predecessorSourceNoExtraPermissionChecks": 5368,
+    "predecessorSourceNoHistoricalEllipsisPermissionChecks": 1342
+  },
+  "negativeChecks": {
+    "exact-bound-nonlexical-marker-corruption": 312,
+    "predecessor-or-pending-sibling-source-not-admitted-to-new-scope": 1342
+  },
+  "totalRejections": 1654,
+  "protectedPredecessorAndSiblingSourceIdsNotAdmitted": 1342,
+  "publicPredecessorSourceIdsNotAdmitted": 1318,
+  "pendingSiblingSourceIdsNotAdmitted": 24,
+  "predecessorSourceIdSetSha256": "d1e3aa5e70402024bea17fa8ebed2d032dc5743769d9ae39cae0216ecf37eb60",
+  "publishedInterfaceSourceCommit": "5f3b91d986fd0582e450d4fd3c1a110f90aa8443",
+  "publishedBuilderSha256": "e5e4398bf300d619bc0a5f082894b65dc2aec824e91358dd69883e1cf36e850f",
+  "publishedDispatcherSha256": "e23d4e322ffd040cf5f49183b95a999d7bbcbe53f831bed9610fda77510f499f",
+  "publishedMarkerAssertionSha256": "84f215eeaf921f7435d7e5a3fdc9476d69cacd250e6b130cf461977d4f222e32",
+  "publishedRomanDispatcherFunctionSha256": "62fe094206c28bac85fd7a39b69efb7331168a6d1b7dcebac75a7abd73c4a5e9",
+  "interfaceTestMeaning": "Evaluate only exact published builder marker assertion and exact dispatcher Roman-label function against private bound source/mapping data; do not execute builder or alter production scope.",
+  "allSourceAndMappingInputBytesUnchanged": true,
+  "newGenericCopyOrOmissionTagPermissions": 0,
+  "newSourceExclusions": 0,
+  "repositoryWrites": 0,
+  "sharedWrites": 0,
+  "newPublicCompletedTranslations": 0
+}
