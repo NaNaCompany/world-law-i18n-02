@@ -1,0 +1,504 @@
+{
+  "document": {
+    "id": "de-gii-bmptamtsbezano-20260506175000-ab0c5933b42d",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Anordnung des Bundesministers für Post und Telekommunikation über\ndie Festsetzung von Amtsbezeichnungen",
+    "inventoryTitle": "Anordnung des Bundesministers für Post und Telekommunikation über die Festsetzung von Amtsbezeichnungen",
+    "kind": "official-decree",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR017820989",
+    "sourceSlug": "bmptamtsbezano",
+    "revisionIdentifier": "BJNR017820989_20260506175000_ab0c5933b42d",
+    "sourcePage": "https://www.gesetze-im-internet.de/bmptamtsbezano/",
+    "sourceData": "https://www.gesetze-im-internet.de/bmptamtsbezano/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "ab0c5933b42d5638a7878f7f8e98f908a167d24da215a5ba9bc3d4b0844f20cc",
+    "archiveSha256": "8e2fb145f9b13a4fb47bf7827de1e01c68915c9440807b259e84f0b7cdec36a1",
+    "retrievedAt": "2026-12-13T13:46:43.210778+00:00",
+    "scopeAsOf": "2026-12-13T13:46:43.210778+00:00",
+    "originalExecutionDate": "1989-09-19",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175000",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175000; retrieved 2026-12-13T13:46:43.210778+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "ab0c5933b42d5638a7878f7f8e98f908a167d24da215a5ba9bc3d4b0844f20cc",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gg/art_40.html",
+          "sha256": "1338063a7a75ce4fd8487c84e927ab0c4c2ace7ce7a595eb3df371cf7f1c2afd",
+          "retrievedAt": "2026-12-13T13:53:08.463842+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gg/art_52.html",
+          "sha256": "60730ae4768676c8978acc64c198469aecac62d823c3e85c6bcf54265844c972",
+          "retrievedAt": "2026-12-13T13:53:09.305328+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/bverfgg/__1.html",
+          "sha256": "56cbecd5e926acd93a033a70a2e1e391326da4e7395164a4e910e995b5560e0e",
+          "retrievedAt": "2026-12-13T13:53:10.159789+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/btgo_2025/",
+          "sha256": "9f7539aae0664ef886d5135dfae2c45b70a9b215b2384941f20bb82005a3757e",
+          "retrievedAt": "2026-12-13T13:53:11.031384+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T13:53:11.890388+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T13:53:12.747040+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/bmptamtsbezano/",
+        "sourceNode": 13,
+        "subtreeSha256": "961dfdbe6ee6cc1154826b28b638b9be4240a4e5c7c114c97e95a48c43250c9a"
+      }
+    ],
+    "textSha256": "52c144e431530b275d6e8a29e5816aa63c46fc727d0efdf08990debb341c330f",
+    "characters": 1071,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "e8a2336377f2d2d0fbc1fc063330ac8d2fc4ba1f09ebfb75c0d12e7206c09f3f",
+      "sourceLeafSequenceSha256": "6a08807ea4c563b069cfc234f12b6a8ee30789e240c6acb305f27d0e24441f97",
+      "retainedLeafSequenceSha256": "81855d42afc7734ac2927590829d3eafe4a122d364fc0f79c4a1e7c0db53078f",
+      "sourceTreeSha256": "5eeea9439bad80b7910973817a879c6bb453af740949674e20a0fb94d6a72783",
+      "textSha256": "52c144e431530b275d6e8a29e5816aa63c46fc727d0efdf08990debb341c330f",
+      "characters": 1071,
+      "sourceLeafCount": 29,
+      "retainedLeafCount": 28,
+      "sourceNodeCount": 44,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 2,
+        "metadaten": 2,
+        "jurabk": 2,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 2,
+        "text": 2,
+        "Content": 3,
+        "P": 3,
+        "fussnoten": 1,
+        "enbez": 1,
+        "BR": 19,
+        "SP": 1
+      }
+    },
+    "localPath": "world-laws/de-gii-bmptamtsbezano-20260506175000-ab0c5933b42d.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bmptamtsbezano-20260506175000-ab0c5933b42d.html",
+    "editionIntent": "new-law",
+    "norms": 2,
+    "projection": {
+      "retainedLeaves": 28,
+      "retainedNodes": 41,
+      "outermostOmissions": 1,
+      "sourceLeaves": 29,
+      "sourceNodes": 44
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "bmptamtsbezano",
+      "title": "Anordnung des Bundesministers für Post und Telekommunikation über\ndie Festsetzung von Amtsbezeichnungen",
+      "sourceSha256": "ab0c5933b42d5638a7878f7f8e98f908a167d24da215a5ba9bc3d4b0844f20cc",
+      "kind": "official-decree",
+      "method": "Reviewed actual instrument title, official promulgation citation, operative/adopting wording and constitutional/statutory authority where needed; not an API legal-type enumeration. Bibliographic-only exceptions cannot be promoted to normative full text.",
+      "evidence": [
+        {
+          "sourceSlug": "bmptamtsbezano",
+          "sourceSha256": "ab0c5933b42d5638a7878f7f8e98f908a167d24da215a5ba9bc3d4b0844f20cc",
+          "normIdentifier": "BJNR017820989BJNE000100308",
+          "normLabel": "(XXXX)",
+          "exactMarker": "setze ich",
+          "normTextSha256": "06b0f70c80a11041037c216be8c22e0be8a6a0dbad7005a72e2314b0679c9931"
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "1989, 1782"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 906,
+    "officialSourceExcerpt": false,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 803,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "retainedStatutoryBodySha256": "06b0f70c80a11041037c216be8c22e0be8a6a0dbad7005a72e2314b0679c9931",
+    "html": "world-laws/de-gii-bmptamtsbezano-20260506175000-ab0c5933b42d.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "b9974edccd706e093effda0f9c98e960c4ee6b4e",
+  "sourceHtmlSha256": "3da507f00dbf4e5001c078e295d1a7c7e56c314aadcea55870e7bf2ec6782d6f",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">official-decree</p><h1>Anordnung des Bundesministers für Post und Telekommunikation über&#10;die Festsetzung von Amtsbezeichnungen</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175000; retrieved 2026-12-13T13:46:43.210778+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/bmptamtsbezano/\">Official source</a></dd><dt>Edition</dt><dd>BJNR017820989_20260506175000_ab0c5933b42d</dd><dt>XML build date</dt><dd>20260506175000</dd><dt>Retrieved</dt><dd>2026-12-13T13:46:43.210778+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1989-09-19</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>ab0c5933b42d5638a7878f7f8e98f908a167d24da215a5ba9bc3d4b0844f20cc</dd><dt>Retained text SHA-256</dt><dd>52c144e431530b275d6e8a29e5816aa63c46fc727d0efdf08990debb341c330f</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175000&quot;,&quot;doknr&quot;:&quot;BJNR017820989&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175000&quot;,&quot;doknr&quot;:&quot;BJNR017820989&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175000&quot;,&quot;doknr&quot;:&quot;BJNR017820989&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175000&quot;,&quot;doknr&quot;:&quot;BJNR017820989&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BMPTAmtsbezAnO</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1989-09-19</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1989, 1782</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Anordnung des Bundesministers für Post und Telekommunikation über&#10;die Festsetzung von Amtsbezeichnungen</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bmptamtsbezano/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506175000&quot;,&quot;doknr&quot;:&quot;BJNR017820989BJNE000100308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175000&quot;,&quot;doknr&quot;:&quot;BJNR017820989BJNE000100308&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">BMPTAmtsbezAnO</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">(XXXX)</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Gemäß § 47 Abs. 3 Satz 2 des Postverfassungsgesetzes vom 8. Juni 1989 (BGBl. I S. 1026) setze ich folgende Amtsbezeichnungen fest: </span><div data-dn=\"BR:24\" data-da=\"{}\"></div><span data-dl=\"10\">Direktor bei der Generaldirektion POSTDIENST </span><div data-dn=\"BR:25\" data-da=\"{}\"></div><span data-dl=\"11\">- als Leiter eines Geschäftsbereichs </span><div data-dn=\"BR:26\" data-da=\"{}\"></div><span data-dl=\"12\">Direktor bei der Generaldirektion POSTBANK </span><div data-dn=\"BR:27\" data-da=\"{}\"></div><span data-dl=\"13\">- als Leiter eines Geschäftsbereichs </span><div data-dn=\"BR:28\" data-da=\"{}\"></div><span data-dl=\"14\">Direktor bei der Generaldirektion TELEKOM </span><div data-dn=\"BR:29\" data-da=\"{}\"></div><span data-dl=\"15\">- als Leiter eines Geschäftsbereichs </span><div data-dn=\"BR:30\" data-da=\"{}\"></div><span data-dl=\"16\">Präsident einer Oberpostdirektion </span><div data-dn=\"BR:31\" data-da=\"{}\"></div><span data-dl=\"17\">Vizepräsident einer Oberpostdirektion </span><div data-dn=\"BR:32\" data-da=\"{}\"></div><span data-dl=\"18\">Präsident der Landespostdirektion Berlin </span><div data-dn=\"BR:33\" data-da=\"{}\"></div><span data-dl=\"19\">Vizepräsident der Landespostdirektion Berlin </span><div data-dn=\"BR:34\" data-da=\"{}\"></div><span data-dl=\"20\">Präsident des Posttechnischen Zentralamtes </span><div data-dn=\"BR:35\" data-da=\"{}\"></div><span data-dl=\"21\">Vizepräsident des Posttechnischen Zentralamtes </span><div data-dn=\"BR:36\" data-da=\"{}\"></div><span data-dl=\"22\">Präsident des Fernmeldetechnischen Zentralamtes </span><div data-dn=\"BR:37\" data-da=\"{}\"></div><span data-dl=\"23\">Vizepräsident des Fernmeldetechnischen Zentralamtes </span><div data-dn=\"BR:38\" data-da=\"{}\"></div><span data-dl=\"24\">Präsident des Zentralamtes für Mobilfunk </span><div data-dn=\"BR:39\" data-da=\"{}\"></div><span data-dl=\"25\">Vizepräsident des Zentralamtes für Mobilfunk </span><div data-dn=\"BR:40\" data-da=\"{}\"></div><span data-dl=\"26\">Präsident des Sozialamtes der Deutschen Bundespost </span><div data-dn=\"BR:41\" data-da=\"{}\"></div><div data-dn=\"BR:42\" data-da=\"{}\"></div><span data-dn=\"SP:43\" data-da=\"{}\"><span data-dl=\"27\">Der Bundesminister für Post und Telekommunikation</span></span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175000&quot;,&quot;doknr&quot;:&quot;BJNR017820989&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175000&quot;,&quot;doknr&quot;:&quot;BJNR017820989&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175000&quot;,&quot;doknr&quot;:&quot;BJNR017820989&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175000&quot;,&quot;doknr&quot;:&quot;BJNR017820989&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BMPTAmtsbezAnO</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1989-09-19</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1989, 1782</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Anordnung des Bundesministers für Post und Telekommunikation über&#10;die Festsetzung von Amtsbezeichnungen</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bmptamtsbezano/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506175000&quot;,&quot;doknr&quot;:&quot;BJNR017820989BJNE000100308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175000&quot;,&quot;doknr&quot;:&quot;BJNR017820989BJNE000100308&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">BMPTAmtsbezAnO</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">(XXXX)</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Gemäß § 47 Abs. 3 Satz 2 des Postverfassungsgesetzes vom 8. Juni 1989 (BGBl. I S. 1026) setze ich folgende Amtsbezeichnungen fest: </span><div data-dn=\"BR:24\" data-da=\"{}\"></div><span data-dl=\"10\">Direktor bei der Generaldirektion POSTDIENST </span><div data-dn=\"BR:25\" data-da=\"{}\"></div><span data-dl=\"11\">- als Leiter eines Geschäftsbereichs </span><div data-dn=\"BR:26\" data-da=\"{}\"></div><span data-dl=\"12\">Direktor bei der Generaldirektion POSTBANK </span><div data-dn=\"BR:27\" data-da=\"{}\"></div><span data-dl=\"13\">- als Leiter eines Geschäftsbereichs </span><div data-dn=\"BR:28\" data-da=\"{}\"></div><span data-dl=\"14\">Direktor bei der Generaldirektion TELEKOM </span><div data-dn=\"BR:29\" data-da=\"{}\"></div><span data-dl=\"15\">- als Leiter eines Geschäftsbereichs </span><div data-dn=\"BR:30\" data-da=\"{}\"></div><span data-dl=\"16\">Präsident einer Oberpostdirektion </span><div data-dn=\"BR:31\" data-da=\"{}\"></div><span data-dl=\"17\">Vizepräsident einer Oberpostdirektion </span><div data-dn=\"BR:32\" data-da=\"{}\"></div><span data-dl=\"18\">Präsident der Landespostdirektion Berlin </span><div data-dn=\"BR:33\" data-da=\"{}\"></div><span data-dl=\"19\">Vizepräsident der Landespostdirektion Berlin </span><div data-dn=\"BR:34\" data-da=\"{}\"></div><span data-dl=\"20\">Präsident des Posttechnischen Zentralamtes </span><div data-dn=\"BR:35\" data-da=\"{}\"></div><span data-dl=\"21\">Vizepräsident des Posttechnischen Zentralamtes </span><div data-dn=\"BR:36\" data-da=\"{}\"></div><span data-dl=\"22\">Präsident des Fernmeldetechnischen Zentralamtes </span><div data-dn=\"BR:37\" data-da=\"{}\"></div><span data-dl=\"23\">Vizepräsident des Fernmeldetechnischen Zentralamtes </span><div data-dn=\"BR:38\" data-da=\"{}\"></div><span data-dl=\"24\">Präsident des Zentralamtes für Mobilfunk </span><div data-dn=\"BR:39\" data-da=\"{}\"></div><span data-dl=\"25\">Vizepräsident des Zentralamtes für Mobilfunk </span><div data-dn=\"BR:40\" data-da=\"{}\"></div><span data-dl=\"26\">Präsident des Sozialamtes der Deutschen Bundespost </span><div data-dn=\"BR:41\" data-da=\"{}\"></div><div data-dn=\"BR:42\" data-da=\"{}\"></div><span data-dn=\"SP:43\" data-da=\"{}\"><span data-dl=\"27\">Der Bundesminister für Post und Telekommunikation</span></span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175000&quot;,&quot;doknr&quot;:&quot;BJNR017820989&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175000&quot;,&quot;doknr&quot;:&quot;BJNR017820989&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175000&quot;,&quot;doknr&quot;:&quot;BJNR017820989&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175000&quot;,&quot;doknr&quot;:&quot;BJNR017820989&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BMPTAmtsbezAnO</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1989-09-19</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1989, 1782</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Anordnung des Bundesministers für Post und Telekommunikation über&#10;die Festsetzung von Amtsbezeichnungen</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bmptamtsbezano/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506175000&quot;,&quot;doknr&quot;:&quot;BJNR017820989BJNE000100308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175000&quot;,&quot;doknr&quot;:&quot;BJNR017820989BJNE000100308&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">BMPTAmtsbezAnO</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">(XXXX)</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Gemäß § 47 Abs. 3 Satz 2 des Postverfassungsgesetzes vom 8. Juni 1989 (BGBl. I S. 1026) setze ich folgende Amtsbezeichnungen fest: </span><div data-dn=\"BR:24\" data-da=\"{}\"></div><span data-dl=\"10\">Direktor bei der Generaldirektion POSTDIENST </span><div data-dn=\"BR:25\" data-da=\"{}\"></div><span data-dl=\"11\">- als Leiter eines Geschäftsbereichs </span><div data-dn=\"BR:26\" data-da=\"{}\"></div><span data-dl=\"12\">Direktor bei der Generaldirektion POSTBANK </span><div data-dn=\"BR:27\" data-da=\"{}\"></div><span data-dl=\"13\">- als Leiter eines Geschäftsbereichs </span><div data-dn=\"BR:28\" data-da=\"{}\"></div><span data-dl=\"14\">Direktor bei der Generaldirektion TELEKOM </span><div data-dn=\"BR:29\" data-da=\"{}\"></div><span data-dl=\"15\">- als Leiter eines Geschäftsbereichs </span><div data-dn=\"BR:30\" data-da=\"{}\"></div><span data-dl=\"16\">Präsident einer Oberpostdirektion </span><div data-dn=\"BR:31\" data-da=\"{}\"></div><span data-dl=\"17\">Vizepräsident einer Oberpostdirektion </span><div data-dn=\"BR:32\" data-da=\"{}\"></div><span data-dl=\"18\">Präsident der Landespostdirektion Berlin </span><div data-dn=\"BR:33\" data-da=\"{}\"></div><span data-dl=\"19\">Vizepräsident der Landespostdirektion Berlin </span><div data-dn=\"BR:34\" data-da=\"{}\"></div><span data-dl=\"20\">Präsident des Posttechnischen Zentralamtes </span><div data-dn=\"BR:35\" data-da=\"{}\"></div><span data-dl=\"21\">Vizepräsident des Posttechnischen Zentralamtes </span><div data-dn=\"BR:36\" data-da=\"{}\"></div><span data-dl=\"22\">Präsident des Fernmeldetechnischen Zentralamtes </span><div data-dn=\"BR:37\" data-da=\"{}\"></div><span data-dl=\"23\">Vizepräsident des Fernmeldetechnischen Zentralamtes </span><div data-dn=\"BR:38\" data-da=\"{}\"></div><span data-dl=\"24\">Präsident des Zentralamtes für Mobilfunk </span><div data-dn=\"BR:39\" data-da=\"{}\"></div><span data-dl=\"25\">Vizepräsident des Zentralamtes für Mobilfunk </span><div data-dn=\"BR:40\" data-da=\"{}\"></div><span data-dl=\"26\">Präsident des Sozialamtes der Deutschen Bundespost </span><div data-dn=\"BR:41\" data-da=\"{}\"></div><div data-dn=\"BR:42\" data-da=\"{}\"></div><span data-dn=\"SP:43\" data-da=\"{}\"><span data-dl=\"27\">Der Bundesminister für Post und Telekommunikation</span></span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "BMPTAmtsbezAnO",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1989-09-19",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1989, 1782",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Anordnung des Bundesministers für Post und Telekommunikation über\ndie Festsetzung von Amtsbezeichnungen",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 7,
+      "text": "BMPTAmtsbezAnO",
+      "sourceParentNode": "jurabk:18",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 8,
+      "text": "(XXXX)",
+      "sourceParentNode": "enbez:19",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "Gemäß § 47 Abs. 3 Satz 2 des Postverfassungsgesetzes vom 8. Juni 1989 (BGBl. I S. 1026) setze ich folgende Amtsbezeichnungen fest: ",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "Direktor bei der Generaldirektion POSTDIENST ",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "- als Leiter eines Geschäftsbereichs ",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "Direktor bei der Generaldirektion POSTBANK ",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "- als Leiter eines Geschäftsbereichs ",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "Direktor bei der Generaldirektion TELEKOM ",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "- als Leiter eines Geschäftsbereichs ",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "Präsident einer Oberpostdirektion ",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "Vizepräsident einer Oberpostdirektion ",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "Präsident der Landespostdirektion Berlin ",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "Vizepräsident der Landespostdirektion Berlin ",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "Präsident des Posttechnischen Zentralamtes ",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "Vizepräsident des Posttechnischen Zentralamtes ",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "Präsident des Fernmeldetechnischen Zentralamtes ",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "Vizepräsident des Fernmeldetechnischen Zentralamtes ",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "Präsident des Zentralamtes für Mobilfunk ",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "Vizepräsident des Zentralamtes für Mobilfunk ",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "Präsident des Sozialamtes der Deutschen Bundespost ",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "Der Bundesminister für Post und Telekommunikation",
+      "sourceParentNode": "SP:43",
+      "sourceParentTag": "SP",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 28,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "ab0c5933b42d5638a7878f7f8e98f908a167d24da215a5ba9bc3d4b0844f20cc",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_40.html",
+        "sha256": "1338063a7a75ce4fd8487c84e927ab0c4c2ace7ce7a595eb3df371cf7f1c2afd",
+        "retrievedAt": "2026-12-13T13:53:08.463842+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_52.html",
+        "sha256": "60730ae4768676c8978acc64c198469aecac62d823c3e85c6bcf54265844c972",
+        "retrievedAt": "2026-12-13T13:53:09.305328+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/bverfgg/__1.html",
+        "sha256": "56cbecd5e926acd93a033a70a2e1e391326da4e7395164a4e910e995b5560e0e",
+        "retrievedAt": "2026-12-13T13:53:10.159789+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/btgo_2025/",
+        "sha256": "9f7539aae0664ef886d5135dfae2c45b70a9b215b2384941f20bb82005a3757e",
+        "retrievedAt": "2026-12-13T13:53:11.031384+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T13:53:11.890388+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T13:53:12.747040+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-bmptamtsbezano-20260506175000-ab0c5933b42d.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "e8a2336377f2d2d0fbc1fc063330ac8d2fc4ba1f09ebfb75c0d12e7206c09f3f",
+    "rawSourceXmlSha256": "ab0c5933b42d5638a7878f7f8e98f908a167d24da215a5ba9bc3d4b0844f20cc",
+    "sourceTreeSha256": "5eeea9439bad80b7910973817a879c6bb453af740949674e20a0fb94d6a72783",
+    "retainedLeafSequenceSha256": "81855d42afc7734ac2927590829d3eafe4a122d364fc0f79c4a1e7c0db53078f",
+    "retainedTextSha256": "52c144e431530b275d6e8a29e5816aa63c46fc727d0efdf08990debb341c330f",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch169-private-de-gii-bmptamtsbezano-20260506175000-ab0c5933b42d/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 21
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-bmptamtsbezano-20260506175000-ab0c5933b42d.html",
+    "httpStatus": 200,
+    "entitySha256": "c310c59fa5fb346c82bb20464ffd9a2c54ac8266b9838610fc68570eec43f03d",
+    "originEquivalentSha256": "3da507f00dbf4e5001c078e295d1a7c7e56c314aadcea55870e7bf2ec6782d6f",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T02:58:10.862538+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

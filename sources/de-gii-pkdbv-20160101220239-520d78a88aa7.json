@@ -1,0 +1,468 @@
+{
+  "document": {
+    "id": "de-gii-pkdbv-20160101220239-520d78a88aa7",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-02",
+    "documentLanguage": "de",
+    "title": "Verordnung über die Feststellung der Satzung der Pensionskasse Deutscher Eisenbahnen und Straßenbahnen VVaG",
+    "inventoryTitle": "Verordnung über die Feststellung der Satzung der Pensionskasse Deutscher Eisenbahnen und Straßenbahnen VVaG",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR016600006",
+    "sourceSlug": "pkdbv",
+    "revisionIdentifier": "BJNR016600006_20160101220239_520d78a88aa7",
+    "sourcePage": "https://www.gesetze-im-internet.de/pkdbv/",
+    "sourceData": "https://www.gesetze-im-internet.de/pkdbv/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "520d78a88aa7d3ae4f930261b84222f49af6ed27f34d4d58468f19de486ce91e",
+    "archiveSha256": "2dc46ca87a99ab63170b188d2938b1e4ddc98e353dab0694767fe20d9a39eaa0",
+    "retrievedAt": "2026-12-13T18:24:20.100902+00:00",
+    "scopeAsOf": "2026-12-13T18:24:20.100902+00:00",
+    "originalExecutionDate": "2006-01-14",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20160101220239",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20160101220239; retrieved 2026-12-13T18:24:20.100902+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "520d78a88aa7d3ae4f930261b84222f49af6ed27f34d4d58468f19de486ce91e",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Exact officially promulgated law, ordinance, governmental decree/decision or notice wording and factual identifiers only under UrhG section5(1). Editorial/version annotations, all structured figures/tables/formulas, reviewed pre layouts, external files and referenced private standards excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T18:24:54.921870+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T18:24:55.764004+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-version-note",
+        "position": "/dokumente/children/0/children/0/children/4",
+        "scope": "Entire official standangabe subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: standangabe omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/pkdbv/",
+        "sourceNode": 9,
+        "subtreeSha256": "f2280b083c8ec48cf918b4cd43f66d9f230e4664e7c091c91c1367c1680306d6"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/pkdbv/",
+        "sourceNode": 16,
+        "subtreeSha256": "434048a0ad3d1be88523b49345a3969d8792f7fc6138c8d6ca3aa5de4e53acce"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/4/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/pkdbv/",
+        "sourceNode": 40,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "952f1f755507d300616005e481c1d591ad63bc17d4ac06a238002d395a92c0f4",
+    "characters": 1104,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "7858ad2b8c7557e108c43c489d6a40c62eab3c393fb1bfe35fe9558528a477aa",
+      "sourceLeafSequenceSha256": "c4a2a8a7ec063a130c40720a04fa3f86e724b4c84a864fda973fdcee44623572",
+      "retainedLeafSequenceSha256": "b2d256e56716774427d118011785536860d211771f76d29db9164357d01460f7",
+      "sourceTreeSha256": "183094807b98565af4fa2f8e50b5152f6605e2c80139560a79f3b9e67ef2a574",
+      "textSha256": "952f1f755507d300616005e481c1d591ad63bc17d4ac06a238002d395a92c0f4",
+      "characters": 1104,
+      "sourceLeafCount": 29,
+      "retainedLeafCount": 25,
+      "sourceNodeCount": 59,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "standangabe": 1,
+        "standtyp": 1,
+        "standkommentar": 1,
+        "textdaten": 5,
+        "text": 5,
+        "Content": 6,
+        "P": 6,
+        "fussnoten": 2,
+        "BR": 3,
+        "pre": 1,
+        "enbez": 4,
+        "titel": 3
+      }
+    },
+    "localPath": "world-laws/de-gii-pkdbv-20160101220239-520d78a88aa7.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-pkdbv-20160101220239-520d78a88aa7.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 25,
+      "retainedNodes": 48,
+      "outermostOmissions": 3,
+      "sourceLeaves": 29,
+      "sourceNodes": 59
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "pkdbv",
+      "title": "Verordnung über die Feststellung der Satzung der Pensionskasse Deutscher Eisenbahnen und Straßenbahnen VVaG",
+      "sourceSha256": "520d78a88aa7d3ae4f930261b84222f49af6ed27f34d4d58468f19de486ce91e",
+      "kind": "ordinance",
+      "method": "Own actual official form/promulgation and source-bound operative issuing/adoption/application evidence, with absent unknown forms restricted to factual bibliographic headings.",
+      "evidence": [
+        {
+          "sourceSlug": "pkdbv",
+          "sourceSha256": "520d78a88aa7d3ae4f930261b84222f49af6ed27f34d4d58468f19de486ce91e",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Verordnung über die Feststellung der Satzung der Pensionskasse Deutscher Eisenbahnen und Straßenbahnen VVaG",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "2006, 166"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual official promulgation, with actual supplied body independently projected and absent bodies separately labelled. No inference from merely cited instrument."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "2006, 166"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Exact officially promulgated law, ordinance, governmental decree/decision or notice wording and factual identifiers only under UrhG section5(1). Editorial/version annotations, all structured figures/tables/formulas, reviewed pre layouts, external files and referenced private standards excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 864,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 752,
+    "retainedStatutoryBodySha256": "bf2d5179ec14d17549041759061e653de1f0c4110daef8ecc8b837a3d4f80ce8",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-pkdbv-20160101220239-520d78a88aa7.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "4c0c8cc241ab31d12386f0fd852c2f922571cd06",
+  "sourceHtmlSha256": "303d60465e94d3a6b192b3b65651cc853594c4454d3ee1db9ba0d20ef00baa4a",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung über die Feststellung der Satzung der Pensionskasse Deutscher Eisenbahnen und Straßenbahnen VVaG</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20160101220239; retrieved 2026-12-13T18:24:20.100902+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/pkdbv/\">Official source</a></dd><dt>Edition</dt><dd>BJNR016600006_20160101220239_520d78a88aa7</dd><dt>XML build date</dt><dd>20160101220239</dd><dt>Retrieved</dt><dd>2026-12-13T18:24:20.100902+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2006-01-14</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>520d78a88aa7d3ae4f930261b84222f49af6ed27f34d4d58468f19de486ce91e</dd><dt>Retained text SHA-256</dt><dd>952f1f755507d300616005e481c1d591ad63bc17d4ac06a238002d395a92c0f4</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">PKDBV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2006-01-14</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2006, 166</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung über die Feststellung der Satzung der Pensionskasse Deutscher Eisenbahnen und Straßenbahnen VVaG</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/pkdbv/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><div data-dn=\"text:13\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:14\" data-da=\"{}\"><div data-dn=\"P:15\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"16\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/pkdbv/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:23\" data-da=\"{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006BJNE000100000&quot;}</small><div data-dn=\"metadaten:24\" data-da=\"{}\"><div data-dn=\"jurabk:25\" data-da=\"{}\"><span data-dl=\"10\">PKDBV</span></div><div data-dn=\"enbez:26\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:27\" data-da=\"{}\"><div data-dn=\"text:28\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:29\" data-da=\"{}\"><div data-dn=\"P:30\" data-da=\"{}\"><span data-dl=\"12\">Auf Grund des § 1 Abs. 2 des Gesetzes zur Neuordnung der Pensionskasse Deutscher Eisenbahnen und Straßenbahnen in der im Bundesgesetzblatt Teil III, Gliederungsnummer 7633-1, veröffentlichten bereinigten Fassung, der zuletzt durch Artikel 2 des Gesetzes vom 15. Dezember 2004 (BGBl. I S. 3416) geändert worden ist, verordnet das Bundesministerium der Finanzen:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006BJNE000201118&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006BJNE000201118&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"14\">PKDBV</span></div><div data-dn=\"enbez:34\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div><div data-dn=\"titel:35\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"16\">Feststellung der Satzung</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"17\">Die Pensionskasse Deutscher Eisenbahnen und Straßenbahnen VVaG (Pensionskasse) hat die nachstehend veröffentlichte Satzung (Satzung im Sinn des § 173 Absatz 1 des Versicherungsaufsichtsgesetzes).</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"40\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/pkdbv/\">Official source</a></aside></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006BJNE000300000&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"19\">PKDBV</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"20\">§ 2</span></div><div data-dn=\"titel:45\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"21\">Satzungsänderungen</span></div></div><div data-dn=\"textdaten:46\" data-da=\"{}\"><div data-dn=\"text:47\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:48\" data-da=\"{}\"><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"22\">Die nach § 1 festgestellte Satzung kann von der Pensionskasse künftig im Wege des in dieser Satzung vorgesehenen Verfahrens unter Berücksichtigung der für einen Versicherungsverein auf Gegenseitigkeit geltenden Rechtsvorschriften geändert werden.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:50\" data-da=\"{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006BJNE000400000&quot;}</small><div data-dn=\"metadaten:51\" data-da=\"{}\"><div data-dn=\"jurabk:52\" data-da=\"{}\"><span data-dl=\"24\">PKDBV</span></div><div data-dn=\"enbez:53\" data-da=\"{}\"><span data-dl=\"25\">§ 3</span></div><div data-dn=\"titel:54\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"26\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:55\" data-da=\"{}\"><div data-dn=\"text:56\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:57\" data-da=\"{}\"><div data-dn=\"P:58\" data-da=\"{}\"><span data-dl=\"27\">Diese Verordnung tritt mit Wirkung vom 1. Januar 2006 in Kraft.</span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">PKDBV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2006-01-14</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2006, 166</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung über die Feststellung der Satzung der Pensionskasse Deutscher Eisenbahnen und Straßenbahnen VVaG</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/pkdbv/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><div data-dn=\"text:13\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:14\" data-da=\"{}\"><div data-dn=\"P:15\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"16\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/pkdbv/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:23\" data-da=\"{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006BJNE000100000&quot;}</small><div data-dn=\"metadaten:24\" data-da=\"{}\"><div data-dn=\"jurabk:25\" data-da=\"{}\"><span data-dl=\"10\">PKDBV</span></div><div data-dn=\"enbez:26\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:27\" data-da=\"{}\"><div data-dn=\"text:28\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:29\" data-da=\"{}\"><div data-dn=\"P:30\" data-da=\"{}\"><span data-dl=\"12\">Auf Grund des § 1 Abs. 2 des Gesetzes zur Neuordnung der Pensionskasse Deutscher Eisenbahnen und Straßenbahnen in der im Bundesgesetzblatt Teil III, Gliederungsnummer 7633-1, veröffentlichten bereinigten Fassung, der zuletzt durch Artikel 2 des Gesetzes vom 15. Dezember 2004 (BGBl. I S. 3416) geändert worden ist, verordnet das Bundesministerium der Finanzen:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006BJNE000201118&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006BJNE000201118&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"14\">PKDBV</span></div><div data-dn=\"enbez:34\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div><div data-dn=\"titel:35\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"16\">Feststellung der Satzung</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"17\">Die Pensionskasse Deutscher Eisenbahnen und Straßenbahnen VVaG (Pensionskasse) hat die nachstehend veröffentlichte Satzung (Satzung im Sinn des § 173 Absatz 1 des Versicherungsaufsichtsgesetzes).</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"40\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/pkdbv/\">Official source</a></aside></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006BJNE000300000&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"19\">PKDBV</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"20\">§ 2</span></div><div data-dn=\"titel:45\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"21\">Satzungsänderungen</span></div></div><div data-dn=\"textdaten:46\" data-da=\"{}\"><div data-dn=\"text:47\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:48\" data-da=\"{}\"><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"22\">Die nach § 1 festgestellte Satzung kann von der Pensionskasse künftig im Wege des in dieser Satzung vorgesehenen Verfahrens unter Berücksichtigung der für einen Versicherungsverein auf Gegenseitigkeit geltenden Rechtsvorschriften geändert werden.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:50\" data-da=\"{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006BJNE000400000&quot;}</small><div data-dn=\"metadaten:51\" data-da=\"{}\"><div data-dn=\"jurabk:52\" data-da=\"{}\"><span data-dl=\"24\">PKDBV</span></div><div data-dn=\"enbez:53\" data-da=\"{}\"><span data-dl=\"25\">§ 3</span></div><div data-dn=\"titel:54\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"26\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:55\" data-da=\"{}\"><div data-dn=\"text:56\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:57\" data-da=\"{}\"><div data-dn=\"P:58\" data-da=\"{}\"><span data-dl=\"27\">Diese Verordnung tritt mit Wirkung vom 1. Januar 2006 in Kraft.</span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">PKDBV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2006-01-14</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2006, 166</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung über die Feststellung der Satzung der Pensionskasse Deutscher Eisenbahnen und Straßenbahnen VVaG</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/pkdbv/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><div data-dn=\"text:13\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:14\" data-da=\"{}\"><div data-dn=\"P:15\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"16\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/pkdbv/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:23\" data-da=\"{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006BJNE000100000&quot;}</small><div data-dn=\"metadaten:24\" data-da=\"{}\"><div data-dn=\"jurabk:25\" data-da=\"{}\"><span data-dl=\"10\">PKDBV</span></div><div data-dn=\"enbez:26\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:27\" data-da=\"{}\"><div data-dn=\"text:28\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:29\" data-da=\"{}\"><div data-dn=\"P:30\" data-da=\"{}\"><span data-dl=\"12\">Auf Grund des § 1 Abs. 2 des Gesetzes zur Neuordnung der Pensionskasse Deutscher Eisenbahnen und Straßenbahnen in der im Bundesgesetzblatt Teil III, Gliederungsnummer 7633-1, veröffentlichten bereinigten Fassung, der zuletzt durch Artikel 2 des Gesetzes vom 15. Dezember 2004 (BGBl. I S. 3416) geändert worden ist, verordnet das Bundesministerium der Finanzen:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006BJNE000201118&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006BJNE000201118&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"14\">PKDBV</span></div><div data-dn=\"enbez:34\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div><div data-dn=\"titel:35\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"16\">Feststellung der Satzung</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"17\">Die Pensionskasse Deutscher Eisenbahnen und Straßenbahnen VVaG (Pensionskasse) hat die nachstehend veröffentlichte Satzung (Satzung im Sinn des § 173 Absatz 1 des Versicherungsaufsichtsgesetzes).</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"40\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/pkdbv/\">Official source</a></aside></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006BJNE000300000&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"19\">PKDBV</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"20\">§ 2</span></div><div data-dn=\"titel:45\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"21\">Satzungsänderungen</span></div></div><div data-dn=\"textdaten:46\" data-da=\"{}\"><div data-dn=\"text:47\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:48\" data-da=\"{}\"><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"22\">Die nach § 1 festgestellte Satzung kann von der Pensionskasse künftig im Wege des in dieser Satzung vorgesehenen Verfahrens unter Berücksichtigung der für einen Versicherungsverein auf Gegenseitigkeit geltenden Rechtsvorschriften geändert werden.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:50\" data-da=\"{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160101220239&quot;,&quot;doknr&quot;:&quot;BJNR016600006BJNE000400000&quot;}</small><div data-dn=\"metadaten:51\" data-da=\"{}\"><div data-dn=\"jurabk:52\" data-da=\"{}\"><span data-dl=\"24\">PKDBV</span></div><div data-dn=\"enbez:53\" data-da=\"{}\"><span data-dl=\"25\">§ 3</span></div><div data-dn=\"titel:54\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"26\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:55\" data-da=\"{}\"><div data-dn=\"text:56\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:57\" data-da=\"{}\"><div data-dn=\"P:58\" data-da=\"{}\"><span data-dl=\"27\">Diese Verordnung tritt mit Wirkung vom 1. Januar 2006 in Kraft.</span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "PKDBV",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "2006-01-14",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "2006, 166",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Verordnung über die Feststellung der Satzung der Pensionskasse Deutscher Eisenbahnen und Straßenbahnen VVaG",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 10,
+      "text": "PKDBV",
+      "sourceParentNode": "jurabk:25",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 11,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:26",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "Auf Grund des § 1 Abs. 2 des Gesetzes zur Neuordnung der Pensionskasse Deutscher Eisenbahnen und Straßenbahnen in der im Bundesgesetzblatt Teil III, Gliederungsnummer 7633-1, veröffentlichten bereinigten Fassung, der zuletzt durch Artikel 2 des Gesetzes vom 15. Dezember 2004 (BGBl. I S. 3416) geändert worden ist, verordnet das Bundesministerium der Finanzen:",
+      "sourceParentNode": "P:30",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 14,
+      "text": "PKDBV",
+      "sourceParentNode": "jurabk:33",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 15,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:34",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "Feststellung der Satzung",
+      "sourceParentNode": "titel:35",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "Die Pensionskasse Deutscher Eisenbahnen und Straßenbahnen VVaG (Pensionskasse) hat die nachstehend veröffentlichte Satzung (Satzung im Sinn des § 173 Absatz 1 des Versicherungsaufsichtsgesetzes).",
+      "sourceParentNode": "P:39",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 19,
+      "text": "PKDBV",
+      "sourceParentNode": "jurabk:43",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 20,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:44",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "Satzungsänderungen",
+      "sourceParentNode": "titel:45",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "Die nach § 1 festgestellte Satzung kann von der Pensionskasse künftig im Wege des in dieser Satzung vorgesehenen Verfahrens unter Berücksichtigung der für einen Versicherungsverein auf Gegenseitigkeit geltenden Rechtsvorschriften geändert werden.",
+      "sourceParentNode": "P:49",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 24,
+      "text": "PKDBV",
+      "sourceParentNode": "jurabk:52",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 25,
+      "text": "§ 3",
+      "sourceParentNode": "enbez:53",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "Inkrafttreten",
+      "sourceParentNode": "titel:54",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "Diese Verordnung tritt mit Wirkung vom 1. Januar 2006 in Kraft.",
+      "sourceParentNode": "P:58",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 28,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "520d78a88aa7d3ae4f930261b84222f49af6ed27f34d4d58468f19de486ce91e",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Exact officially promulgated law, ordinance, governmental decree/decision or notice wording and factual identifiers only under UrhG section5(1). Editorial/version annotations, all structured figures/tables/formulas, reviewed pre layouts, external files and referenced private standards excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T18:24:54.921870+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T18:24:55.764004+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-pkdbv-20160101220239-520d78a88aa7.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "7858ad2b8c7557e108c43c489d6a40c62eab3c393fb1bfe35fe9558528a477aa",
+    "rawSourceXmlSha256": "520d78a88aa7d3ae4f930261b84222f49af6ed27f34d4d58468f19de486ce91e",
+    "sourceTreeSha256": "183094807b98565af4fa2f8e50b5152f6605e2c80139560a79f3b9e67ef2a574",
+    "retainedLeafSequenceSha256": "b2d256e56716774427d118011785536860d211771f76d29db9164357d01460f7",
+    "retainedTextSha256": "952f1f755507d300616005e481c1d591ad63bc17d4ac06a238002d395a92c0f4",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch169-private-de-gii-pkdbv-20160101220239-520d78a88aa7/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 12
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-pkdbv-20160101220239-520d78a88aa7.html",
+    "httpStatus": 200,
+    "entitySha256": "8ceff81e35a7c7c7fd81408f65073b1a19087c8be91979e1add8c6612edaef10",
+    "originEquivalentSha256": "303d60465e94d3a6b192b3b65651cc853594c4454d3ee1db9ba0d20ef00baa4a",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T02:57:04.201365+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

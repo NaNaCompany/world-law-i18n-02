@@ -1,0 +1,469 @@
+{
+  "document": {
+    "id": "de-gii-ml-elbeskanalschlbetrzv-20260506180031-7438b18c3da0",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-02",
+    "documentLanguage": "de",
+    "title": "Verordnung über die Festsetzung der Schleusenbetriebszeiten am Mittellandkanal und Elbe-Seitenkanal",
+    "inventoryTitle": "Verordnung über die Festsetzung der Schleusenbetriebszeiten am Mittellandkanal und Elbe-Seitenkanal",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR707382991",
+    "sourceSlug": "ml_elbeskanalschlbetrzv",
+    "revisionIdentifier": "BJNR707382991_20260506180031_7438b18c3da0",
+    "sourcePage": "https://www.gesetze-im-internet.de/ml_elbeskanalschlbetrzv/",
+    "sourceData": "https://www.gesetze-im-internet.de/ml_elbeskanalschlbetrzv/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "7438b18c3da0704107a3e11d65c8e511e94dafa23640d947f4e4873d746b729b",
+    "archiveSha256": "048766b420347f5a0824d33540335c0b1cef3b49a1164f49b37f08f0d896f422",
+    "retrievedAt": "2026-12-13T17:16:04.752632+00:00",
+    "scopeAsOf": "2026-12-13T17:16:04.752632+00:00",
+    "originalExecutionDate": "1991-09-30",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506180031",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506180031; retrieved 2026-12-13T17:16:04.752632+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "7438b18c3da0704107a3e11d65c8e511e94dafa23640d947f4e4873d746b729b",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version annotations, figures, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T17:19:44.882623+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T17:19:45.730672+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/ml_elbeskanalschlbetrzv/",
+        "sourceNode": 10,
+        "subtreeSha256": "49efa109745a7976b55baaeddf5b433c9df90978ab8201445e81bf1109ec54ba"
+      },
+      {
+        "type": "table",
+        "position": "/dokumente/children/4/children/1/children/0/children/0/children/0/children/3",
+        "scope": "Entire official table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: table omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/ml_elbeskanalschlbetrzv/",
+        "sourceNode": 35,
+        "subtreeSha256": "361579911e87b3748c04d7ee8e34655fb60360bb23c657d37d7ded30ebad5d28"
+      }
+    ],
+    "textSha256": "82ace2bc82df9ab2b0261f9d2f532d25c0a7a513d740bc354a9e1d623a257d35",
+    "characters": 1347,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "195f19176edaba18aaaf6af60daca9f7632a560b023637c6490d17df8b59e05e",
+      "sourceLeafSequenceSha256": "e8fef67a18456e0f40a8df81ea17dc8934a71f6a75f886106de72268217c7f94",
+      "retainedLeafSequenceSha256": "175f6a28c8c81b00872135557c4cb360f2850452f47129df533dc6c94ab0eca4",
+      "sourceTreeSha256": "b51bcc7f0de519678baf7b46317e43ac085136460a7d8399c507292593327e32",
+      "textSha256": "82ace2bc82df9ab2b0261f9d2f532d25c0a7a513d740bc354a9e1d623a257d35",
+      "characters": 1347,
+      "sourceLeafCount": 114,
+      "retainedLeafCount": 26,
+      "sourceNodeCount": 277,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 6,
+        "metadaten": 6,
+        "jurabk": 6,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 6,
+        "fussnoten": 1,
+        "Content": 6,
+        "P": 6,
+        "BR": 5,
+        "pre": 1,
+        "enbez": 5,
+        "text": 5,
+        "table": 1,
+        "tgroup": 1,
+        "colspec": 3,
+        "tbody": 1,
+        "row": 53,
+        "entry": 159
+      }
+    },
+    "localPath": "world-laws/de-gii-ml-elbeskanalschlbetrzv-20260506180031-7438b18c3da0.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-ml-elbeskanalschlbetrzv-20260506180031-7438b18c3da0.html",
+    "editionIntent": "new-law",
+    "norms": 6,
+    "projection": {
+      "retainedLeaves": 26,
+      "retainedNodes": 52,
+      "outermostOmissions": 2,
+      "sourceLeaves": 114,
+      "sourceNodes": 277
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "ml_elbeskanalschlbetrzv",
+      "title": "Verordnung über die Festsetzung der Schleusenbetriebszeiten am Mittellandkanal und Elbe-Seitenkanal",
+      "sourceSha256": "7438b18c3da0704107a3e11d65c8e511e94dafa23640d947f4e4873d746b729b",
+      "kind": "ordinance",
+      "method": "Own official form/promulgation and actual operative issuing/incorporation/publication evidence where needed; factual-only source headings expressly separated.",
+      "evidence": [
+        {
+          "sourceSlug": "ml_elbeskanalschlbetrzv",
+          "sourceSha256": "7438b18c3da0704107a3e11d65c8e511e94dafa23640d947f4e4873d746b729b",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Verordnung über die Festsetzung der Schleusenbetriebszeiten am Mittellandkanal und Elbe-Seitenkanal",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "VkBl",
+              "citation": "1991, 738"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual official promulgation reviewed. A cited instrument is not its own form. Exact retained body independently projected; absence of source wording must be an explicit excerpt."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "VkBl",
+          "citation": "1991, 738"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version annotations, figures, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1045,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 902,
+    "retainedStatutoryBodySha256": "98d21b66277169e4b78cd080cda987bff5d539c672d7e2f448168124ecfd9d7c",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-ml-elbeskanalschlbetrzv-20260506180031-7438b18c3da0.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "417c59ff7a6fc7c728f0239a88d236b80537b232",
+  "sourceHtmlSha256": "40be601a4b130869ed390902e724f60b8a4fa7f659d7737bb46110012a4c8291",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung über die Festsetzung der Schleusenbetriebszeiten am Mittellandkanal und Elbe-Seitenkanal</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506180031; retrieved 2026-12-13T17:16:04.752632+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/ml_elbeskanalschlbetrzv/\">Official source</a></dd><dt>Edition</dt><dd>BJNR707382991_20260506180031_7438b18c3da0</dd><dt>XML build date</dt><dd>20260506180031</dd><dt>Retrieved</dt><dd>2026-12-13T17:16:04.752632+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1991-09-30</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>7438b18c3da0704107a3e11d65c8e511e94dafa23640d947f4e4873d746b729b</dd><dt>Retained text SHA-256</dt><dd>82ace2bc82df9ab2b0261f9d2f532d25c0a7a513d740bc354a9e1d623a257d35</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">ML/ElbeSKanalSchlBetrZV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1991-09-30</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">VkBl</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1991, 738</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung über die Festsetzung der Schleusenbetriebszeiten am Mittellandkanal und Elbe-Seitenkanal</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ml_elbeskanalschlbetrzv/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000100000&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"8\">ML/ElbeSKanalSchlBetrZV</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"9\">Eingangsformel</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"10\">Aufgrund des § 46 Nr. 1 des Bundeswasserstraßengesetzes in der Fassung der Bekanntmachung vom 23. August 1990 (BGBl. I S. 1818) in Verbindung mit § 1 der Verordnung zur Übertragung der Ermächtigung zum Erlass von Rechtsverordnungen nach dem Bundeswasserstraßengesetz über die Regelung des Betriebs von Anlagen vom 31. März 1970 (BGBl. I S. 315) wird verordnet:</span></div></div></div></div></div><span data-dl=\"11\">&#10;</span><div data-dn=\"norm:25\" data-da=\"{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000200000&quot;}</small><div data-dn=\"metadaten:26\" data-da=\"{}\"><div data-dn=\"jurabk:27\" data-da=\"{}\"><span data-dl=\"12\">ML/ElbeSKanalSchlBetrZV</span></div><div data-dn=\"enbez:28\" data-da=\"{}\"><span data-dl=\"13\">§ 1</span></div></div><div data-dn=\"textdaten:29\" data-da=\"{}\"><div data-dn=\"text:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:31\" data-da=\"{}\"><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"14\">Die Betriebszeiten der Schleusen am Mittellandkanal, seinen Zweigkanälen und am Elbe-Seitenkanal werden wie folgt festgesetzt:</span><div data-dn=\"BR:33\" data-da=\"{}\"></div><div data-dn=\"BR:34\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"35\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/0/children/0/children/3</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ml_elbeskanalschlbetrzv/\">Official source</a></aside></div></div></div></div></div><span data-dl=\"101\">&#10;</span><div data-dn=\"norm:253\" data-da=\"{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000300000&quot;}</small><div data-dn=\"metadaten:254\" data-da=\"{}\"><div data-dn=\"jurabk:255\" data-da=\"{}\"><span data-dl=\"102\">ML/ElbeSKanalSchlBetrZV</span></div><div data-dn=\"enbez:256\" data-da=\"{}\"><span data-dl=\"103\">§ 2</span></div></div><div data-dn=\"textdaten:257\" data-da=\"{}\"><div data-dn=\"text:258\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:259\" data-da=\"{}\"><div data-dn=\"P:260\" data-da=\"{}\"><span data-dl=\"104\">Von den in § 1 festgesetzten Betriebszeiten kann aus Gründen des Verkehrsbedarfs oder wegen betrieblicher Erfordernisse abgewichen werden. Diese Änderungen werden bekannt gegeben.</span></div></div></div></div></div><span data-dl=\"105\">&#10;</span><div data-dn=\"norm:261\" data-da=\"{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000400000&quot;}</small><div data-dn=\"metadaten:262\" data-da=\"{}\"><div data-dn=\"jurabk:263\" data-da=\"{}\"><span data-dl=\"106\">ML/ElbeSKanalSchlBetrZV</span></div><div data-dn=\"enbez:264\" data-da=\"{}\"><span data-dl=\"107\">§ 3</span></div></div><div data-dn=\"textdaten:265\" data-da=\"{}\"><div data-dn=\"text:266\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:267\" data-da=\"{}\"><div data-dn=\"P:268\" data-da=\"{}\"><span data-dl=\"108\">Die Verordnung tritt am 1. Dezember 1991 in Kraft. Gleichzeitig treten die Verordnung über die Festsetzung der Schleusenbetriebszeiten am Mittellandkanal vom 27. März 1975 (VkBl 1975 S. 274) und die Verordnung über die Festsetzung der Betriebszeiten der Abstiegsbauwerke am Elbe-Seitenkanal vom 7. Oktober 1980 (VkBl 1980 S. 778) außer Kraft.</span></div></div></div></div></div><span data-dl=\"109\">&#10;</span><div data-dn=\"norm:269\" data-da=\"{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000500000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000500000&quot;}</small><div data-dn=\"metadaten:270\" data-da=\"{}\"><div data-dn=\"jurabk:271\" data-da=\"{}\"><span data-dl=\"110\">ML/ElbeSKanalSchlBetrZV</span></div><div data-dn=\"enbez:272\" data-da=\"{}\"><span data-dl=\"111\">Schlussformel</span></div></div><div data-dn=\"textdaten:273\" data-da=\"{}\"><div data-dn=\"text:274\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:275\" data-da=\"{}\"><div data-dn=\"P:276\" data-da=\"{}\"><span data-dl=\"112\">Wasser- und Schiffahrtsdirektion Mitte</span></div></div></div></div></div><span data-dl=\"113\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">ML/ElbeSKanalSchlBetrZV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1991-09-30</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">VkBl</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1991, 738</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung über die Festsetzung der Schleusenbetriebszeiten am Mittellandkanal und Elbe-Seitenkanal</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ml_elbeskanalschlbetrzv/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000100000&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"8\">ML/ElbeSKanalSchlBetrZV</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"9\">Eingangsformel</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"10\">Aufgrund des § 46 Nr. 1 des Bundeswasserstraßengesetzes in der Fassung der Bekanntmachung vom 23. August 1990 (BGBl. I S. 1818) in Verbindung mit § 1 der Verordnung zur Übertragung der Ermächtigung zum Erlass von Rechtsverordnungen nach dem Bundeswasserstraßengesetz über die Regelung des Betriebs von Anlagen vom 31. März 1970 (BGBl. I S. 315) wird verordnet:</span></div></div></div></div></div><span data-dl=\"11\">&#10;</span><div data-dn=\"norm:25\" data-da=\"{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000200000&quot;}</small><div data-dn=\"metadaten:26\" data-da=\"{}\"><div data-dn=\"jurabk:27\" data-da=\"{}\"><span data-dl=\"12\">ML/ElbeSKanalSchlBetrZV</span></div><div data-dn=\"enbez:28\" data-da=\"{}\"><span data-dl=\"13\">§ 1</span></div></div><div data-dn=\"textdaten:29\" data-da=\"{}\"><div data-dn=\"text:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:31\" data-da=\"{}\"><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"14\">Die Betriebszeiten der Schleusen am Mittellandkanal, seinen Zweigkanälen und am Elbe-Seitenkanal werden wie folgt festgesetzt:</span><div data-dn=\"BR:33\" data-da=\"{}\"></div><div data-dn=\"BR:34\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"35\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/0/children/0/children/3</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ml_elbeskanalschlbetrzv/\">Official source</a></aside></div></div></div></div></div><span data-dl=\"101\">&#10;</span><div data-dn=\"norm:253\" data-da=\"{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000300000&quot;}</small><div data-dn=\"metadaten:254\" data-da=\"{}\"><div data-dn=\"jurabk:255\" data-da=\"{}\"><span data-dl=\"102\">ML/ElbeSKanalSchlBetrZV</span></div><div data-dn=\"enbez:256\" data-da=\"{}\"><span data-dl=\"103\">§ 2</span></div></div><div data-dn=\"textdaten:257\" data-da=\"{}\"><div data-dn=\"text:258\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:259\" data-da=\"{}\"><div data-dn=\"P:260\" data-da=\"{}\"><span data-dl=\"104\">Von den in § 1 festgesetzten Betriebszeiten kann aus Gründen des Verkehrsbedarfs oder wegen betrieblicher Erfordernisse abgewichen werden. Diese Änderungen werden bekannt gegeben.</span></div></div></div></div></div><span data-dl=\"105\">&#10;</span><div data-dn=\"norm:261\" data-da=\"{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000400000&quot;}</small><div data-dn=\"metadaten:262\" data-da=\"{}\"><div data-dn=\"jurabk:263\" data-da=\"{}\"><span data-dl=\"106\">ML/ElbeSKanalSchlBetrZV</span></div><div data-dn=\"enbez:264\" data-da=\"{}\"><span data-dl=\"107\">§ 3</span></div></div><div data-dn=\"textdaten:265\" data-da=\"{}\"><div data-dn=\"text:266\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:267\" data-da=\"{}\"><div data-dn=\"P:268\" data-da=\"{}\"><span data-dl=\"108\">Die Verordnung tritt am 1. Dezember 1991 in Kraft. Gleichzeitig treten die Verordnung über die Festsetzung der Schleusenbetriebszeiten am Mittellandkanal vom 27. März 1975 (VkBl 1975 S. 274) und die Verordnung über die Festsetzung der Betriebszeiten der Abstiegsbauwerke am Elbe-Seitenkanal vom 7. Oktober 1980 (VkBl 1980 S. 778) außer Kraft.</span></div></div></div></div></div><span data-dl=\"109\">&#10;</span><div data-dn=\"norm:269\" data-da=\"{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000500000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000500000&quot;}</small><div data-dn=\"metadaten:270\" data-da=\"{}\"><div data-dn=\"jurabk:271\" data-da=\"{}\"><span data-dl=\"110\">ML/ElbeSKanalSchlBetrZV</span></div><div data-dn=\"enbez:272\" data-da=\"{}\"><span data-dl=\"111\">Schlussformel</span></div></div><div data-dn=\"textdaten:273\" data-da=\"{}\"><div data-dn=\"text:274\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:275\" data-da=\"{}\"><div data-dn=\"P:276\" data-da=\"{}\"><span data-dl=\"112\">Wasser- und Schiffahrtsdirektion Mitte</span></div></div></div></div></div><span data-dl=\"113\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">ML/ElbeSKanalSchlBetrZV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1991-09-30</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">VkBl</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1991, 738</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung über die Festsetzung der Schleusenbetriebszeiten am Mittellandkanal und Elbe-Seitenkanal</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ml_elbeskanalschlbetrzv/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000100000&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"8\">ML/ElbeSKanalSchlBetrZV</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"9\">Eingangsformel</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"10\">Aufgrund des § 46 Nr. 1 des Bundeswasserstraßengesetzes in der Fassung der Bekanntmachung vom 23. August 1990 (BGBl. I S. 1818) in Verbindung mit § 1 der Verordnung zur Übertragung der Ermächtigung zum Erlass von Rechtsverordnungen nach dem Bundeswasserstraßengesetz über die Regelung des Betriebs von Anlagen vom 31. März 1970 (BGBl. I S. 315) wird verordnet:</span></div></div></div></div></div><span data-dl=\"11\">&#10;</span><div data-dn=\"norm:25\" data-da=\"{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000200000&quot;}</small><div data-dn=\"metadaten:26\" data-da=\"{}\"><div data-dn=\"jurabk:27\" data-da=\"{}\"><span data-dl=\"12\">ML/ElbeSKanalSchlBetrZV</span></div><div data-dn=\"enbez:28\" data-da=\"{}\"><span data-dl=\"13\">§ 1</span></div></div><div data-dn=\"textdaten:29\" data-da=\"{}\"><div data-dn=\"text:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:31\" data-da=\"{}\"><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"14\">Die Betriebszeiten der Schleusen am Mittellandkanal, seinen Zweigkanälen und am Elbe-Seitenkanal werden wie folgt festgesetzt:</span><div data-dn=\"BR:33\" data-da=\"{}\"></div><div data-dn=\"BR:34\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"35\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/0/children/0/children/3</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ml_elbeskanalschlbetrzv/\">Official source</a></aside></div></div></div></div></div><span data-dl=\"101\">&#10;</span><div data-dn=\"norm:253\" data-da=\"{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000300000&quot;}</small><div data-dn=\"metadaten:254\" data-da=\"{}\"><div data-dn=\"jurabk:255\" data-da=\"{}\"><span data-dl=\"102\">ML/ElbeSKanalSchlBetrZV</span></div><div data-dn=\"enbez:256\" data-da=\"{}\"><span data-dl=\"103\">§ 2</span></div></div><div data-dn=\"textdaten:257\" data-da=\"{}\"><div data-dn=\"text:258\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:259\" data-da=\"{}\"><div data-dn=\"P:260\" data-da=\"{}\"><span data-dl=\"104\">Von den in § 1 festgesetzten Betriebszeiten kann aus Gründen des Verkehrsbedarfs oder wegen betrieblicher Erfordernisse abgewichen werden. Diese Änderungen werden bekannt gegeben.</span></div></div></div></div></div><span data-dl=\"105\">&#10;</span><div data-dn=\"norm:261\" data-da=\"{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000400000&quot;}</small><div data-dn=\"metadaten:262\" data-da=\"{}\"><div data-dn=\"jurabk:263\" data-da=\"{}\"><span data-dl=\"106\">ML/ElbeSKanalSchlBetrZV</span></div><div data-dn=\"enbez:264\" data-da=\"{}\"><span data-dl=\"107\">§ 3</span></div></div><div data-dn=\"textdaten:265\" data-da=\"{}\"><div data-dn=\"text:266\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:267\" data-da=\"{}\"><div data-dn=\"P:268\" data-da=\"{}\"><span data-dl=\"108\">Die Verordnung tritt am 1. Dezember 1991 in Kraft. Gleichzeitig treten die Verordnung über die Festsetzung der Schleusenbetriebszeiten am Mittellandkanal vom 27. März 1975 (VkBl 1975 S. 274) und die Verordnung über die Festsetzung der Betriebszeiten der Abstiegsbauwerke am Elbe-Seitenkanal vom 7. Oktober 1980 (VkBl 1980 S. 778) außer Kraft.</span></div></div></div></div></div><span data-dl=\"109\">&#10;</span><div data-dn=\"norm:269\" data-da=\"{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000500000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180031&quot;,&quot;doknr&quot;:&quot;BJNR707382991BJNE000500000&quot;}</small><div data-dn=\"metadaten:270\" data-da=\"{}\"><div data-dn=\"jurabk:271\" data-da=\"{}\"><span data-dl=\"110\">ML/ElbeSKanalSchlBetrZV</span></div><div data-dn=\"enbez:272\" data-da=\"{}\"><span data-dl=\"111\">Schlussformel</span></div></div><div data-dn=\"textdaten:273\" data-da=\"{}\"><div data-dn=\"text:274\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:275\" data-da=\"{}\"><div data-dn=\"P:276\" data-da=\"{}\"><span data-dl=\"112\">Wasser- und Schiffahrtsdirektion Mitte</span></div></div></div></div></div><span data-dl=\"113\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "ML/ElbeSKanalSchlBetrZV",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1991-09-30",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "VkBl",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1991, 738",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Verordnung über die Festsetzung der Schleusenbetriebszeiten am Mittellandkanal und Elbe-Seitenkanal",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 7,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 8,
+      "text": "ML/ElbeSKanalSchlBetrZV",
+      "sourceParentNode": "jurabk:19",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 9,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:20",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "Aufgrund des § 46 Nr. 1 des Bundeswasserstraßengesetzes in der Fassung der Bekanntmachung vom 23. August 1990 (BGBl. I S. 1818) in Verbindung mit § 1 der Verordnung zur Übertragung der Ermächtigung zum Erlass von Rechtsverordnungen nach dem Bundeswasserstraßengesetz über die Regelung des Betriebs von Anlagen vom 31. März 1970 (BGBl. I S. 315) wird verordnet:",
+      "sourceParentNode": "P:24",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 12,
+      "text": "ML/ElbeSKanalSchlBetrZV",
+      "sourceParentNode": "jurabk:27",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 13,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:28",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "Die Betriebszeiten der Schleusen am Mittellandkanal, seinen Zweigkanälen und am Elbe-Seitenkanal werden wie folgt festgesetzt:",
+      "sourceParentNode": "P:32",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 101,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 102,
+      "text": "ML/ElbeSKanalSchlBetrZV",
+      "sourceParentNode": "jurabk:255",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 103,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:256",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 104,
+      "text": "Von den in § 1 festgesetzten Betriebszeiten kann aus Gründen des Verkehrsbedarfs oder wegen betrieblicher Erfordernisse abgewichen werden. Diese Änderungen werden bekannt gegeben.",
+      "sourceParentNode": "P:260",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 105,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 106,
+      "text": "ML/ElbeSKanalSchlBetrZV",
+      "sourceParentNode": "jurabk:263",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 107,
+      "text": "§ 3",
+      "sourceParentNode": "enbez:264",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 108,
+      "text": "Die Verordnung tritt am 1. Dezember 1991 in Kraft. Gleichzeitig treten die Verordnung über die Festsetzung der Schleusenbetriebszeiten am Mittellandkanal vom 27. März 1975 (VkBl 1975 S. 274) und die Verordnung über die Festsetzung der Betriebszeiten der Abstiegsbauwerke am Elbe-Seitenkanal vom 7. Oktober 1980 (VkBl 1980 S. 778) außer Kraft.",
+      "sourceParentNode": "P:268",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 109,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 110,
+      "text": "ML/ElbeSKanalSchlBetrZV",
+      "sourceParentNode": "jurabk:271",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 111,
+      "text": "Schlussformel",
+      "sourceParentNode": "enbez:272",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 112,
+      "text": "Wasser- und Schiffahrtsdirektion Mitte",
+      "sourceParentNode": "P:276",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 113,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "7438b18c3da0704107a3e11d65c8e511e94dafa23640d947f4e4873d746b729b",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version annotations, figures, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T17:19:44.882623+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T17:19:45.730672+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-ml-elbeskanalschlbetrzv-20260506180031-7438b18c3da0.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "195f19176edaba18aaaf6af60daca9f7632a560b023637c6490d17df8b59e05e",
+    "rawSourceXmlSha256": "7438b18c3da0704107a3e11d65c8e511e94dafa23640d947f4e4873d746b729b",
+    "sourceTreeSha256": "b51bcc7f0de519678baf7b46317e43ac085136460a7d8399c507292593327e32",
+    "retainedLeafSequenceSha256": "175f6a28c8c81b00872135557c4cb360f2850452f47129df533dc6c94ab0eca4",
+    "retainedTextSha256": "82ace2bc82df9ab2b0261f9d2f532d25c0a7a513d740bc354a9e1d623a257d35",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch170-private-de-gii-ml-elbeskanalschlbetrzv-20260506180031-7438b18c3da0/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 11
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-ml-elbeskanalschlbetrzv-20260506180031-7438b18c3da0.html",
+    "httpStatus": 200,
+    "entitySha256": "f10783bb8150fcd648fa0fb24e75278877f62b4009f00af3b2c034d4db22d9f0",
+    "originEquivalentSha256": "40be601a4b130869ed390902e724f60b8a4fa7f659d7737bb46110012a4c8291",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T04:09:58.705232+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

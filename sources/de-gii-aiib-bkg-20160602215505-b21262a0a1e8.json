@@ -1,0 +1,411 @@
+{
+  "document": {
+    "id": "de-gii-aiib-bkg-20160602215505-b21262a0a1e8",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Gesetz zu dem Übereinkommen vom 29. Juni 2015 zur Gründung der Asiatischen Infrastruktur-Investitionsbank",
+    "inventoryTitle": "Gesetz zu dem Übereinkommen vom 29. Juni 2015 zur Gründung der Asiatischen Infrastruktur-Investitionsbank",
+    "kind": "act",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR151020015",
+    "sourceSlug": "aiib_bkg",
+    "revisionIdentifier": "BJNR151020015_20160602215505_b21262a0a1e8",
+    "sourcePage": "https://www.gesetze-im-internet.de/aiib_bkg/",
+    "sourceData": "https://www.gesetze-im-internet.de/aiib_bkg/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "b21262a0a1e8d39dafbb8d8df8da9a99371041d36bec9fadb0f58ff41a9504a5",
+    "archiveSha256": "f806b1be663128d6d7e6484fb4b5d8b1dcea58125edbb6d80982a04aa5398f53",
+    "retrievedAt": "2026-12-13T12:18:53.983263+00:00",
+    "scopeAsOf": "2026-12-13T12:18:53.983263+00:00",
+    "originalExecutionDate": "2015-12-02",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20160602215505",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20160602215505; retrieved 2026-12-13T12:18:53.983263+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "b21262a0a1e8d39dafbb8d8df8da9a99371041d36bec9fadb0f58ff41a9504a5",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/aiib_bkg/",
+        "sourceNode": 10,
+        "subtreeSha256": "2dbd8e3c7ee9bd8cc6ab4e1a0d1498f57b12fd0e908451ba6b9cafa7b1de0754"
+      }
+    ],
+    "textSha256": "24696e85f36d7536996b1ba326250d77aa40239b9acdb08a2d0ae311f7063836",
+    "characters": 1268,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "86041e71abdc37a778bb2c6770e0f7d31f65739657e8797eaeccc15b50623ebc",
+      "sourceLeafSequenceSha256": "ac51bd7ff1c296fcb669596b3fd4dc5fb356a438b6300c93b4a290a395ec88e0",
+      "retainedLeafSequenceSha256": "2bf660576232ccabb5bdcb503d6da21d8ad659ad9db566ef5ac424a56a2db7bc",
+      "sourceTreeSha256": "e80374478d0165477fa7c2355c2e24889150938a08df4d8b10336c293f93aafe",
+      "textSha256": "24696e85f36d7536996b1ba326250d77aa40239b9acdb08a2d0ae311f7063836",
+      "characters": 1268,
+      "sourceLeafCount": 29,
+      "retainedLeafCount": 27,
+      "sourceNodeCount": 58,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 6,
+        "metadaten": 6,
+        "jurabk": 6,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 6,
+        "fussnoten": 1,
+        "Content": 6,
+        "P": 7,
+        "BR": 3,
+        "pre": 1,
+        "enbez": 5,
+        "text": 5
+      }
+    },
+    "localPath": "world-laws/de-gii-aiib-bkg-20160602215505-b21262a0a1e8.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-aiib-bkg-20160602215505-b21262a0a1e8.html",
+    "editionIntent": "new-law",
+    "norms": 6,
+    "projection": {
+      "retainedLeaves": 27,
+      "retainedNodes": 51,
+      "outermostOmissions": 1,
+      "sourceLeaves": 29,
+      "sourceNodes": 58
+    },
+    "sourceLawTypeReview": {
+      "method": "Reviewed statutory/ordinance/official-notice title and official XML body; not an API legal-type enumeration",
+      "title": "Gesetz zu dem Übereinkommen vom 29. Juni 2015 zur Gründung der Asiatischen Infrastruktur-Investitionsbank",
+      "sourceSha256": "b21262a0a1e8d39dafbb8d8df8da9a99371041d36bec9fadb0f58ff41a9504a5"
+    },
+    "retainedStatutoryBodyCharacters": 1032,
+    "officialSourceExcerpt": false,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 906,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-aiib-bkg-20160602215505-b21262a0a1e8.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b",
+  "sourceHtmlSha256": "f996c7d94f0d32dd87afd37cd5372e2e438fc5c0ed7f62170bdabf2c390e082e",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">act</p><h1>Gesetz zu dem Übereinkommen vom 29. Juni 2015 zur Gründung der Asiatischen Infrastruktur-Investitionsbank</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20160602215505; retrieved 2026-12-13T12:18:53.983263+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/aiib_bkg/\">Official source</a></dd><dt>Edition</dt><dd>BJNR151020015_20160602215505_b21262a0a1e8</dd><dt>XML build date</dt><dd>20160602215505</dd><dt>Retrieved</dt><dd>2026-12-13T12:18:53.983263+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2015-12-02</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>b21262a0a1e8d39dafbb8d8df8da9a99371041d36bec9fadb0f58ff41a9504a5</dd><dt>Retained text SHA-256</dt><dd>24696e85f36d7536996b1ba326250d77aa40239b9acdb08a2d0ae311f7063836</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">AIIBÜbkG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2015-12-02</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2015, 1510</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu dem Übereinkommen vom 29. Juni 2015 zur Gründung der Asiatischen Infrastruktur-Investitionsbank</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/aiib_bkg/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000100000&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"8\">AIIBÜbkG</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"9\">Eingangsformel</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"10\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"11\">&#10;</span><div data-dn=\"norm:25\" data-da=\"{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000200000&quot;}</small><div data-dn=\"metadaten:26\" data-da=\"{}\"><div data-dn=\"jurabk:27\" data-da=\"{}\"><span data-dl=\"12\">AIIBÜbkG</span></div><div data-dn=\"enbez:28\" data-da=\"{}\"><span data-dl=\"13\">Artikel 1</span></div></div><div data-dn=\"textdaten:29\" data-da=\"{}\"><div data-dn=\"text:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:31\" data-da=\"{}\"><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"14\">Dem in Peking am 29. Juni 2015 von der Bundesrepublik Deutschland unterzeichneten Übereinkommen zur Gründung der Asiatischen Infrastruktur-Investitionsbank wird zugestimmt. Das Übereinkommen wird nachstehend mit einer amtlichen deutschen Übersetzung veröffentlicht.</span></div></div></div></div></div><span data-dl=\"15\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000300000&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"16\">AIIBÜbkG</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"17\">Artikel 2</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"18\">Zur Erfüllung der Verpflichtungen, die der Bundesrepublik Deutschland aus dem Übereinkommen über die Asiatische Infrastruktur-Investitionsbank erwachsen, wird die Bundesregierung ermächtigt, vom Grundkapital 44 842 Anteile im Wert von 4,4842 Milliarden US-Dollar, davon 35 873,6 Anteile als abrufbares Haftungskapital zu erwerben.</span></div></div></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000400000&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"20\">AIIBÜbkG</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"21\">Artikel 3</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"22\">Die Deutsche Bundesbank ist Hinterlegungsstelle für die Asiatische Infrastruktur-Investitionsbank nach Artikel 33 Absatz 2 des Übereinkommens.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:49\" data-da=\"{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000500000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000500000&quot;}</small><div data-dn=\"metadaten:50\" data-da=\"{}\"><div data-dn=\"jurabk:51\" data-da=\"{}\"><span data-dl=\"24\">AIIBÜbkG</span></div><div data-dn=\"enbez:52\" data-da=\"{}\"><span data-dl=\"25\">Artikel 4</span></div></div><div data-dn=\"textdaten:53\" data-da=\"{}\"><div data-dn=\"text:54\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:55\" data-da=\"{}\"><div data-dn=\"P:56\" data-da=\"{}\"><span data-dl=\"26\">(1) Dieses Gesetz tritt am Tag nach der Verkündung in Kraft.</span></div><div data-dn=\"P:57\" data-da=\"{}\"><span data-dl=\"27\">(2) Der Tag, an dem das Übereinkommen nach seinem Artikel 59 für die Bundesrepublik Deutschland in Kraft tritt, ist im Bundesgesetzblatt bekannt zu geben.</span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">AIIBÜbkG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2015-12-02</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2015, 1510</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu dem Übereinkommen vom 29. Juni 2015 zur Gründung der Asiatischen Infrastruktur-Investitionsbank</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/aiib_bkg/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000100000&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"8\">AIIBÜbkG</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"9\">Eingangsformel</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"10\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"11\">&#10;</span><div data-dn=\"norm:25\" data-da=\"{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000200000&quot;}</small><div data-dn=\"metadaten:26\" data-da=\"{}\"><div data-dn=\"jurabk:27\" data-da=\"{}\"><span data-dl=\"12\">AIIBÜbkG</span></div><div data-dn=\"enbez:28\" data-da=\"{}\"><span data-dl=\"13\">Artikel 1</span></div></div><div data-dn=\"textdaten:29\" data-da=\"{}\"><div data-dn=\"text:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:31\" data-da=\"{}\"><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"14\">Dem in Peking am 29. Juni 2015 von der Bundesrepublik Deutschland unterzeichneten Übereinkommen zur Gründung der Asiatischen Infrastruktur-Investitionsbank wird zugestimmt. Das Übereinkommen wird nachstehend mit einer amtlichen deutschen Übersetzung veröffentlicht.</span></div></div></div></div></div><span data-dl=\"15\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000300000&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"16\">AIIBÜbkG</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"17\">Artikel 2</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"18\">Zur Erfüllung der Verpflichtungen, die der Bundesrepublik Deutschland aus dem Übereinkommen über die Asiatische Infrastruktur-Investitionsbank erwachsen, wird die Bundesregierung ermächtigt, vom Grundkapital 44 842 Anteile im Wert von 4,4842 Milliarden US-Dollar, davon 35 873,6 Anteile als abrufbares Haftungskapital zu erwerben.</span></div></div></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000400000&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"20\">AIIBÜbkG</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"21\">Artikel 3</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"22\">Die Deutsche Bundesbank ist Hinterlegungsstelle für die Asiatische Infrastruktur-Investitionsbank nach Artikel 33 Absatz 2 des Übereinkommens.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:49\" data-da=\"{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000500000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000500000&quot;}</small><div data-dn=\"metadaten:50\" data-da=\"{}\"><div data-dn=\"jurabk:51\" data-da=\"{}\"><span data-dl=\"24\">AIIBÜbkG</span></div><div data-dn=\"enbez:52\" data-da=\"{}\"><span data-dl=\"25\">Artikel 4</span></div></div><div data-dn=\"textdaten:53\" data-da=\"{}\"><div data-dn=\"text:54\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:55\" data-da=\"{}\"><div data-dn=\"P:56\" data-da=\"{}\"><span data-dl=\"26\">(1) Dieses Gesetz tritt am Tag nach der Verkündung in Kraft.</span></div><div data-dn=\"P:57\" data-da=\"{}\"><span data-dl=\"27\">(2) Der Tag, an dem das Übereinkommen nach seinem Artikel 59 für die Bundesrepublik Deutschland in Kraft tritt, ist im Bundesgesetzblatt bekannt zu geben.</span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">AIIBÜbkG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2015-12-02</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2015, 1510</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu dem Übereinkommen vom 29. Juni 2015 zur Gründung der Asiatischen Infrastruktur-Investitionsbank</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/aiib_bkg/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000100000&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"8\">AIIBÜbkG</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"9\">Eingangsformel</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"10\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"11\">&#10;</span><div data-dn=\"norm:25\" data-da=\"{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000200000&quot;}</small><div data-dn=\"metadaten:26\" data-da=\"{}\"><div data-dn=\"jurabk:27\" data-da=\"{}\"><span data-dl=\"12\">AIIBÜbkG</span></div><div data-dn=\"enbez:28\" data-da=\"{}\"><span data-dl=\"13\">Artikel 1</span></div></div><div data-dn=\"textdaten:29\" data-da=\"{}\"><div data-dn=\"text:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:31\" data-da=\"{}\"><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"14\">Dem in Peking am 29. Juni 2015 von der Bundesrepublik Deutschland unterzeichneten Übereinkommen zur Gründung der Asiatischen Infrastruktur-Investitionsbank wird zugestimmt. Das Übereinkommen wird nachstehend mit einer amtlichen deutschen Übersetzung veröffentlicht.</span></div></div></div></div></div><span data-dl=\"15\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000300000&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"16\">AIIBÜbkG</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"17\">Artikel 2</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"18\">Zur Erfüllung der Verpflichtungen, die der Bundesrepublik Deutschland aus dem Übereinkommen über die Asiatische Infrastruktur-Investitionsbank erwachsen, wird die Bundesregierung ermächtigt, vom Grundkapital 44 842 Anteile im Wert von 4,4842 Milliarden US-Dollar, davon 35 873,6 Anteile als abrufbares Haftungskapital zu erwerben.</span></div></div></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000400000&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"20\">AIIBÜbkG</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"21\">Artikel 3</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"22\">Die Deutsche Bundesbank ist Hinterlegungsstelle für die Asiatische Infrastruktur-Investitionsbank nach Artikel 33 Absatz 2 des Übereinkommens.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:49\" data-da=\"{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000500000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20160602215505&quot;,&quot;doknr&quot;:&quot;BJNR151020015BJNE000500000&quot;}</small><div data-dn=\"metadaten:50\" data-da=\"{}\"><div data-dn=\"jurabk:51\" data-da=\"{}\"><span data-dl=\"24\">AIIBÜbkG</span></div><div data-dn=\"enbez:52\" data-da=\"{}\"><span data-dl=\"25\">Artikel 4</span></div></div><div data-dn=\"textdaten:53\" data-da=\"{}\"><div data-dn=\"text:54\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:55\" data-da=\"{}\"><div data-dn=\"P:56\" data-da=\"{}\"><span data-dl=\"26\">(1) Dieses Gesetz tritt am Tag nach der Verkündung in Kraft.</span></div><div data-dn=\"P:57\" data-da=\"{}\"><span data-dl=\"27\">(2) Der Tag, an dem das Übereinkommen nach seinem Artikel 59 für die Bundesrepublik Deutschland in Kraft tritt, ist im Bundesgesetzblatt bekannt zu geben.</span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "AIIBÜbkG",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "2015-12-02",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl II",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "2015, 1510",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Gesetz zu dem Übereinkommen vom 29. Juni 2015 zur Gründung der Asiatischen Infrastruktur-Investitionsbank",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 7,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 8,
+      "text": "AIIBÜbkG",
+      "sourceParentNode": "jurabk:19",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 9,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:20",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:",
+      "sourceParentNode": "P:24",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 12,
+      "text": "AIIBÜbkG",
+      "sourceParentNode": "jurabk:27",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 13,
+      "text": "Artikel 1",
+      "sourceParentNode": "enbez:28",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "Dem in Peking am 29. Juni 2015 von der Bundesrepublik Deutschland unterzeichneten Übereinkommen zur Gründung der Asiatischen Infrastruktur-Investitionsbank wird zugestimmt. Das Übereinkommen wird nachstehend mit einer amtlichen deutschen Übersetzung veröffentlicht.",
+      "sourceParentNode": "P:32",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 16,
+      "text": "AIIBÜbkG",
+      "sourceParentNode": "jurabk:35",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 17,
+      "text": "Artikel 2",
+      "sourceParentNode": "enbez:36",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "Zur Erfüllung der Verpflichtungen, die der Bundesrepublik Deutschland aus dem Übereinkommen über die Asiatische Infrastruktur-Investitionsbank erwachsen, wird die Bundesregierung ermächtigt, vom Grundkapital 44 842 Anteile im Wert von 4,4842 Milliarden US-Dollar, davon 35 873,6 Anteile als abrufbares Haftungskapital zu erwerben.",
+      "sourceParentNode": "P:40",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 20,
+      "text": "AIIBÜbkG",
+      "sourceParentNode": "jurabk:43",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 21,
+      "text": "Artikel 3",
+      "sourceParentNode": "enbez:44",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "Die Deutsche Bundesbank ist Hinterlegungsstelle für die Asiatische Infrastruktur-Investitionsbank nach Artikel 33 Absatz 2 des Übereinkommens.",
+      "sourceParentNode": "P:48",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 24,
+      "text": "AIIBÜbkG",
+      "sourceParentNode": "jurabk:51",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 25,
+      "text": "Artikel 4",
+      "sourceParentNode": "enbez:52",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "(1) Dieses Gesetz tritt am Tag nach der Verkündung in Kraft.",
+      "sourceParentNode": "P:56",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "(2) Der Tag, an dem das Übereinkommen nach seinem Artikel 59 für die Bundesrepublik Deutschland in Kraft tritt, ist im Bundesgesetzblatt bekannt zu geben.",
+      "sourceParentNode": "P:57",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 28,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "b21262a0a1e8d39dafbb8d8df8da9a99371041d36bec9fadb0f58ff41a9504a5",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-aiib-bkg-20160602215505-b21262a0a1e8.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "86041e71abdc37a778bb2c6770e0f7d31f65739657e8797eaeccc15b50623ebc",
+    "rawSourceXmlSha256": "b21262a0a1e8d39dafbb8d8df8da9a99371041d36bec9fadb0f58ff41a9504a5",
+    "sourceTreeSha256": "e80374478d0165477fa7c2355c2e24889150938a08df4d8b10336c293f93aafe",
+    "retainedLeafSequenceSha256": "2bf660576232ccabb5bdcb503d6da21d8ad659ad9db566ef5ac424a56a2db7bc",
+    "retainedTextSha256": "24696e85f36d7536996b1ba326250d77aa40239b9acdb08a2d0ae311f7063836",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch170-private-de-gii-aiib-bkg-20160602215505-b21262a0a1e8/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 12
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-aiib-bkg-20160602215505-b21262a0a1e8.html",
+    "httpStatus": 200,
+    "entitySha256": "384a273807f0f5261a380dd7b653a3812f924afa2228e286786f056e00c0d8b6",
+    "originEquivalentSha256": "f996c7d94f0d32dd87afd37cd5372e2e438fc5c0ed7f62170bdabf2c390e082e",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T04:10:07.166371+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

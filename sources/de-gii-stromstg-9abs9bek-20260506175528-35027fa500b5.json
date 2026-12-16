@@ -1,0 +1,451 @@
+{
+  "document": {
+    "id": "de-gii-stromstg-9abs9bek-20260506175528-35027fa500b5",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-03",
+    "documentLanguage": "de",
+    "title": "Bekanntmachung nach § 9 Absatz 9 des Stromsteuergesetzes",
+    "inventoryTitle": "Bekanntmachung nach § 9 Absatz 9 des Stromsteuergesetzes",
+    "kind": "official-notice",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR16C0A0023",
+    "sourceSlug": "stromstg_9abs9bek",
+    "revisionIdentifier": "BJNR16C0A0023_20260506175528_35027fa500b5",
+    "sourcePage": "https://www.gesetze-im-internet.de/stromstg_9abs9bek/",
+    "sourceData": "https://www.gesetze-im-internet.de/stromstg_9abs9bek/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "35027fa500b571473d45dc647cbeb4c5d1b7629cd480943f49bf6621d3ab6e29",
+    "archiveSha256": "c351221a372d2521176d28080c5d40e582c28002305a5a597f18d4995a59b24e",
+    "retrievedAt": "2026-12-13T19:51:05.771324+00:00",
+    "scopeAsOf": "2026-12-13T19:51:05.771324+00:00",
+    "originalExecutionDate": "2023-12-12",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175528",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175528; retrieved 2026-12-13T19:51:05.771324+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "35027fa500b571473d45dc647cbeb4c5d1b7629cd480943f49bf6621d3ab6e29",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only own officially promulgated legislative/ordinance/governmental order/decision/notice wording under UrhG section5(1) and factual identifiers. Official non-authentic portal XML snapshot; editorial prose, external documents, referenced private standards and all figures/tables/formulas excluded. Individual pre layouts source-bound separately. Execution/build/retrieval dates do not certify commencement or present force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T19:56:21.554921+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T19:56:22.398956+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/stromstg_9abs9bek/",
+        "sourceNode": 10,
+        "subtreeSha256": "b7ad833d911314ac9a9cfb541b6e638c024b407c38cf240418b1af32268722b1"
+      }
+    ],
+    "textSha256": "fa501b8112a6e76e97aa1458b226b71b361e3b6ed4f6a073fbc494db159d68c8",
+    "characters": 1039,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "61fc18e409bd9f082808389978fe924d2fd5d65561d01556abce53c59a73d908",
+      "sourceLeafSequenceSha256": "90e64df8834963c74cdf63f7e32ff0efbeaafbc148ad2aef0da43bb8a65f4917",
+      "retainedLeafSequenceSha256": "5e0c92e9eb82604d726e71e336adfcffa4efb8593361ad24b19e33040ddbd6f9",
+      "sourceTreeSha256": "6b9da44044f7df081a22ee09d55903cce1e97b39af6cd3bdc578ac79127edf1e",
+      "textSha256": "fa501b8112a6e76e97aa1458b226b71b361e3b6ed4f6a073fbc494db159d68c8",
+      "characters": 1039,
+      "sourceLeafCount": 27,
+      "retainedLeafCount": 25,
+      "sourceNodeCount": 51,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 3,
+        "metadaten": 3,
+        "jurabk": 3,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 3,
+        "fussnoten": 1,
+        "Content": 3,
+        "P": 3,
+        "BR": 3,
+        "pre": 1,
+        "enbez": 2,
+        "text": 2,
+        "DL": 2,
+        "DT": 5,
+        "DD": 5,
+        "LA": 5,
+        "SP": 1
+      }
+    },
+    "localPath": "world-laws/de-gii-stromstg-9abs9bek-20260506175528-35027fa500b5.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-stromstg-9abs9bek-20260506175528-35027fa500b5.html",
+    "editionIntent": "new-law",
+    "norms": 3,
+    "projection": {
+      "retainedLeaves": 25,
+      "retainedNodes": 44,
+      "outermostOmissions": 1,
+      "sourceLeaves": 27,
+      "sourceNodes": 51
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "stromstg_9abs9bek",
+      "title": "Bekanntmachung nach § 9 Absatz 9 des Stromsteuergesetzes",
+      "sourceSha256": "35027fa500b571473d45dc647cbeb4c5d1b7629cd480943f49bf6621d3ab6e29",
+      "kind": "official-notice",
+      "method": "Actual own form and official promulgation with source-bound operative evidence for every exception.",
+      "evidence": [
+        {
+          "sourceSlug": "stromstg_9abs9bek",
+          "sourceSha256": "35027fa500b571473d45dc647cbeb4c5d1b7629cd480943f49bf6621d3ab6e29",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Bekanntmachung nach § 9 Absatz 9 des Stromsteuergesetzes",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "2023, Nr. 364"
+            }
+          ],
+          "scope": "Own exact official law/ordinance/notice title and actual own official promulgation; absent body independently labelled without reconstruction."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "2023, Nr. 364"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only own officially promulgated legislative/ordinance/governmental order/decision/notice wording under UrhG section5(1) and factual identifiers. Official non-authentic portal XML snapshot; editorial prose, external documents, referenced private standards and all figures/tables/formulas excluded. Individual pre layouts source-bound separately. Execution/build/retrieval dates do not certify commencement or present force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 881,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 756,
+    "retainedStatutoryBodySha256": "e553af7e0008814fc72170c9c2ffacc6faf2a1b53d6600c63aa179b6ee64dfc4",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-stromstg-9abs9bek-20260506175528-35027fa500b5.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "bc0a837f58ba03a2bdae9111a3abcee389f7fb33",
+  "sourceHtmlSha256": "95e27c97cab671ba683bb2353622a733dcc7843eb0ebf089a6f913a9931b7122",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">official-notice</p><h1>Bekanntmachung nach § 9 Absatz 9 des Stromsteuergesetzes</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175528; retrieved 2026-12-13T19:51:05.771324+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/stromstg_9abs9bek/\">Official source</a></dd><dt>Edition</dt><dd>BJNR16C0A0023_20260506175528_35027fa500b5</dd><dt>XML build date</dt><dd>20260506175528</dd><dt>Retrieved</dt><dd>2026-12-13T19:51:05.771324+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2023-12-12</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>35027fa500b571473d45dc647cbeb4c5d1b7629cd480943f49bf6621d3ab6e29</dd><dt>Retained text SHA-256</dt><dd>fa501b8112a6e76e97aa1458b226b71b361e3b6ed4f6a073fbc494db159d68c8</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175528&quot;,&quot;doknr&quot;:&quot;BJNR16C0A0023&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175528&quot;,&quot;doknr&quot;:&quot;BJNR16C0A0023&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175528&quot;,&quot;doknr&quot;:&quot;BJNR16C0A0023&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175528&quot;,&quot;doknr&quot;:&quot;BJNR16C0A0023&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">StromStG§9Abs9Bek</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2023-12-12</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2023, Nr. 364</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Bekanntmachung nach § 9 Absatz 9 des Stromsteuergesetzes</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stromstg_9abs9bek/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20260506175528&quot;,&quot;doknr&quot;:&quot;BJNR16C0A0023BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175528&quot;,&quot;doknr&quot;:&quot;BJNR16C0A0023BJNE000100000&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"8\">StromStG§9Abs9Bek</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"9\">(XXXX)</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"10\">Nach § 9 Absatz 9 Satz 2 des Stromsteuergesetzes vom 24. März 1999 (BGBl. I S. 378; 2000 I S. 147), das zuletzt durch Artikel 2 des Gesetzes vom 19. Dezember 2022 (BGBl. I S. 2483) geändert worden ist, wird bekannt gemacht, dass die beihilferechtlichen Freistellungsanzeigen bei der Europäischen Kommission nach der Verordnung (EU) Nr. 651/2014 für die Gewährung der Steuerbefreiungen nach § 9 Absatz 1 Nummer 1 und 3 des Stromsteuergesetzes in Verbindung mit § 2 Nummer 7 des Stromsteuergesetzes mit Ablauf des 31. Dezember 2023 auslaufen, soweit Strom aus </span><div data-dn=\"DL:25\" data-da=\"{&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:26\" data-da=\"{}\"><span data-dl=\"11\">1.</span></div><div data-dn=\"DD:27\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:28\" data-da=\"{}\"><span data-dl=\"12\">Biomasse in Form von </span><div data-dn=\"DL:29\" data-da=\"{&quot;Type&quot;:&quot;alpha&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Type&quot;:&quot;alpha&quot;}</small><div data-dn=\"DT:30\" data-da=\"{}\"><span data-dl=\"13\">a)</span></div><div data-dn=\"DD:31\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:32\" data-da=\"{}\"><span data-dl=\"14\">flüssigen Brennstoffen,</span></div></div><div data-dn=\"DT:33\" data-da=\"{}\"><span data-dl=\"15\">b)</span></div><div data-dn=\"DD:34\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:35\" data-da=\"{}\"><span data-dl=\"16\">festen Brennstoffen in Anlagen mit einer Gesamtfeuerungswärmeleistung von 20 Megawatt oder mehr, oder</span></div></div><div data-dn=\"DT:36\" data-da=\"{}\"><span data-dl=\"17\">c)</span></div><div data-dn=\"DD:37\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:38\" data-da=\"{}\"><span data-dl=\"18\">gasförmigen Brennstoffen in Anlagen mit einer Gesamtfeuerungswärmeleistung von 2 Megawatt oder mehr, oder</span></div></div></div></div></div><div data-dn=\"DT:39\" data-da=\"{}\"><span data-dl=\"19\">2.</span></div><div data-dn=\"DD:40\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:41\" data-da=\"{}\"><span data-dl=\"20\">Klär- und Deponiegas</span></div></div></div><span data-dl=\"21\">erzeugt wird.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20260506175528&quot;,&quot;doknr&quot;:&quot;BJNR16C0A0023BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175528&quot;,&quot;doknr&quot;:&quot;BJNR16C0A0023BJNE000200000&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"23\">StromStG§9Abs9Bek</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"24\">Schlussformel</span></div></div><div data-dn=\"textdaten:46\" data-da=\"{}\"><div data-dn=\"text:47\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:48\" data-da=\"{}\"><div data-dn=\"P:49\" data-da=\"{}\"><span data-dn=\"SP:50\" data-da=\"{}\"><span data-dl=\"25\">Bundesministerium der Finanzen</span></span></div></div></div></div></div><span data-dl=\"26\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175528&quot;,&quot;doknr&quot;:&quot;BJNR16C0A0023&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175528&quot;,&quot;doknr&quot;:&quot;BJNR16C0A0023&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175528&quot;,&quot;doknr&quot;:&quot;BJNR16C0A0023&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175528&quot;,&quot;doknr&quot;:&quot;BJNR16C0A0023&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">StromStG§9Abs9Bek</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2023-12-12</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2023, Nr. 364</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Bekanntmachung nach § 9 Absatz 9 des Stromsteuergesetzes</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stromstg_9abs9bek/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20260506175528&quot;,&quot;doknr&quot;:&quot;BJNR16C0A0023BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175528&quot;,&quot;doknr&quot;:&quot;BJNR16C0A0023BJNE000100000&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"8\">StromStG§9Abs9Bek</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"9\">(XXXX)</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"10\">Nach § 9 Absatz 9 Satz 2 des Stromsteuergesetzes vom 24. März 1999 (BGBl. I S. 378; 2000 I S. 147), das zuletzt durch Artikel 2 des Gesetzes vom 19. Dezember 2022 (BGBl. I S. 2483) geändert worden ist, wird bekannt gemacht, dass die beihilferechtlichen Freistellungsanzeigen bei der Europäischen Kommission nach der Verordnung (EU) Nr. 651/2014 für die Gewährung der Steuerbefreiungen nach § 9 Absatz 1 Nummer 1 und 3 des Stromsteuergesetzes in Verbindung mit § 2 Nummer 7 des Stromsteuergesetzes mit Ablauf des 31. Dezember 2023 auslaufen, soweit Strom aus </span><div data-dn=\"DL:25\" data-da=\"{&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:26\" data-da=\"{}\"><span data-dl=\"11\">1.</span></div><div data-dn=\"DD:27\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:28\" data-da=\"{}\"><span data-dl=\"12\">Biomasse in Form von </span><div data-dn=\"DL:29\" data-da=\"{&quot;Type&quot;:&quot;alpha&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Type&quot;:&quot;alpha&quot;}</small><div data-dn=\"DT:30\" data-da=\"{}\"><span data-dl=\"13\">a)</span></div><div data-dn=\"DD:31\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:32\" data-da=\"{}\"><span data-dl=\"14\">flüssigen Brennstoffen,</span></div></div><div data-dn=\"DT:33\" data-da=\"{}\"><span data-dl=\"15\">b)</span></div><div data-dn=\"DD:34\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:35\" data-da=\"{}\"><span data-dl=\"16\">festen Brennstoffen in Anlagen mit einer Gesamtfeuerungswärmeleistung von 20 Megawatt oder mehr, oder</span></div></div><div data-dn=\"DT:36\" data-da=\"{}\"><span data-dl=\"17\">c)</span></div><div data-dn=\"DD:37\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:38\" data-da=\"{}\"><span data-dl=\"18\">gasförmigen Brennstoffen in Anlagen mit einer Gesamtfeuerungswärmeleistung von 2 Megawatt oder mehr, oder</span></div></div></div></div></div><div data-dn=\"DT:39\" data-da=\"{}\"><span data-dl=\"19\">2.</span></div><div data-dn=\"DD:40\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:41\" data-da=\"{}\"><span data-dl=\"20\">Klär- und Deponiegas</span></div></div></div><span data-dl=\"21\">erzeugt wird.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20260506175528&quot;,&quot;doknr&quot;:&quot;BJNR16C0A0023BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175528&quot;,&quot;doknr&quot;:&quot;BJNR16C0A0023BJNE000200000&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"23\">StromStG§9Abs9Bek</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"24\">Schlussformel</span></div></div><div data-dn=\"textdaten:46\" data-da=\"{}\"><div data-dn=\"text:47\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:48\" data-da=\"{}\"><div data-dn=\"P:49\" data-da=\"{}\"><span data-dn=\"SP:50\" data-da=\"{}\"><span data-dl=\"25\">Bundesministerium der Finanzen</span></span></div></div></div></div></div><span data-dl=\"26\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175528&quot;,&quot;doknr&quot;:&quot;BJNR16C0A0023&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175528&quot;,&quot;doknr&quot;:&quot;BJNR16C0A0023&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175528&quot;,&quot;doknr&quot;:&quot;BJNR16C0A0023&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175528&quot;,&quot;doknr&quot;:&quot;BJNR16C0A0023&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">StromStG§9Abs9Bek</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2023-12-12</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2023, Nr. 364</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Bekanntmachung nach § 9 Absatz 9 des Stromsteuergesetzes</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stromstg_9abs9bek/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20260506175528&quot;,&quot;doknr&quot;:&quot;BJNR16C0A0023BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175528&quot;,&quot;doknr&quot;:&quot;BJNR16C0A0023BJNE000100000&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"8\">StromStG§9Abs9Bek</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"9\">(XXXX)</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"10\">Nach § 9 Absatz 9 Satz 2 des Stromsteuergesetzes vom 24. März 1999 (BGBl. I S. 378; 2000 I S. 147), das zuletzt durch Artikel 2 des Gesetzes vom 19. Dezember 2022 (BGBl. I S. 2483) geändert worden ist, wird bekannt gemacht, dass die beihilferechtlichen Freistellungsanzeigen bei der Europäischen Kommission nach der Verordnung (EU) Nr. 651/2014 für die Gewährung der Steuerbefreiungen nach § 9 Absatz 1 Nummer 1 und 3 des Stromsteuergesetzes in Verbindung mit § 2 Nummer 7 des Stromsteuergesetzes mit Ablauf des 31. Dezember 2023 auslaufen, soweit Strom aus </span><div data-dn=\"DL:25\" data-da=\"{&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:26\" data-da=\"{}\"><span data-dl=\"11\">1.</span></div><div data-dn=\"DD:27\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:28\" data-da=\"{}\"><span data-dl=\"12\">Biomasse in Form von </span><div data-dn=\"DL:29\" data-da=\"{&quot;Type&quot;:&quot;alpha&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Type&quot;:&quot;alpha&quot;}</small><div data-dn=\"DT:30\" data-da=\"{}\"><span data-dl=\"13\">a)</span></div><div data-dn=\"DD:31\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:32\" data-da=\"{}\"><span data-dl=\"14\">flüssigen Brennstoffen,</span></div></div><div data-dn=\"DT:33\" data-da=\"{}\"><span data-dl=\"15\">b)</span></div><div data-dn=\"DD:34\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:35\" data-da=\"{}\"><span data-dl=\"16\">festen Brennstoffen in Anlagen mit einer Gesamtfeuerungswärmeleistung von 20 Megawatt oder mehr, oder</span></div></div><div data-dn=\"DT:36\" data-da=\"{}\"><span data-dl=\"17\">c)</span></div><div data-dn=\"DD:37\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:38\" data-da=\"{}\"><span data-dl=\"18\">gasförmigen Brennstoffen in Anlagen mit einer Gesamtfeuerungswärmeleistung von 2 Megawatt oder mehr, oder</span></div></div></div></div></div><div data-dn=\"DT:39\" data-da=\"{}\"><span data-dl=\"19\">2.</span></div><div data-dn=\"DD:40\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:41\" data-da=\"{}\"><span data-dl=\"20\">Klär- und Deponiegas</span></div></div></div><span data-dl=\"21\">erzeugt wird.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20260506175528&quot;,&quot;doknr&quot;:&quot;BJNR16C0A0023BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175528&quot;,&quot;doknr&quot;:&quot;BJNR16C0A0023BJNE000200000&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"23\">StromStG§9Abs9Bek</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"24\">Schlussformel</span></div></div><div data-dn=\"textdaten:46\" data-da=\"{}\"><div data-dn=\"text:47\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:48\" data-da=\"{}\"><div data-dn=\"P:49\" data-da=\"{}\"><span data-dn=\"SP:50\" data-da=\"{}\"><span data-dl=\"25\">Bundesministerium der Finanzen</span></span></div></div></div></div></div><span data-dl=\"26\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "StromStG§9Abs9Bek",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "2023-12-12",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "2023, Nr. 364",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Bekanntmachung nach § 9 Absatz 9 des Stromsteuergesetzes",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 7,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 8,
+      "text": "StromStG§9Abs9Bek",
+      "sourceParentNode": "jurabk:19",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 9,
+      "text": "(XXXX)",
+      "sourceParentNode": "enbez:20",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "Nach § 9 Absatz 9 Satz 2 des Stromsteuergesetzes vom 24. März 1999 (BGBl. I S. 378; 2000 I S. 147), das zuletzt durch Artikel 2 des Gesetzes vom 19. Dezember 2022 (BGBl. I S. 2483) geändert worden ist, wird bekannt gemacht, dass die beihilferechtlichen Freistellungsanzeigen bei der Europäischen Kommission nach der Verordnung (EU) Nr. 651/2014 für die Gewährung der Steuerbefreiungen nach § 9 Absatz 1 Nummer 1 und 3 des Stromsteuergesetzes in Verbindung mit § 2 Nummer 7 des Stromsteuergesetzes mit Ablauf des 31. Dezember 2023 auslaufen, soweit Strom aus ",
+      "sourceParentNode": "P:24",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "1.",
+      "sourceParentNode": "DT:26",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "Biomasse in Form von ",
+      "sourceParentNode": "LA:28",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "a)",
+      "sourceParentNode": "DT:30",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "flüssigen Brennstoffen,",
+      "sourceParentNode": "LA:32",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "b)",
+      "sourceParentNode": "DT:33",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "festen Brennstoffen in Anlagen mit einer Gesamtfeuerungswärmeleistung von 20 Megawatt oder mehr, oder",
+      "sourceParentNode": "LA:35",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "c)",
+      "sourceParentNode": "DT:36",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "gasförmigen Brennstoffen in Anlagen mit einer Gesamtfeuerungswärmeleistung von 2 Megawatt oder mehr, oder",
+      "sourceParentNode": "LA:38",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "2.",
+      "sourceParentNode": "DT:39",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "Klär- und Deponiegas",
+      "sourceParentNode": "LA:41",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "erzeugt wird.",
+      "sourceParentNode": "P:24",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 23,
+      "text": "StromStG§9Abs9Bek",
+      "sourceParentNode": "jurabk:44",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 24,
+      "text": "Schlussformel",
+      "sourceParentNode": "enbez:45",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "Bundesministerium der Finanzen",
+      "sourceParentNode": "SP:50",
+      "sourceParentTag": "SP",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "35027fa500b571473d45dc647cbeb4c5d1b7629cd480943f49bf6621d3ab6e29",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated legislative/ordinance/governmental order/decision/notice wording under UrhG section5(1) and factual identifiers. Official non-authentic portal XML snapshot; editorial prose, external documents, referenced private standards and all figures/tables/formulas excluded. Individual pre layouts source-bound separately. Execution/build/retrieval dates do not certify commencement or present force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T19:56:21.554921+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T19:56:22.398956+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-stromstg-9abs9bek-20260506175528-35027fa500b5.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "61fc18e409bd9f082808389978fe924d2fd5d65561d01556abce53c59a73d908",
+    "rawSourceXmlSha256": "35027fa500b571473d45dc647cbeb4c5d1b7629cd480943f49bf6621d3ab6e29",
+    "sourceTreeSha256": "6b9da44044f7df081a22ee09d55903cce1e97b39af6cd3bdc578ac79127edf1e",
+    "retainedLeafSequenceSha256": "5e0c92e9eb82604d726e71e336adfcffa4efb8593361ad24b19e33040ddbd6f9",
+    "retainedTextSha256": "fa501b8112a6e76e97aa1458b226b71b361e3b6ed4f6a073fbc494db159d68c8",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch169-private-de-gii-stromstg-9abs9bek-20260506175528-35027fa500b5/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 16
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-stromstg-9abs9bek-20260506175528-35027fa500b5.html",
+    "httpStatus": 200,
+    "entitySha256": "cc4fa56a26b46bf7c472ec125436a878c066d38363462f29213b53c5cb4ee35b",
+    "originEquivalentSha256": "95e27c97cab671ba683bb2353622a733dcc7843eb0ebf089a6f913a9931b7122",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T02:57:12.316558+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

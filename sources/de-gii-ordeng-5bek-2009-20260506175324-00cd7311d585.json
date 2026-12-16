@@ -1,0 +1,460 @@
+{
+  "document": {
+    "id": "de-gii-ordeng-5bek-2009-20260506175324-00cd7311d585",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-02",
+    "documentLanguage": "de",
+    "title": "Bekanntmachung des Bundespräsidenten über die Erteilung von Annahme- und Tragegenehmigungen für bestimmte Orden und Ehrenzeichen",
+    "inventoryTitle": "Bekanntmachung des Bundespräsidenten über die Erteilung von Annahme- und Tragegenehmigungen für bestimmte Orden und Ehrenzeichen",
+    "kind": "official-notice",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR104500009",
+    "sourceSlug": "ordeng_5bek_2009",
+    "revisionIdentifier": "BJNR104500009_20260506175324_00cd7311d585",
+    "sourcePage": "https://www.gesetze-im-internet.de/ordeng_5bek_2009/",
+    "sourceData": "https://www.gesetze-im-internet.de/ordeng_5bek_2009/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "00cd7311d585482f9523d7d6a93e9651255309ac6a048b06c8494bcbf8ff21c2",
+    "archiveSha256": "21b2b9d7801058f932af5ef301e35ab874bcf224ad45d81868b1c601af58851b",
+    "retrievedAt": "2026-12-13T17:47:19.453288+00:00",
+    "scopeAsOf": "2026-12-13T17:47:19.453288+00:00",
+    "originalExecutionDate": "2009-05-06",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175324",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175324; retrieved 2026-12-13T17:47:19.453288+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "00cd7311d585482f9523d7d6a93e9651255309ac6a048b06c8494bcbf8ff21c2",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only exact officially promulgated normative wording, official governmental decree/decision/notice text and factual identifiers under UrhG section5(1). Source editorial/version annotations, figures/tables/formulas/external files and merely referenced private standards are excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present legal force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T17:46:56.782629+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T17:46:57.615622+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/ordeng_5bek_2009/",
+        "sourceNode": 10,
+        "subtreeSha256": "78c439e2363307479df19ac1f16f620d48f8b5db794d816ff08d5b79e4023806"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/2/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/ordeng_5bek_2009/",
+        "sourceNode": 45,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "ca6b09d50835d7a76691f3813c7fd0111caa41f0811b35dfc331d42a333c8ae5",
+    "characters": 1237,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "bc6c8473475da7197169d08f500dd5d2121b7f1344862da371a30cafe0dcc358",
+      "sourceLeafSequenceSha256": "f2816a659a837d5eb6ad1d891ba9fe5a2fcee5be96d048ccfa9e65c5fa812c1e",
+      "retainedLeafSequenceSha256": "ad9281191cfcf35935d5e56b40a30789796947ffc1c4d8ca0b919e76e31f02d3",
+      "sourceTreeSha256": "88486b6353e5e52ff78b285921726819b090457da771f623b06f6f19ec3a7423",
+      "textSha256": "ca6b09d50835d7a76691f3813c7fd0111caa41f0811b35dfc331d42a333c8ae5",
+      "characters": 1237,
+      "sourceLeafCount": 27,
+      "retainedLeafCount": 25,
+      "sourceNodeCount": 55,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 3,
+        "metadaten": 3,
+        "jurabk": 3,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 3,
+        "fussnoten": 2,
+        "Content": 3,
+        "P": 3,
+        "BR": 3,
+        "pre": 1,
+        "enbez": 2,
+        "text": 2,
+        "DL": 2,
+        "DT": 6,
+        "DD": 6,
+        "LA": 6,
+        "SP": 1
+      }
+    },
+    "localPath": "world-laws/de-gii-ordeng-5bek-2009-20260506175324-00cd7311d585.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-ordeng-5bek-2009-20260506175324-00cd7311d585.html",
+    "editionIntent": "new-law",
+    "norms": 3,
+    "projection": {
+      "retainedLeaves": 25,
+      "retainedNodes": 47,
+      "outermostOmissions": 2,
+      "sourceLeaves": 27,
+      "sourceNodes": 55
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "ordeng_5bek_2009",
+      "title": "Bekanntmachung des Bundespräsidenten über die Erteilung von Annahme- und Tragegenehmigungen für bestimmte Orden und Ehrenzeichen",
+      "sourceSha256": "00cd7311d585482f9523d7d6a93e9651255309ac6a048b06c8494bcbf8ff21c2",
+      "kind": "official-notice",
+      "method": "Own official form/promulgation and actual operative issuing/assent/publication evidence where required, with factual-only source headings separately delimited.",
+      "evidence": [
+        {
+          "sourceSlug": "ordeng_5bek_2009",
+          "sourceSha256": "00cd7311d585482f9523d7d6a93e9651255309ac6a048b06c8494bcbf8ff21c2",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Bekanntmachung des Bundespräsidenten über die Erteilung von Annahme- und Tragegenehmigungen für bestimmte Orden und Ehrenzeichen",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "2009, 1045"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual official promulgation reviewed. Cited instruments do not substitute for its own form; exact retained wording independently projected and source-empty records explicitly labelled."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "2009, 1045"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only exact officially promulgated normative wording, official governmental decree/decision/notice text and factual identifiers under UrhG section5(1). Source editorial/version annotations, figures/tables/formulas/external files and merely referenced private standards are excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present legal force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1013,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 882,
+    "retainedStatutoryBodySha256": "b3cd5c971d39b7d8ec57838083bab0c8acb19012cdc154b28ae8646a7f169fdc",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-ordeng-5bek-2009-20260506175324-00cd7311d585.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "bf725a810ee9653674461b31edce763728c63e5c",
+  "sourceHtmlSha256": "eb597aa4f58865cfe304f9b04348ed40979d655a491fc5d5942a648e1113f1b1",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">official-notice</p><h1>Bekanntmachung des Bundespräsidenten über die Erteilung von Annahme- und Tragegenehmigungen für bestimmte Orden und Ehrenzeichen</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175324; retrieved 2026-12-13T17:47:19.453288+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/ordeng_5bek_2009/\">Official source</a></dd><dt>Edition</dt><dd>BJNR104500009_20260506175324_00cd7311d585</dd><dt>XML build date</dt><dd>20260506175324</dd><dt>Retrieved</dt><dd>2026-12-13T17:47:19.453288+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2009-05-06</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>00cd7311d585482f9523d7d6a93e9651255309ac6a048b06c8494bcbf8ff21c2</dd><dt>Retained text SHA-256</dt><dd>ca6b09d50835d7a76691f3813c7fd0111caa41f0811b35dfc331d42a333c8ae5</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175324&quot;,&quot;doknr&quot;:&quot;BJNR104500009&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175324&quot;,&quot;doknr&quot;:&quot;BJNR104500009&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175324&quot;,&quot;doknr&quot;:&quot;BJNR104500009&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175324&quot;,&quot;doknr&quot;:&quot;BJNR104500009&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">OrdenG§5Bek 2009</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2009-05-06</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2009, 1045</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Bekanntmachung des Bundespräsidenten über die Erteilung von Annahme- und Tragegenehmigungen für bestimmte Orden und Ehrenzeichen</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ordeng_5bek_2009/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20260506175324&quot;,&quot;doknr&quot;:&quot;BJNR104500009BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175324&quot;,&quot;doknr&quot;:&quot;BJNR104500009BJNE000100000&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"8\">OrdenG§5Bek 2009</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"9\">(XXXX)</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><div data-dn=\"DL:25\" data-da=\"{&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:26\" data-da=\"{}\"><span data-dl=\"10\">1.</span></div><div data-dn=\"DD:27\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:28\" data-da=\"{}\"><span data-dl=\"11\">Die nach § 5 des Gesetzes über Titel, Orden und Ehrenzeichen erforderliche Genehmigung zur Annahme von Orden und Ehrenzeichen wird in folgenden Fällen mit dem Zeitpunkt der Aushändigung der Auszeichnung erteilt: </span><div data-dn=\"DL:29\" data-da=\"{&quot;Type&quot;:&quot;alpha&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Type&quot;:&quot;alpha&quot;}</small><div data-dn=\"DT:30\" data-da=\"{}\"><span data-dl=\"12\">a)</span></div><div data-dn=\"DD:31\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:32\" data-da=\"{}\"><span data-dl=\"13\">für Orden und Ehrenzeichen, die von den Vereinten Nationen, der Nordatlantikvertrags-Organisation, der Westeuropäischen Union oder einem Mitgliedstaat der Europäischen Union, des Europarates oder des Nordatlantikvertrages oder mit deren Genehmigung verliehen werden;</span></div></div><div data-dn=\"DT:33\" data-da=\"{}\"><span data-dl=\"14\">b)</span></div><div data-dn=\"DD:34\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:35\" data-da=\"{}\"><span data-dl=\"15\">für Orden und Ehrenzeichen, die im Rahmen eines Ordensaustausches anlässlich von Staatsbesuchen verliehen werden;</span></div></div><div data-dn=\"DT:36\" data-da=\"{}\"><span data-dl=\"16\">c)</span></div><div data-dn=\"DD:37\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:38\" data-da=\"{}\"><span data-dl=\"17\">für Orden und Ehrenzeichen, die an abberufene Diplomaten im Rahmen der Gegenseitigkeit verliehen werden.</span></div></div></div></div></div><div data-dn=\"DT:39\" data-da=\"{}\"><span data-dl=\"18\">2.</span></div><div data-dn=\"DD:40\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:41\" data-da=\"{}\"><span data-dl=\"19\">Die Genehmigung, Orden und Ehrenzeichen nach Nummer 1 Buchstabe a bis c, die vor dem Inkrafttreten dieser Bekanntmachung ausgehändigt worden sind, zu tragen, wird hiermit nach § 5 des Gesetzes über Titel, Orden und Ehrenzeichen erteilt.</span></div></div><div data-dn=\"DT:42\" data-da=\"{}\"><span data-dl=\"20\">3.</span></div><div data-dn=\"DD:43\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:44\" data-da=\"{}\"><span data-dl=\"21\">Diese Bekanntmachung tritt am 7. Mai 2009 in Kraft.</span></div></div></div></div></div></div><aside class=\"de-omission\" data-omitted-node=\"45\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ordeng_5bek_2009/\">Official source</a></aside></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:46\" data-da=\"{&quot;builddate&quot;:&quot;20260506175324&quot;,&quot;doknr&quot;:&quot;BJNR104500009BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175324&quot;,&quot;doknr&quot;:&quot;BJNR104500009BJNE000200000&quot;}</small><div data-dn=\"metadaten:47\" data-da=\"{}\"><div data-dn=\"jurabk:48\" data-da=\"{}\"><span data-dl=\"23\">OrdenG§5Bek 2009</span></div><div data-dn=\"enbez:49\" data-da=\"{}\"><span data-dl=\"24\">Schlussformel</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dn=\"SP:54\" data-da=\"{}\"><span data-dl=\"25\">Der Bundespräsident</span></span></div></div></div></div></div><span data-dl=\"26\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175324&quot;,&quot;doknr&quot;:&quot;BJNR104500009&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175324&quot;,&quot;doknr&quot;:&quot;BJNR104500009&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175324&quot;,&quot;doknr&quot;:&quot;BJNR104500009&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175324&quot;,&quot;doknr&quot;:&quot;BJNR104500009&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">OrdenG§5Bek 2009</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2009-05-06</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2009, 1045</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Bekanntmachung des Bundespräsidenten über die Erteilung von Annahme- und Tragegenehmigungen für bestimmte Orden und Ehrenzeichen</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ordeng_5bek_2009/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20260506175324&quot;,&quot;doknr&quot;:&quot;BJNR104500009BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175324&quot;,&quot;doknr&quot;:&quot;BJNR104500009BJNE000100000&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"8\">OrdenG§5Bek 2009</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"9\">(XXXX)</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><div data-dn=\"DL:25\" data-da=\"{&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:26\" data-da=\"{}\"><span data-dl=\"10\">1.</span></div><div data-dn=\"DD:27\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:28\" data-da=\"{}\"><span data-dl=\"11\">Die nach § 5 des Gesetzes über Titel, Orden und Ehrenzeichen erforderliche Genehmigung zur Annahme von Orden und Ehrenzeichen wird in folgenden Fällen mit dem Zeitpunkt der Aushändigung der Auszeichnung erteilt: </span><div data-dn=\"DL:29\" data-da=\"{&quot;Type&quot;:&quot;alpha&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Type&quot;:&quot;alpha&quot;}</small><div data-dn=\"DT:30\" data-da=\"{}\"><span data-dl=\"12\">a)</span></div><div data-dn=\"DD:31\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:32\" data-da=\"{}\"><span data-dl=\"13\">für Orden und Ehrenzeichen, die von den Vereinten Nationen, der Nordatlantikvertrags-Organisation, der Westeuropäischen Union oder einem Mitgliedstaat der Europäischen Union, des Europarates oder des Nordatlantikvertrages oder mit deren Genehmigung verliehen werden;</span></div></div><div data-dn=\"DT:33\" data-da=\"{}\"><span data-dl=\"14\">b)</span></div><div data-dn=\"DD:34\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:35\" data-da=\"{}\"><span data-dl=\"15\">für Orden und Ehrenzeichen, die im Rahmen eines Ordensaustausches anlässlich von Staatsbesuchen verliehen werden;</span></div></div><div data-dn=\"DT:36\" data-da=\"{}\"><span data-dl=\"16\">c)</span></div><div data-dn=\"DD:37\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:38\" data-da=\"{}\"><span data-dl=\"17\">für Orden und Ehrenzeichen, die an abberufene Diplomaten im Rahmen der Gegenseitigkeit verliehen werden.</span></div></div></div></div></div><div data-dn=\"DT:39\" data-da=\"{}\"><span data-dl=\"18\">2.</span></div><div data-dn=\"DD:40\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:41\" data-da=\"{}\"><span data-dl=\"19\">Die Genehmigung, Orden und Ehrenzeichen nach Nummer 1 Buchstabe a bis c, die vor dem Inkrafttreten dieser Bekanntmachung ausgehändigt worden sind, zu tragen, wird hiermit nach § 5 des Gesetzes über Titel, Orden und Ehrenzeichen erteilt.</span></div></div><div data-dn=\"DT:42\" data-da=\"{}\"><span data-dl=\"20\">3.</span></div><div data-dn=\"DD:43\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:44\" data-da=\"{}\"><span data-dl=\"21\">Diese Bekanntmachung tritt am 7. Mai 2009 in Kraft.</span></div></div></div></div></div></div><aside class=\"de-omission\" data-omitted-node=\"45\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ordeng_5bek_2009/\">Official source</a></aside></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:46\" data-da=\"{&quot;builddate&quot;:&quot;20260506175324&quot;,&quot;doknr&quot;:&quot;BJNR104500009BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175324&quot;,&quot;doknr&quot;:&quot;BJNR104500009BJNE000200000&quot;}</small><div data-dn=\"metadaten:47\" data-da=\"{}\"><div data-dn=\"jurabk:48\" data-da=\"{}\"><span data-dl=\"23\">OrdenG§5Bek 2009</span></div><div data-dn=\"enbez:49\" data-da=\"{}\"><span data-dl=\"24\">Schlussformel</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dn=\"SP:54\" data-da=\"{}\"><span data-dl=\"25\">Der Bundespräsident</span></span></div></div></div></div></div><span data-dl=\"26\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175324&quot;,&quot;doknr&quot;:&quot;BJNR104500009&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175324&quot;,&quot;doknr&quot;:&quot;BJNR104500009&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175324&quot;,&quot;doknr&quot;:&quot;BJNR104500009&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175324&quot;,&quot;doknr&quot;:&quot;BJNR104500009&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">OrdenG§5Bek 2009</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2009-05-06</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2009, 1045</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Bekanntmachung des Bundespräsidenten über die Erteilung von Annahme- und Tragegenehmigungen für bestimmte Orden und Ehrenzeichen</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ordeng_5bek_2009/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20260506175324&quot;,&quot;doknr&quot;:&quot;BJNR104500009BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175324&quot;,&quot;doknr&quot;:&quot;BJNR104500009BJNE000100000&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"8\">OrdenG§5Bek 2009</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"9\">(XXXX)</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><div data-dn=\"DL:25\" data-da=\"{&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:26\" data-da=\"{}\"><span data-dl=\"10\">1.</span></div><div data-dn=\"DD:27\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:28\" data-da=\"{}\"><span data-dl=\"11\">Die nach § 5 des Gesetzes über Titel, Orden und Ehrenzeichen erforderliche Genehmigung zur Annahme von Orden und Ehrenzeichen wird in folgenden Fällen mit dem Zeitpunkt der Aushändigung der Auszeichnung erteilt: </span><div data-dn=\"DL:29\" data-da=\"{&quot;Type&quot;:&quot;alpha&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Type&quot;:&quot;alpha&quot;}</small><div data-dn=\"DT:30\" data-da=\"{}\"><span data-dl=\"12\">a)</span></div><div data-dn=\"DD:31\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:32\" data-da=\"{}\"><span data-dl=\"13\">für Orden und Ehrenzeichen, die von den Vereinten Nationen, der Nordatlantikvertrags-Organisation, der Westeuropäischen Union oder einem Mitgliedstaat der Europäischen Union, des Europarates oder des Nordatlantikvertrages oder mit deren Genehmigung verliehen werden;</span></div></div><div data-dn=\"DT:33\" data-da=\"{}\"><span data-dl=\"14\">b)</span></div><div data-dn=\"DD:34\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:35\" data-da=\"{}\"><span data-dl=\"15\">für Orden und Ehrenzeichen, die im Rahmen eines Ordensaustausches anlässlich von Staatsbesuchen verliehen werden;</span></div></div><div data-dn=\"DT:36\" data-da=\"{}\"><span data-dl=\"16\">c)</span></div><div data-dn=\"DD:37\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:38\" data-da=\"{}\"><span data-dl=\"17\">für Orden und Ehrenzeichen, die an abberufene Diplomaten im Rahmen der Gegenseitigkeit verliehen werden.</span></div></div></div></div></div><div data-dn=\"DT:39\" data-da=\"{}\"><span data-dl=\"18\">2.</span></div><div data-dn=\"DD:40\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:41\" data-da=\"{}\"><span data-dl=\"19\">Die Genehmigung, Orden und Ehrenzeichen nach Nummer 1 Buchstabe a bis c, die vor dem Inkrafttreten dieser Bekanntmachung ausgehändigt worden sind, zu tragen, wird hiermit nach § 5 des Gesetzes über Titel, Orden und Ehrenzeichen erteilt.</span></div></div><div data-dn=\"DT:42\" data-da=\"{}\"><span data-dl=\"20\">3.</span></div><div data-dn=\"DD:43\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:44\" data-da=\"{}\"><span data-dl=\"21\">Diese Bekanntmachung tritt am 7. Mai 2009 in Kraft.</span></div></div></div></div></div></div><aside class=\"de-omission\" data-omitted-node=\"45\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ordeng_5bek_2009/\">Official source</a></aside></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:46\" data-da=\"{&quot;builddate&quot;:&quot;20260506175324&quot;,&quot;doknr&quot;:&quot;BJNR104500009BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175324&quot;,&quot;doknr&quot;:&quot;BJNR104500009BJNE000200000&quot;}</small><div data-dn=\"metadaten:47\" data-da=\"{}\"><div data-dn=\"jurabk:48\" data-da=\"{}\"><span data-dl=\"23\">OrdenG§5Bek 2009</span></div><div data-dn=\"enbez:49\" data-da=\"{}\"><span data-dl=\"24\">Schlussformel</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dn=\"SP:54\" data-da=\"{}\"><span data-dl=\"25\">Der Bundespräsident</span></span></div></div></div></div></div><span data-dl=\"26\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "OrdenG§5Bek 2009",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "2009-05-06",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "2009, 1045",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Bekanntmachung des Bundespräsidenten über die Erteilung von Annahme- und Tragegenehmigungen für bestimmte Orden und Ehrenzeichen",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 7,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 8,
+      "text": "OrdenG§5Bek 2009",
+      "sourceParentNode": "jurabk:19",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 9,
+      "text": "(XXXX)",
+      "sourceParentNode": "enbez:20",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "1.",
+      "sourceParentNode": "DT:26",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "Die nach § 5 des Gesetzes über Titel, Orden und Ehrenzeichen erforderliche Genehmigung zur Annahme von Orden und Ehrenzeichen wird in folgenden Fällen mit dem Zeitpunkt der Aushändigung der Auszeichnung erteilt: ",
+      "sourceParentNode": "LA:28",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "a)",
+      "sourceParentNode": "DT:30",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "für Orden und Ehrenzeichen, die von den Vereinten Nationen, der Nordatlantikvertrags-Organisation, der Westeuropäischen Union oder einem Mitgliedstaat der Europäischen Union, des Europarates oder des Nordatlantikvertrages oder mit deren Genehmigung verliehen werden;",
+      "sourceParentNode": "LA:32",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "b)",
+      "sourceParentNode": "DT:33",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "für Orden und Ehrenzeichen, die im Rahmen eines Ordensaustausches anlässlich von Staatsbesuchen verliehen werden;",
+      "sourceParentNode": "LA:35",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "c)",
+      "sourceParentNode": "DT:36",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "für Orden und Ehrenzeichen, die an abberufene Diplomaten im Rahmen der Gegenseitigkeit verliehen werden.",
+      "sourceParentNode": "LA:38",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "2.",
+      "sourceParentNode": "DT:39",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "Die Genehmigung, Orden und Ehrenzeichen nach Nummer 1 Buchstabe a bis c, die vor dem Inkrafttreten dieser Bekanntmachung ausgehändigt worden sind, zu tragen, wird hiermit nach § 5 des Gesetzes über Titel, Orden und Ehrenzeichen erteilt.",
+      "sourceParentNode": "LA:41",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "3.",
+      "sourceParentNode": "DT:42",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "Diese Bekanntmachung tritt am 7. Mai 2009 in Kraft.",
+      "sourceParentNode": "LA:44",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 23,
+      "text": "OrdenG§5Bek 2009",
+      "sourceParentNode": "jurabk:48",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 24,
+      "text": "Schlussformel",
+      "sourceParentNode": "enbez:49",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "Der Bundespräsident",
+      "sourceParentNode": "SP:54",
+      "sourceParentTag": "SP",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "00cd7311d585482f9523d7d6a93e9651255309ac6a048b06c8494bcbf8ff21c2",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only exact officially promulgated normative wording, official governmental decree/decision/notice text and factual identifiers under UrhG section5(1). Source editorial/version annotations, figures/tables/formulas/external files and merely referenced private standards are excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present legal force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T17:46:56.782629+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T17:46:57.615622+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-ordeng-5bek-2009-20260506175324-00cd7311d585.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "bc6c8473475da7197169d08f500dd5d2121b7f1344862da371a30cafe0dcc358",
+    "rawSourceXmlSha256": "00cd7311d585482f9523d7d6a93e9651255309ac6a048b06c8494bcbf8ff21c2",
+    "sourceTreeSha256": "88486b6353e5e52ff78b285921726819b090457da771f623b06f6f19ec3a7423",
+    "retainedLeafSequenceSha256": "ad9281191cfcf35935d5e56b40a30789796947ffc1c4d8ca0b919e76e31f02d3",
+    "retainedTextSha256": "ca6b09d50835d7a76691f3813c7fd0111caa41f0811b35dfc331d42a333c8ae5",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch170-private-de-gii-ordeng-5bek-2009-20260506175324-00cd7311d585/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 16
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-ordeng-5bek-2009-20260506175324-00cd7311d585.html",
+    "httpStatus": 200,
+    "entitySha256": "ecbbe8c746328f769f781d20b5afbd9ff461ed605d94e5b13093ec24c5612428",
+    "originEquivalentSha256": "eb597aa4f58865cfe304f9b04348ed40979d655a491fc5d5942a648e1113f1b1",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T04:09:29.058523+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

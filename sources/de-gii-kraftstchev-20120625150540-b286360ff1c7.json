@@ -1,0 +1,490 @@
+{
+  "document": {
+    "id": "de-gii-kraftstchev-20120625150540-b286360ff1c7",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-02",
+    "documentLanguage": "de",
+    "title": "Verordnung über die kraftfahrzeugsteuerliche Behandlung von\nschweizerischen Straßenfahrzeugen im grenzüberschreitenden Verkehr",
+    "inventoryTitle": "Verordnung über die kraftfahrzeugsteuerliche Behandlung von schweizerischen Straßenfahrzeugen im grenzüberschreitenden Verkehr",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR006150985",
+    "sourceSlug": "kraftstchev",
+    "revisionIdentifier": "BJNR006150985_20120625150540_b286360ff1c7",
+    "sourcePage": "https://www.gesetze-im-internet.de/kraftstchev/",
+    "sourceData": "https://www.gesetze-im-internet.de/kraftstchev/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "b286360ff1c7529da40271ea4062fb1a44cf0b2dbc3904cea1e65be910b1effc",
+    "archiveSha256": "6b111b1e818bb43ac347d7c78a398bbed5c620ec5abed1aa8dabc4548ed24209",
+    "retrievedAt": "2026-12-13T16:38:51.223272+00:00",
+    "scopeAsOf": "2026-12-13T16:38:51.223272+00:00",
+    "originalExecutionDate": "1985-03-27",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20120625150540",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625150540; retrieved 2026-12-13T16:38:51.223272+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "b286360ff1c7529da40271ea4062fb1a44cf0b2dbc3904cea1e65be910b1effc",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; source execution/build/retrieval facts do not certify present legal force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T16:51:17.679925+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T16:51:18.532935+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-version-note",
+        "position": "/dokumente/children/0/children/0/children/4",
+        "scope": "Entire official standangabe subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: standangabe omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/kraftstchev/",
+        "sourceNode": 9,
+        "subtreeSha256": "3ecfc33c8354f021bb5bf5d75b3e2b7f3423e54399e3ffdd62631d359fcbbbf2"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/kraftstchev/",
+        "sourceNode": 13,
+        "subtreeSha256": "33830c8141e1d890736d884236da332452e608d8cc560e5c4b922942dd27c9bd"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/6/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/kraftstchev/",
+        "sourceNode": 41,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/8/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/kraftstchev/",
+        "sourceNode": 50,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "eb19251a0aad61d2e06049d2d15356e0c177b893fa5c3f6be56cf8cb604c77d6",
+    "characters": 1166,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "0a3ff144c8a072cc5b2a7010c45790b155f6eb8f4256d30b4e99169690fa40d0",
+      "sourceLeafSequenceSha256": "0693b869b0edbc9a3edbc3c144f34863bce9e65162444b342f9f1f4d5bc54344",
+      "retainedLeafSequenceSha256": "ed81c57b37aeac3e7e400c3fa0c67418a5805703a567ef99db4bad027ab3257e",
+      "sourceTreeSha256": "43435b18e6251820807bf20a23a077a77493e3f49c31635c91f1b668546f11c5",
+      "textSha256": "eb19251a0aad61d2e06049d2d15356e0c177b893fa5c3f6be56cf8cb604c77d6",
+      "characters": 1166,
+      "sourceLeafCount": 30,
+      "retainedLeafCount": 27,
+      "sourceNodeCount": 59,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 6,
+        "metadaten": 6,
+        "jurabk": 6,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "standangabe": 1,
+        "standtyp": 1,
+        "standkommentar": 1,
+        "textdaten": 6,
+        "fussnoten": 3,
+        "Content": 6,
+        "P": 7,
+        "enbez": 5,
+        "text": 5
+      }
+    },
+    "localPath": "world-laws/de-gii-kraftstchev-20120625150540-b286360ff1c7.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-kraftstchev-20120625150540-b286360ff1c7.html",
+    "editionIntent": "new-law",
+    "norms": 6,
+    "projection": {
+      "retainedLeaves": 27,
+      "retainedNodes": 51,
+      "outermostOmissions": 4,
+      "sourceLeaves": 30,
+      "sourceNodes": 59
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "kraftstchev",
+      "title": "Verordnung über die kraftfahrzeugsteuerliche Behandlung von\nschweizerischen Straßenfahrzeugen im grenzüberschreitenden Verkehr",
+      "sourceSha256": "b286360ff1c7529da40271ea4062fb1a44cf0b2dbc3904cea1e65be910b1effc",
+      "kind": "ordinance",
+      "method": "Reviewed own official form/promulgation, operative legal self-identification and actual parliamentary assent/publication where needed. No inference of present legal force.",
+      "evidence": [
+        {
+          "sourceSlug": "kraftstchev",
+          "sourceSha256": "b286360ff1c7529da40271ea4062fb1a44cf0b2dbc3904cea1e65be910b1effc",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Verordnung über die kraftfahrzeugsteuerliche Behandlung von\nschweizerischen Straßenfahrzeugen im grenzüberschreitenden Verkehr",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "1985, 615"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual official publication reviewed. A merely cited instrument does not establish the own legal form. All retained body leaves are independently projected."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "1985, 615"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; source execution/build/retrieval facts do not certify present legal force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 903,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 786,
+    "retainedStatutoryBodySha256": "e43eefe26966fa61142c5278f9d917618c43f020ed04bb261fe1a6d890c9e936",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-kraftstchev-20120625150540-b286360ff1c7.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "a22354d4d4dee206ec5ae4cb7592da95f920f6d3",
+  "sourceHtmlSha256": "c97fdb9c15a9085298e2dea3cb220c674cd7267d97228088d5ebcc010ff49d2d",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung über die kraftfahrzeugsteuerliche Behandlung von&#10;schweizerischen Straßenfahrzeugen im grenzüberschreitenden Verkehr</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20120625150540; retrieved 2026-12-13T16:38:51.223272+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/kraftstchev/\">Official source</a></dd><dt>Edition</dt><dd>BJNR006150985_20120625150540_b286360ff1c7</dd><dt>XML build date</dt><dd>20120625150540</dd><dt>Retrieved</dt><dd>2026-12-13T16:38:51.223272+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1985-03-27</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>b286360ff1c7529da40271ea4062fb1a44cf0b2dbc3904cea1e65be910b1effc</dd><dt>Retained text SHA-256</dt><dd>eb19251a0aad61d2e06049d2d15356e0c177b893fa5c3f6be56cf8cb604c77d6</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">KraftStCHEV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1985-03-27</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1985, 615</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung über die kraftfahrzeugsteuerliche Behandlung von&#10;schweizerischen Straßenfahrzeugen im grenzüberschreitenden Verkehr</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/kraftstchev/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/kraftstchev/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000100327&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000100327&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"9\">KraftStCHEV</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"11\">Auf Grund des § 15 Abs. 1 Nr. 5, 7 und 8 des Kraftfahrzeugsteuergesetzes in der Fassung der Bekanntmachung vom 1. Februar 1979 (BGBl. I S. 132) verordnet die Bundesregierung mit Zustimmung des Bundesrates:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000200327&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000200327&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"13\">KraftStCHEV</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"14\">§ 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"15\">(1) Fahrzeuge, die im Gebiet der Schweizerischen Eidgenossenschaft zum Verkehr zugelassen sind (schweizerische Fahrzeuge) und zum vorübergehenden Aufenthalt in den Geltungsbereich des Kraftfahrzeugsteuergesetzes eingeführt werden, sind von der Kraftfahrzeugsteuer befreit, wenn der einzelne Aufenthalt des Fahrzeugs vierzehn aufeinanderfolgende Aufenthaltstage nicht überschreitet. Bei der Berechnung der Aufenthaltsdauer werden der Tag der Einfahrt und der Tag der Ausfahrt jeweils als voller Tag gerechnet.</span></div><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"16\">(2) Die für Personenkraftfahrzeuge vorgesehene Steuerbefreiung nach § 3 Nr. 13 des Kraftfahrzeugsteuergesetzes bleibt unberührt.</span></div></div><span data-dl=\"17\"> </span></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000301301&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000301301&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"19\">KraftStCHEV</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"20\">(XXXX) §§ 2 und 3</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"41\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/kraftstchev/\">Official source</a></aside></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000501301&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000501301&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"22\">KraftStCHEV</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"23\">§ 4</span></div></div><div data-dn=\"textdaten:46\" data-da=\"{}\"><div data-dn=\"text:47\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:48\" data-da=\"{}\"><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"24\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"50\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/kraftstchev/\">Official source</a></aside></div></div><span data-dl=\"25\">&#10;</span><div data-dn=\"norm:51\" data-da=\"{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000600327&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000600327&quot;}</small><div data-dn=\"metadaten:52\" data-da=\"{}\"><div data-dn=\"jurabk:53\" data-da=\"{}\"><span data-dl=\"26\">KraftStCHEV</span></div><div data-dn=\"enbez:54\" data-da=\"{}\"><span data-dl=\"27\">§ 5</span></div></div><div data-dn=\"textdaten:55\" data-da=\"{}\"><div data-dn=\"text:56\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:57\" data-da=\"{}\"><div data-dn=\"P:58\" data-da=\"{}\"><span data-dl=\"28\">Diese Verordnung tritt am Tage nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"29\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">KraftStCHEV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1985-03-27</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1985, 615</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung über die kraftfahrzeugsteuerliche Behandlung von&#10;schweizerischen Straßenfahrzeugen im grenzüberschreitenden Verkehr</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/kraftstchev/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/kraftstchev/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000100327&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000100327&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"9\">KraftStCHEV</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"11\">Auf Grund des § 15 Abs. 1 Nr. 5, 7 und 8 des Kraftfahrzeugsteuergesetzes in der Fassung der Bekanntmachung vom 1. Februar 1979 (BGBl. I S. 132) verordnet die Bundesregierung mit Zustimmung des Bundesrates:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000200327&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000200327&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"13\">KraftStCHEV</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"14\">§ 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"15\">(1) Fahrzeuge, die im Gebiet der Schweizerischen Eidgenossenschaft zum Verkehr zugelassen sind (schweizerische Fahrzeuge) und zum vorübergehenden Aufenthalt in den Geltungsbereich des Kraftfahrzeugsteuergesetzes eingeführt werden, sind von der Kraftfahrzeugsteuer befreit, wenn der einzelne Aufenthalt des Fahrzeugs vierzehn aufeinanderfolgende Aufenthaltstage nicht überschreitet. Bei der Berechnung der Aufenthaltsdauer werden der Tag der Einfahrt und der Tag der Ausfahrt jeweils als voller Tag gerechnet.</span></div><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"16\">(2) Die für Personenkraftfahrzeuge vorgesehene Steuerbefreiung nach § 3 Nr. 13 des Kraftfahrzeugsteuergesetzes bleibt unberührt.</span></div></div><span data-dl=\"17\"> </span></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000301301&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000301301&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"19\">KraftStCHEV</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"20\">(XXXX) §§ 2 und 3</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"41\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/kraftstchev/\">Official source</a></aside></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000501301&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000501301&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"22\">KraftStCHEV</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"23\">§ 4</span></div></div><div data-dn=\"textdaten:46\" data-da=\"{}\"><div data-dn=\"text:47\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:48\" data-da=\"{}\"><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"24\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"50\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/kraftstchev/\">Official source</a></aside></div></div><span data-dl=\"25\">&#10;</span><div data-dn=\"norm:51\" data-da=\"{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000600327&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000600327&quot;}</small><div data-dn=\"metadaten:52\" data-da=\"{}\"><div data-dn=\"jurabk:53\" data-da=\"{}\"><span data-dl=\"26\">KraftStCHEV</span></div><div data-dn=\"enbez:54\" data-da=\"{}\"><span data-dl=\"27\">§ 5</span></div></div><div data-dn=\"textdaten:55\" data-da=\"{}\"><div data-dn=\"text:56\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:57\" data-da=\"{}\"><div data-dn=\"P:58\" data-da=\"{}\"><span data-dl=\"28\">Diese Verordnung tritt am Tage nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"29\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">KraftStCHEV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1985-03-27</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1985, 615</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung über die kraftfahrzeugsteuerliche Behandlung von&#10;schweizerischen Straßenfahrzeugen im grenzüberschreitenden Verkehr</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/kraftstchev/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/kraftstchev/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000100327&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000100327&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"9\">KraftStCHEV</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"11\">Auf Grund des § 15 Abs. 1 Nr. 5, 7 und 8 des Kraftfahrzeugsteuergesetzes in der Fassung der Bekanntmachung vom 1. Februar 1979 (BGBl. I S. 132) verordnet die Bundesregierung mit Zustimmung des Bundesrates:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000200327&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000200327&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"13\">KraftStCHEV</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"14\">§ 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"15\">(1) Fahrzeuge, die im Gebiet der Schweizerischen Eidgenossenschaft zum Verkehr zugelassen sind (schweizerische Fahrzeuge) und zum vorübergehenden Aufenthalt in den Geltungsbereich des Kraftfahrzeugsteuergesetzes eingeführt werden, sind von der Kraftfahrzeugsteuer befreit, wenn der einzelne Aufenthalt des Fahrzeugs vierzehn aufeinanderfolgende Aufenthaltstage nicht überschreitet. Bei der Berechnung der Aufenthaltsdauer werden der Tag der Einfahrt und der Tag der Ausfahrt jeweils als voller Tag gerechnet.</span></div><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"16\">(2) Die für Personenkraftfahrzeuge vorgesehene Steuerbefreiung nach § 3 Nr. 13 des Kraftfahrzeugsteuergesetzes bleibt unberührt.</span></div></div><span data-dl=\"17\"> </span></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000301301&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000301301&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"19\">KraftStCHEV</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"20\">(XXXX) §§ 2 und 3</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"41\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/kraftstchev/\">Official source</a></aside></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000501301&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000501301&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"22\">KraftStCHEV</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"23\">§ 4</span></div></div><div data-dn=\"textdaten:46\" data-da=\"{}\"><div data-dn=\"text:47\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:48\" data-da=\"{}\"><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"24\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"50\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/kraftstchev/\">Official source</a></aside></div></div><span data-dl=\"25\">&#10;</span><div data-dn=\"norm:51\" data-da=\"{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000600327&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150540&quot;,&quot;doknr&quot;:&quot;BJNR006150985BJNE000600327&quot;}</small><div data-dn=\"metadaten:52\" data-da=\"{}\"><div data-dn=\"jurabk:53\" data-da=\"{}\"><span data-dl=\"26\">KraftStCHEV</span></div><div data-dn=\"enbez:54\" data-da=\"{}\"><span data-dl=\"27\">§ 5</span></div></div><div data-dn=\"textdaten:55\" data-da=\"{}\"><div data-dn=\"text:56\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:57\" data-da=\"{}\"><div data-dn=\"P:58\" data-da=\"{}\"><span data-dl=\"28\">Diese Verordnung tritt am Tage nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"29\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "KraftStCHEV",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1985-03-27",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1985, 615",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Verordnung über die kraftfahrzeugsteuerliche Behandlung von\nschweizerischen Straßenfahrzeugen im grenzüberschreitenden Verkehr",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 8,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 9,
+      "text": "KraftStCHEV",
+      "sourceParentNode": "jurabk:18",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 10,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:19",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "Auf Grund des § 15 Abs. 1 Nr. 5, 7 und 8 des Kraftfahrzeugsteuergesetzes in der Fassung der Bekanntmachung vom 1. Februar 1979 (BGBl. I S. 132) verordnet die Bundesregierung mit Zustimmung des Bundesrates:",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 13,
+      "text": "KraftStCHEV",
+      "sourceParentNode": "jurabk:26",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 14,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:27",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "(1) Fahrzeuge, die im Gebiet der Schweizerischen Eidgenossenschaft zum Verkehr zugelassen sind (schweizerische Fahrzeuge) und zum vorübergehenden Aufenthalt in den Geltungsbereich des Kraftfahrzeugsteuergesetzes eingeführt werden, sind von der Kraftfahrzeugsteuer befreit, wenn der einzelne Aufenthalt des Fahrzeugs vierzehn aufeinanderfolgende Aufenthaltstage nicht überschreitet. Bei der Berechnung der Aufenthaltsdauer werden der Tag der Einfahrt und der Tag der Ausfahrt jeweils als voller Tag gerechnet.",
+      "sourceParentNode": "P:31",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "(2) Die für Personenkraftfahrzeuge vorgesehene Steuerbefreiung nach § 3 Nr. 13 des Kraftfahrzeugsteuergesetzes bleibt unberührt.",
+      "sourceParentNode": "P:32",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": " ",
+      "sourceParentNode": "text:29",
+      "sourceParentTag": "text",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 18,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 19,
+      "text": "KraftStCHEV",
+      "sourceParentNode": "jurabk:35",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 20,
+      "text": "(XXXX) §§ 2 und 3",
+      "sourceParentNode": "enbez:36",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 22,
+      "text": "KraftStCHEV",
+      "sourceParentNode": "jurabk:44",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 23,
+      "text": "§ 4",
+      "sourceParentNode": "enbez:45",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "-",
+      "sourceParentNode": "P:49",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 26,
+      "text": "KraftStCHEV",
+      "sourceParentNode": "jurabk:53",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 27,
+      "text": "§ 5",
+      "sourceParentNode": "enbez:54",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 28,
+      "text": "Diese Verordnung tritt am Tage nach der Verkündung in Kraft.",
+      "sourceParentNode": "P:58",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 29,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "b286360ff1c7529da40271ea4062fb1a44cf0b2dbc3904cea1e65be910b1effc",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; source execution/build/retrieval facts do not certify present legal force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T16:51:17.679925+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T16:51:18.532935+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-kraftstchev-20120625150540-b286360ff1c7.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "0a3ff144c8a072cc5b2a7010c45790b155f6eb8f4256d30b4e99169690fa40d0",
+    "rawSourceXmlSha256": "b286360ff1c7529da40271ea4062fb1a44cf0b2dbc3904cea1e65be910b1effc",
+    "sourceTreeSha256": "43435b18e6251820807bf20a23a077a77493e3f49c31635c91f1b668546f11c5",
+    "retainedLeafSequenceSha256": "ed81c57b37aeac3e7e400c3fa0c67418a5805703a567ef99db4bad027ab3257e",
+    "retainedTextSha256": "eb19251a0aad61d2e06049d2d15356e0c177b893fa5c3f6be56cf8cb604c77d6",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch169-private-de-gii-kraftstchev-20120625150540-b286360ff1c7/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 11
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-kraftstchev-20120625150540-b286360ff1c7.html",
+    "httpStatus": 200,
+    "entitySha256": "c4de3ffe4fdfcb1caff0acaac9af20c246c53d617db26e4abe0e87ba30f0a19e",
+    "originEquivalentSha256": "c97fdb9c15a9085298e2dea3cb220c674cd7267d97228088d5ebcc010ff49d2d",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T02:58:01.975742+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

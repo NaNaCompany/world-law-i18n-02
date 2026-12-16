@@ -1,0 +1,485 @@
+{
+  "document": {
+    "id": "de-gii-ehefzeugn-bkg-20261201215505-9ea9557e955d",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Gesetz zu dem Übereinkommen vom 5. September 1980 über die Ausstellung von Ehefähigkeitszeugnissen",
+    "inventoryTitle": "Gesetz zu dem Übereinkommen vom 5. September 1980 über die Ausstellung von Ehefähigkeitszeugnissen",
+    "kind": "act",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR108620997",
+    "sourceSlug": "ehefzeugn_bkg",
+    "revisionIdentifier": "BJNR108620997_20261201215505_9ea9557e955d",
+    "sourcePage": "https://www.gesetze-im-internet.de/ehefzeugn_bkg/",
+    "sourceData": "https://www.gesetze-im-internet.de/ehefzeugn_bkg/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "9ea9557e955d1b737ae996a06743f67d65cbd651fa816772d1f86458deb07ed0",
+    "archiveSha256": "648ee22d491cd465977b2d50feb311bfff84c9a21935007cf0811ab364c3cb94",
+    "retrievedAt": "2026-12-13T14:25:38.210633+00:00",
+    "scopeAsOf": "2026-12-13T14:25:38.210633+00:00",
+    "originalExecutionDate": "1997-06-05",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20261201215505",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20261201215505; retrieved 2026-12-13T14:25:38.210633+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "9ea9557e955d1b737ae996a06743f67d65cbd651fa816772d1f86458deb07ed0",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1); editorial notes, media, external files and private referenced standards excluded. The non-authentic portal snapshot does not certify present force or authenticity of a promulgated original.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T15:17:48.004780+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T15:17:48.857441+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/einigvtrvbg/BJNR212390990.html",
+          "sha256": "e4d182a76060df855fb456bce2e4c6af12a42ab1bef9f07aca51b17ae4ac8f94",
+          "retrievedAt": "2026-12-13T15:17:50.275675+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/festlsockelprok/----.html",
+          "sha256": "de96cbf02b0529497358dee26c8df7e8e6cdc04bcbea30e970a163198ee4dd63",
+          "retrievedAt": "2026-12-13T15:20:32.832175+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-version-note",
+        "position": "/dokumente/children/0/children/0/children/4",
+        "scope": "Entire official standangabe subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: standangabe omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/ehefzeugn_bkg/",
+        "sourceNode": 9,
+        "subtreeSha256": "28493209e8d862effd503f291acef6c0a6ec0992af5b891051d9c76e668cc9a1"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/ehefzeugn_bkg/",
+        "sourceNode": 16,
+        "subtreeSha256": "31f3189e7f20a28502487294c6e1b888757f2d97cd28bdba56cf48974793de88"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/6/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/ehefzeugn_bkg/",
+        "sourceNode": 44,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "3222393aeb13ed4fc8b39fe7fc99ef9768e9cf5790000b58a5c51a14105c5551",
+    "characters": 1324,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "7983ce95808f22452cc69e809ea93f3a4ab2a7cf8dc89bcf68ad5ff9ee248dea",
+      "sourceLeafSequenceSha256": "467c440921b852e0da50f934f9fa3e58b0bbb3d08ae21c5491666a43d2c545db",
+      "retainedLeafSequenceSha256": "43227e36c8afe34f8f663cc59168f18a53d37babbb58c48a08d25b05262c4a73",
+      "sourceTreeSha256": "804959ca036a663ea4c64421d9429e53f6c8a1468b9ee60e1567175015efc46b",
+      "textSha256": "3222393aeb13ed4fc8b39fe7fc99ef9768e9cf5790000b58a5c51a14105c5551",
+      "characters": 1324,
+      "sourceLeafCount": 28,
+      "retainedLeafCount": 25,
+      "sourceNodeCount": 54,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "standangabe": 1,
+        "standtyp": 1,
+        "standkommentar": 1,
+        "textdaten": 5,
+        "text": 5,
+        "Content": 6,
+        "P": 8,
+        "fussnoten": 2,
+        "enbez": 4
+      }
+    },
+    "localPath": "world-laws/de-gii-ehefzeugn-bkg-20261201215505-9ea9557e955d.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-ehefzeugn-bkg-20261201215505-9ea9557e955d.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 25,
+      "retainedNodes": 47,
+      "outermostOmissions": 3,
+      "sourceLeaves": 28,
+      "sourceNodes": 54
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "ehefzeugn_bkg",
+      "title": "Gesetz zu dem Übereinkommen vom 5. September 1980 über die Ausstellung von Ehefähigkeitszeugnissen",
+      "sourceSha256": "9ea9557e955d1b737ae996a06743f67d65cbd651fa816772d1f86458deb07ed0",
+      "kind": "act",
+      "method": "Actual official title, promulgation and source-bound operative/adopting evidence; not an API type enumeration.",
+      "evidence": [
+        {
+          "sourceSlug": "ehefzeugn_bkg",
+          "sourceSha256": "9ea9557e955d1b737ae996a06743f67d65cbd651fa816772d1f86458deb07ed0",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Gesetz zu dem Übereinkommen vom 5. September 1980 über die Ausstellung von Ehefähigkeitszeugnissen",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl II",
+              "citation": "1997, 1086"
+            }
+          ],
+          "scope": "Own official title and promulgation citation, not a legal-form word occurring only in a cited instrument. Normative source body independently projected."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl II",
+          "citation": "1997, 1086"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1); editorial notes, media, external files and private referenced standards excluded. The non-authentic portal snapshot does not certify present force or authenticity of a promulgated original.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1100,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 959,
+    "retainedStatutoryBodySha256": "7b3bd6ebfe178b7ba832c576d020a09d38ecd2b662aacbf9fb58af5db5617fde",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-ehefzeugn-bkg-20261201215505-9ea9557e955d.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "faf96211d2b03d11e633f31cb628fa3a5b34d9c7",
+  "sourceHtmlSha256": "3457df79115c6e59b1155c74fe14ae192ec51a003c3367200165e9f9ba8b20b6",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">act</p><h1>Gesetz zu dem Übereinkommen vom 5. September 1980 über die Ausstellung von Ehefähigkeitszeugnissen</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20261201215505; retrieved 2026-12-13T14:25:38.210633+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/ehefzeugn_bkg/\">Official source</a></dd><dt>Edition</dt><dd>BJNR108620997_20261201215505_9ea9557e955d</dd><dt>XML build date</dt><dd>20261201215505</dd><dt>Retrieved</dt><dd>2026-12-13T14:25:38.210633+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1997-06-05</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>9ea9557e955d1b737ae996a06743f67d65cbd651fa816772d1f86458deb07ed0</dd><dt>Retained text SHA-256</dt><dd>3222393aeb13ed4fc8b39fe7fc99ef9768e9cf5790000b58a5c51a14105c5551</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">EhefZeugnÜbkG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1997-06-05</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1997, 1086</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu dem Übereinkommen vom 5. September 1980 über die Ausstellung von Ehefähigkeitszeugnissen</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ehefzeugn_bkg/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><div data-dn=\"text:13\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:14\" data-da=\"{}\"><div data-dn=\"P:15\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"16\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ehefzeugn_bkg/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:19\" data-da=\"{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997BJNE000100320&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997BJNE000100320&quot;}</small><div data-dn=\"metadaten:20\" data-da=\"{}\"><div data-dn=\"jurabk:21\" data-da=\"{}\"><span data-dl=\"9\">EhefZeugnÜbkG</span></div><div data-dn=\"enbez:22\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:23\" data-da=\"{}\"><div data-dn=\"text:24\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:25\" data-da=\"{}\"><div data-dn=\"P:26\" data-da=\"{}\"><span data-dl=\"11\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:27\" data-da=\"{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997BJNE000200320&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997BJNE000200320&quot;}</small><div data-dn=\"metadaten:28\" data-da=\"{}\"><div data-dn=\"jurabk:29\" data-da=\"{}\"><span data-dl=\"13\">EhefZeugnÜbkG</span></div><div data-dn=\"enbez:30\" data-da=\"{}\"><span data-dl=\"14\">Art 1</span></div></div><div data-dn=\"textdaten:31\" data-da=\"{}\"><div data-dn=\"text:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:33\" data-da=\"{}\"><div data-dn=\"P:34\" data-da=\"{}\"><span data-dl=\"15\">Dem Beitritt der Bundesrepublik Deutschland zu dem Übereinkommen von München vom 5. September 1980 über die Ausstellung von Ehefähigkeitszeugnissen wird zugestimmt. Das Übereinkommen wird nachstehend mit einer amtlichen deutschen Übersetzung veröffentlicht.</span></div></div></div></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:35\" data-da=\"{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997BJNE000302360&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997BJNE000302360&quot;}</small><div data-dn=\"metadaten:36\" data-da=\"{}\"><div data-dn=\"jurabk:37\" data-da=\"{}\"><span data-dl=\"17\">EhefZeugnÜbkG</span></div><div data-dn=\"enbez:38\" data-da=\"{}\"><span data-dl=\"18\">Art 2</span></div></div><div data-dn=\"textdaten:39\" data-da=\"{}\"><div data-dn=\"text:40\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:41\" data-da=\"{}\"><div data-dn=\"P:42\" data-da=\"{}\"><span data-dl=\"19\">(1) Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, im Benehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz und mit Zustimmung des Bundesrates durch Rechtsverordnung Vorschriften über die in die Formblätter aufzunehmenden Angaben zu erlassen.</span></div><div data-dn=\"P:43\" data-da=\"{}\"><span data-dl=\"20\">(2) Die zur Durchführung dieses Gesetzes erforderlichen allgemeinen Verwaltungsvorschriften erläßt das Bundesministerium des Innern, für Bau und Heimat im Benehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz und mit Zustimmung des Bundesrates.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"44\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ehefzeugn_bkg/\">Official source</a></aside></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:45\" data-da=\"{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997BJNE000400320&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997BJNE000400320&quot;}</small><div data-dn=\"metadaten:46\" data-da=\"{}\"><div data-dn=\"jurabk:47\" data-da=\"{}\"><span data-dl=\"22\">EhefZeugnÜbkG</span></div><div data-dn=\"enbez:48\" data-da=\"{}\"><span data-dl=\"23\">Art 3</span></div></div><div data-dn=\"textdaten:49\" data-da=\"{}\"><div data-dn=\"text:50\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:51\" data-da=\"{}\"><div data-dn=\"P:52\" data-da=\"{}\"><span data-dl=\"24\">(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"25\">(2) Der Tag, an dem das Übereinkommen nach seinem Artikel 12 für die Bundesrepublik Deutschland in Kraft tritt, ist im Bundesgesetzblatt bekanntzugeben.</span></div></div><span data-dl=\"26\"> </span></div></div></div><span data-dl=\"27\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">EhefZeugnÜbkG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1997-06-05</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1997, 1086</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu dem Übereinkommen vom 5. September 1980 über die Ausstellung von Ehefähigkeitszeugnissen</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ehefzeugn_bkg/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><div data-dn=\"text:13\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:14\" data-da=\"{}\"><div data-dn=\"P:15\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"16\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ehefzeugn_bkg/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:19\" data-da=\"{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997BJNE000100320&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997BJNE000100320&quot;}</small><div data-dn=\"metadaten:20\" data-da=\"{}\"><div data-dn=\"jurabk:21\" data-da=\"{}\"><span data-dl=\"9\">EhefZeugnÜbkG</span></div><div data-dn=\"enbez:22\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:23\" data-da=\"{}\"><div data-dn=\"text:24\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:25\" data-da=\"{}\"><div data-dn=\"P:26\" data-da=\"{}\"><span data-dl=\"11\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:27\" data-da=\"{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997BJNE000200320&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997BJNE000200320&quot;}</small><div data-dn=\"metadaten:28\" data-da=\"{}\"><div data-dn=\"jurabk:29\" data-da=\"{}\"><span data-dl=\"13\">EhefZeugnÜbkG</span></div><div data-dn=\"enbez:30\" data-da=\"{}\"><span data-dl=\"14\">Art 1</span></div></div><div data-dn=\"textdaten:31\" data-da=\"{}\"><div data-dn=\"text:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:33\" data-da=\"{}\"><div data-dn=\"P:34\" data-da=\"{}\"><span data-dl=\"15\">Dem Beitritt der Bundesrepublik Deutschland zu dem Übereinkommen von München vom 5. September 1980 über die Ausstellung von Ehefähigkeitszeugnissen wird zugestimmt. Das Übereinkommen wird nachstehend mit einer amtlichen deutschen Übersetzung veröffentlicht.</span></div></div></div></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:35\" data-da=\"{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997BJNE000302360&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997BJNE000302360&quot;}</small><div data-dn=\"metadaten:36\" data-da=\"{}\"><div data-dn=\"jurabk:37\" data-da=\"{}\"><span data-dl=\"17\">EhefZeugnÜbkG</span></div><div data-dn=\"enbez:38\" data-da=\"{}\"><span data-dl=\"18\">Art 2</span></div></div><div data-dn=\"textdaten:39\" data-da=\"{}\"><div data-dn=\"text:40\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:41\" data-da=\"{}\"><div data-dn=\"P:42\" data-da=\"{}\"><span data-dl=\"19\">(1) Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, im Benehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz und mit Zustimmung des Bundesrates durch Rechtsverordnung Vorschriften über die in die Formblätter aufzunehmenden Angaben zu erlassen.</span></div><div data-dn=\"P:43\" data-da=\"{}\"><span data-dl=\"20\">(2) Die zur Durchführung dieses Gesetzes erforderlichen allgemeinen Verwaltungsvorschriften erläßt das Bundesministerium des Innern, für Bau und Heimat im Benehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz und mit Zustimmung des Bundesrates.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"44\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ehefzeugn_bkg/\">Official source</a></aside></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:45\" data-da=\"{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997BJNE000400320&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997BJNE000400320&quot;}</small><div data-dn=\"metadaten:46\" data-da=\"{}\"><div data-dn=\"jurabk:47\" data-da=\"{}\"><span data-dl=\"22\">EhefZeugnÜbkG</span></div><div data-dn=\"enbez:48\" data-da=\"{}\"><span data-dl=\"23\">Art 3</span></div></div><div data-dn=\"textdaten:49\" data-da=\"{}\"><div data-dn=\"text:50\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:51\" data-da=\"{}\"><div data-dn=\"P:52\" data-da=\"{}\"><span data-dl=\"24\">(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"25\">(2) Der Tag, an dem das Übereinkommen nach seinem Artikel 12 für die Bundesrepublik Deutschland in Kraft tritt, ist im Bundesgesetzblatt bekanntzugeben.</span></div></div><span data-dl=\"26\"> </span></div></div></div><span data-dl=\"27\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">EhefZeugnÜbkG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1997-06-05</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1997, 1086</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu dem Übereinkommen vom 5. September 1980 über die Ausstellung von Ehefähigkeitszeugnissen</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ehefzeugn_bkg/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><div data-dn=\"text:13\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:14\" data-da=\"{}\"><div data-dn=\"P:15\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"16\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ehefzeugn_bkg/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:19\" data-da=\"{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997BJNE000100320&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997BJNE000100320&quot;}</small><div data-dn=\"metadaten:20\" data-da=\"{}\"><div data-dn=\"jurabk:21\" data-da=\"{}\"><span data-dl=\"9\">EhefZeugnÜbkG</span></div><div data-dn=\"enbez:22\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:23\" data-da=\"{}\"><div data-dn=\"text:24\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:25\" data-da=\"{}\"><div data-dn=\"P:26\" data-da=\"{}\"><span data-dl=\"11\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:27\" data-da=\"{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997BJNE000200320&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997BJNE000200320&quot;}</small><div data-dn=\"metadaten:28\" data-da=\"{}\"><div data-dn=\"jurabk:29\" data-da=\"{}\"><span data-dl=\"13\">EhefZeugnÜbkG</span></div><div data-dn=\"enbez:30\" data-da=\"{}\"><span data-dl=\"14\">Art 1</span></div></div><div data-dn=\"textdaten:31\" data-da=\"{}\"><div data-dn=\"text:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:33\" data-da=\"{}\"><div data-dn=\"P:34\" data-da=\"{}\"><span data-dl=\"15\">Dem Beitritt der Bundesrepublik Deutschland zu dem Übereinkommen von München vom 5. September 1980 über die Ausstellung von Ehefähigkeitszeugnissen wird zugestimmt. Das Übereinkommen wird nachstehend mit einer amtlichen deutschen Übersetzung veröffentlicht.</span></div></div></div></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:35\" data-da=\"{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997BJNE000302360&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997BJNE000302360&quot;}</small><div data-dn=\"metadaten:36\" data-da=\"{}\"><div data-dn=\"jurabk:37\" data-da=\"{}\"><span data-dl=\"17\">EhefZeugnÜbkG</span></div><div data-dn=\"enbez:38\" data-da=\"{}\"><span data-dl=\"18\">Art 2</span></div></div><div data-dn=\"textdaten:39\" data-da=\"{}\"><div data-dn=\"text:40\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:41\" data-da=\"{}\"><div data-dn=\"P:42\" data-da=\"{}\"><span data-dl=\"19\">(1) Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, im Benehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz und mit Zustimmung des Bundesrates durch Rechtsverordnung Vorschriften über die in die Formblätter aufzunehmenden Angaben zu erlassen.</span></div><div data-dn=\"P:43\" data-da=\"{}\"><span data-dl=\"20\">(2) Die zur Durchführung dieses Gesetzes erforderlichen allgemeinen Verwaltungsvorschriften erläßt das Bundesministerium des Innern, für Bau und Heimat im Benehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz und mit Zustimmung des Bundesrates.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"44\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ehefzeugn_bkg/\">Official source</a></aside></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:45\" data-da=\"{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997BJNE000400320&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261201215505&quot;,&quot;doknr&quot;:&quot;BJNR108620997BJNE000400320&quot;}</small><div data-dn=\"metadaten:46\" data-da=\"{}\"><div data-dn=\"jurabk:47\" data-da=\"{}\"><span data-dl=\"22\">EhefZeugnÜbkG</span></div><div data-dn=\"enbez:48\" data-da=\"{}\"><span data-dl=\"23\">Art 3</span></div></div><div data-dn=\"textdaten:49\" data-da=\"{}\"><div data-dn=\"text:50\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:51\" data-da=\"{}\"><div data-dn=\"P:52\" data-da=\"{}\"><span data-dl=\"24\">(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"25\">(2) Der Tag, an dem das Übereinkommen nach seinem Artikel 12 für die Bundesrepublik Deutschland in Kraft tritt, ist im Bundesgesetzblatt bekanntzugeben.</span></div></div><span data-dl=\"26\"> </span></div></div></div><span data-dl=\"27\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "EhefZeugnÜbkG",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1997-06-05",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl II",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1997, 1086",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Gesetz zu dem Übereinkommen vom 5. September 1980 über die Ausstellung von Ehefähigkeitszeugnissen",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 8,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 9,
+      "text": "EhefZeugnÜbkG",
+      "sourceParentNode": "jurabk:21",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 10,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:22",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:",
+      "sourceParentNode": "P:26",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 13,
+      "text": "EhefZeugnÜbkG",
+      "sourceParentNode": "jurabk:29",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 14,
+      "text": "Art 1",
+      "sourceParentNode": "enbez:30",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "Dem Beitritt der Bundesrepublik Deutschland zu dem Übereinkommen von München vom 5. September 1980 über die Ausstellung von Ehefähigkeitszeugnissen wird zugestimmt. Das Übereinkommen wird nachstehend mit einer amtlichen deutschen Übersetzung veröffentlicht.",
+      "sourceParentNode": "P:34",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 17,
+      "text": "EhefZeugnÜbkG",
+      "sourceParentNode": "jurabk:37",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 18,
+      "text": "Art 2",
+      "sourceParentNode": "enbez:38",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "(1) Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, im Benehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz und mit Zustimmung des Bundesrates durch Rechtsverordnung Vorschriften über die in die Formblätter aufzunehmenden Angaben zu erlassen.",
+      "sourceParentNode": "P:42",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "(2) Die zur Durchführung dieses Gesetzes erforderlichen allgemeinen Verwaltungsvorschriften erläßt das Bundesministerium des Innern, für Bau und Heimat im Benehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz und mit Zustimmung des Bundesrates.",
+      "sourceParentNode": "P:43",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 22,
+      "text": "EhefZeugnÜbkG",
+      "sourceParentNode": "jurabk:47",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 23,
+      "text": "Art 3",
+      "sourceParentNode": "enbez:48",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.",
+      "sourceParentNode": "P:52",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "(2) Der Tag, an dem das Übereinkommen nach seinem Artikel 12 für die Bundesrepublik Deutschland in Kraft tritt, ist im Bundesgesetzblatt bekanntzugeben.",
+      "sourceParentNode": "P:53",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": " ",
+      "sourceParentNode": "text:50",
+      "sourceParentTag": "text",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 27,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "9ea9557e955d1b737ae996a06743f67d65cbd651fa816772d1f86458deb07ed0",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1); editorial notes, media, external files and private referenced standards excluded. The non-authentic portal snapshot does not certify present force or authenticity of a promulgated original.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T15:17:48.004780+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T15:17:48.857441+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/einigvtrvbg/BJNR212390990.html",
+        "sha256": "e4d182a76060df855fb456bce2e4c6af12a42ab1bef9f07aca51b17ae4ac8f94",
+        "retrievedAt": "2026-12-13T15:17:50.275675+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/festlsockelprok/----.html",
+        "sha256": "de96cbf02b0529497358dee26c8df7e8e6cdc04bcbea30e970a163198ee4dd63",
+        "retrievedAt": "2026-12-13T15:20:32.832175+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-ehefzeugn-bkg-20261201215505-9ea9557e955d.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "7983ce95808f22452cc69e809ea93f3a4ab2a7cf8dc89bcf68ad5ff9ee248dea",
+    "rawSourceXmlSha256": "9ea9557e955d1b737ae996a06743f67d65cbd651fa816772d1f86458deb07ed0",
+    "sourceTreeSha256": "804959ca036a663ea4c64421d9429e53f6c8a1468b9ee60e1567175015efc46b",
+    "retainedLeafSequenceSha256": "43227e36c8afe34f8f663cc59168f18a53d37babbb58c48a08d25b05262c4a73",
+    "retainedTextSha256": "3222393aeb13ed4fc8b39fe7fc99ef9768e9cf5790000b58a5c51a14105c5551",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch170-private-de-gii-ehefzeugn-bkg-20261201215505-9ea9557e955d/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 11
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-ehefzeugn-bkg-20261201215505-9ea9557e955d.html",
+    "httpStatus": 200,
+    "entitySha256": "d469e3a58108dec65f8ac2e1a5d344ae1dcfd51c12b9003d4682971bec4c50e9",
+    "originEquivalentSha256": "3457df79115c6e59b1155c74fe14ae192ec51a003c3367200165e9f9ba8b20b6",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T04:10:46.643930+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

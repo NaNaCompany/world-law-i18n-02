@@ -1,0 +1,474 @@
+{
+  "document": {
+    "id": "de-gii-lottstvereinfv-20120625150707-88b4e0e1c5a4",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-02",
+    "documentLanguage": "de",
+    "title": "Verordnung zur Vereinfachung der Steuererhebung bei der Lotteriesteuer",
+    "inventoryTitle": "Verordnung zur Vereinfachung der Steuererhebung bei der Lotteriesteuer",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR001380961",
+    "sourceSlug": "lottstvereinfv",
+    "revisionIdentifier": "BJNR001380961_20120625150707_88b4e0e1c5a4",
+    "sourcePage": "https://www.gesetze-im-internet.de/lottstvereinfv/",
+    "sourceData": "https://www.gesetze-im-internet.de/lottstvereinfv/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "88b4e0e1c5a40c19f98c0aa4b54e65072ce6cf0e6740a637ca6d76e24cdb3d86",
+    "archiveSha256": "2dd9aff85a6fb89d3658b173401dff843f17943825a7c782d0ef4abf35524902",
+    "retrievedAt": "2026-12-13T17:14:21.771472+00:00",
+    "scopeAsOf": "2026-12-13T17:14:21.771472+00:00",
+    "originalExecutionDate": "1961-03-01",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20120625150707",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625150707; retrieved 2026-12-13T17:14:21.771472+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "88b4e0e1c5a40c19f98c0aa4b54e65072ce6cf0e6740a637ca6d76e24cdb3d86",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version annotations, figures, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T17:19:44.882623+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T17:19:45.730672+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-version-note",
+        "position": "/dokumente/children/0/children/0/children/4",
+        "scope": "Entire official standangabe subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: standangabe omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/lottstvereinfv/",
+        "sourceNode": 9,
+        "subtreeSha256": "a201b4bb1d0440894e4fcb8734441b5fbdc078dceffee53a9ce6069f8f390299"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/lottstvereinfv/",
+        "sourceNode": 13,
+        "subtreeSha256": "d3e3bdabf0bb9046b09f85cb88158ac4e8d16c8e9c6053a0edeadee927a07103"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/4/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/lottstvereinfv/",
+        "sourceNode": 32,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "15ae4fcaab546c35da4024ccfeff13d4923b4db34612d9e701722f77e598211c",
+    "characters": 1140,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "9aef9fc6a3a62765bf160f8b59e4b6fa261fabd38e4e513aba98119969580b32",
+      "sourceLeafSequenceSha256": "fe2f9d19afa510452a511e1fd7ac5d2e9fd30c2ba09fe72e29fb6d93358f6095",
+      "retainedLeafSequenceSha256": "efaad0e624edbb2792eb0f795ba1cf95a5f8b5bcc8c60795ad829ee4224886a4",
+      "sourceTreeSha256": "ef7378aac884fff365357e3baddc42087378ac0b411dabd64f089e87351f375b",
+      "textSha256": "15ae4fcaab546c35da4024ccfeff13d4923b4db34612d9e701722f77e598211c",
+      "characters": 1140,
+      "sourceLeafCount": 29,
+      "retainedLeafCount": 26,
+      "sourceNodeCount": 58,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 6,
+        "metadaten": 6,
+        "jurabk": 6,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "standangabe": 1,
+        "standtyp": 1,
+        "standkommentar": 1,
+        "textdaten": 6,
+        "fussnoten": 2,
+        "Content": 6,
+        "P": 6,
+        "enbez": 5,
+        "text": 5,
+        "SP": 1
+      }
+    },
+    "localPath": "world-laws/de-gii-lottstvereinfv-20120625150707-88b4e0e1c5a4.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-lottstvereinfv-20120625150707-88b4e0e1c5a4.html",
+    "editionIntent": "new-law",
+    "norms": 6,
+    "projection": {
+      "retainedLeaves": 26,
+      "retainedNodes": 51,
+      "outermostOmissions": 3,
+      "sourceLeaves": 29,
+      "sourceNodes": 58
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "lottstvereinfv",
+      "title": "Verordnung zur Vereinfachung der Steuererhebung bei der Lotteriesteuer",
+      "sourceSha256": "88b4e0e1c5a40c19f98c0aa4b54e65072ce6cf0e6740a637ca6d76e24cdb3d86",
+      "kind": "ordinance",
+      "method": "Own official form/promulgation and actual operative issuing/incorporation/publication evidence where needed; factual-only source headings expressly separated.",
+      "evidence": [
+        {
+          "sourceSlug": "lottstvereinfv",
+          "sourceSha256": "88b4e0e1c5a40c19f98c0aa4b54e65072ce6cf0e6740a637ca6d76e24cdb3d86",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Verordnung zur Vereinfachung der Steuererhebung bei der Lotteriesteuer",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "1961, 138"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual official promulgation reviewed. A cited instrument is not its own form. Exact retained body independently projected; absence of source wording must be an explicit excerpt."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "1961, 138"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version annotations, figures, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 920,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 784,
+    "retainedStatutoryBodySha256": "456792b83b5be09fd4d89212fbd3afd47d5f4e994cb6d314e083d257d1f3f35d",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-lottstvereinfv-20120625150707-88b4e0e1c5a4.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "417c59ff7a6fc7c728f0239a88d236b80537b232",
+  "sourceHtmlSha256": "fde28d8481bc7e480d6535afee811ab67fcddb8bd3ea339b19c6617dae87fab9",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung zur Vereinfachung der Steuererhebung bei der Lotteriesteuer</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20120625150707; retrieved 2026-12-13T17:14:21.771472+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/lottstvereinfv/\">Official source</a></dd><dt>Edition</dt><dd>BJNR001380961_20120625150707_88b4e0e1c5a4</dd><dt>XML build date</dt><dd>20120625150707</dd><dt>Retrieved</dt><dd>2026-12-13T17:14:21.771472+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1961-03-01</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>88b4e0e1c5a40c19f98c0aa4b54e65072ce6cf0e6740a637ca6d76e24cdb3d86</dd><dt>Retained text SHA-256</dt><dd>15ae4fcaab546c35da4024ccfeff13d4923b4db34612d9e701722f77e598211c</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">LottStVereinfV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1961-03-01</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1961, 138</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Vereinfachung der Steuererhebung bei der Lotteriesteuer</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/lottstvereinfv/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/lottstvereinfv/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000100303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000100303&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"9\">LottStVereinfV</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"11\">Auf Grund des § 14 Abs. 1 Nr. 1 der Reichsabgabenordnung in der Fassung des Gesetzes zur Änderung von einzelnen Vorschriften der Reichsabgabenordnung und anderer Gesetze vom 11. Juli 1953 (Bundesgesetzbl. I S. 511) wird mit Zustimmung des Bundesrates verordnet:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000201301&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000201301&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"13\">LottStVereinfV</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"14\">§ 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"15\">Von der Festsetzung der Lotteriesteuer nach § 17 des Rennwett- und Lotteriegesetzes vom 8. April 1922 (Reichsgesetzbl. I S. 393) in der zur Zeit geltenden Fassung ist abzusehen, wenn die für die einzelne Lotterie oder Ausspielung festzusetzende Steuer den Betrag von 5 Euro nicht übersteigt.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"32\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/lottstvereinfv/\">Official source</a></aside></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000300303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000300303&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"17\">LottStVereinfV</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"18\">§ 2</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"19\">Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzblatt I S. 1) in Verbindung mit Artikel V des Gesetzes zur Änderung von einzelnen Vorschriften der Reichsabgabenordnung und anderer Gesetze vom 11. Juli 1953 auch im Land Berlin.</span></div></div></div></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000400303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000400303&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"21\">LottStVereinfV</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"22\">§ 3</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"23\">Diese Verordnung tritt am Tage nach ihrer Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:49\" data-da=\"{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000500303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000500303&quot;}</small><div data-dn=\"metadaten:50\" data-da=\"{}\"><div data-dn=\"jurabk:51\" data-da=\"{}\"><span data-dl=\"25\">LottStVereinfV</span></div><div data-dn=\"enbez:52\" data-da=\"{}\"><span data-dl=\"26\">Schlußformel</span></div></div><div data-dn=\"textdaten:53\" data-da=\"{}\"><div data-dn=\"text:54\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:55\" data-da=\"{}\"><div data-dn=\"P:56\" data-da=\"{}\"><span data-dn=\"SP:57\" data-da=\"{}\"><span data-dl=\"27\">Der Bundesminister der Finanzen</span></span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">LottStVereinfV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1961-03-01</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1961, 138</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Vereinfachung der Steuererhebung bei der Lotteriesteuer</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/lottstvereinfv/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/lottstvereinfv/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000100303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000100303&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"9\">LottStVereinfV</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"11\">Auf Grund des § 14 Abs. 1 Nr. 1 der Reichsabgabenordnung in der Fassung des Gesetzes zur Änderung von einzelnen Vorschriften der Reichsabgabenordnung und anderer Gesetze vom 11. Juli 1953 (Bundesgesetzbl. I S. 511) wird mit Zustimmung des Bundesrates verordnet:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000201301&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000201301&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"13\">LottStVereinfV</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"14\">§ 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"15\">Von der Festsetzung der Lotteriesteuer nach § 17 des Rennwett- und Lotteriegesetzes vom 8. April 1922 (Reichsgesetzbl. I S. 393) in der zur Zeit geltenden Fassung ist abzusehen, wenn die für die einzelne Lotterie oder Ausspielung festzusetzende Steuer den Betrag von 5 Euro nicht übersteigt.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"32\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/lottstvereinfv/\">Official source</a></aside></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000300303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000300303&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"17\">LottStVereinfV</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"18\">§ 2</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"19\">Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzblatt I S. 1) in Verbindung mit Artikel V des Gesetzes zur Änderung von einzelnen Vorschriften der Reichsabgabenordnung und anderer Gesetze vom 11. Juli 1953 auch im Land Berlin.</span></div></div></div></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000400303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000400303&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"21\">LottStVereinfV</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"22\">§ 3</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"23\">Diese Verordnung tritt am Tage nach ihrer Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:49\" data-da=\"{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000500303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000500303&quot;}</small><div data-dn=\"metadaten:50\" data-da=\"{}\"><div data-dn=\"jurabk:51\" data-da=\"{}\"><span data-dl=\"25\">LottStVereinfV</span></div><div data-dn=\"enbez:52\" data-da=\"{}\"><span data-dl=\"26\">Schlußformel</span></div></div><div data-dn=\"textdaten:53\" data-da=\"{}\"><div data-dn=\"text:54\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:55\" data-da=\"{}\"><div data-dn=\"P:56\" data-da=\"{}\"><span data-dn=\"SP:57\" data-da=\"{}\"><span data-dl=\"27\">Der Bundesminister der Finanzen</span></span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">LottStVereinfV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1961-03-01</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1961, 138</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Vereinfachung der Steuererhebung bei der Lotteriesteuer</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/lottstvereinfv/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/lottstvereinfv/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000100303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000100303&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"9\">LottStVereinfV</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"11\">Auf Grund des § 14 Abs. 1 Nr. 1 der Reichsabgabenordnung in der Fassung des Gesetzes zur Änderung von einzelnen Vorschriften der Reichsabgabenordnung und anderer Gesetze vom 11. Juli 1953 (Bundesgesetzbl. I S. 511) wird mit Zustimmung des Bundesrates verordnet:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000201301&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000201301&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"13\">LottStVereinfV</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"14\">§ 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"15\">Von der Festsetzung der Lotteriesteuer nach § 17 des Rennwett- und Lotteriegesetzes vom 8. April 1922 (Reichsgesetzbl. I S. 393) in der zur Zeit geltenden Fassung ist abzusehen, wenn die für die einzelne Lotterie oder Ausspielung festzusetzende Steuer den Betrag von 5 Euro nicht übersteigt.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"32\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/lottstvereinfv/\">Official source</a></aside></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000300303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000300303&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"17\">LottStVereinfV</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"18\">§ 2</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"19\">Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzblatt I S. 1) in Verbindung mit Artikel V des Gesetzes zur Änderung von einzelnen Vorschriften der Reichsabgabenordnung und anderer Gesetze vom 11. Juli 1953 auch im Land Berlin.</span></div></div></div></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000400303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000400303&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"21\">LottStVereinfV</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"22\">§ 3</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"23\">Diese Verordnung tritt am Tage nach ihrer Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:49\" data-da=\"{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000500303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150707&quot;,&quot;doknr&quot;:&quot;BJNR001380961BJNE000500303&quot;}</small><div data-dn=\"metadaten:50\" data-da=\"{}\"><div data-dn=\"jurabk:51\" data-da=\"{}\"><span data-dl=\"25\">LottStVereinfV</span></div><div data-dn=\"enbez:52\" data-da=\"{}\"><span data-dl=\"26\">Schlußformel</span></div></div><div data-dn=\"textdaten:53\" data-da=\"{}\"><div data-dn=\"text:54\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:55\" data-da=\"{}\"><div data-dn=\"P:56\" data-da=\"{}\"><span data-dn=\"SP:57\" data-da=\"{}\"><span data-dl=\"27\">Der Bundesminister der Finanzen</span></span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "LottStVereinfV",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1961-03-01",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1961, 138",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Verordnung zur Vereinfachung der Steuererhebung bei der Lotteriesteuer",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 8,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 9,
+      "text": "LottStVereinfV",
+      "sourceParentNode": "jurabk:18",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 10,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:19",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "Auf Grund des § 14 Abs. 1 Nr. 1 der Reichsabgabenordnung in der Fassung des Gesetzes zur Änderung von einzelnen Vorschriften der Reichsabgabenordnung und anderer Gesetze vom 11. Juli 1953 (Bundesgesetzbl. I S. 511) wird mit Zustimmung des Bundesrates verordnet:",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 13,
+      "text": "LottStVereinfV",
+      "sourceParentNode": "jurabk:26",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 14,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:27",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "Von der Festsetzung der Lotteriesteuer nach § 17 des Rennwett- und Lotteriegesetzes vom 8. April 1922 (Reichsgesetzbl. I S. 393) in der zur Zeit geltenden Fassung ist abzusehen, wenn die für die einzelne Lotterie oder Ausspielung festzusetzende Steuer den Betrag von 5 Euro nicht übersteigt.",
+      "sourceParentNode": "P:31",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 17,
+      "text": "LottStVereinfV",
+      "sourceParentNode": "jurabk:35",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 18,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:36",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzblatt I S. 1) in Verbindung mit Artikel V des Gesetzes zur Änderung von einzelnen Vorschriften der Reichsabgabenordnung und anderer Gesetze vom 11. Juli 1953 auch im Land Berlin.",
+      "sourceParentNode": "P:40",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 21,
+      "text": "LottStVereinfV",
+      "sourceParentNode": "jurabk:43",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 22,
+      "text": "§ 3",
+      "sourceParentNode": "enbez:44",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "Diese Verordnung tritt am Tage nach ihrer Verkündung in Kraft.",
+      "sourceParentNode": "P:48",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 25,
+      "text": "LottStVereinfV",
+      "sourceParentNode": "jurabk:51",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 26,
+      "text": "Schlußformel",
+      "sourceParentNode": "enbez:52",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "Der Bundesminister der Finanzen",
+      "sourceParentNode": "SP:57",
+      "sourceParentTag": "SP",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 28,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "88b4e0e1c5a40c19f98c0aa4b54e65072ce6cf0e6740a637ca6d76e24cdb3d86",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version annotations, figures, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T17:19:44.882623+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T17:19:45.730672+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-lottstvereinfv-20120625150707-88b4e0e1c5a4.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "9aef9fc6a3a62765bf160f8b59e4b6fa261fabd38e4e513aba98119969580b32",
+    "rawSourceXmlSha256": "88b4e0e1c5a40c19f98c0aa4b54e65072ce6cf0e6740a637ca6d76e24cdb3d86",
+    "sourceTreeSha256": "ef7378aac884fff365357e3baddc42087378ac0b411dabd64f089e87351f375b",
+    "retainedLeafSequenceSha256": "efaad0e624edbb2792eb0f795ba1cf95a5f8b5bcc8c60795ad829ee4224886a4",
+    "retainedTextSha256": "15ae4fcaab546c35da4024ccfeff13d4923b4db34612d9e701722f77e598211c",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch169-private-de-gii-lottstvereinfv-20120625150707-88b4e0e1c5a4/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 11
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-lottstvereinfv-20120625150707-88b4e0e1c5a4.html",
+    "httpStatus": 200,
+    "entitySha256": "704b07d9124a1ecbaae29f77299b17967e5b3c6d3dac7e93b2875cbadb3ebc72",
+    "originEquivalentSha256": "fde28d8481bc7e480d6535afee811ab67fcddb8bd3ea339b19c6617dae87fab9",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T02:57:49.101553+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

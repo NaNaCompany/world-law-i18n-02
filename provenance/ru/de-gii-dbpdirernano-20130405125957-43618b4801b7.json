@@ -1,0 +1,188 @@
+{
+  "sourceId": "de-gii-dbpdirernano-20130405125957-43618b4801b7",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "b9974edccd706e093effda0f9c98e960c4ee6b4e",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-dbpdirernano-20130405125957-43618b4801b7.html",
+  "sourceHtmlSha256": "be2fc1e7ac329dbad2aea63fdf5a3095510086ae402357093b5127954be859d4",
+  "sourceSha256": "43618b4801b790471493330fef1e210fb17fe9a24e2b0e25af542eb9a9c9e600",
+  "sourceTextSha256": "e5d81e423b8cd9178576dae9152e2d3cc36a4752997ce585f588c9b0664abfea",
+  "sourceLanguage": "de",
+  "targetLanguage": "ru",
+  "revisionIdentifier": "BJNR020500990_20130405125957_43618b4801b7",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20130405125957; retrieved 2026-12-13T13:48:58.645854+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1990-06-11",
+  "sourceXmlBuildDate": "20130405125957",
+  "sourceRetrievalAt": "2026-12-13T13:48:58.645854+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "43618b4801b790471493330fef1e210fb17fe9a24e2b0e25af542eb9a9c9e600",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_40.html",
+        "sha256": "1338063a7a75ce4fd8487c84e927ab0c4c2ace7ce7a595eb3df371cf7f1c2afd",
+        "retrievedAt": "2026-12-13T13:53:08.463842+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_52.html",
+        "sha256": "60730ae4768676c8978acc64c198469aecac62d823c3e85c6bcf54265844c972",
+        "retrievedAt": "2026-12-13T13:53:09.305328+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/bverfgg/__1.html",
+        "sha256": "56cbecd5e926acd93a033a70a2e1e391326da4e7395164a4e910e995b5560e0e",
+        "retrievedAt": "2026-12-13T13:53:10.159789+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/btgo_2025/",
+        "sha256": "9f7539aae0664ef886d5135dfae2c45b70a9b215b2384941f20bb82005a3757e",
+        "retrievedAt": "2026-12-13T13:53:11.031384+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T13:53:11.890388+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T13:53:12.747040+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-dbpdirernano-20130405125957-43618b4801b7.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "308bf9cdf074fbe2f1a3bbbe9ea2687ce158ac471fc6d7c07503329db9ec4084",
+  "sourceLeafCount": 25,
+  "translatedLeafCount": 25,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-16T05:05:47.061757+00:00",
+  "verifiedAt": "2026-12-16T05:13:00.898480+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 25,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 7,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 7,
+      "en": 7,
+      "ja": 7,
+      "zh": 7,
+      "es": 7,
+      "fr": 7,
+      "ru": 7,
+      "pt": 7
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "preservedAlreadyTargetLanguageFragmentCounts": {
+      "ko": 0,
+      "en": 0,
+      "ja": 0,
+      "zh": 0,
+      "es": 0,
+      "fr": 0,
+      "ru": 0,
+      "pt": 0
+    },
+    "sourceStructuralMarkersNotLexicalTranslation": 0,
+    "preservedNumericListLabelsNotLexicalTranslation": 3,
+    "preservedStandaloneNumericAmountFragmentsNotLexicalTranslation": 0,
+    "preservedOfficialAbbreviationFragmentsNotLexicalTranslation": 0,
+    "translatedStructuralLabelsNotLexicalTranslation": 1,
+    "actualPrivateDraftVerificationAt": "2026-12-16T05:05:10.561025+00:00",
+    "actualFinalTextDraftWrittenAt": "2026-12-16T04:23:58.960802+00:00",
+    "actualIndividualSourceDraftVerifiedAt": "2026-12-16T04:25:36.961718+00:00",
+    "preservedExactSourceClassificationCodeCount": 0,
+    "preservedOfficialDesignationLiteralFragmentsNotNewWording": 0,
+    "reviewScope": "Complete actual retained text of24 independently recaptured immutable published German instruments in exactly eight non-German language families. Source structure, original numbering, omission boundaries, official source/reuse attribution and historical version/date distinctions are immutable. This generating-model review is machine-unreviewed, not human legal review or a current-force certificate. No omitted tables, fee schedules, forms, authority lists, treaty text, private contracts, prisoner or personnel data are reconstructed. Source punctuation and exact Roman/Arabic list labels are preserved and excluded from translated-word counts. Exact calendar-year amounts, percentage decimal meaning, historical agency identities and relative entry clauses retain their source scopes. Source-bound collective clauses preserve original node sequence and per-leaf numeric references; their translated collective grammar has been reviewed. All individual source-specific reviews below were executed before assembly.\n\nHistoricalDeutscheBundesbahn1985courtREPRESENTATION,notprivateDeutscheBahnAG/currentauthority:directions+specifiedcentralunits+centraloffices+socialofficeeachWITHINOWNportfolio,EXCLUDEScaseswithFIRSTDECISIONreservedmanagementboardORheadquarters;RAILBUSdirectionterritorydeterminedbyBUSINESSUNITSEATnotclaimantresidence;individualrepresentationreservedfor1sentence1and2;effect1May1985. HistoricalBundespostEXECUTIVEDIRECTORATEtransfersEXERCISEappointmentANDdismissalrightgradeA1toA13(parentheticalGEHOBENERDIENSTasprinted,noallgradecareerclassificationinvented)toENTERPRISEboardmembersPERSONNEL/SOCIALandSOCIALOFFICEpresidentEACHOWNportfolio. SPECIALCASEreservation;effect11June1990ANDsimultaneouscessation1982orderONLYTOTHEEXTENTcovered,notwholesaleabolition. 1975/1978enablingdatesand1982oldorderseparate. Noactualemployee/casefiles/moderncorporatepermissionscopied;Roman/Arabicmarkersnotnewwords.\n\nHistoricalGermanLibraryGeneraldirectorreceivesONLYnotPERSONALLYAFFECTEDobjectiondecisionsissuanceORrefusaladminactORclaimdenial inprintedremuneration/travel/relocation/civilserviceassistance/workingtime/overtimeorder-authorisation-compensationfields+court civil-service-relationship representation under174(3). Separate1985Framework126(3)no2sentence2,not2009BBG126. CouncilCHAIRMAYreserveINDIVIDUALexerciseasSUPREMESERVICEAUTHORITY;publicationnextday,nocurrentinstitutionmodernisation. FederalINSURANCEOfficeEMPLOYEESsalaryobjectionsdelegatedtoFederalADMINISTRATIONOfficeONLYwhereBVAactuallyTOOKmeasure(no refusedmeasure alternativeinvented). CourtpublicemployerrepresentationconditionBVADECIDEDobjection OR AUTHORISEDdecide OR foremployerclaimCOMPETENTinmatter,notcumulativeAND;LabourSOCIALministryindividualSELFrepresentationreservationretained. 2009authority126(3)sentence2and127(3)sentence1/5FebI160distinct;salaryonlyandpublicemployercasescope,publicationnextday. Noemployee/casefilescopied,currentforceorblanketpowerscertification0.\n\nHistoricalFOURTHfrancconversionordinanceforFIRSTconventionArticle22/12October1929:100FRENCHFRANCSvalued21.40DEUTSCHEMARK(notper1franc/currentFX/EUR/goldunitinvented). Mandatoryvaluation,1933implementation2(2)/1957Art3andBerlin14+1952/1957Art9referencesdistinct,nextday.2014singlepaymentscheme:EVERYentitlementreducedperparagraph2byMULTIPLYINGVALUEbyexact0.8297,notdeducting82.97percent/subtracting0.8297EUR/actualfarmpayment. FoodAGRICULTUREministryAGREEMENTFinanceANDEconomyEnergyplusSEPARATEBundesratCONSENT;all2005/2009/2010/2002/2013referencesasprinted,nextday. Onlysource-boundliteraldecimalcomma/dot comparisons,rawsource/HTML/treeunchanged;no derivedpercentage/actualexchangeorprivatefarmrecords/currenteligibilitycertification.\n\nTwo distinct border-construction consent Acts: Czech frontier bridge onEuropeanE49/Prague13July1995→CZECHVATandNO GERMANturnovertax; PolishmotorwayconnectionFrankfurtOder/Schwetig/Slubice23April1993→GERMANturnovertax,consentincludesSAME-DAYPROTOCOL. BothspecifiedArticle9(2)sentence1GOODS: NOIMPORTCHARGESOTHERTHANCUSTOMSDUTIES,NOT duty-free customs exemption; carveout DOESNOTAPPLY to importsFORPUBLICCONSTRUCTIONADMINISTRATIONS. TaxArticle9appliesWITHEFFECTFROM respectiveprinted1995/1993date,notdeemedAct/treatycommencement. Actnextday,actualTreatyentryArticle14(2)vsAgreement13(2)+ProtocolMUSTbeannouncedFederalLawGazette,no unprinted actualentrydate/foreignagreementfulltext reconstructed. Original statutory body/authority/currency context only, no tax advice or private construction files.\n\nPresidential2009AWARDacceptancepermission5atACTUALHANDOVER,notawarddecision: exactUN/NATO/WEU OR EU/CouncilofEUROPE/NorthAtlanticTreatyMEMBERSTATES ORtheirapproval;stateVISITonlyORDENEXCHANGE;RECALLEDDIPLOMATSRECIPROCITY. SeparateWEARINGpermissionONLYlisted1a–cawardsdeliveredBEFOREnoticeentry7May2009;notautomaticfuturewearing/currentindividualawardcertificate. OfficialpresidentialapprovalofEXACTpublishedPourlemeritecharterAMENDMENTquotations: chapterdecision26September2021/approvalauthority1958separate;COMPLETEDAGE90inclusiveexcludedMEMBERNUMBERbutFULLRIGHTSretained,notdisenfranchisement;physicalmeetingsRULE,electronicphone/videoPARTICIPATIONPERMITTED;ELECTIONONLYifATLEASTHALFDOMESTICmembersPARTICIPATE,notvote-majority/allforeignmembers. DomesticcategoryoriginalinländischeMitgliederpreservedalongsideES/FR/PT/RUgloss,nopassport/residencycriterioninvented. NewfullchartertoBUNDESANZEIGERbyInteriorCOMMUNITY(notBuilding)ministry;noentryclause/dateinvented,nofullprivatecharter/insignia/memberregistercopied. Originaldash/letter/numbermarkersnotnewtranslatedwords.\n\nHistoricalSaarGermanNATIONALS OR ethnicGermans,RESIDENTATOCCUPATIONANDpoliticallyconditionedNONCULPABLEoccupyingpowerORSaarauthoritymeasuresforcedabandonmentORnonreturnSAMEGROUNDS,notanypresentresident/currentasylumcertificate;equatedONLYSovietzonerefugeesBVFG3. Exactinline1(1)sentences2AND3,2no4,3mutatismutandis/Berlin14+107/1952/1953/nextday. Soldierscompensation:secondaryhealthdisorderinjuryconsequence5ANDassessmentdegree6(2)→VersorgungsmedizinordinanceDYNAMICeachrelevantversionCORRESPONDING;mobility18→ONLYKfzHV1–5/7/9/10alsoDYNAMICandCORRESPONDING. Enabling6(5)/18(2)distinct;2008/2023and1987/2021referencesretained;entry1January2025notbuild/retrievaldate. Citedmedicalratings/privatehealthrecords/vehiclecontractsNOTreproduced,nomedicaleligibility/rating/currentforcecertification.\n\nGERMANY–SWEDENnotSwitzerlandtaxconsentAct14July1992/Bonn/KingdomSweden:incomeCAPITALinheritanceGIFTtaxandmutualassistance. ONLY insofarAgreement46(3)appliesPREENTRYperiods,ALREADYissuedtaxassessmentsMUSTamendORannul. FOURYEARinvestmentincomeWITHHOLDINGtaxrefundapplicationperiod(assessmentlimitation)startsCALENDARYEARENDinwhichAGREEMENTENTRY,notyearstart/signature1992/Actnextday;agreement46(2)actualentrymustannounce,noactualrefunddataorcurrenteligibility. LabourSOCIALministrydelegatesONLYspecialTEACHINGOBLIGATIONregulations132a(3)(4)forRESPECTIVEuniversityDEPARTMENTS,notentireuniversitypowers, toTHREElistedBOARDSnotindividualagencyheads;whereMULTIPLEBOARDSalreadyJOINTforDEPARTMENT,theyarealsoJOINTforissuingregulation,notseparateunilateralcompetence. Enabling132a(3)sentence1/(4)/(5)sentence1distinctfromdelegated3/4;2009/2025amendments/nextdaypreserved. NBSPinexactsourceauthorityreferenceconvertedonlyinsideboundliteralcomparison,rawsource/tree/HTMLunchanged. Citedprivateacademic/personnel/pensionfilesnotreproduced.\n\nMittelland/BRANCHcanals/ElbeLateralcanal lockHOURS tableomitted,noschedule reconstructed. MAYdepartfromsection1hours forTRAFFICDEMAND OR operationalrequirements,notmust/AND;changesMUSTannounce. Entry1December1991ANDsimultaneouscessationTWOdistinct1975/1980orders,theirprintedTransportGazetteyearsretained. HistoricWaterwaysShippingDirectorateCENTRE closing. Aviation2020ratesREDUCEDONLY1April2020–31December2020withgreenhousegasallowancetradinginclusion;PERPASSENGERnotperflight,destination/ratetablesomittedwith1/2/3labels retained. Enabling11(2)/2019Art1no6b+competence1(2)/2002+Org2018;FinanceAGREEMENT3actualEnvironmentNatureNuclearSafety/TransportDigitalInfrastructure/EconomyEnergyministries,notconsultation or2023agencytitles. Retroactive1April2020entryANDsimultaneouscessationPRIOR2020namedordinance29November2019I2033 distinctfromthisJuly2020XMLsnapshot;noamounts,full-yearapplication,currentflighttaxorboatinghourscertificateinvented.\n\nESOtrademarknotice:EXCLUDEDREGISTRATIONofname/abbrev/emblem/flagNOTgeneralUSEprohibition/privateinsigniaCOPYlicence. ExactsevenFrench/English/Danishsplit21+22/Dutch/German/Swedishofficialnameleaves:54actualtargetGLOSSESpairedwithoriginals;ENleaf20andFRleaf19alreadytargetlanguageofficialnamesremainUNCHANGEDandNOTnewtranslatedwording. ESOleaf27standaloneABBREVIATIONnotnewprose. OriginalDanishVEDR0RENDEzerocharacterpreserved,notmodernisedtoØ/numericamount. Noimages/flagsreconstructed. AIIBAgreement29June2015/Beijingconsent+officialGERMANtranslationphrasebelongstooriginalagreementnotLLM;GovernmentAUTHORISEDACQUIRE44842sharesworth4.4842BILLIONUSD=4484200000USD,including35873.6CALLABLEguaranteecapitalshares,notimmediatecashpayment/currentholdings. Exactboundlocalegroup/decimalandBILLIONunitcomparisons;rawsource/HTML/treeunmodified. BUNDESBANKdepositoryFORBANKArt33(2),notagreementdepositaryorcapitalowner;Actnextday/Agreement59actualdateGermanymustannounceunknown,nomissingtreaty/actualaccountsorprivatebanklogoscopied.\n\nHistoricalofficialstatutorytextONLY,nooperationalvirology/medicalrecommendation. Type3wildANDvaccine-derivedvirusesANDpotentialmaterialfourrepeatedTyp3tokensperoperativeleaf:destructionLATEST31July2021inclusive,EXCEPTdefinedcentralfacilities50a(3)sentence1;from1August2021ONLYcentral-facilityCATEGORY(notexactlyonefacilityinworld)maypossesssamespecifiedmaterials. Enabling50a(4)/2017Art1no24/nextday/Bundesratconsentdistinct. MeaslesENTITLEMENTnotvaccinationduty:birthSTRICTLYAFTER31December1970ANDcompleted18inclusiveANDaccommodation36(1)no4ORcarein33no1–4respectiveclauses,withinEXISTINGVACCINEAVAILABILITYSECONDvaccination,particularlynotexclusivelycombinationvaccine. MinistryHEARDSTIKO+nationalhealthfundassociationnotconsentrequirement. Deleted1markerretainedtranslated;2023March31cessationONLYSECTION1NOTwholeordinance/2. Noindividualhealthdata/brand/underlyingfacilitylistsorvaccineinstructionsinvented,nocurrenteligibility/laboratoryauthoritycertificate.\n\nGörlitz/Zgorzelecnewcrossing motorwayANDborderclearancefacilities consent includes29July1992Agreement+same-dateProtocol;GERMANVATspecified9(1),9(2)sentence1importchargesexceptcustoms withpublicconstructionimportcarveout;taxeffect1AUGUST1992not29JULYsignature;Actnextday,Agreemententry12(2)mustannounce withoutaddingProtocolentrynotprinted. MarriagecapacityActconsentsGermanyACCESSIONtoMunich5September1980Convention;officialGermantranslationrefbelongsONLYtooriginalpublishedConvention,notLLMtargets. InteriorBUILDINGCOMMUNITYministry authorisedtoissueregulatoryFORMINFORMATIONrulesandissuesnecessaryGENERALADMINISTRATIVERULES,eachinCONSULTATIONwithJusticeCONSUMERPROTECTIONandwithBundesratCONSENT,notJusticeconsent/onlyBundesratconsultation. ConventionentryArticle12forGERMANYmustannounce;noactualpersonalcertificates/forms orunprovidedconventiontextreconstructed,nomoderningministries.\n\nDistinct PolishbridgeMAINTENANCE20March1995: Article10(1)transactionsGERMANVAT;10(2)POLISHgoodsandservicestax+NOGERMANVAT;10(3)sentence1importleviesexceptCUSTOMS,publicconstructionadministrationimportsEXCLUDEDfromexemption;NOretroactiveapplicationclause. Agreemententry15(2)dateMUSTannounce. CzechA6/D5MOTORWAYconnection13July1995(notE49):GERMANVAT,NOTCzechVAT;consentINCLUDESsupplementaryNOTES3November+28December1995;taxapplication13July1995notactualtreatyentry. Treatyentry14(2)MUSTannounce;bothActsnextday;noactualprivateconstructionfiles oromittedforeignfulltext restored."
+  },
+  "sourceOmissionCount": 1,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {},
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "6": "structural-whitespace",
+    "7": "source-identifier",
+    "12": "structural-whitespace",
+    "13": "structural-whitespace",
+    "14": "source-identifier",
+    "17": "structural-whitespace",
+    "18": "source-identifier",
+    "21": "structural-whitespace",
+    "22": "source-identifier",
+    "25": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 11,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "Исключено из оригинала",
+    "types": {
+      "fussnoten": "Редакционные примечания",
+      "kommentar": "Редакционные примечания",
+      "preformatted table": "ASCII-таблица или рамочная многоячеечная форма"
+    },
+    "body": "Указанная здесь часть оригинала опущена полностью, включая её текст. Прилегающий текст оригинала за пределами этой части сохранён. Это уведомление не является нормативным текстом.",
+    "officialSourceLabel": "Официальный оригинал"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-02/ru/de-gii-dbpdirernano-20130405125957-43618b4801b7.html",
+  "html": "ru/de-gii-dbpdirernano-20130405125957-43618b4801b7.html",
+  "sourceBoundNewShardNonlexicalLeaves": {
+    "8": "I.",
+    "19": "III.",
+    "15": "II."
+  },
+  "sourceBoundNewShardScopeChecks": {
+    "editionDateFields": 3,
+    "actualTranslatedLexicalLeafOccurrences": 7,
+    "sourceLeafNumericReferenceMultisets": 25,
+    "sourceBoundDetailedAuthorityDateQuantityAndReferenceChecks": 1,
+    "exactStructuralClassificationCodeOccurrences": 0,
+    "preservedOfficialDesignationLiteralOccurrencesNotNewWording": 0,
+    "preservedStandaloneOfficialAbbreviationOccurrencesNotNewWording": 0,
+    "preservedAlreadyTargetLanguageOfficialNameOccurrencesNotNewWording": 0,
+    "preservedGeographicalNameOccurrencesNotNewWording": 0,
+    "sourceBoundLegalMeaningChecks": 1,
+    "preservedTerritorialProperNamesNotNewlyTranslated": 0,
+    "sourceBoundNonlexicalPreservationOccurrences": 3
+  },
+  "actualTranslatedLexicalLeafCount": 7,
+  "htmlSha256": "ae79bc38d7d292d2d2a40e7a07c7321769d2b54567a67aa92044f7957a4ed64a"
+}

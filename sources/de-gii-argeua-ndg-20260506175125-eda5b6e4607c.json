@@ -1,0 +1,429 @@
+{
+  "document": {
+    "id": "de-gii-argeua-ndg-20260506175125-eda5b6e4607c",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Gesetz zur Regelung der Altschulden\nfür gesellschaftliche Einrichtungen, zur Änderung\ndes Erblastentilgungsfonds-Gesetzes und zur\nÄnderung des Investitionsförderungsgesetzes\nAufbau Ost",
+    "inventoryTitle": "Gesetz zur Regelung der Altschulden für gesellschaftliche Einrichtungen, zur Änderung des Erblastentilgungsfonds-Gesetzes und zur Änderung des Investitionsförderungsgesetzes Aufbau Ost",
+    "kind": "act",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR043400997",
+    "sourceSlug": "argeua_ndg",
+    "revisionIdentifier": "BJNR043400997_20260506175125_eda5b6e4607c",
+    "sourcePage": "https://www.gesetze-im-internet.de/argeua_ndg/",
+    "sourceData": "https://www.gesetze-im-internet.de/argeua_ndg/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "eda5b6e4607cecc0735ad24681fbd14e7ac1483aaa53e77afa55c4047525ea1c",
+    "archiveSha256": "6027dee867337ea339d09a444958e0bc3f1e8f65c10184c52ee64b54bb8b9fa6",
+    "retrievedAt": "2026-12-13T12:19:35.414387+00:00",
+    "scopeAsOf": "2026-12-13T12:19:35.414387+00:00",
+    "originalExecutionDate": "1997-03-06",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175125",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175125; retrieved 2026-12-13T12:19:35.414387+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "eda5b6e4607cecc0735ad24681fbd14e7ac1483aaa53e77afa55c4047525ea1c",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/argeua_ndg/",
+        "sourceNode": 13,
+        "subtreeSha256": "a4de72477ce404a5b1f8753e1f4413e78763a8d2062a39506640acf7c9539dfa"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/4/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/argeua_ndg/",
+        "sourceNode": 38,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/6/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/argeua_ndg/",
+        "sourceNode": 47,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "2a2614690e87ffc085eda31465467b0897c2b7389ccd4e8e16fd60c28663df40",
+    "characters": 1316,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "1f0c1fd5c8913edb0a7e590fdf629b7227d9d217bc71e9122158d68dfa7605cd",
+      "sourceLeafSequenceSha256": "73ca4ef308d9c575d378730ca785999b08499cea328e758d73498566244d0a06",
+      "retainedLeafSequenceSha256": "2d07a13f14dbe38da8f397f4ac12a5e586a9852df707309654d0ca90b30a6825",
+      "sourceTreeSha256": "5d0738b3089f075432f1320d3e97de5ce37df3dde57875aa7d847d2f87d6a040",
+      "textSha256": "2a2614690e87ffc085eda31465467b0897c2b7389ccd4e8e16fd60c28663df40",
+      "characters": 1316,
+      "sourceLeafCount": 32,
+      "retainedLeafCount": 27,
+      "sourceNodeCount": 64,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 6,
+        "metadaten": 6,
+        "jurabk": 6,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 6,
+        "text": 6,
+        "Content": 7,
+        "P": 8,
+        "fussnoten": 3,
+        "BR": 4,
+        "enbez": 5,
+        "titel": 1
+      }
+    },
+    "localPath": "world-laws/de-gii-argeua-ndg-20260506175125-eda5b6e4607c.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-argeua-ndg-20260506175125-eda5b6e4607c.html",
+    "editionIntent": "new-law",
+    "norms": 6,
+    "projection": {
+      "retainedLeaves": 27,
+      "retainedNodes": 54,
+      "outermostOmissions": 3,
+      "sourceLeaves": 32,
+      "sourceNodes": 64
+    },
+    "sourceLawTypeReview": {
+      "method": "Reviewed statutory/ordinance/official-notice title and official XML body; not an API legal-type enumeration",
+      "title": "Gesetz zur Regelung der Altschulden\nfür gesellschaftliche Einrichtungen, zur Änderung\ndes Erblastentilgungsfonds-Gesetzes und zur\nÄnderung des Investitionsförderungsgesetzes\nAufbau Ost",
+      "sourceSha256": "eda5b6e4607cecc0735ad24681fbd14e7ac1483aaa53e77afa55c4047525ea1c"
+    },
+    "retainedStatutoryBodyCharacters": 888,
+    "officialSourceExcerpt": false,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 770,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-argeua-ndg-20260506175125-eda5b6e4607c.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b",
+  "sourceHtmlSha256": "f3dea2a76e05a39fb14229878ca9a24a289b80d4b039bc5169fe7ec51450278e",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">act</p><h1>Gesetz zur Regelung der Altschulden&#10;für gesellschaftliche Einrichtungen, zur Änderung&#10;des Erblastentilgungsfonds-Gesetzes und zur&#10;Änderung des Investitionsförderungsgesetzes&#10;Aufbau Ost</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175125; retrieved 2026-12-13T12:19:35.414387+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/argeua_ndg/\">Official source</a></dd><dt>Edition</dt><dd>BJNR043400997_20260506175125_eda5b6e4607c</dd><dt>XML build date</dt><dd>20260506175125</dd><dt>Retrieved</dt><dd>2026-12-13T12:19:35.414387+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1997-03-06</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>eda5b6e4607cecc0735ad24681fbd14e7ac1483aaa53e77afa55c4047525ea1c</dd><dt>Retained text SHA-256</dt><dd>2a2614690e87ffc085eda31465467b0897c2b7389ccd4e8e16fd60c28663df40</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">ARGEuaÄndG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1997-03-06</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1997, 434</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zur Regelung der Altschulden&#10;für gesellschaftliche Einrichtungen, zur Änderung&#10;des Erblastentilgungsfonds-Gesetzes und zur&#10;Änderung des Investitionsförderungsgesetzes&#10;Aufbau Ost</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/argeua_ndg/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:21\" data-da=\"{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000100305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000100305&quot;}</small><div data-dn=\"metadaten:22\" data-da=\"{}\"><div data-dn=\"jurabk:23\" data-da=\"{}\"><span data-dl=\"11\">ARGEuaÄndG</span></div><div data-dn=\"enbez:24\" data-da=\"{}\"><span data-dl=\"12\">Eingangsformel</span></div></div><div data-dn=\"textdaten:25\" data-da=\"{}\"><div data-dn=\"text:26\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:27\" data-da=\"{}\"><div data-dn=\"P:28\" data-da=\"{}\"><span data-dl=\"13\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:29\" data-da=\"{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000200305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000200305&quot;}</small><div data-dn=\"metadaten:30\" data-da=\"{}\"><div data-dn=\"jurabk:31\" data-da=\"{}\"><span data-dl=\"15\">ARGEuaÄndG</span></div><div data-dn=\"enbez:32\" data-da=\"{}\"><span data-dl=\"16\">Art 1</span></div><div data-dn=\"titel:33\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"17\">Gesetz zur Regelung der Altschulden für&#10;gesellschaftliche Einrichtungen&#10;(Altschuldenregelungsgesetz - ARG)</span></div></div><div data-dn=\"textdaten:34\" data-da=\"{}\"><div data-dn=\"text:35\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:36\" data-da=\"{}\"><div data-dn=\"P:37\" data-da=\"{}\"><span data-dl=\"18\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"38\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/argeua_ndg/\">Official source</a></aside></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:39\" data-da=\"{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000300305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000300305&quot;}</small><div data-dn=\"metadaten:40\" data-da=\"{}\"><div data-dn=\"jurabk:41\" data-da=\"{}\"><span data-dl=\"20\">ARGEuaÄndG</span></div><div data-dn=\"enbez:42\" data-da=\"{}\"><span data-dl=\"21\">(XXXX) Art 2 und 3</span></div></div><div data-dn=\"textdaten:43\" data-da=\"{}\"><div data-dn=\"text:44\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:45\" data-da=\"{}\"><div data-dn=\"P:46\" data-da=\"{}\"><span data-dl=\"22\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"47\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/argeua_ndg/\">Official source</a></aside></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:48\" data-da=\"{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000400305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000400305&quot;}</small><div data-dn=\"metadaten:49\" data-da=\"{}\"><div data-dn=\"jurabk:50\" data-da=\"{}\"><span data-dl=\"24\">ARGEuaÄndG</span></div><div data-dn=\"enbez:51\" data-da=\"{}\"><span data-dl=\"25\">Art 4</span></div></div><div data-dn=\"textdaten:52\" data-da=\"{}\"><div data-dn=\"text:53\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:54\" data-da=\"{}\"><div data-dn=\"P:55\" data-da=\"{}\"><span data-dl=\"26\">Unter Beachtung der Regelung des Artikels 1 § 3 Abs. 1 wird bis zum 31. Dezember 2004 auf der Grundlage einer Rechnungslegung des Bundes über den Erblastentilgungsfonds eine Anschlußregelung der Länder gemäß Artikel 1 des Einigungsvertrages mit der Bundesregierung über die Zuführung der Restzahlungen gegenüber dem Bund abgeschlossen. Kommt eine solche Vereinbarung nicht zustande, erfolgt eine Verrechnung der jährlichen Leistungen der Länder Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen in Höhe von jeweils 52.436.055,61 Deutsche Mark in Monatsbeträgen mit den monatlichen Zahlungen des Bundes auf die Länderanteile an der Einfuhrumsatzsteuer nach § 14 Abs. 2 des Finanzausgleichsgesetzes zwischen Bund und Ländern.</span></div></div></div></div></div><span data-dl=\"27\">&#10;</span><div data-dn=\"norm:56\" data-da=\"{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000500305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000500305&quot;}</small><div data-dn=\"metadaten:57\" data-da=\"{}\"><div data-dn=\"jurabk:58\" data-da=\"{}\"><span data-dl=\"28\">ARGEuaÄndG</span></div><div data-dn=\"enbez:59\" data-da=\"{}\"><span data-dl=\"29\">Art 5</span></div></div><div data-dn=\"textdaten:60\" data-da=\"{}\"><div data-dn=\"text:61\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:62\" data-da=\"{}\"><div data-dn=\"P:63\" data-da=\"{}\"><span data-dl=\"30\">Dieses Gesetz tritt am Tage nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"31\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">ARGEuaÄndG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1997-03-06</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1997, 434</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zur Regelung der Altschulden&#10;für gesellschaftliche Einrichtungen, zur Änderung&#10;des Erblastentilgungsfonds-Gesetzes und zur&#10;Änderung des Investitionsförderungsgesetzes&#10;Aufbau Ost</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/argeua_ndg/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:21\" data-da=\"{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000100305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000100305&quot;}</small><div data-dn=\"metadaten:22\" data-da=\"{}\"><div data-dn=\"jurabk:23\" data-da=\"{}\"><span data-dl=\"11\">ARGEuaÄndG</span></div><div data-dn=\"enbez:24\" data-da=\"{}\"><span data-dl=\"12\">Eingangsformel</span></div></div><div data-dn=\"textdaten:25\" data-da=\"{}\"><div data-dn=\"text:26\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:27\" data-da=\"{}\"><div data-dn=\"P:28\" data-da=\"{}\"><span data-dl=\"13\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:29\" data-da=\"{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000200305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000200305&quot;}</small><div data-dn=\"metadaten:30\" data-da=\"{}\"><div data-dn=\"jurabk:31\" data-da=\"{}\"><span data-dl=\"15\">ARGEuaÄndG</span></div><div data-dn=\"enbez:32\" data-da=\"{}\"><span data-dl=\"16\">Art 1</span></div><div data-dn=\"titel:33\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"17\">Gesetz zur Regelung der Altschulden für&#10;gesellschaftliche Einrichtungen&#10;(Altschuldenregelungsgesetz - ARG)</span></div></div><div data-dn=\"textdaten:34\" data-da=\"{}\"><div data-dn=\"text:35\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:36\" data-da=\"{}\"><div data-dn=\"P:37\" data-da=\"{}\"><span data-dl=\"18\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"38\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/argeua_ndg/\">Official source</a></aside></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:39\" data-da=\"{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000300305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000300305&quot;}</small><div data-dn=\"metadaten:40\" data-da=\"{}\"><div data-dn=\"jurabk:41\" data-da=\"{}\"><span data-dl=\"20\">ARGEuaÄndG</span></div><div data-dn=\"enbez:42\" data-da=\"{}\"><span data-dl=\"21\">(XXXX) Art 2 und 3</span></div></div><div data-dn=\"textdaten:43\" data-da=\"{}\"><div data-dn=\"text:44\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:45\" data-da=\"{}\"><div data-dn=\"P:46\" data-da=\"{}\"><span data-dl=\"22\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"47\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/argeua_ndg/\">Official source</a></aside></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:48\" data-da=\"{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000400305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000400305&quot;}</small><div data-dn=\"metadaten:49\" data-da=\"{}\"><div data-dn=\"jurabk:50\" data-da=\"{}\"><span data-dl=\"24\">ARGEuaÄndG</span></div><div data-dn=\"enbez:51\" data-da=\"{}\"><span data-dl=\"25\">Art 4</span></div></div><div data-dn=\"textdaten:52\" data-da=\"{}\"><div data-dn=\"text:53\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:54\" data-da=\"{}\"><div data-dn=\"P:55\" data-da=\"{}\"><span data-dl=\"26\">Unter Beachtung der Regelung des Artikels 1 § 3 Abs. 1 wird bis zum 31. Dezember 2004 auf der Grundlage einer Rechnungslegung des Bundes über den Erblastentilgungsfonds eine Anschlußregelung der Länder gemäß Artikel 1 des Einigungsvertrages mit der Bundesregierung über die Zuführung der Restzahlungen gegenüber dem Bund abgeschlossen. Kommt eine solche Vereinbarung nicht zustande, erfolgt eine Verrechnung der jährlichen Leistungen der Länder Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen in Höhe von jeweils 52.436.055,61 Deutsche Mark in Monatsbeträgen mit den monatlichen Zahlungen des Bundes auf die Länderanteile an der Einfuhrumsatzsteuer nach § 14 Abs. 2 des Finanzausgleichsgesetzes zwischen Bund und Ländern.</span></div></div></div></div></div><span data-dl=\"27\">&#10;</span><div data-dn=\"norm:56\" data-da=\"{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000500305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000500305&quot;}</small><div data-dn=\"metadaten:57\" data-da=\"{}\"><div data-dn=\"jurabk:58\" data-da=\"{}\"><span data-dl=\"28\">ARGEuaÄndG</span></div><div data-dn=\"enbez:59\" data-da=\"{}\"><span data-dl=\"29\">Art 5</span></div></div><div data-dn=\"textdaten:60\" data-da=\"{}\"><div data-dn=\"text:61\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:62\" data-da=\"{}\"><div data-dn=\"P:63\" data-da=\"{}\"><span data-dl=\"30\">Dieses Gesetz tritt am Tage nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"31\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">ARGEuaÄndG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1997-03-06</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1997, 434</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zur Regelung der Altschulden&#10;für gesellschaftliche Einrichtungen, zur Änderung&#10;des Erblastentilgungsfonds-Gesetzes und zur&#10;Änderung des Investitionsförderungsgesetzes&#10;Aufbau Ost</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/argeua_ndg/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:21\" data-da=\"{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000100305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000100305&quot;}</small><div data-dn=\"metadaten:22\" data-da=\"{}\"><div data-dn=\"jurabk:23\" data-da=\"{}\"><span data-dl=\"11\">ARGEuaÄndG</span></div><div data-dn=\"enbez:24\" data-da=\"{}\"><span data-dl=\"12\">Eingangsformel</span></div></div><div data-dn=\"textdaten:25\" data-da=\"{}\"><div data-dn=\"text:26\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:27\" data-da=\"{}\"><div data-dn=\"P:28\" data-da=\"{}\"><span data-dl=\"13\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:29\" data-da=\"{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000200305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000200305&quot;}</small><div data-dn=\"metadaten:30\" data-da=\"{}\"><div data-dn=\"jurabk:31\" data-da=\"{}\"><span data-dl=\"15\">ARGEuaÄndG</span></div><div data-dn=\"enbez:32\" data-da=\"{}\"><span data-dl=\"16\">Art 1</span></div><div data-dn=\"titel:33\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"17\">Gesetz zur Regelung der Altschulden für&#10;gesellschaftliche Einrichtungen&#10;(Altschuldenregelungsgesetz - ARG)</span></div></div><div data-dn=\"textdaten:34\" data-da=\"{}\"><div data-dn=\"text:35\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:36\" data-da=\"{}\"><div data-dn=\"P:37\" data-da=\"{}\"><span data-dl=\"18\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"38\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/argeua_ndg/\">Official source</a></aside></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:39\" data-da=\"{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000300305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000300305&quot;}</small><div data-dn=\"metadaten:40\" data-da=\"{}\"><div data-dn=\"jurabk:41\" data-da=\"{}\"><span data-dl=\"20\">ARGEuaÄndG</span></div><div data-dn=\"enbez:42\" data-da=\"{}\"><span data-dl=\"21\">(XXXX) Art 2 und 3</span></div></div><div data-dn=\"textdaten:43\" data-da=\"{}\"><div data-dn=\"text:44\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:45\" data-da=\"{}\"><div data-dn=\"P:46\" data-da=\"{}\"><span data-dl=\"22\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"47\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/argeua_ndg/\">Official source</a></aside></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:48\" data-da=\"{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000400305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000400305&quot;}</small><div data-dn=\"metadaten:49\" data-da=\"{}\"><div data-dn=\"jurabk:50\" data-da=\"{}\"><span data-dl=\"24\">ARGEuaÄndG</span></div><div data-dn=\"enbez:51\" data-da=\"{}\"><span data-dl=\"25\">Art 4</span></div></div><div data-dn=\"textdaten:52\" data-da=\"{}\"><div data-dn=\"text:53\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:54\" data-da=\"{}\"><div data-dn=\"P:55\" data-da=\"{}\"><span data-dl=\"26\">Unter Beachtung der Regelung des Artikels 1 § 3 Abs. 1 wird bis zum 31. Dezember 2004 auf der Grundlage einer Rechnungslegung des Bundes über den Erblastentilgungsfonds eine Anschlußregelung der Länder gemäß Artikel 1 des Einigungsvertrages mit der Bundesregierung über die Zuführung der Restzahlungen gegenüber dem Bund abgeschlossen. Kommt eine solche Vereinbarung nicht zustande, erfolgt eine Verrechnung der jährlichen Leistungen der Länder Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen in Höhe von jeweils 52.436.055,61 Deutsche Mark in Monatsbeträgen mit den monatlichen Zahlungen des Bundes auf die Länderanteile an der Einfuhrumsatzsteuer nach § 14 Abs. 2 des Finanzausgleichsgesetzes zwischen Bund und Ländern.</span></div></div></div></div></div><span data-dl=\"27\">&#10;</span><div data-dn=\"norm:56\" data-da=\"{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000500305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175125&quot;,&quot;doknr&quot;:&quot;BJNR043400997BJNE000500305&quot;}</small><div data-dn=\"metadaten:57\" data-da=\"{}\"><div data-dn=\"jurabk:58\" data-da=\"{}\"><span data-dl=\"28\">ARGEuaÄndG</span></div><div data-dn=\"enbez:59\" data-da=\"{}\"><span data-dl=\"29\">Art 5</span></div></div><div data-dn=\"textdaten:60\" data-da=\"{}\"><div data-dn=\"text:61\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:62\" data-da=\"{}\"><div data-dn=\"P:63\" data-da=\"{}\"><span data-dl=\"30\">Dieses Gesetz tritt am Tage nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"31\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "ARGEuaÄndG",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1997-03-06",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1997, 434",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Gesetz zur Regelung der Altschulden\nfür gesellschaftliche Einrichtungen, zur Änderung\ndes Erblastentilgungsfonds-Gesetzes und zur\nÄnderung des Investitionsförderungsgesetzes\nAufbau Ost",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 11,
+      "text": "ARGEuaÄndG",
+      "sourceParentNode": "jurabk:23",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 12,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:24",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:",
+      "sourceParentNode": "P:28",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 15,
+      "text": "ARGEuaÄndG",
+      "sourceParentNode": "jurabk:31",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 16,
+      "text": "Art 1",
+      "sourceParentNode": "enbez:32",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "Gesetz zur Regelung der Altschulden für\ngesellschaftliche Einrichtungen\n(Altschuldenregelungsgesetz - ARG)",
+      "sourceParentNode": "titel:33",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "-",
+      "sourceParentNode": "P:37",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 20,
+      "text": "ARGEuaÄndG",
+      "sourceParentNode": "jurabk:41",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 21,
+      "text": "(XXXX) Art 2 und 3",
+      "sourceParentNode": "enbez:42",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "-",
+      "sourceParentNode": "P:46",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 24,
+      "text": "ARGEuaÄndG",
+      "sourceParentNode": "jurabk:50",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 25,
+      "text": "Art 4",
+      "sourceParentNode": "enbez:51",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "Unter Beachtung der Regelung des Artikels 1 § 3 Abs. 1 wird bis zum 31. Dezember 2004 auf der Grundlage einer Rechnungslegung des Bundes über den Erblastentilgungsfonds eine Anschlußregelung der Länder gemäß Artikel 1 des Einigungsvertrages mit der Bundesregierung über die Zuführung der Restzahlungen gegenüber dem Bund abgeschlossen. Kommt eine solche Vereinbarung nicht zustande, erfolgt eine Verrechnung der jährlichen Leistungen der Länder Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen in Höhe von jeweils 52.436.055,61 Deutsche Mark in Monatsbeträgen mit den monatlichen Zahlungen des Bundes auf die Länderanteile an der Einfuhrumsatzsteuer nach § 14 Abs. 2 des Finanzausgleichsgesetzes zwischen Bund und Ländern.",
+      "sourceParentNode": "P:55",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 28,
+      "text": "ARGEuaÄndG",
+      "sourceParentNode": "jurabk:58",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 29,
+      "text": "Art 5",
+      "sourceParentNode": "enbez:59",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 30,
+      "text": "Dieses Gesetz tritt am Tage nach der Verkündung in Kraft.",
+      "sourceParentNode": "P:63",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 31,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "eda5b6e4607cecc0735ad24681fbd14e7ac1483aaa53e77afa55c4047525ea1c",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-argeua-ndg-20260506175125-eda5b6e4607c.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "1f0c1fd5c8913edb0a7e590fdf629b7227d9d217bc71e9122158d68dfa7605cd",
+    "rawSourceXmlSha256": "eda5b6e4607cecc0735ad24681fbd14e7ac1483aaa53e77afa55c4047525ea1c",
+    "sourceTreeSha256": "5d0738b3089f075432f1320d3e97de5ce37df3dde57875aa7d847d2f87d6a040",
+    "retainedLeafSequenceSha256": "2d07a13f14dbe38da8f397f4ac12a5e586a9852df707309654d0ca90b30a6825",
+    "retainedTextSha256": "2a2614690e87ffc085eda31465467b0897c2b7389ccd4e8e16fd60c28663df40",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch169-private-de-gii-argeua-ndg-20260506175125-eda5b6e4607c/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 12
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-argeua-ndg-20260506175125-eda5b6e4607c.html",
+    "httpStatus": 200,
+    "entitySha256": "7e08f7732ac411fd33d82c0917669f773c96f21257bd14a500610f3ad11d2e26",
+    "originEquivalentSha256": "f3dea2a76e05a39fb14229878ca9a24a289b80d4b039bc5169fe7ec51450278e",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T02:57:24.479451+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

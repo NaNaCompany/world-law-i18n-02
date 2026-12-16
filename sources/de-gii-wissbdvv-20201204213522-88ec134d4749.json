@@ -1,0 +1,458 @@
+{
+  "document": {
+    "id": "de-gii-wissbdvv-20201204213522-88ec134d4749",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-03",
+    "documentLanguage": "de",
+    "title": "Verordnung zur weiteren Verlängerung der zulässigen Befristungsdauer nach § 2 Absatz 1 des Wissenschaftszeitvertragsgesetzes aus Anlass der COVID-19-Pandemie",
+    "inventoryTitle": "Verordnung zur weiteren Verlängerung der zulässigen Befristungsdauer nach § 2 Absatz 1 des Wissenschaftszeitvertragsgesetzes aus Anlass der COVID-19-Pandemie",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR203900020",
+    "sourceSlug": "wissbdvv",
+    "revisionIdentifier": "BJNR203900020_20201204213522_88ec134d4749",
+    "sourcePage": "https://www.gesetze-im-internet.de/wissbdvv/",
+    "sourceData": "https://www.gesetze-im-internet.de/wissbdvv/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "88ec134d4749a97a1f58b30373315cdf793e740ef2471bd67b457575e010cd33",
+    "archiveSha256": "7518e70a198f1bdcb227969a5d1ff17589642ef3e5b1488970bc8ad7bff5f119",
+    "retrievedAt": "2026-12-13T22:56:56.107253+00:00",
+    "scopeAsOf": "2026-12-13T22:56:56.107253+00:00",
+    "originalExecutionDate": "2020-09-23",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20201204213522",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20201204213522; retrieved 2026-12-13T22:56:56.107253+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "88ec134d4749a97a1f58b30373315cdf793e740ef2471bd67b457575e010cd33",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only own officially promulgated governmental law,ordinance,decree,decision/notice and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation. Execution,signature,governmental consent,source XML build/retrieval and commencement are distinct facts;present force not certified. Editorial annotations,external files,referenced private standards,figures,tables,formulas and reviewed compound pre layouts excluded at their source positions.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T22:57:43.157342+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T22:57:43.993160+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/wissbdvv/",
+        "sourceNode": 12,
+        "subtreeSha256": "f1e16193ad3b9233ab13e3452b2e79a7b0ee39fb6c7fbc65af0a3864b5ae1dda"
+      }
+    ],
+    "textSha256": "c08ee87b3fbd152d7396830b27a8bd20005b5486bdf46b93f10ef7dcd8847f4e",
+    "characters": 1450,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "8ec99138d5274d165bf62c6b9a5f93228cfa06b6739249e8c8833acd4c635549",
+      "sourceLeafSequenceSha256": "245eaaeca1709a9b552d7eda0af9dec9fa9235bb728b731a73d9935103fae00d",
+      "retainedLeafSequenceSha256": "f1b517a88f3d626d40b02113e18748693ad229f65a6f1c38a80127cdbe8deb1a",
+      "sourceTreeSha256": "7a8b929c5a689af926721c3d14e47e2018380e6459abb628095474466cab2d6a",
+      "textSha256": "c08ee87b3fbd152d7396830b27a8bd20005b5486bdf46b93f10ef7dcd8847f4e",
+      "characters": 1450,
+      "sourceLeafCount": 28,
+      "retainedLeafCount": 26,
+      "sourceNodeCount": 53,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "amtabk": 1,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "kurzue": 1,
+        "langue": 1,
+        "textdaten": 5,
+        "fussnoten": 1,
+        "Content": 5,
+        "P": 5,
+        "BR": 3,
+        "pre": 1,
+        "enbez": 4,
+        "text": 4,
+        "titel": 2
+      }
+    },
+    "localPath": "world-laws/de-gii-wissbdvv-20201204213522-88ec134d4749.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-wissbdvv-20201204213522-88ec134d4749.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 26,
+      "retainedNodes": 46,
+      "outermostOmissions": 1,
+      "sourceLeaves": 28,
+      "sourceNodes": 53
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "wissbdvv",
+      "title": "Verordnung zur weiteren Verlängerung der zulässigen Befristungsdauer nach § 2 Absatz 1 des Wissenschaftszeitvertragsgesetzes aus Anlass der COVID-19-Pandemie",
+      "sourceSha256": "88ec134d4749a97a1f58b30373315cdf793e740ef2471bd67b457575e010cd33",
+      "kind": "ordinance",
+      "method": "Actual own official form/promulgation and source-bound operative issuing/dated consent/approval/publication for each exception.",
+      "evidence": [
+        {
+          "sourceSlug": "wissbdvv",
+          "sourceSha256": "88ec134d4749a97a1f58b30373315cdf793e740ef2471bd67b457575e010cd33",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Verordnung zur weiteren Verlängerung der zulässigen Befristungsdauer nach § 2 Absatz 1 des Wissenschaftszeitvertragsgesetzes aus Anlass der COVID-19-Pandemie",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "2020, 2039"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual own promulgation,not a merely cited parent instrument. Body independently projected;missing or policy-excluded bodies differentiated separately."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "2020, 2039"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only own officially promulgated governmental law,ordinance,decree,decision/notice and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation. Execution,signature,governmental consent,source XML build/retrieval and commencement are distinct facts;present force not certified. Editorial annotations,external files,referenced private standards,figures,tables,formulas and reviewed compound pre layouts excluded at their source positions.",
+      "factualHeadingNotice": null,
+      "partialHistoricalSourceNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 983,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 836,
+    "retainedStatutoryBodySha256": "23efe07ca7e6b159a24e7000e7bc9db764fe813a228dde9ba4ee48141fff921c",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-wissbdvv-20201204213522-88ec134d4749.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 6,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "43de64a9e4f6c80ffb1b5b23f28e98bb0af055ee",
+  "sourceHtmlSha256": "988e7d45d6c03277704574632c4a965b5403d7ccdb014684930943727909e379",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung zur weiteren Verlängerung der zulässigen Befristungsdauer nach § 2 Absatz 1 des Wissenschaftszeitvertragsgesetzes aus Anlass der COVID-19-Pandemie</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20201204213522; retrieved 2026-12-13T22:56:56.107253+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/wissbdvv/\">Official source</a></dd><dt>Edition</dt><dd>BJNR203900020_20201204213522_88ec134d4749</dd><dt>XML build date</dt><dd>20201204213522</dd><dt>Retrieved</dt><dd>2026-12-13T22:56:56.107253+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2020-09-23</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>88ec134d4749a97a1f58b30373315cdf793e740ef2471bd67b457575e010cd33</dd><dt>Retained text SHA-256</dt><dd>c08ee87b3fbd152d7396830b27a8bd20005b5486bdf46b93f10ef7dcd8847f4e</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">WissBdVV</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">WissBdVV</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2020-09-23</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2020, 2039</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">WissZeitVG-Befristungsdauer-Verlängerungs-Verordnung</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung zur weiteren Verlängerung der zulässigen Befristungsdauer nach § 2 Absatz 1 des Wissenschaftszeitvertragsgesetzes aus Anlass der COVID-19-Pandemie</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"12\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wissbdvv/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:19\" data-da=\"{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020BJNE000100000&quot;}</small><div data-dn=\"metadaten:20\" data-da=\"{}\"><div data-dn=\"jurabk:21\" data-da=\"{}\"><span data-dl=\"10\">WissBdVV</span></div><div data-dn=\"enbez:22\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:23\" data-da=\"{}\"><div data-dn=\"text:24\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:25\" data-da=\"{}\"><div data-dn=\"P:26\" data-da=\"{}\"><span data-dl=\"12\">Auf Grund des § 7 Absatz 3 des Wissenschaftszeitvertragsgesetzes, der durch Artikel 1 Nummer 2 des Gesetzes vom 25. Mai 2020 (BGBl. I S. 1073) eingefügt worden ist, verordnet das Bundesministerium für Bildung und Forschung:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:27\" data-da=\"{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020BJNE000200000&quot;}</small><div data-dn=\"metadaten:28\" data-da=\"{}\"><div data-dn=\"jurabk:29\" data-da=\"{}\"><span data-dl=\"14\">WissBdVV</span></div><div data-dn=\"enbez:30\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div><div data-dn=\"titel:31\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"16\">Verlängerung der zulässigen Befristungsdauer nach § 2 Absatz 1 des Wissenschaftszeitvertragsgesetzes aus Anlass der COVID-19-Pandemie</span></div></div><div data-dn=\"textdaten:32\" data-da=\"{}\"><div data-dn=\"text:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:34\" data-da=\"{}\"><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"17\">Die nach § 2 Absatz 1 Satz 1 und 2 des Wissenschaftszeitvertragsgesetzes vom 12. April 2007 (BGBl. I S. 506), das zuletzt durch Artikel 1 des Gesetzes vom 25. Mai 2020 (BGBl. I S. 1073) geändert worden ist, insgesamt zulässige Befristungsdauer verlängert sich über die in § 7 Absatz 3 Satz 1 des Wissenschaftszeitvertragsgesetzes genannte Verlängerung hinaus um weitere sechs Monate. Für Arbeitsverhältnisse nach § 2 Absatz 1 des Wissenschaftszeitvertragsgesetzes, die zwischen dem 1. Oktober 2020 und dem 31. März 2021 begründet werden, verlängert sich die nach § 2 Absatz 1 Satz 1 und 2 des Wissenschaftszeitvertragsgesetzes insgesamt zulässige Befristungsdauer um sechs Monate.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:36\" data-da=\"{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020BJNE000300000&quot;}</small><div data-dn=\"metadaten:37\" data-da=\"{}\"><div data-dn=\"jurabk:38\" data-da=\"{}\"><span data-dl=\"19\">WissBdVV</span></div><div data-dn=\"enbez:39\" data-da=\"{}\"><span data-dl=\"20\">§ 2</span></div><div data-dn=\"titel:40\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"21\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:41\" data-da=\"{}\"><div data-dn=\"text:42\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:43\" data-da=\"{}\"><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"22\">Diese Verordnung tritt am 1. Oktober 2020 in Kraft.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:45\" data-da=\"{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020BJNE000400000&quot;}</small><div data-dn=\"metadaten:46\" data-da=\"{}\"><div data-dn=\"jurabk:47\" data-da=\"{}\"><span data-dl=\"24\">WissBdVV</span></div><div data-dn=\"enbez:48\" data-da=\"{}\"><span data-dl=\"25\">Schlussformel</span></div></div><div data-dn=\"textdaten:49\" data-da=\"{}\"><div data-dn=\"text:50\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:51\" data-da=\"{}\"><div data-dn=\"P:52\" data-da=\"{}\"><span data-dl=\"26\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"27\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">WissBdVV</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">WissBdVV</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2020-09-23</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2020, 2039</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">WissZeitVG-Befristungsdauer-Verlängerungs-Verordnung</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung zur weiteren Verlängerung der zulässigen Befristungsdauer nach § 2 Absatz 1 des Wissenschaftszeitvertragsgesetzes aus Anlass der COVID-19-Pandemie</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"12\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wissbdvv/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:19\" data-da=\"{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020BJNE000100000&quot;}</small><div data-dn=\"metadaten:20\" data-da=\"{}\"><div data-dn=\"jurabk:21\" data-da=\"{}\"><span data-dl=\"10\">WissBdVV</span></div><div data-dn=\"enbez:22\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:23\" data-da=\"{}\"><div data-dn=\"text:24\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:25\" data-da=\"{}\"><div data-dn=\"P:26\" data-da=\"{}\"><span data-dl=\"12\">Auf Grund des § 7 Absatz 3 des Wissenschaftszeitvertragsgesetzes, der durch Artikel 1 Nummer 2 des Gesetzes vom 25. Mai 2020 (BGBl. I S. 1073) eingefügt worden ist, verordnet das Bundesministerium für Bildung und Forschung:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:27\" data-da=\"{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020BJNE000200000&quot;}</small><div data-dn=\"metadaten:28\" data-da=\"{}\"><div data-dn=\"jurabk:29\" data-da=\"{}\"><span data-dl=\"14\">WissBdVV</span></div><div data-dn=\"enbez:30\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div><div data-dn=\"titel:31\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"16\">Verlängerung der zulässigen Befristungsdauer nach § 2 Absatz 1 des Wissenschaftszeitvertragsgesetzes aus Anlass der COVID-19-Pandemie</span></div></div><div data-dn=\"textdaten:32\" data-da=\"{}\"><div data-dn=\"text:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:34\" data-da=\"{}\"><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"17\">Die nach § 2 Absatz 1 Satz 1 und 2 des Wissenschaftszeitvertragsgesetzes vom 12. April 2007 (BGBl. I S. 506), das zuletzt durch Artikel 1 des Gesetzes vom 25. Mai 2020 (BGBl. I S. 1073) geändert worden ist, insgesamt zulässige Befristungsdauer verlängert sich über die in § 7 Absatz 3 Satz 1 des Wissenschaftszeitvertragsgesetzes genannte Verlängerung hinaus um weitere sechs Monate. Für Arbeitsverhältnisse nach § 2 Absatz 1 des Wissenschaftszeitvertragsgesetzes, die zwischen dem 1. Oktober 2020 und dem 31. März 2021 begründet werden, verlängert sich die nach § 2 Absatz 1 Satz 1 und 2 des Wissenschaftszeitvertragsgesetzes insgesamt zulässige Befristungsdauer um sechs Monate.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:36\" data-da=\"{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020BJNE000300000&quot;}</small><div data-dn=\"metadaten:37\" data-da=\"{}\"><div data-dn=\"jurabk:38\" data-da=\"{}\"><span data-dl=\"19\">WissBdVV</span></div><div data-dn=\"enbez:39\" data-da=\"{}\"><span data-dl=\"20\">§ 2</span></div><div data-dn=\"titel:40\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"21\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:41\" data-da=\"{}\"><div data-dn=\"text:42\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:43\" data-da=\"{}\"><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"22\">Diese Verordnung tritt am 1. Oktober 2020 in Kraft.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:45\" data-da=\"{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020BJNE000400000&quot;}</small><div data-dn=\"metadaten:46\" data-da=\"{}\"><div data-dn=\"jurabk:47\" data-da=\"{}\"><span data-dl=\"24\">WissBdVV</span></div><div data-dn=\"enbez:48\" data-da=\"{}\"><span data-dl=\"25\">Schlussformel</span></div></div><div data-dn=\"textdaten:49\" data-da=\"{}\"><div data-dn=\"text:50\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:51\" data-da=\"{}\"><div data-dn=\"P:52\" data-da=\"{}\"><span data-dl=\"26\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"27\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">WissBdVV</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">WissBdVV</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2020-09-23</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2020, 2039</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">WissZeitVG-Befristungsdauer-Verlängerungs-Verordnung</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung zur weiteren Verlängerung der zulässigen Befristungsdauer nach § 2 Absatz 1 des Wissenschaftszeitvertragsgesetzes aus Anlass der COVID-19-Pandemie</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"12\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wissbdvv/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:19\" data-da=\"{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020BJNE000100000&quot;}</small><div data-dn=\"metadaten:20\" data-da=\"{}\"><div data-dn=\"jurabk:21\" data-da=\"{}\"><span data-dl=\"10\">WissBdVV</span></div><div data-dn=\"enbez:22\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:23\" data-da=\"{}\"><div data-dn=\"text:24\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:25\" data-da=\"{}\"><div data-dn=\"P:26\" data-da=\"{}\"><span data-dl=\"12\">Auf Grund des § 7 Absatz 3 des Wissenschaftszeitvertragsgesetzes, der durch Artikel 1 Nummer 2 des Gesetzes vom 25. Mai 2020 (BGBl. I S. 1073) eingefügt worden ist, verordnet das Bundesministerium für Bildung und Forschung:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:27\" data-da=\"{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020BJNE000200000&quot;}</small><div data-dn=\"metadaten:28\" data-da=\"{}\"><div data-dn=\"jurabk:29\" data-da=\"{}\"><span data-dl=\"14\">WissBdVV</span></div><div data-dn=\"enbez:30\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div><div data-dn=\"titel:31\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"16\">Verlängerung der zulässigen Befristungsdauer nach § 2 Absatz 1 des Wissenschaftszeitvertragsgesetzes aus Anlass der COVID-19-Pandemie</span></div></div><div data-dn=\"textdaten:32\" data-da=\"{}\"><div data-dn=\"text:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:34\" data-da=\"{}\"><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"17\">Die nach § 2 Absatz 1 Satz 1 und 2 des Wissenschaftszeitvertragsgesetzes vom 12. April 2007 (BGBl. I S. 506), das zuletzt durch Artikel 1 des Gesetzes vom 25. Mai 2020 (BGBl. I S. 1073) geändert worden ist, insgesamt zulässige Befristungsdauer verlängert sich über die in § 7 Absatz 3 Satz 1 des Wissenschaftszeitvertragsgesetzes genannte Verlängerung hinaus um weitere sechs Monate. Für Arbeitsverhältnisse nach § 2 Absatz 1 des Wissenschaftszeitvertragsgesetzes, die zwischen dem 1. Oktober 2020 und dem 31. März 2021 begründet werden, verlängert sich die nach § 2 Absatz 1 Satz 1 und 2 des Wissenschaftszeitvertragsgesetzes insgesamt zulässige Befristungsdauer um sechs Monate.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:36\" data-da=\"{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020BJNE000300000&quot;}</small><div data-dn=\"metadaten:37\" data-da=\"{}\"><div data-dn=\"jurabk:38\" data-da=\"{}\"><span data-dl=\"19\">WissBdVV</span></div><div data-dn=\"enbez:39\" data-da=\"{}\"><span data-dl=\"20\">§ 2</span></div><div data-dn=\"titel:40\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"21\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:41\" data-da=\"{}\"><div data-dn=\"text:42\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:43\" data-da=\"{}\"><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"22\">Diese Verordnung tritt am 1. Oktober 2020 in Kraft.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:45\" data-da=\"{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20201204213522&quot;,&quot;doknr&quot;:&quot;BJNR203900020BJNE000400000&quot;}</small><div data-dn=\"metadaten:46\" data-da=\"{}\"><div data-dn=\"jurabk:47\" data-da=\"{}\"><span data-dl=\"24\">WissBdVV</span></div><div data-dn=\"enbez:48\" data-da=\"{}\"><span data-dl=\"25\">Schlussformel</span></div></div><div data-dn=\"textdaten:49\" data-da=\"{}\"><div data-dn=\"text:50\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:51\" data-da=\"{}\"><div data-dn=\"P:52\" data-da=\"{}\"><span data-dl=\"26\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"27\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "WissBdVV",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "WissBdVV",
+      "sourceParentNode": "amtabk:4",
+      "sourceParentTag": "amtabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "2020-09-23",
+      "sourceParentNode": "ausfertigung-datum:5",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:7",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "2020, 2039",
+      "sourceParentNode": "zitstelle:8",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 5,
+      "text": "WissZeitVG-Befristungsdauer-Verlängerungs-Verordnung",
+      "sourceParentNode": "kurzue:9",
+      "sourceParentTag": "kurzue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "Verordnung zur weiteren Verlängerung der zulässigen Befristungsdauer nach § 2 Absatz 1 des Wissenschaftszeitvertragsgesetzes aus Anlass der COVID-19-Pandemie",
+      "sourceParentNode": "langue:10",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 10,
+      "text": "WissBdVV",
+      "sourceParentNode": "jurabk:21",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 11,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:22",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "Auf Grund des § 7 Absatz 3 des Wissenschaftszeitvertragsgesetzes, der durch Artikel 1 Nummer 2 des Gesetzes vom 25. Mai 2020 (BGBl. I S. 1073) eingefügt worden ist, verordnet das Bundesministerium für Bildung und Forschung:",
+      "sourceParentNode": "P:26",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 14,
+      "text": "WissBdVV",
+      "sourceParentNode": "jurabk:29",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 15,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:30",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "Verlängerung der zulässigen Befristungsdauer nach § 2 Absatz 1 des Wissenschaftszeitvertragsgesetzes aus Anlass der COVID-19-Pandemie",
+      "sourceParentNode": "titel:31",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "Die nach § 2 Absatz 1 Satz 1 und 2 des Wissenschaftszeitvertragsgesetzes vom 12. April 2007 (BGBl. I S. 506), das zuletzt durch Artikel 1 des Gesetzes vom 25. Mai 2020 (BGBl. I S. 1073) geändert worden ist, insgesamt zulässige Befristungsdauer verlängert sich über die in § 7 Absatz 3 Satz 1 des Wissenschaftszeitvertragsgesetzes genannte Verlängerung hinaus um weitere sechs Monate. Für Arbeitsverhältnisse nach § 2 Absatz 1 des Wissenschaftszeitvertragsgesetzes, die zwischen dem 1. Oktober 2020 und dem 31. März 2021 begründet werden, verlängert sich die nach § 2 Absatz 1 Satz 1 und 2 des Wissenschaftszeitvertragsgesetzes insgesamt zulässige Befristungsdauer um sechs Monate.",
+      "sourceParentNode": "P:35",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 19,
+      "text": "WissBdVV",
+      "sourceParentNode": "jurabk:38",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 20,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:39",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "Inkrafttreten",
+      "sourceParentNode": "titel:40",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "Diese Verordnung tritt am 1. Oktober 2020 in Kraft.",
+      "sourceParentNode": "P:44",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 24,
+      "text": "WissBdVV",
+      "sourceParentNode": "jurabk:47",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 25,
+      "text": "Schlussformel",
+      "sourceParentNode": "enbez:48",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "Der Bundesrat hat zugestimmt.",
+      "sourceParentNode": "P:52",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "88ec134d4749a97a1f58b30373315cdf793e740ef2471bd67b457575e010cd33",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated governmental law,ordinance,decree,decision/notice and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation. Execution,signature,governmental consent,source XML build/retrieval and commencement are distinct facts;present force not certified. Editorial annotations,external files,referenced private standards,figures,tables,formulas and reviewed compound pre layouts excluded at their source positions.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T22:57:43.157342+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T22:57:43.993160+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-wissbdvv-20201204213522-88ec134d4749.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "8ec99138d5274d165bf62c6b9a5f93228cfa06b6739249e8c8833acd4c635549",
+    "rawSourceXmlSha256": "88ec134d4749a97a1f58b30373315cdf793e740ef2471bd67b457575e010cd33",
+    "sourceTreeSha256": "7a8b929c5a689af926721c3d14e47e2018380e6459abb628095474466cab2d6a",
+    "retainedLeafSequenceSha256": "f1b517a88f3d626d40b02113e18748693ad229f65a6f1c38a80127cdbe8deb1a",
+    "retainedTextSha256": "c08ee87b3fbd152d7396830b27a8bd20005b5486bdf46b93f10ef7dcd8847f4e",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch169-private-de-gii-wissbdvv-20201204213522-88ec134d4749/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 12
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-wissbdvv-20201204213522-88ec134d4749.html",
+    "httpStatus": 200,
+    "entitySha256": "91a6a41e5c93931e2c73bebe82af1be21c4f0a50e80d6338a66ba98300611c96",
+    "originEquivalentSha256": "988e7d45d6c03277704574632c4a965b5403d7ccdb014684930943727909e379",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T02:58:38.786587+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

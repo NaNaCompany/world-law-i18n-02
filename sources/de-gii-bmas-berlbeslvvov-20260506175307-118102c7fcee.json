@@ -1,0 +1,426 @@
+{
+  "document": {
+    "id": "de-gii-bmas-berlbeslvvov-20260506175307-118102c7fcee",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Verordnung des Bundesministeriums für Arbeit und Soziales zur Übertragung der Befugnisse zum Erlass von besonderen Lehrverpflichtungsverordnungen an der Hochschule des Bundes für öffentliche Verwaltung",
+    "inventoryTitle": "Verordnung des Bundesministeriums für Arbeit und Soziales zur Übertragung der Befugnisse zum Erlass von besonderen Lehrverpflichtungsverordnungen an der Hochschule des Bundes für öffentliche Verwaltung",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR0C20A0025",
+    "sourceSlug": "bmas_berlbeslvvov",
+    "revisionIdentifier": "BJNR0C20A0025_20260506175307_118102c7fcee",
+    "sourcePage": "https://www.gesetze-im-internet.de/bmas_berlbeslvvov/",
+    "sourceData": "https://www.gesetze-im-internet.de/bmas_berlbeslvvov/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "118102c7fceee2787920837c2f317848d1284e282ca27bc42f620e1fc0208a14",
+    "archiveSha256": "0ece65c4610e9214dabac3d7b0a17a73df5c5b0fca191d8643312e2ae9755bae",
+    "retrievedAt": "2026-12-13T13:06:35.849748+00:00",
+    "scopeAsOf": "2026-12-13T13:06:35.849748+00:00",
+    "originalExecutionDate": "2025-08-14",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175307",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175307; retrieved 2026-12-13T13:06:35.849748+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "118102c7fceee2787920837c2f317848d1284e282ca27bc42f620e1fc0208a14",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/bmas_berlbeslvvov/",
+        "sourceNode": 11,
+        "subtreeSha256": "c83c227a9fdf6f75780891b6d233331ee8ce53033b5cd4f80494a2d3cb466d09"
+      }
+    ],
+    "textSha256": "024d46a3579f584af449f25dd62e82e9852872925fcfc9d73eda63748509ca7b",
+    "characters": 1439,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "a032a66f148e53423712b61f72b0d6e1983a4f465ea59460c9b3c30b121fe899",
+      "sourceLeafSequenceSha256": "10f090472b6d69f82c1a1ffb29463805097f15b28dc0b4c61a539b1240288f43",
+      "retainedLeafSequenceSha256": "25b12faa0aab3c46becfbe225de9989fc80def8a887f3a57bb19c6ff5c10edcb",
+      "sourceTreeSha256": "2186f0ad1e584ba34eb5f35ca79206e8d36c40180b9fb4c9e9364c62f9ec786f",
+      "textSha256": "024d46a3579f584af449f25dd62e82e9852872925fcfc9d73eda63748509ca7b",
+      "characters": 1439,
+      "sourceLeafCount": 30,
+      "retainedLeafCount": 28,
+      "sourceNodeCount": 54,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 4,
+        "metadaten": 4,
+        "jurabk": 4,
+        "amtabk": 1,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 4,
+        "fussnoten": 1,
+        "Content": 4,
+        "P": 4,
+        "BR": 3,
+        "pre": 1,
+        "enbez": 3,
+        "text": 3,
+        "titel": 2,
+        "DL": 1,
+        "DT": 3,
+        "DD": 3,
+        "LA": 3
+      }
+    },
+    "localPath": "world-laws/de-gii-bmas-berlbeslvvov-20260506175307-118102c7fcee.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bmas-berlbeslvvov-20260506175307-118102c7fcee.html",
+    "editionIntent": "new-law",
+    "norms": 4,
+    "projection": {
+      "retainedLeaves": 28,
+      "retainedNodes": 47,
+      "outermostOmissions": 1,
+      "sourceLeaves": 30,
+      "sourceNodes": 54
+    },
+    "sourceLawTypeReview": {
+      "method": "Reviewed statutory/ordinance/official-notice title and official XML body; not an API legal-type enumeration",
+      "title": "Verordnung des Bundesministeriums für Arbeit und Soziales zur Übertragung der Befugnisse zum Erlass von besonderen Lehrverpflichtungsverordnungen an der Hochschule des Bundes für öffentliche Verwaltung",
+      "sourceSha256": "118102c7fceee2787920837c2f317848d1284e282ca27bc42f620e1fc0208a14"
+    },
+    "retainedStatutoryBodyCharacters": 1060,
+    "officialSourceExcerpt": false,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 921,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "retainedStatutoryBodySha256": "9d358f58c074e5329b333f7aa8c27e641972f7661c840cb2d16360239d97358c",
+    "html": "world-laws/de-gii-bmas-berlbeslvvov-20260506175307-118102c7fcee.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 5,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+  "sourceHtmlSha256": "d5f2597ce6fea2d258caf3b84254fc3fc063b861abe6bbbafe756acb4748ad53",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung des Bundesministeriums für Arbeit und Soziales zur Übertragung der Befugnisse zum Erlass von besonderen Lehrverpflichtungsverordnungen an der Hochschule des Bundes für öffentliche Verwaltung</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175307; retrieved 2026-12-13T13:06:35.849748+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/bmas_berlbeslvvov/\">Official source</a></dd><dt>Edition</dt><dd>BJNR0C20A0025_20260506175307_118102c7fcee</dd><dt>XML build date</dt><dd>20260506175307</dd><dt>Retrieved</dt><dd>2026-12-13T13:06:35.849748+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2025-08-14</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>118102c7fceee2787920837c2f317848d1284e282ca27bc42f620e1fc0208a14</dd><dt>Retained text SHA-256</dt><dd>024d46a3579f584af449f25dd62e82e9852872925fcfc9d73eda63748509ca7b</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BMASÜbErlBesLVVOV</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">BMASÜbErlBesLVVOV</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2025-08-14</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl. I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2025, Nr. 194</span></div></div><div data-dn=\"langue:9\" data-da=\"{}\"><span data-dl=\"5\">Verordnung des Bundesministeriums für Arbeit und Soziales zur Übertragung der Befugnisse zum Erlass von besonderen Lehrverpflichtungsverordnungen an der Hochschule des Bundes für öffentliche Verwaltung</span></div></div><div data-dn=\"textdaten:10\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"11\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bmas_berlbeslvvov/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:18\" data-da=\"{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025BJNE000100000&quot;}</small><div data-dn=\"metadaten:19\" data-da=\"{}\"><div data-dn=\"jurabk:20\" data-da=\"{}\"><span data-dl=\"9\">BMASÜbErlBesLVVOV</span></div><div data-dn=\"enbez:21\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:22\" data-da=\"{}\"><div data-dn=\"text:23\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:24\" data-da=\"{}\"><div data-dn=\"P:25\" data-da=\"{}\"><span data-dl=\"11\">Das Bundesministerium für Arbeit und Soziales verordnet aufgrund des § 132a Absatz 3 Satz 1, Absatz 4 und 5 Satz 1 des Bundesbeamtengesetzes vom 5. Februar 2009 (BGBl. I S. 160), das zuletzt durch Artikel 1 des Gesetzes vom 27. Februar 2025 (BGBl. 2025 I Nr. 72) geändert worden ist:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:26\" data-da=\"{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025BJNE000200000&quot;}</small><div data-dn=\"metadaten:27\" data-da=\"{}\"><div data-dn=\"jurabk:28\" data-da=\"{}\"><span data-dl=\"13\">BMASÜbErlBesLVVOV</span></div><div data-dn=\"enbez:29\" data-da=\"{}\"><span data-dl=\"14\">§ 1</span></div><div data-dn=\"titel:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"15\">Übertragung der Befugnisse</span></div></div><div data-dn=\"textdaten:31\" data-da=\"{}\"><div data-dn=\"text:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:33\" data-da=\"{}\"><div data-dn=\"P:34\" data-da=\"{}\"><span data-dl=\"16\">Das Bundesministerium für Arbeit und Soziales überträgt seine Befugnisse zum Erlass einer besonderen Lehrverpflichtungsverordnung nach § 132a Absatz 3 und 4 des Bundesbeamtengesetzes für den jeweiligen Fachbereich der Hochschule des Bundes für öffentliche Verwaltung auf </span><div data-dn=\"DL:35\" data-da=\"{&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:36\" data-da=\"{}\"><span data-dl=\"17\">1.</span></div><div data-dn=\"DD:37\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:38\" data-da=\"{}\"><span data-dl=\"18\">den Vorstand der Deutschen Rentenversicherung Bund,</span></div></div><div data-dn=\"DT:39\" data-da=\"{}\"><span data-dl=\"19\">2.</span></div><div data-dn=\"DD:40\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:41\" data-da=\"{}\"><span data-dl=\"20\">den Vorstand der Deutschen Rentenversicherung Knappschaft-Bahn-See,</span></div></div><div data-dn=\"DT:42\" data-da=\"{}\"><span data-dl=\"21\">3.</span></div><div data-dn=\"DD:43\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:44\" data-da=\"{}\"><span data-dl=\"22\">den Vorstand der Sozialversicherung für Landwirtschaft, Forsten und Gartenbau.</span></div></div></div><span data-dl=\"23\">Soweit für einen Fachbereich der Hochschule des Bundes für öffentliche Verwaltung eine gemeinsame Zuständigkeit mehrerer Vorstände besteht, sind diese Vorstände auch für den Erlass der besonderen Lehrverpflichtungsverordnung gemeinsam zuständig.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:45\" data-da=\"{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025BJNE000300000&quot;}</small><div data-dn=\"metadaten:46\" data-da=\"{}\"><div data-dn=\"jurabk:47\" data-da=\"{}\"><span data-dl=\"25\">BMASÜbErlBesLVVOV</span></div><div data-dn=\"enbez:48\" data-da=\"{}\"><span data-dl=\"26\">§ 2</span></div><div data-dn=\"titel:49\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"27\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"28\">Diese Verordnung tritt am Tag nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"29\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BMASÜbErlBesLVVOV</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">BMASÜbErlBesLVVOV</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2025-08-14</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl. I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2025, Nr. 194</span></div></div><div data-dn=\"langue:9\" data-da=\"{}\"><span data-dl=\"5\">Verordnung des Bundesministeriums für Arbeit und Soziales zur Übertragung der Befugnisse zum Erlass von besonderen Lehrverpflichtungsverordnungen an der Hochschule des Bundes für öffentliche Verwaltung</span></div></div><div data-dn=\"textdaten:10\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"11\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bmas_berlbeslvvov/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:18\" data-da=\"{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025BJNE000100000&quot;}</small><div data-dn=\"metadaten:19\" data-da=\"{}\"><div data-dn=\"jurabk:20\" data-da=\"{}\"><span data-dl=\"9\">BMASÜbErlBesLVVOV</span></div><div data-dn=\"enbez:21\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:22\" data-da=\"{}\"><div data-dn=\"text:23\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:24\" data-da=\"{}\"><div data-dn=\"P:25\" data-da=\"{}\"><span data-dl=\"11\">Das Bundesministerium für Arbeit und Soziales verordnet aufgrund des § 132a Absatz 3 Satz 1, Absatz 4 und 5 Satz 1 des Bundesbeamtengesetzes vom 5. Februar 2009 (BGBl. I S. 160), das zuletzt durch Artikel 1 des Gesetzes vom 27. Februar 2025 (BGBl. 2025 I Nr. 72) geändert worden ist:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:26\" data-da=\"{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025BJNE000200000&quot;}</small><div data-dn=\"metadaten:27\" data-da=\"{}\"><div data-dn=\"jurabk:28\" data-da=\"{}\"><span data-dl=\"13\">BMASÜbErlBesLVVOV</span></div><div data-dn=\"enbez:29\" data-da=\"{}\"><span data-dl=\"14\">§ 1</span></div><div data-dn=\"titel:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"15\">Übertragung der Befugnisse</span></div></div><div data-dn=\"textdaten:31\" data-da=\"{}\"><div data-dn=\"text:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:33\" data-da=\"{}\"><div data-dn=\"P:34\" data-da=\"{}\"><span data-dl=\"16\">Das Bundesministerium für Arbeit und Soziales überträgt seine Befugnisse zum Erlass einer besonderen Lehrverpflichtungsverordnung nach § 132a Absatz 3 und 4 des Bundesbeamtengesetzes für den jeweiligen Fachbereich der Hochschule des Bundes für öffentliche Verwaltung auf </span><div data-dn=\"DL:35\" data-da=\"{&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:36\" data-da=\"{}\"><span data-dl=\"17\">1.</span></div><div data-dn=\"DD:37\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:38\" data-da=\"{}\"><span data-dl=\"18\">den Vorstand der Deutschen Rentenversicherung Bund,</span></div></div><div data-dn=\"DT:39\" data-da=\"{}\"><span data-dl=\"19\">2.</span></div><div data-dn=\"DD:40\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:41\" data-da=\"{}\"><span data-dl=\"20\">den Vorstand der Deutschen Rentenversicherung Knappschaft-Bahn-See,</span></div></div><div data-dn=\"DT:42\" data-da=\"{}\"><span data-dl=\"21\">3.</span></div><div data-dn=\"DD:43\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:44\" data-da=\"{}\"><span data-dl=\"22\">den Vorstand der Sozialversicherung für Landwirtschaft, Forsten und Gartenbau.</span></div></div></div><span data-dl=\"23\">Soweit für einen Fachbereich der Hochschule des Bundes für öffentliche Verwaltung eine gemeinsame Zuständigkeit mehrerer Vorstände besteht, sind diese Vorstände auch für den Erlass der besonderen Lehrverpflichtungsverordnung gemeinsam zuständig.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:45\" data-da=\"{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025BJNE000300000&quot;}</small><div data-dn=\"metadaten:46\" data-da=\"{}\"><div data-dn=\"jurabk:47\" data-da=\"{}\"><span data-dl=\"25\">BMASÜbErlBesLVVOV</span></div><div data-dn=\"enbez:48\" data-da=\"{}\"><span data-dl=\"26\">§ 2</span></div><div data-dn=\"titel:49\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"27\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"28\">Diese Verordnung tritt am Tag nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"29\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BMASÜbErlBesLVVOV</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">BMASÜbErlBesLVVOV</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2025-08-14</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl. I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2025, Nr. 194</span></div></div><div data-dn=\"langue:9\" data-da=\"{}\"><span data-dl=\"5\">Verordnung des Bundesministeriums für Arbeit und Soziales zur Übertragung der Befugnisse zum Erlass von besonderen Lehrverpflichtungsverordnungen an der Hochschule des Bundes für öffentliche Verwaltung</span></div></div><div data-dn=\"textdaten:10\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"11\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bmas_berlbeslvvov/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:18\" data-da=\"{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025BJNE000100000&quot;}</small><div data-dn=\"metadaten:19\" data-da=\"{}\"><div data-dn=\"jurabk:20\" data-da=\"{}\"><span data-dl=\"9\">BMASÜbErlBesLVVOV</span></div><div data-dn=\"enbez:21\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:22\" data-da=\"{}\"><div data-dn=\"text:23\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:24\" data-da=\"{}\"><div data-dn=\"P:25\" data-da=\"{}\"><span data-dl=\"11\">Das Bundesministerium für Arbeit und Soziales verordnet aufgrund des § 132a Absatz 3 Satz 1, Absatz 4 und 5 Satz 1 des Bundesbeamtengesetzes vom 5. Februar 2009 (BGBl. I S. 160), das zuletzt durch Artikel 1 des Gesetzes vom 27. Februar 2025 (BGBl. 2025 I Nr. 72) geändert worden ist:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:26\" data-da=\"{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025BJNE000200000&quot;}</small><div data-dn=\"metadaten:27\" data-da=\"{}\"><div data-dn=\"jurabk:28\" data-da=\"{}\"><span data-dl=\"13\">BMASÜbErlBesLVVOV</span></div><div data-dn=\"enbez:29\" data-da=\"{}\"><span data-dl=\"14\">§ 1</span></div><div data-dn=\"titel:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"15\">Übertragung der Befugnisse</span></div></div><div data-dn=\"textdaten:31\" data-da=\"{}\"><div data-dn=\"text:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:33\" data-da=\"{}\"><div data-dn=\"P:34\" data-da=\"{}\"><span data-dl=\"16\">Das Bundesministerium für Arbeit und Soziales überträgt seine Befugnisse zum Erlass einer besonderen Lehrverpflichtungsverordnung nach § 132a Absatz 3 und 4 des Bundesbeamtengesetzes für den jeweiligen Fachbereich der Hochschule des Bundes für öffentliche Verwaltung auf </span><div data-dn=\"DL:35\" data-da=\"{&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:36\" data-da=\"{}\"><span data-dl=\"17\">1.</span></div><div data-dn=\"DD:37\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:38\" data-da=\"{}\"><span data-dl=\"18\">den Vorstand der Deutschen Rentenversicherung Bund,</span></div></div><div data-dn=\"DT:39\" data-da=\"{}\"><span data-dl=\"19\">2.</span></div><div data-dn=\"DD:40\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:41\" data-da=\"{}\"><span data-dl=\"20\">den Vorstand der Deutschen Rentenversicherung Knappschaft-Bahn-See,</span></div></div><div data-dn=\"DT:42\" data-da=\"{}\"><span data-dl=\"21\">3.</span></div><div data-dn=\"DD:43\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:44\" data-da=\"{}\"><span data-dl=\"22\">den Vorstand der Sozialversicherung für Landwirtschaft, Forsten und Gartenbau.</span></div></div></div><span data-dl=\"23\">Soweit für einen Fachbereich der Hochschule des Bundes für öffentliche Verwaltung eine gemeinsame Zuständigkeit mehrerer Vorstände besteht, sind diese Vorstände auch für den Erlass der besonderen Lehrverpflichtungsverordnung gemeinsam zuständig.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:45\" data-da=\"{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175307&quot;,&quot;doknr&quot;:&quot;BJNR0C20A0025BJNE000300000&quot;}</small><div data-dn=\"metadaten:46\" data-da=\"{}\"><div data-dn=\"jurabk:47\" data-da=\"{}\"><span data-dl=\"25\">BMASÜbErlBesLVVOV</span></div><div data-dn=\"enbez:48\" data-da=\"{}\"><span data-dl=\"26\">§ 2</span></div><div data-dn=\"titel:49\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"27\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"28\">Diese Verordnung tritt am Tag nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"29\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "BMASÜbErlBesLVVOV",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "BMASÜbErlBesLVVOV",
+      "sourceParentNode": "amtabk:4",
+      "sourceParentTag": "amtabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "2025-08-14",
+      "sourceParentNode": "ausfertigung-datum:5",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "BGBl. I",
+      "sourceParentNode": "periodikum:7",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "2025, Nr. 194",
+      "sourceParentNode": "zitstelle:8",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 5,
+      "text": "Verordnung des Bundesministeriums für Arbeit und Soziales zur Übertragung der Befugnisse zum Erlass von besonderen Lehrverpflichtungsverordnungen an der Hochschule des Bundes für öffentliche Verwaltung",
+      "sourceParentNode": "langue:9",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 8,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 9,
+      "text": "BMASÜbErlBesLVVOV",
+      "sourceParentNode": "jurabk:20",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 10,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:21",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "Das Bundesministerium für Arbeit und Soziales verordnet aufgrund des § 132a Absatz 3 Satz 1, Absatz 4 und 5 Satz 1 des Bundesbeamtengesetzes vom 5. Februar 2009 (BGBl. I S. 160), das zuletzt durch Artikel 1 des Gesetzes vom 27. Februar 2025 (BGBl. 2025 I Nr. 72) geändert worden ist:",
+      "sourceParentNode": "P:25",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 13,
+      "text": "BMASÜbErlBesLVVOV",
+      "sourceParentNode": "jurabk:28",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 14,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:29",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "Übertragung der Befugnisse",
+      "sourceParentNode": "titel:30",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "Das Bundesministerium für Arbeit und Soziales überträgt seine Befugnisse zum Erlass einer besonderen Lehrverpflichtungsverordnung nach § 132a Absatz 3 und 4 des Bundesbeamtengesetzes für den jeweiligen Fachbereich der Hochschule des Bundes für öffentliche Verwaltung auf ",
+      "sourceParentNode": "P:34",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "1.",
+      "sourceParentNode": "DT:36",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "den Vorstand der Deutschen Rentenversicherung Bund,",
+      "sourceParentNode": "LA:38",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "2.",
+      "sourceParentNode": "DT:39",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "den Vorstand der Deutschen Rentenversicherung Knappschaft-Bahn-See,",
+      "sourceParentNode": "LA:41",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "3.",
+      "sourceParentNode": "DT:42",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "den Vorstand der Sozialversicherung für Landwirtschaft, Forsten und Gartenbau.",
+      "sourceParentNode": "LA:44",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "Soweit für einen Fachbereich der Hochschule des Bundes für öffentliche Verwaltung eine gemeinsame Zuständigkeit mehrerer Vorstände besteht, sind diese Vorstände auch für den Erlass der besonderen Lehrverpflichtungsverordnung gemeinsam zuständig.",
+      "sourceParentNode": "P:34",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 25,
+      "text": "BMASÜbErlBesLVVOV",
+      "sourceParentNode": "jurabk:47",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 26,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:48",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "Inkrafttreten",
+      "sourceParentNode": "titel:49",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 28,
+      "text": "Diese Verordnung tritt am Tag nach der Verkündung in Kraft.",
+      "sourceParentNode": "P:53",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 29,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "118102c7fceee2787920837c2f317848d1284e282ca27bc42f620e1fc0208a14",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-bmas-berlbeslvvov-20260506175307-118102c7fcee.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "a032a66f148e53423712b61f72b0d6e1983a4f465ea59460c9b3c30b121fe899",
+    "rawSourceXmlSha256": "118102c7fceee2787920837c2f317848d1284e282ca27bc42f620e1fc0208a14",
+    "sourceTreeSha256": "2186f0ad1e584ba34eb5f35ca79206e8d36c40180b9fb4c9e9364c62f9ec786f",
+    "retainedLeafSequenceSha256": "25b12faa0aab3c46becfbe225de9989fc80def8a887f3a57bb19c6ff5c10edcb",
+    "retainedTextSha256": "024d46a3579f584af449f25dd62e82e9852872925fcfc9d73eda63748509ca7b",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch170-private-de-gii-bmas-berlbeslvvov-20260506175307-118102c7fcee/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 16
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-bmas-berlbeslvvov-20260506175307-118102c7fcee.html",
+    "httpStatus": 200,
+    "entitySha256": "1e7e33e00f236849ac55fb098ee201b8d4779e35de3da52c02b956a34d32988c",
+    "originEquivalentSha256": "d5f2597ce6fea2d258caf3b84254fc3fc063b861abe6bbbafe756acb4748ad53",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T04:10:24.704977+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

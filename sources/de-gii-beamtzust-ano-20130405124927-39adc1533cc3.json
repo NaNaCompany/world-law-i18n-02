@@ -1,0 +1,446 @@
+{
+  "document": {
+    "id": "de-gii-beamtzust-ano-20130405124927-39adc1533cc3",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Anordnung über die Übertragung von Zuständigkeiten auf dem Gebiet des\nBeamtenrechts auf den Generaldirektor der Deutschen Bibliothek",
+    "inventoryTitle": "Anordnung über die Übertragung von Zuständigkeiten auf dem Gebiet des Beamtenrechts auf den Generaldirektor der Deutschen Bibliothek",
+    "kind": "official-decree",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR005220987",
+    "sourceSlug": "beamtzust_ano",
+    "revisionIdentifier": "BJNR005220987_20130405124927_39adc1533cc3",
+    "sourcePage": "https://www.gesetze-im-internet.de/beamtzust_ano/",
+    "sourceData": "https://www.gesetze-im-internet.de/beamtzust_ano/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "39adc1533cc35710e7cce74ae22aef4704a7194d0c757a9be4b01eb0ff65ba73",
+    "archiveSha256": "ca2fca835a5ef079e8b1697b622a2d939ffce00440bedb424a102224f5bd8f18",
+    "retrievedAt": "2026-12-13T13:04:37.726788+00:00",
+    "scopeAsOf": "2026-12-13T13:04:37.726788+00:00",
+    "originalExecutionDate": "1987-01-28",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20130405124927",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20130405124927; retrieved 2026-12-13T13:04:37.726788+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "39adc1533cc35710e7cce74ae22aef4704a7194d0c757a9be4b01eb0ff65ba73",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/beamtzust_ano/",
+        "sourceNode": 13,
+        "subtreeSha256": "04a065f2db2a92421ae90ec3c8dabcaf64e5564ef16d0d5c37f2324d6dab96d7"
+      }
+    ],
+    "textSha256": "920990c53bfd5ab14366a5885f0e21f858a1c9bcb782a6caf5d44a357f496575",
+    "characters": 1235,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "39dde8cb2c78034e471dab10a7363c9ce1962d220bfaac6fc64b9a0b4cb3678c",
+      "sourceLeafSequenceSha256": "74d5bd8bb1165072fb724072544a14662f42eeee492a7a431b961e57b3d72293",
+      "retainedLeafSequenceSha256": "677d881c48fd58763c0fbadb7722f06fab30f88a9cc078ae27ab5dafca3eb4f7",
+      "sourceTreeSha256": "07689a376298b0e690042b06f7404057e6fca93d36a0a20e9c4500647c3e2ac3",
+      "textSha256": "920990c53bfd5ab14366a5885f0e21f858a1c9bcb782a6caf5d44a357f496575",
+      "characters": 1235,
+      "sourceLeafCount": 29,
+      "retainedLeafCount": 28,
+      "sourceNodeCount": 56,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 5,
+        "text": 5,
+        "Content": 6,
+        "P": 6,
+        "fussnoten": 1,
+        "enbez": 4,
+        "DL": 1,
+        "DT": 2,
+        "DD": 2,
+        "LA": 2,
+        "SP": 1
+      }
+    },
+    "localPath": "world-laws/de-gii-beamtzust-ano-20130405124927-39adc1533cc3.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-beamtzust-ano-20130405124927-39adc1533cc3.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 28,
+      "retainedNodes": 53,
+      "outermostOmissions": 1,
+      "sourceLeaves": 29,
+      "sourceNodes": 56
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "beamtzust_ano",
+      "title": "Anordnung über die Übertragung von Zuständigkeiten auf dem Gebiet des\nBeamtenrechts auf den Generaldirektor der Deutschen Bibliothek",
+      "sourceSha256": "39adc1533cc35710e7cce74ae22aef4704a7194d0c757a9be4b01eb0ff65ba73",
+      "kind": "official-decree",
+      "method": "Individually inspected official title, promulgation citation, operative statutory wording or adopting/parent instrument; not an invented API type enumeration.",
+      "evidence": [
+        {
+          "sourceSlug": "beamtzust_ano",
+          "sourceSha256": "39adc1533cc35710e7cce74ae22aef4704a7194d0c757a9be4b01eb0ff65ba73",
+          "normIdentifier": "BJNR005220987BJNE000100325",
+          "normLabel": "I.",
+          "exactMarker": "übertrage",
+          "normTextSha256": "a78faed1ac34beb95fd7de3fd98d08f548120acaec47bf4c97495fdff2b4114f"
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "1987, 522"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reuseBasis": "UrhG §5(1) official normative wording. Annexes/bylaw are part of the official statutory instrument; private referenced standards, figures/tables/formulas and editorial additions remain excluded.",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 987,
+    "officialSourceExcerpt": false,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 851,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "retainedStatutoryBodySha256": "de627c0c982a8de3c7d8f655fc1887f3ae71e19abd51b75d8c34e1b6935887fe",
+    "html": "world-laws/de-gii-beamtzust-ano-20130405124927-39adc1533cc3.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+  "sourceHtmlSha256": "6c14528ef4e3106b0f68b19733c45c54dc792ed8ba1dc6ce1eff619b3209ce6c",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">official-decree</p><h1>Anordnung über die Übertragung von Zuständigkeiten auf dem Gebiet des&#10;Beamtenrechts auf den Generaldirektor der Deutschen Bibliothek</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20130405124927; retrieved 2026-12-13T13:04:37.726788+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/beamtzust_ano/\">Official source</a></dd><dt>Edition</dt><dd>BJNR005220987_20130405124927_39adc1533cc3</dd><dt>XML build date</dt><dd>20130405124927</dd><dt>Retrieved</dt><dd>2026-12-13T13:04:37.726788+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1987-01-28</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>39adc1533cc35710e7cce74ae22aef4704a7194d0c757a9be4b01eb0ff65ba73</dd><dt>Retained text SHA-256</dt><dd>920990c53bfd5ab14366a5885f0e21f858a1c9bcb782a6caf5d44a357f496575</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BeamtZustÜAnO</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1987-01-28</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1987, 522</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Anordnung über die Übertragung von Zuständigkeiten auf dem Gebiet des&#10;Beamtenrechts auf den Generaldirektor der Deutschen Bibliothek</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/beamtzust_ano/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987BJNE000100325&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987BJNE000100325&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">BeamtZustÜAnO</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">I.</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Hiermit übertrage ich auf den Generaldirektor der Deutschen Bibliothek, soweit er nicht selbst betroffen ist, </span><div data-dn=\"DL:24\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:25\" data-da=\"{}\"><span data-dl=\"10\">1.</span></div><div data-dn=\"DD:26\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:27\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"11\">die Zuständigkeit zur Entscheidung über Widersprüche gegen den Erlaß oder die Ablehnung eines Verwaltungsaktes oder gegen die Ablehnung eines Anspruchs auf den Gebieten des Besoldungs-, Reisekosten-, Umzugskosten- und Beihilfenrechts sowie auf den Gebieten Arbeitszeit, Anordnung, Genehmigung und Ausgleich von Mehrarbeit (§ 126 Abs. 3 Nr. 2 Satz 2 des Beamtenrechtsrahmengesetzes in der Fassung der Bekanntmachung vom 27. Februar 1985 - BGBl. I S. 462);</span></div></div><span data-dl=\"12\"> </span><div data-dn=\"DT:28\" data-da=\"{}\"><span data-dl=\"13\">2.</span></div><div data-dn=\"DD:29\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:30\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"14\">die Vertretung bei Klagen aus dem Beamtenverhältnis (§ 174 Abs. 3 des Bundesbeamtengesetzes in der Fassung der Bekanntmachung vom 27. Februar 1985 - BGBl. I S. 479).</span></div></div><span data-dl=\"15\"> </span></div></div></div></div></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987BJNE000200325&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987BJNE000200325&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"17\">BeamtZustÜAnO</span></div><div data-dn=\"enbez:34\" data-da=\"{}\"><span data-dl=\"18\">II.</span></div></div><div data-dn=\"textdaten:35\" data-da=\"{}\"><div data-dn=\"text:36\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:37\" data-da=\"{}\"><div data-dn=\"P:38\" data-da=\"{}\"><span data-dl=\"19\">Der Vorsitzende des Verwaltungsrats kann sich im Einzelfall die Ausübung seiner Befugnisse als oberste Dienstbehörde vorbehalten.</span></div></div></div></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:39\" data-da=\"{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987BJNE000300325&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987BJNE000300325&quot;}</small><div data-dn=\"metadaten:40\" data-da=\"{}\"><div data-dn=\"jurabk:41\" data-da=\"{}\"><span data-dl=\"21\">BeamtZustÜAnO</span></div><div data-dn=\"enbez:42\" data-da=\"{}\"><span data-dl=\"22\">III.</span></div></div><div data-dn=\"textdaten:43\" data-da=\"{}\"><div data-dn=\"text:44\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:45\" data-da=\"{}\"><div data-dn=\"P:46\" data-da=\"{}\"><span data-dl=\"23\">Die Anordnung tritt am Tage nach der Veröffentlichung in Kraft.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:47\" data-da=\"{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987BJNE000400325&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987BJNE000400325&quot;}</small><div data-dn=\"metadaten:48\" data-da=\"{}\"><div data-dn=\"jurabk:49\" data-da=\"{}\"><span data-dl=\"25\">BeamtZustÜAnO</span></div><div data-dn=\"enbez:50\" data-da=\"{}\"><span data-dl=\"26\">Schlußformel</span></div></div><div data-dn=\"textdaten:51\" data-da=\"{}\"><div data-dn=\"text:52\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:53\" data-da=\"{}\"><div data-dn=\"P:54\" data-da=\"{}\"><span data-dn=\"SP:55\" data-da=\"{}\"><span data-dl=\"27\">Der Vorsitzende des Verwaltungsrats der Deutschen Bibliothek</span></span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BeamtZustÜAnO</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1987-01-28</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1987, 522</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Anordnung über die Übertragung von Zuständigkeiten auf dem Gebiet des&#10;Beamtenrechts auf den Generaldirektor der Deutschen Bibliothek</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/beamtzust_ano/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987BJNE000100325&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987BJNE000100325&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">BeamtZustÜAnO</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">I.</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Hiermit übertrage ich auf den Generaldirektor der Deutschen Bibliothek, soweit er nicht selbst betroffen ist, </span><div data-dn=\"DL:24\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:25\" data-da=\"{}\"><span data-dl=\"10\">1.</span></div><div data-dn=\"DD:26\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:27\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"11\">die Zuständigkeit zur Entscheidung über Widersprüche gegen den Erlaß oder die Ablehnung eines Verwaltungsaktes oder gegen die Ablehnung eines Anspruchs auf den Gebieten des Besoldungs-, Reisekosten-, Umzugskosten- und Beihilfenrechts sowie auf den Gebieten Arbeitszeit, Anordnung, Genehmigung und Ausgleich von Mehrarbeit (§ 126 Abs. 3 Nr. 2 Satz 2 des Beamtenrechtsrahmengesetzes in der Fassung der Bekanntmachung vom 27. Februar 1985 - BGBl. I S. 462);</span></div></div><span data-dl=\"12\"> </span><div data-dn=\"DT:28\" data-da=\"{}\"><span data-dl=\"13\">2.</span></div><div data-dn=\"DD:29\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:30\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"14\">die Vertretung bei Klagen aus dem Beamtenverhältnis (§ 174 Abs. 3 des Bundesbeamtengesetzes in der Fassung der Bekanntmachung vom 27. Februar 1985 - BGBl. I S. 479).</span></div></div><span data-dl=\"15\"> </span></div></div></div></div></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987BJNE000200325&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987BJNE000200325&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"17\">BeamtZustÜAnO</span></div><div data-dn=\"enbez:34\" data-da=\"{}\"><span data-dl=\"18\">II.</span></div></div><div data-dn=\"textdaten:35\" data-da=\"{}\"><div data-dn=\"text:36\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:37\" data-da=\"{}\"><div data-dn=\"P:38\" data-da=\"{}\"><span data-dl=\"19\">Der Vorsitzende des Verwaltungsrats kann sich im Einzelfall die Ausübung seiner Befugnisse als oberste Dienstbehörde vorbehalten.</span></div></div></div></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:39\" data-da=\"{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987BJNE000300325&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987BJNE000300325&quot;}</small><div data-dn=\"metadaten:40\" data-da=\"{}\"><div data-dn=\"jurabk:41\" data-da=\"{}\"><span data-dl=\"21\">BeamtZustÜAnO</span></div><div data-dn=\"enbez:42\" data-da=\"{}\"><span data-dl=\"22\">III.</span></div></div><div data-dn=\"textdaten:43\" data-da=\"{}\"><div data-dn=\"text:44\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:45\" data-da=\"{}\"><div data-dn=\"P:46\" data-da=\"{}\"><span data-dl=\"23\">Die Anordnung tritt am Tage nach der Veröffentlichung in Kraft.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:47\" data-da=\"{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987BJNE000400325&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987BJNE000400325&quot;}</small><div data-dn=\"metadaten:48\" data-da=\"{}\"><div data-dn=\"jurabk:49\" data-da=\"{}\"><span data-dl=\"25\">BeamtZustÜAnO</span></div><div data-dn=\"enbez:50\" data-da=\"{}\"><span data-dl=\"26\">Schlußformel</span></div></div><div data-dn=\"textdaten:51\" data-da=\"{}\"><div data-dn=\"text:52\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:53\" data-da=\"{}\"><div data-dn=\"P:54\" data-da=\"{}\"><span data-dn=\"SP:55\" data-da=\"{}\"><span data-dl=\"27\">Der Vorsitzende des Verwaltungsrats der Deutschen Bibliothek</span></span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BeamtZustÜAnO</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1987-01-28</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1987, 522</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Anordnung über die Übertragung von Zuständigkeiten auf dem Gebiet des&#10;Beamtenrechts auf den Generaldirektor der Deutschen Bibliothek</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/beamtzust_ano/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987BJNE000100325&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987BJNE000100325&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">BeamtZustÜAnO</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">I.</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Hiermit übertrage ich auf den Generaldirektor der Deutschen Bibliothek, soweit er nicht selbst betroffen ist, </span><div data-dn=\"DL:24\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:25\" data-da=\"{}\"><span data-dl=\"10\">1.</span></div><div data-dn=\"DD:26\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:27\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"11\">die Zuständigkeit zur Entscheidung über Widersprüche gegen den Erlaß oder die Ablehnung eines Verwaltungsaktes oder gegen die Ablehnung eines Anspruchs auf den Gebieten des Besoldungs-, Reisekosten-, Umzugskosten- und Beihilfenrechts sowie auf den Gebieten Arbeitszeit, Anordnung, Genehmigung und Ausgleich von Mehrarbeit (§ 126 Abs. 3 Nr. 2 Satz 2 des Beamtenrechtsrahmengesetzes in der Fassung der Bekanntmachung vom 27. Februar 1985 - BGBl. I S. 462);</span></div></div><span data-dl=\"12\"> </span><div data-dn=\"DT:28\" data-da=\"{}\"><span data-dl=\"13\">2.</span></div><div data-dn=\"DD:29\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:30\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"14\">die Vertretung bei Klagen aus dem Beamtenverhältnis (§ 174 Abs. 3 des Bundesbeamtengesetzes in der Fassung der Bekanntmachung vom 27. Februar 1985 - BGBl. I S. 479).</span></div></div><span data-dl=\"15\"> </span></div></div></div></div></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987BJNE000200325&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987BJNE000200325&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"17\">BeamtZustÜAnO</span></div><div data-dn=\"enbez:34\" data-da=\"{}\"><span data-dl=\"18\">II.</span></div></div><div data-dn=\"textdaten:35\" data-da=\"{}\"><div data-dn=\"text:36\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:37\" data-da=\"{}\"><div data-dn=\"P:38\" data-da=\"{}\"><span data-dl=\"19\">Der Vorsitzende des Verwaltungsrats kann sich im Einzelfall die Ausübung seiner Befugnisse als oberste Dienstbehörde vorbehalten.</span></div></div></div></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:39\" data-da=\"{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987BJNE000300325&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987BJNE000300325&quot;}</small><div data-dn=\"metadaten:40\" data-da=\"{}\"><div data-dn=\"jurabk:41\" data-da=\"{}\"><span data-dl=\"21\">BeamtZustÜAnO</span></div><div data-dn=\"enbez:42\" data-da=\"{}\"><span data-dl=\"22\">III.</span></div></div><div data-dn=\"textdaten:43\" data-da=\"{}\"><div data-dn=\"text:44\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:45\" data-da=\"{}\"><div data-dn=\"P:46\" data-da=\"{}\"><span data-dl=\"23\">Die Anordnung tritt am Tage nach der Veröffentlichung in Kraft.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:47\" data-da=\"{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987BJNE000400325&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405124927&quot;,&quot;doknr&quot;:&quot;BJNR005220987BJNE000400325&quot;}</small><div data-dn=\"metadaten:48\" data-da=\"{}\"><div data-dn=\"jurabk:49\" data-da=\"{}\"><span data-dl=\"25\">BeamtZustÜAnO</span></div><div data-dn=\"enbez:50\" data-da=\"{}\"><span data-dl=\"26\">Schlußformel</span></div></div><div data-dn=\"textdaten:51\" data-da=\"{}\"><div data-dn=\"text:52\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:53\" data-da=\"{}\"><div data-dn=\"P:54\" data-da=\"{}\"><span data-dn=\"SP:55\" data-da=\"{}\"><span data-dl=\"27\">Der Vorsitzende des Verwaltungsrats der Deutschen Bibliothek</span></span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "BeamtZustÜAnO",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1987-01-28",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1987, 522",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Anordnung über die Übertragung von Zuständigkeiten auf dem Gebiet des\nBeamtenrechts auf den Generaldirektor der Deutschen Bibliothek",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 7,
+      "text": "BeamtZustÜAnO",
+      "sourceParentNode": "jurabk:18",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 8,
+      "text": "I.",
+      "sourceParentNode": "enbez:19",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "Hiermit übertrage ich auf den Generaldirektor der Deutschen Bibliothek, soweit er nicht selbst betroffen ist, ",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "1.",
+      "sourceParentNode": "DT:25",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "die Zuständigkeit zur Entscheidung über Widersprüche gegen den Erlaß oder die Ablehnung eines Verwaltungsaktes oder gegen die Ablehnung eines Anspruchs auf den Gebieten des Besoldungs-, Reisekosten-, Umzugskosten- und Beihilfenrechts sowie auf den Gebieten Arbeitszeit, Anordnung, Genehmigung und Ausgleich von Mehrarbeit (§ 126 Abs. 3 Nr. 2 Satz 2 des Beamtenrechtsrahmengesetzes in der Fassung der Bekanntmachung vom 27. Februar 1985 - BGBl. I S. 462);",
+      "sourceParentNode": "LA:27",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": " ",
+      "sourceParentNode": "DL:24",
+      "sourceParentTag": "DL",
+      "sourceInStatutoryContent": true,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 13,
+      "text": "2.",
+      "sourceParentNode": "DT:28",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "die Vertretung bei Klagen aus dem Beamtenverhältnis (§ 174 Abs. 3 des Bundesbeamtengesetzes in der Fassung der Bekanntmachung vom 27. Februar 1985 - BGBl. I S. 479).",
+      "sourceParentNode": "LA:30",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": " ",
+      "sourceParentNode": "DL:24",
+      "sourceParentTag": "DL",
+      "sourceInStatutoryContent": true,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 16,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 17,
+      "text": "BeamtZustÜAnO",
+      "sourceParentNode": "jurabk:33",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 18,
+      "text": "II.",
+      "sourceParentNode": "enbez:34",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "Der Vorsitzende des Verwaltungsrats kann sich im Einzelfall die Ausübung seiner Befugnisse als oberste Dienstbehörde vorbehalten.",
+      "sourceParentNode": "P:38",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 21,
+      "text": "BeamtZustÜAnO",
+      "sourceParentNode": "jurabk:41",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 22,
+      "text": "III.",
+      "sourceParentNode": "enbez:42",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "Die Anordnung tritt am Tage nach der Veröffentlichung in Kraft.",
+      "sourceParentNode": "P:46",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 25,
+      "text": "BeamtZustÜAnO",
+      "sourceParentNode": "jurabk:49",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 26,
+      "text": "Schlußformel",
+      "sourceParentNode": "enbez:50",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "Der Vorsitzende des Verwaltungsrats der Deutschen Bibliothek",
+      "sourceParentNode": "SP:55",
+      "sourceParentTag": "SP",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 28,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "39adc1533cc35710e7cce74ae22aef4704a7194d0c757a9be4b01eb0ff65ba73",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-beamtzust-ano-20130405124927-39adc1533cc3.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "39dde8cb2c78034e471dab10a7363c9ce1962d220bfaac6fc64b9a0b4cb3678c",
+    "rawSourceXmlSha256": "39adc1533cc35710e7cce74ae22aef4704a7194d0c757a9be4b01eb0ff65ba73",
+    "sourceTreeSha256": "07689a376298b0e690042b06f7404057e6fca93d36a0a20e9c4500647c3e2ac3",
+    "retainedLeafSequenceSha256": "677d881c48fd58763c0fbadb7722f06fab30f88a9cc078ae27ab5dafca3eb4f7",
+    "retainedTextSha256": "920990c53bfd5ab14366a5885f0e21f858a1c9bcb782a6caf5d44a357f496575",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch170-private-de-gii-beamtzust-ano-20130405124927-39adc1533cc3/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 13
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-beamtzust-ano-20130405124927-39adc1533cc3.html",
+    "httpStatus": 200,
+    "entitySha256": "8a6fd909c9e242ed8006d37109ead4547963a16a81a5eb7d065b6643af30a255",
+    "originEquivalentSha256": "6c14528ef4e3106b0f68b19733c45c54dc792ed8ba1dc6ce1eff619b3209ce6c",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T04:09:10.348250+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "sourceId": "de-gii-bvwa-bzustano-20260506180008-ae6810b29f20",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "b9974edccd706e093effda0f9c98e960c4ee6b4e",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bvwa-bzustano-20260506180008-ae6810b29f20.html",
+  "sourceHtmlSha256": "b3c5cb18674d0ef85f0bb9a1c8b493592945266fb5b0b04eb6abc4f77db4ad81",
+  "sourceSha256": "ae6810b29f2004be007f749c0620b2e2ca6f1109dc92a544c50bc8cf6941428a",
+  "sourceTextSha256": "ba024bef70d4459fe1fe582060a2f81d73f24b24849a8fb5fba533f58e18d677",
+  "sourceLanguage": "de",
+  "targetLanguage": "pt",
+  "revisionIdentifier": "BJNR505300960_20260506180008_ae6810b29f20",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506180008; retrieved 2026-12-13T13:48:20.873139+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1960-03-11",
+  "sourceXmlBuildDate": "20260506180008",
+  "sourceRetrievalAt": "2026-12-13T13:48:20.873139+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "ae6810b29f2004be007f749c0620b2e2ca6f1109dc92a544c50bc8cf6941428a",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_40.html",
+        "sha256": "1338063a7a75ce4fd8487c84e927ab0c4c2ace7ce7a595eb3df371cf7f1c2afd",
+        "retrievedAt": "2026-12-13T13:53:08.463842+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_52.html",
+        "sha256": "60730ae4768676c8978acc64c198469aecac62d823c3e85c6bcf54265844c972",
+        "retrievedAt": "2026-12-13T13:53:09.305328+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/bverfgg/__1.html",
+        "sha256": "56cbecd5e926acd93a033a70a2e1e391326da4e7395164a4e910e995b5560e0e",
+        "retrievedAt": "2026-12-13T13:53:10.159789+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/btgo_2025/",
+        "sha256": "9f7539aae0664ef886d5135dfae2c45b70a9b215b2384941f20bb82005a3757e",
+        "retrievedAt": "2026-12-13T13:53:11.031384+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T13:53:11.890388+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T13:53:12.747040+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-bvwa-bzustano-20260506180008-ae6810b29f20.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "a0169cbaacee3ca1638bdb11c576964b1f531538a5f8577211193b15d50d9718",
+  "sourceLeafCount": 28,
+  "translatedLeafCount": 28,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-16T04:07:27.517276+00:00",
+  "verifiedAt": "2026-12-16T05:13:00.898480+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 28,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 13,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 13,
+      "en": 13,
+      "ja": 13,
+      "zh": 13,
+      "es": 13,
+      "fr": 13,
+      "ru": 13,
+      "pt": 13
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "preservedAlreadyTargetLanguageFragmentCounts": {
+      "ko": 0,
+      "en": 0,
+      "ja": 0,
+      "zh": 0,
+      "es": 0,
+      "fr": 0,
+      "ru": 0,
+      "pt": 0
+    },
+    "sourceStructuralMarkersNotLexicalTranslation": 0,
+    "preservedNumericListLabelsNotLexicalTranslation": 2,
+    "preservedStandaloneNumericAmountFragmentsNotLexicalTranslation": 0,
+    "preservedOfficialAbbreviationFragmentsNotLexicalTranslation": 0,
+    "translatedStructuralLabelsNotLexicalTranslation": 1,
+    "actualPrivateDraftVerificationAt": "2026-12-16T04:06:48.996199+00:00",
+    "actualFinalTextDraftWrittenAt": "2026-12-16T04:06:00.129690+00:00",
+    "actualIndividualSourceDraftVerifiedAt": "2026-12-16T04:06:01.458404+00:00",
+    "preservedExactSourceClassificationCodeCount": 0,
+    "preservedOfficialDesignationLiteralFragmentsNotNewWording": 0,
+    "reviewScope": "Complete actual retained text of24 independently recaptured immutable published German instruments in exactly eight non-German language families. Source structure, original numbering, omission boundaries, official source/reuse attribution and historical version/date distinctions are immutable. This generating-model review is machine-unreviewed, not human legal review or a current-force certificate. No omitted tables, fee schedules, forms, authority lists, treaty text, private contracts, prisoner or personnel data are reconstructed. Source punctuation and exact Roman/Arabic list labels are preserved and excluded from translated-word counts. Exact calendar-year amounts, percentage decimal meaning, historical agency identities and relative entry clauses retain their source scopes. Source-bound collective clauses preserve original node sequence and per-leaf numeric references; their translated collective grammar has been reviewed. All individual source-specific reviews below were executed before assembly.\n\nBankcompensation:TASKSANDPOWERSstatutorycompensationschemeforALLANDONLYCRRcreditinstitutionsallocatedTOIT24(2)DepositGuaranteeAct,notallbanks/depositinsurancepaymentcertification. GmbHarticlesAMENDMENTSmustsubmittedFINANCEforAPPROVALnotmerelynotice. DeutscheBankenschemeSUCCEEDSformerPublicBanksAssociationschemeONLYwithin25a(2)S1meaning,notreverse/genericprivateassettransfer. Fullcorporatelegalnamesexactasembeddedidentityintranslatedclauses,notlogos/privatecontractslicensed. Lottery:MANDATORYrefrainASSESSMENTifTAXtosetforEACHSINGLElotteryORprizedrawDOESNOTEXCEED5EURO(inclusive5/notstrictbelow/notturnover/notalllotteriesexemption). HistoricalReichFiscalCode14(1)no1/1953version/Bundesratconsent,1922law17as-applicableprintededition/Berlin14+ArticleV,nextdaypromulgation;nocurrenttaxadvice/privategamblingrecords.\n\nExactPensionFundSTATUTESETTINGORDINANCEonly/173(1)InsuranceSupervisionActmeaning. FundMAYFUTUREamendunderitsOWNSTATUTEprocedureANDtakingaccountofMUTUALINSURANCEASSOCIATIONapplicablelegalrules,notmandatoryamendment/arbitraryprocedure/Financeexclusiveamender/newblanketapproval. Originalpropercorporatename/VVaGembeddedexactnotlogo/privatecharterlicence;referencedpublishedstatutesnotreconstructed. Authority1(2)reorganisationAct/classification7633-1/2004Dec15Art2I3416;WITHEFFECT1Jan2006not2016sourcebuild/currentamendmentdateoractualpensioneligibilityamount.\n\nBEGSECONDordinanceArticleV:beneficiariesALREADYGRANTEDTRIPLEincrementV1(10)c→ADDITIONAL1750DEUTSCHEMARK;QUADRUPLEV1(10)d→ADDITIONAL2400DM,notmultiplyingthesefixedgrants/nottotal/EUR/currentclaimcertification. Source1.750/2.400Germanthousands,targetlocalecomma/narrowNBSP/dotgroupingvalue1750/2400,notgenericdecimalnormalisation. AuthorityV1(13)S2/1965Sep14I1315/Bundesratconsent,Vnos2–5/Berlin14+XI(2),nextday. IDAWashington26Jan1960ActCONSENTnotcompletedratification/Treatytextrestored. BundesbankDEPOSITORYArticleVIsection9notowner;countryGOVERNOR/deputy/TEMPdeputyfunctionsINAGREEMENTwithEconomicCooperationMinister,whereasDIRECTOR/deputy/TEMPdeputyBOUNDbyINSTRUCTIONSnotindependent/consultationonly. BerlinONLYIFLandDETERMINESapplication. Actnextday;source5(2)numericmarkerONLY:noinventedTreatyentryannouncement/date. SourceEnglishpropernameparentheticalretained/notnewcopiedprose/privatepersonnelorvictimrecords.\n\nElectricityTAXnoticeexpiresSTATE-AIDEXEMPTIONNOTIFICATIONStoCommission651/2014atEND31Dec2023ONLYelectricityFROMSPECIFIEDFUELS(notalltaxexemptionsabolished/currentEUcertificate). BiomassLIQUIDfuelsnoprintedMWthreshold;SOLIDplantsTOTALRATEDTHERMALINPUTatleast20MW,GASEOUSatleast2MW,bothinclusiveNOTelectricaloutput;ORsewage/landfillgas. 9(9)S2authority/9(1)nos1and3+2no7,1999/correction2000/amend2022datesseparate,sourceXXXX/1/2/a/b/cmarkersliteral,exact10/12/14/16/18/20/21collectiveconditionnotgeneralnewobligation. AcademicFIXED-TERMtotalPERMISSIBLEDURATIONnotautomaticindividualcontractrenewal:2(1)S1and2extendsFURTHERSIXMONTHSBEYOND7(3)S1extension;NEWrelationshipsESTABLISHEDbetween1Oct2020and31Mar2021getSIXMONTHS,notterminated/totalcumulativeceiling6only/weeks. EarlierstatutoryextensionwindowNOTinventedfromoutside;authority7(3)insertedArt1no2/25May2020,separate12Apr2007Act/amendArt1/25May2020;entry1Oct2020/Bundesratconsent,notcurrentCOVIDemploymentadvice.\n\nSeparateBfAAOWNcivilservantinstrumentnotprevious168ForeignOfficeMINISTRYstaff. MinistryISSUESunder126(3)S3,delegatespreliminary126(2)objectiondecisionsTOAgencyunder126(3)ONLYAgencyTOOKORREFUSEDmeasure. AgencyHEADpersonallyaffected→MINISTRYdecides;MINISTRYMAYINDIVIDUALcasearrangeotherwiseORtakeoveritself. Bothprinted5Feb2009I160citationsinpara15retained,nodedup/newcurrentpersonnelclaim;nextdaypromulgation. Underlyingprivateobjection/personnelfilesnotcopied.\n\nDistinct2019and2023publishedREDUCTIONinstruments;GHGallowanceinclusionREDUCESratesnotincreases/2015unchangedratecase. 11(2)authorityversus11(1)nos1through3operative,perPASSENGERnotperaircraft;omittedrate/destinationclausesstayunfilled. 2019authority237no1/31Aug2015I1474+competence1(2)/16Aug2002I3165+14Mar2018I374;AGREEMENTEnvironmentNatureNuclearSafety/TransportDigitalInfrastructure/EconomyEnergy. 2023authority198no1/19June2020I1328+competence1(1)/16Aug2002I3165+8Dec2021I5176;AGREEMENTEnvironmentNatureNuclearSafetyANDCONSUMERProtection/DigitalTransport/EconomyCLIMATE. Each1Janownyearnotcurrentratecertification. Onlyfixedsource2023NBSPconvertedtospaceforliteralcomparisoninsideboundcheck,rawsource/tree/target/Git/HTTPunchanged,no genericnormalisation.\n\nOldstateDebts:by31Dec2004INCLUSIVEfollowonLänderarrangementwithFederalGovONFederationInheritedDebtFundaccounts/Art1section3(1)/UnificationTreatyArt1/restpaymentstoFEDERATION. ONLYIFNOagreement,Brandenburg/MecklenburgWesternPomerania/Saxony/SaxonyAnhalt/ThuringiaEACHANNUAL52436055.61DEUTSCHEMARKoffsetINMONTHLYAMOUNTSagainstMONTHLYFederalpaymentsoftheirIMPORTturnovertaxshares14(2),notallsummed/annualoffset/additionalgrant/EUR/privateaccounts;originalArt1/2/3dashesunrestored,nextday. ERPTHIRDAct:completeFEDERALECONOMICCOOPERATIONMinisteractor15/16authorisedINNAMEGermanyFORandATEXPENSEERPfundwithFinancePRIORCONSENT,2Act31Aug1953I1312,AGGREGATEUPTO200MILLIONDM(notperinstrument/200DM/2million/Euros),outside5(3)frameworknotinside. Collectivewritten-number/unitlocalisationCJK2*100million=source200*1millionstrictlysource-bound,Arabicrefs/markupunchanged;Berlin13/4Jan1952,nextday,source§1dashkept/notactualcontractorcurrentauthoritycertification.\n\n2015RATESETTINGtitleandoperativeUNCHANGEDratesnotreduced(incontrast2016settingtitleBUTreducedbody/2019and2023reduction). GHGallowanceinclusion/11(1)nos1through3/perpassenger,omitteddestination/ratesNOTreconstructed. Authority11(2)amendedArt3no4bAct5Dec2012I2436+competence1(2)16Aug2002printedI3265NOT3165+Org17Dec2013I4310. FinanceAGREEMENTEnvironmentNatureBUILDINGReactorSafety/TransportDigitalInfrastructure/EconomyEnergy,notconsultation/currentClimate/Consumer. 1Jan2015entrynotalllateramendmentdates/currentrates.\n\nECBSEATagreementconsentFrankfurtamMain18Sept1998,notactualTreatyratification/in-forceclaim;ECBparticipatesAScentral-securities-DEPOSITORYinCSDbusiness(notordinarybank/ownership). DebtINSTRUMENTSissuedECBANDenteredELECTRONICdebtregister→COMPARABLEFederalinstrumentprovisionsONLYinsofarNOTotherwiseAGREED,notFederalguarantee. OwnActnextday/Treaty22(1)dateMUSTgazetteannounce/noinventeddate. TYPEFACEVienna12June1973consentINCLUDESRegulationsANDACCESSIONProtocol12June1973,notwithdrawal. Regulationchanges29(3)MUSTGazetteannounce;ActnextdayEXCEPTArticle2ONLYwhenTreaty35entersFORGERMANY;date35MUSTannounce(3(2)),notAct/Treatysamedate. Article2sourceP20ELLIPSISexactnotrestored;nofontsoftware/typefaceimages/privateworks/underlyingtreatytextcopiedorlicensed.\n\nHistorical BVA assignment covers INTERIOR MINISTER ADMINISTRATIVE TASKS for receipt of Germans/ethnic Germans from exact listed entry-visa mission areas; NOT transfer of foreign missions visa-issuing powers. Nine ordered German/US/French/British missions with embassy/LEGATION/consulate-general distinction; no modernisation or immigration advice. Day after promulgation in BUNDESANZEIGER not Bundesgesetzblatt. Post/telecommunications minister fixes fourteen historical official designations under47(3)sentence2/8June1989I1026: source German official names retained with actual target-language gloss EACH; POSTDIENST/POSTBANK/TELEKOM business-division heads only, president/vice-president ranks and Berlin/technical/mobile/social offices distinct; no private-company status/officeholders or missing commencement clause invented.\n\nBundeswehrEMPLOYEESnotallSoldiers/ArbeitssicherstellungLABOURSUPPLYnotoccupational-safetyAct. Listed7(1),9(1)(2),32(1)no1replaceEmploymentAgencywithPERSONNELUNITcompetentforEMPLOYMENTTERMINATION;32(4)insteadSPECIFICFederalOfficeBundeswehrPersonnelManagement,notroleswapped/allterminationpermission. §38/1968July9/1969July27amendment,passiveintro/noBundesratconsentadded,DefenceMinisterclosing/nextday. SwissVEHICLESregisteredforroaduseINCONFEDERATIONnotcitizenship/ownercondition;TEMPORARYimportscopePERINDIVIDUALSTAYatmostFOURTEENCONSECUTIVEdaysincludingENTRYandEXITeachFULLday,notstrictbelow14/not14nights/annualtotal. Existingpassengercars3no13exemptionUNAFFECTED. Source(XXXX)sections2and3headingtranslated/nounprovidedBerlinbody,dash4kept;15(1)nos5/7/8/1979version/Bundesratconsent/nextday. Nocurrentindividualtaxadvice/vehicleorpersonnelrecordscopied.\n\nSelfconsumptionTAXreserveSEPARATEfromincome/corporatetaxsurchargeinstrument16813. ReleaseONLYfundsALREADYaccumulatedunderArticle6section2TaxAmendmentAct1973/26June1973I676ANDNOTYETRELEASED,originaltax30TurnoverTaxActversion16Nov1973I1681,forWITHDRAWAL. FutureamountsNOLONGERcountercyclicalreservesbutTURNOVERTAXrevenue,andrefundsMUSTdrawnfromTURNOVERTAXrevenue/notincomeorcorporatecredits/newgeneraltaxabolition/privateaccountpermission. Berlin12(1)/4Jan1952,nextdaypromulgation. Threeprinted1973occurrencesandnestedArticle6section2boundnotcollapsed/nodateinvention.\n\nSocialcourtSIXTHamendment:OLD184–187/192+Reg184(2)forINSTANCEfeeDUEORcosts192IMPOSEDasofdayBEFOREActentry(notAND/onlyappeal);OLD183for197aALREADYPENDINGbeforeentry. Art1nos50and54DONOTAPPLYifcontesteddecisionpronounced/SERVED/NOTIFIEDBEFOREAMENDMENTentry. MinistryMAYREPUBLISHapplicablewordingnotnewlegislationauthority/mandatorypublication. SourceArt1–16XXXXheading/deletedlabel/LEADINGellipsisentry30PRESERVED:notmissingarticlesorentryexceptionsreconstructed;RESIDUAL2Jan2002entrynotallprovisionsdates. PressCouncilPRIVATESTATUTESroleindependence/identifyremedypressabuses,annualFEDERALgrantPURPOSEBOUNDONLYComplaintsCommittee(notgovernmentcensorship/generalpressbudget). Each1April/FIRST1April1976/printed80000DMnotcurrentactualsum/EUR;budgetMUSTADJUSTgeneralconditions/adjustedAMOUNTREPLACESnotaddsprinted1(2)S2amount;FederalAuditors104rule/Berlin13(1),nextday. Noactualcomplaints/privatearticles/charter/copiedfundingrecords.\n\nWarWeaponsControlTHIRDordinanceADMINISTRATIVEOFFENCEpursuitANDsanctioncompetenceONLY:EconomyENERGYministry→BAFA;Financeministry→LOCALLYCOMPETENTMAINCUSTOMSoffices,notreverse/criminalcourtcompetence/weaponlicenceoroperationsinstruction. Authority23/20Apr1961I444/amendingIntroAct24May1968I503AND36(3)OWiG24May1968I481,two1968datesretained,closingEconomy(notEnergyadded)andFinanceministers/nextday. CouncilofEUROPEPARLIAMENTARYASSEMBLYnotEUParliament/Commission:BundestagELECTSrepresentativesANDsubstitutesFROMOWNMEMBERSforeachlegislativeperiod;NEWBundestagfreshELECTIONWITHINTHREEMONTHSafterFIRSTSITTING. ACTUALmandateSTARTSAssemblyCONFIRMcredentialsandENDSAssemblyCONFIRMsuccessors,notsoleelection/endofBundestagperiod. BundestagdeterminesprocedureANDsuccessiondeathORotherreasons;Berlin13(1)nodateadded/Actnextday/empty4(2)markeronly,noactualmembersorvotescopied."
+  },
+  "sourceOmissionCount": 1,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {},
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "6": "structural-whitespace",
+    "7": "source-identifier",
+    "19": "structural-whitespace",
+    "20": "structural-whitespace",
+    "21": "source-identifier",
+    "24": "structural-whitespace",
+    "25": "source-identifier",
+    "28": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 16,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "Omissão do original",
+    "types": {
+      "fussnoten": "Notas editoriais",
+      "kommentar": "Notas editoriais",
+      "preformatted table": "Tabela ASCII ou formulário em caixa com várias células"
+    },
+    "body": "A parte original aqui identificada é omitida na íntegra, incluindo o seu texto. O texto original adjacente fora dessa parte é conservado. Este aviso não faz parte do texto normativo.",
+    "officialSourceLabel": "Original oficial"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-02/pt/de-gii-bvwa-bzustano-20260506180008-ae6810b29f20.html",
+  "html": "pt/de-gii-bvwa-bzustano-20260506180008-ae6810b29f20.html",
+  "sourceBoundNewShardNonlexicalLeaves": {
+    "8": "I.",
+    "22": "II."
+  },
+  "sourceBoundNewShardScopeChecks": {
+    "editionDateFields": 3,
+    "actualTranslatedLexicalLeafOccurrences": 13,
+    "sourceLeafNumericReferenceMultisets": 28,
+    "sourceBoundDetailedAuthorityDateQuantityAndReferenceChecks": 1,
+    "exactStructuralClassificationCodeOccurrences": 0,
+    "preservedOfficialDesignationLiteralOccurrencesNotNewWording": 0,
+    "preservedGeographicalNameOccurrencesNotNewWording": 0,
+    "sourceBoundLegalMeaningChecks": 1,
+    "preservedTerritorialProperNamesNotNewlyTranslated": 0,
+    "sourceBoundNonlexicalPreservationOccurrences": 2
+  },
+  "actualTranslatedLexicalLeafCount": 13,
+  "htmlSha256": "f603378ede7bcf766eb884c5796b9817a3891235e2a600a76e642f3bece4a27f"
+}

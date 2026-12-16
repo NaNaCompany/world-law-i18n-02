@@ -1,0 +1,487 @@
+{
+  "document": {
+    "id": "de-gii-schrzabkg-20120625152112-fc68fbd3d17f",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-03",
+    "documentLanguage": "de",
+    "title": "Gesetz zum Wiener Abkommen vom 12. Juni 1973 über den Schutz\ntypographischer Schriftzeichen und ihre internationale Hinterlegung",
+    "inventoryTitle": "Gesetz zum Wiener Abkommen vom 12. Juni 1973 über den Schutz typographischer Schriftzeichen und ihre internationale Hinterlegung",
+    "kind": "act",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR203820981",
+    "sourceSlug": "schrzabkg",
+    "revisionIdentifier": "BJNR203820981_20120625152112_fc68fbd3d17f",
+    "sourcePage": "https://www.gesetze-im-internet.de/schrzabkg/",
+    "sourceData": "https://www.gesetze-im-internet.de/schrzabkg/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "fc68fbd3d17f716e04e67e40be3ea07f6ac786ee72890b0635f30303e7881298",
+    "archiveSha256": "aa427726b4f38797b71aadfbc602b7bac295c74648ce2ba6a83b7dc7c070145f",
+    "retrievedAt": "2026-12-13T19:49:00.356495+00:00",
+    "scopeAsOf": "2026-12-13T19:49:00.356495+00:00",
+    "originalExecutionDate": "1981-07-06",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20120625152112",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625152112; retrieved 2026-12-13T19:49:00.356495+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "fc68fbd3d17f716e04e67e40be3ea07f6ac786ee72890b0635f30303e7881298",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only own officially promulgated legislative/ordinance/governmental order/decision/notice wording under UrhG section5(1) and factual identifiers. Official non-authentic portal XML snapshot; editorial prose, external documents, referenced private standards and all figures/tables/formulas excluded. Individual pre layouts source-bound separately. Execution/build/retrieval dates do not certify commencement or present force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T19:56:21.554921+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T19:56:22.398956+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-version-note",
+        "position": "/dokumente/children/0/children/0/children/5",
+        "scope": "Entire official standangabe subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: standangabe omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/schrzabkg/",
+        "sourceNode": 10,
+        "subtreeSha256": "40120d878364b7fcf1fbe09b1dfd484c4c444c7c4461e755423b503f0de67981"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/schrzabkg/",
+        "sourceNode": 14,
+        "subtreeSha256": "cff4c55be743925707f034301ed82bfa97bf52e66e85e4fd2f44200b48688b8b"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/2/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/schrzabkg/",
+        "sourceNode": 31,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/4/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/schrzabkg/",
+        "sourceNode": 40,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/6/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/schrzabkg/",
+        "sourceNode": 51,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "3c7fafbb3ad55940fee94e8bdccbce8c2682d7a5c37ba2a28e9fc0c964c64597",
+    "characters": 1212,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "efa99f71586c6d4a9c84c8501b121d961ea0bf104697987fd9aa3249cd83ec4c",
+      "sourceLeafSequenceSha256": "233159113817f59e117b062d941462fca9eb83ffb4b23906239585ead2c5a088",
+      "retainedLeafSequenceSha256": "b7c9e2ade9f5e8341e8083dc2a3a082f73e7520d7a0c65f6d7acac06063fee40",
+      "sourceTreeSha256": "006839c73b37568268f832fb3c92034690ea61b36f95de444cd42e59c133e802",
+      "textSha256": "3c7fafbb3ad55940fee94e8bdccbce8c2682d7a5c37ba2a28e9fc0c964c64597",
+      "characters": 1212,
+      "sourceLeafCount": 29,
+      "retainedLeafCount": 25,
+      "sourceNodeCount": 52,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 4,
+        "metadaten": 4,
+        "jurabk": 4,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "kurzue": 1,
+        "langue": 1,
+        "standangabe": 1,
+        "standtyp": 1,
+        "standkommentar": 1,
+        "textdaten": 4,
+        "fussnoten": 4,
+        "Content": 4,
+        "P": 6,
+        "BR": 3,
+        "pre": 1,
+        "enbez": 3,
+        "titel": 2,
+        "text": 3
+      }
+    },
+    "localPath": "world-laws/de-gii-schrzabkg-20120625152112-fc68fbd3d17f.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-schrzabkg-20120625152112-fc68fbd3d17f.html",
+    "editionIntent": "new-law",
+    "norms": 4,
+    "projection": {
+      "retainedLeaves": 25,
+      "retainedNodes": 39,
+      "outermostOmissions": 5,
+      "sourceLeaves": 29,
+      "sourceNodes": 52
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "schrzabkg",
+      "title": "Gesetz zum Wiener Abkommen vom 12. Juni 1973 über den Schutz\ntypographischer Schriftzeichen und ihre internationale Hinterlegung",
+      "sourceSha256": "fc68fbd3d17f716e04e67e40be3ea07f6ac786ee72890b0635f30303e7881298",
+      "kind": "act",
+      "method": "Actual own form and official promulgation with source-bound operative evidence for every exception.",
+      "evidence": [
+        {
+          "sourceSlug": "schrzabkg",
+          "sourceSha256": "fc68fbd3d17f716e04e67e40be3ea07f6ac786ee72890b0635f30303e7881298",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Gesetz zum Wiener Abkommen vom 12. Juni 1973 über den Schutz\ntypographischer Schriftzeichen und ihre internationale Hinterlegung",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl II",
+              "citation": "1981, 382"
+            }
+          ],
+          "scope": "Own exact official law/ordinance/notice title and actual own official promulgation; absent body independently labelled without reconstruction."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl II",
+          "citation": "1981, 382"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only own officially promulgated legislative/ordinance/governmental order/decision/notice wording under UrhG section5(1) and factual identifiers. Official non-authentic portal XML snapshot; editorial prose, external documents, referenced private standards and all figures/tables/formulas excluded. Individual pre layouts source-bound separately. Execution/build/retrieval dates do not certify commencement or present force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 935,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 802,
+    "retainedStatutoryBodySha256": "7f1e161e0e7fc852b34937933ce1d41c4401d1f230d72f45b473305d13a1537a",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-schrzabkg-20120625152112-fc68fbd3d17f.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 5,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "bc0a837f58ba03a2bdae9111a3abcee389f7fb33",
+  "sourceHtmlSha256": "ef8ee4038d3c17afb23612fb16a87e64fd7719447c2ef354685910f0a736dee5",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">act</p><h1>Gesetz zum Wiener Abkommen vom 12. Juni 1973 über den Schutz&#10;typographischer Schriftzeichen und ihre internationale Hinterlegung</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20120625152112; retrieved 2026-12-13T19:49:00.356495+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/schrzabkg/\">Official source</a></dd><dt>Edition</dt><dd>BJNR203820981_20120625152112_fc68fbd3d17f</dd><dt>XML build date</dt><dd>20120625152112</dd><dt>Retrieved</dt><dd>2026-12-13T19:49:00.356495+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1981-07-06</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>fc68fbd3d17f716e04e67e40be3ea07f6ac786ee72890b0635f30303e7881298</dd><dt>Retained text SHA-256</dt><dd>3c7fafbb3ad55940fee94e8bdccbce8c2682d7a5c37ba2a28e9fc0c964c64597</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">SchrZAbkG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1981-07-06</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1981, 382</span></div></div><div data-dn=\"kurzue:8\" data-da=\"{}\"><span data-dl=\"4\">Schriftzeichengesetz</span></div><div data-dn=\"langue:9\" data-da=\"{}\"><span data-dl=\"5\">Gesetz zum Wiener Abkommen vom 12. Juni 1973 über den Schutz&#10;typographischer Schriftzeichen und ihre internationale Hinterlegung</span></div><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/5</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/schrzabkg/\">Official source</a></aside></div><div data-dn=\"textdaten:13\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"14\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/schrzabkg/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:21\" data-da=\"{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981BJNE000100303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981BJNE000100303&quot;}</small><div data-dn=\"metadaten:22\" data-da=\"{}\"><div data-dn=\"jurabk:23\" data-da=\"{}\"><span data-dl=\"11\">SchrZAbkG</span></div><div data-dn=\"enbez:24\" data-da=\"{}\"><span data-dl=\"12\">Art 1</span></div><div data-dn=\"titel:25\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"13\">Zustimmung zum Wiener Abkommen</span></div></div><div data-dn=\"textdaten:26\" data-da=\"{}\"><div data-dn=\"text:27\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:28\" data-da=\"{}\"><div data-dn=\"P:29\" data-da=\"{}\"><span data-dl=\"14\">(1) Dem in Wien am 12. Juni 1973 von der Bundesrepublik Deutschland unterzeichneten Wiener Abkommen über den Schutz typographischer Schriftzeichen und ihre internationale Hinterlegung einschließlich der Ausführungsordnung sowie dem Beitritt zum Protokoll vom 12. Juni 1973 zu diesem Abkommen wird zugestimmt. Das Abkommen sowie die Ausführungsordnung und das Protokoll zu dem Abkommen werden nachstehend veröffentlicht.</span></div><div data-dn=\"P:30\" data-da=\"{}\"><span data-dl=\"15\">(2) Änderungen der Ausführungsordnung nach Artikel 29 Abs. 3 des Abkommens sind im Bundesgesetzblatt bekanntzumachen.</span></div></div><span data-dl=\"16\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"31\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/schrzabkg/\">Official source</a></aside></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:32\" data-da=\"{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981BJNE000205377&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981BJNE000205377&quot;}</small><div data-dn=\"metadaten:33\" data-da=\"{}\"><div data-dn=\"jurabk:34\" data-da=\"{}\"><span data-dl=\"18\">SchrZAbkG</span></div><div data-dn=\"enbez:35\" data-da=\"{}\"><span data-dl=\"19\">Art 2</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"20\">...</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"40\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/schrzabkg/\">Official source</a></aside></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981BJNE000301377&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981BJNE000301377&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"22\">SchrZAbkG</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"23\">Art 3</span></div><div data-dn=\"titel:45\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"24\">Schlußvorschriften</span></div></div><div data-dn=\"textdaten:46\" data-da=\"{}\"><div data-dn=\"text:47\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:48\" data-da=\"{}\"><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"25\">(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft. Jedoch tritt Artikel 2 an dem Tage in Kraft, an dem das in Artikel 1 genannte Abkommen nach seinem Artikel 35 für die Bundesrepublik Deutschland in Kraft tritt.</span></div><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"26\">(2) Der Tag, an dem das in Artikel 1 genannte Abkommen nach seinem Artikel 35 für die Bundesrepublik Deutschland in Kraft tritt, ist im Bundesgesetzblatt bekanntzugeben.</span></div></div><span data-dl=\"27\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"51\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/schrzabkg/\">Official source</a></aside></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">SchrZAbkG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1981-07-06</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1981, 382</span></div></div><div data-dn=\"kurzue:8\" data-da=\"{}\"><span data-dl=\"4\">Schriftzeichengesetz</span></div><div data-dn=\"langue:9\" data-da=\"{}\"><span data-dl=\"5\">Gesetz zum Wiener Abkommen vom 12. Juni 1973 über den Schutz&#10;typographischer Schriftzeichen und ihre internationale Hinterlegung</span></div><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/5</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/schrzabkg/\">Official source</a></aside></div><div data-dn=\"textdaten:13\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"14\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/schrzabkg/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:21\" data-da=\"{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981BJNE000100303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981BJNE000100303&quot;}</small><div data-dn=\"metadaten:22\" data-da=\"{}\"><div data-dn=\"jurabk:23\" data-da=\"{}\"><span data-dl=\"11\">SchrZAbkG</span></div><div data-dn=\"enbez:24\" data-da=\"{}\"><span data-dl=\"12\">Art 1</span></div><div data-dn=\"titel:25\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"13\">Zustimmung zum Wiener Abkommen</span></div></div><div data-dn=\"textdaten:26\" data-da=\"{}\"><div data-dn=\"text:27\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:28\" data-da=\"{}\"><div data-dn=\"P:29\" data-da=\"{}\"><span data-dl=\"14\">(1) Dem in Wien am 12. Juni 1973 von der Bundesrepublik Deutschland unterzeichneten Wiener Abkommen über den Schutz typographischer Schriftzeichen und ihre internationale Hinterlegung einschließlich der Ausführungsordnung sowie dem Beitritt zum Protokoll vom 12. Juni 1973 zu diesem Abkommen wird zugestimmt. Das Abkommen sowie die Ausführungsordnung und das Protokoll zu dem Abkommen werden nachstehend veröffentlicht.</span></div><div data-dn=\"P:30\" data-da=\"{}\"><span data-dl=\"15\">(2) Änderungen der Ausführungsordnung nach Artikel 29 Abs. 3 des Abkommens sind im Bundesgesetzblatt bekanntzumachen.</span></div></div><span data-dl=\"16\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"31\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/schrzabkg/\">Official source</a></aside></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:32\" data-da=\"{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981BJNE000205377&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981BJNE000205377&quot;}</small><div data-dn=\"metadaten:33\" data-da=\"{}\"><div data-dn=\"jurabk:34\" data-da=\"{}\"><span data-dl=\"18\">SchrZAbkG</span></div><div data-dn=\"enbez:35\" data-da=\"{}\"><span data-dl=\"19\">Art 2</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"20\">...</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"40\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/schrzabkg/\">Official source</a></aside></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981BJNE000301377&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981BJNE000301377&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"22\">SchrZAbkG</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"23\">Art 3</span></div><div data-dn=\"titel:45\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"24\">Schlußvorschriften</span></div></div><div data-dn=\"textdaten:46\" data-da=\"{}\"><div data-dn=\"text:47\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:48\" data-da=\"{}\"><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"25\">(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft. Jedoch tritt Artikel 2 an dem Tage in Kraft, an dem das in Artikel 1 genannte Abkommen nach seinem Artikel 35 für die Bundesrepublik Deutschland in Kraft tritt.</span></div><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"26\">(2) Der Tag, an dem das in Artikel 1 genannte Abkommen nach seinem Artikel 35 für die Bundesrepublik Deutschland in Kraft tritt, ist im Bundesgesetzblatt bekanntzugeben.</span></div></div><span data-dl=\"27\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"51\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/schrzabkg/\">Official source</a></aside></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">SchrZAbkG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1981-07-06</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1981, 382</span></div></div><div data-dn=\"kurzue:8\" data-da=\"{}\"><span data-dl=\"4\">Schriftzeichengesetz</span></div><div data-dn=\"langue:9\" data-da=\"{}\"><span data-dl=\"5\">Gesetz zum Wiener Abkommen vom 12. Juni 1973 über den Schutz&#10;typographischer Schriftzeichen und ihre internationale Hinterlegung</span></div><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/5</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/schrzabkg/\">Official source</a></aside></div><div data-dn=\"textdaten:13\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"14\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/schrzabkg/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:21\" data-da=\"{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981BJNE000100303&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981BJNE000100303&quot;}</small><div data-dn=\"metadaten:22\" data-da=\"{}\"><div data-dn=\"jurabk:23\" data-da=\"{}\"><span data-dl=\"11\">SchrZAbkG</span></div><div data-dn=\"enbez:24\" data-da=\"{}\"><span data-dl=\"12\">Art 1</span></div><div data-dn=\"titel:25\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"13\">Zustimmung zum Wiener Abkommen</span></div></div><div data-dn=\"textdaten:26\" data-da=\"{}\"><div data-dn=\"text:27\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:28\" data-da=\"{}\"><div data-dn=\"P:29\" data-da=\"{}\"><span data-dl=\"14\">(1) Dem in Wien am 12. Juni 1973 von der Bundesrepublik Deutschland unterzeichneten Wiener Abkommen über den Schutz typographischer Schriftzeichen und ihre internationale Hinterlegung einschließlich der Ausführungsordnung sowie dem Beitritt zum Protokoll vom 12. Juni 1973 zu diesem Abkommen wird zugestimmt. Das Abkommen sowie die Ausführungsordnung und das Protokoll zu dem Abkommen werden nachstehend veröffentlicht.</span></div><div data-dn=\"P:30\" data-da=\"{}\"><span data-dl=\"15\">(2) Änderungen der Ausführungsordnung nach Artikel 29 Abs. 3 des Abkommens sind im Bundesgesetzblatt bekanntzumachen.</span></div></div><span data-dl=\"16\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"31\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/schrzabkg/\">Official source</a></aside></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:32\" data-da=\"{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981BJNE000205377&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981BJNE000205377&quot;}</small><div data-dn=\"metadaten:33\" data-da=\"{}\"><div data-dn=\"jurabk:34\" data-da=\"{}\"><span data-dl=\"18\">SchrZAbkG</span></div><div data-dn=\"enbez:35\" data-da=\"{}\"><span data-dl=\"19\">Art 2</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"20\">...</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"40\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/schrzabkg/\">Official source</a></aside></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981BJNE000301377&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152112&quot;,&quot;doknr&quot;:&quot;BJNR203820981BJNE000301377&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"22\">SchrZAbkG</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"23\">Art 3</span></div><div data-dn=\"titel:45\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"24\">Schlußvorschriften</span></div></div><div data-dn=\"textdaten:46\" data-da=\"{}\"><div data-dn=\"text:47\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:48\" data-da=\"{}\"><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"25\">(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft. Jedoch tritt Artikel 2 an dem Tage in Kraft, an dem das in Artikel 1 genannte Abkommen nach seinem Artikel 35 für die Bundesrepublik Deutschland in Kraft tritt.</span></div><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"26\">(2) Der Tag, an dem das in Artikel 1 genannte Abkommen nach seinem Artikel 35 für die Bundesrepublik Deutschland in Kraft tritt, ist im Bundesgesetzblatt bekanntzugeben.</span></div></div><span data-dl=\"27\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"51\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/schrzabkg/\">Official source</a></aside></div></div><span data-dl=\"28\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "SchrZAbkG",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1981-07-06",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl II",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1981, 382",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Schriftzeichengesetz",
+      "sourceParentNode": "kurzue:8",
+      "sourceParentTag": "kurzue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 5,
+      "text": "Gesetz zum Wiener Abkommen vom 12. Juni 1973 über den Schutz\ntypographischer Schriftzeichen und ihre internationale Hinterlegung",
+      "sourceParentNode": "langue:9",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 11,
+      "text": "SchrZAbkG",
+      "sourceParentNode": "jurabk:23",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 12,
+      "text": "Art 1",
+      "sourceParentNode": "enbez:24",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "Zustimmung zum Wiener Abkommen",
+      "sourceParentNode": "titel:25",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "(1) Dem in Wien am 12. Juni 1973 von der Bundesrepublik Deutschland unterzeichneten Wiener Abkommen über den Schutz typographischer Schriftzeichen und ihre internationale Hinterlegung einschließlich der Ausführungsordnung sowie dem Beitritt zum Protokoll vom 12. Juni 1973 zu diesem Abkommen wird zugestimmt. Das Abkommen sowie die Ausführungsordnung und das Protokoll zu dem Abkommen werden nachstehend veröffentlicht.",
+      "sourceParentNode": "P:29",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "(2) Änderungen der Ausführungsordnung nach Artikel 29 Abs. 3 des Abkommens sind im Bundesgesetzblatt bekanntzumachen.",
+      "sourceParentNode": "P:30",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": " ",
+      "sourceParentNode": "text:27",
+      "sourceParentTag": "text",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 17,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 18,
+      "text": "SchrZAbkG",
+      "sourceParentNode": "jurabk:34",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 19,
+      "text": "Art 2",
+      "sourceParentNode": "enbez:35",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "...",
+      "sourceParentNode": "P:39",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 22,
+      "text": "SchrZAbkG",
+      "sourceParentNode": "jurabk:43",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 23,
+      "text": "Art 3",
+      "sourceParentNode": "enbez:44",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "Schlußvorschriften",
+      "sourceParentNode": "titel:45",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft. Jedoch tritt Artikel 2 an dem Tage in Kraft, an dem das in Artikel 1 genannte Abkommen nach seinem Artikel 35 für die Bundesrepublik Deutschland in Kraft tritt.",
+      "sourceParentNode": "P:49",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "(2) Der Tag, an dem das in Artikel 1 genannte Abkommen nach seinem Artikel 35 für die Bundesrepublik Deutschland in Kraft tritt, ist im Bundesgesetzblatt bekanntzugeben.",
+      "sourceParentNode": "P:50",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": " ",
+      "sourceParentNode": "text:47",
+      "sourceParentTag": "text",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 28,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "fc68fbd3d17f716e04e67e40be3ea07f6ac786ee72890b0635f30303e7881298",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated legislative/ordinance/governmental order/decision/notice wording under UrhG section5(1) and factual identifiers. Official non-authentic portal XML snapshot; editorial prose, external documents, referenced private standards and all figures/tables/formulas excluded. Individual pre layouts source-bound separately. Execution/build/retrieval dates do not certify commencement or present force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T19:56:21.554921+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T19:56:22.398956+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-schrzabkg-20120625152112-fc68fbd3d17f.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "efa99f71586c6d4a9c84c8501b121d961ea0bf104697987fd9aa3249cd83ec4c",
+    "rawSourceXmlSha256": "fc68fbd3d17f716e04e67e40be3ea07f6ac786ee72890b0635f30303e7881298",
+    "sourceTreeSha256": "006839c73b37568268f832fb3c92034690ea61b36f95de444cd42e59c133e802",
+    "retainedLeafSequenceSha256": "b7c9e2ade9f5e8341e8083dc2a3a082f73e7520d7a0c65f6d7acac06063fee40",
+    "retainedTextSha256": "3c7fafbb3ad55940fee94e8bdccbce8c2682d7a5c37ba2a28e9fc0c964c64597",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch169-private-de-gii-schrzabkg-20120625152112-fc68fbd3d17f/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 12
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-schrzabkg-20120625152112-fc68fbd3d17f.html",
+    "httpStatus": 200,
+    "entitySha256": "d8191c22067fd1769acb28a5b327e047b4ae3bcf2088e06e8b3bdc1e31cfcc46",
+    "originEquivalentSha256": "ef8ee4038d3c17afb23612fb16a87e64fd7719447c2ef354685910f0a736dee5",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T02:58:05.753695+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

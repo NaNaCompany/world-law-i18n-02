@@ -1,0 +1,498 @@
+{
+  "document": {
+    "id": "de-gii-euratwahlg-1990-20120625150805-1504079d9a42",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Gesetz über die Wahl der Vertreter der Bundesrepublik Deutschland zur\nParlamentarischen Versammlung des Europarates",
+    "inventoryTitle": "Gesetz über die Wahl der Vertreter der Bundesrepublik Deutschland zur Parlamentarischen Versammlung des Europarates",
+    "kind": "act",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR025860990",
+    "sourceSlug": "euratwahlg_1990",
+    "revisionIdentifier": "BJNR025860990_20120625150805_1504079d9a42",
+    "sourcePage": "https://www.gesetze-im-internet.de/euratwahlg_1990/",
+    "sourceData": "https://www.gesetze-im-internet.de/euratwahlg_1990/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "1504079d9a4272d7d93aa5fd27ac924b7e8a9e67f6bb727696b0880152641a73",
+    "archiveSha256": "3916a2d7aec1fad417114630ac838dfbb439c0dd1124d192cbd761cc1b6fe86d",
+    "retrievedAt": "2026-12-13T14:26:42.562003+00:00",
+    "scopeAsOf": "2026-12-13T14:26:42.562003+00:00",
+    "originalExecutionDate": "1990-12-06",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20120625150805",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625150805; retrieved 2026-12-13T14:26:42.562003+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "1504079d9a4272d7d93aa5fd27ac924b7e8a9e67f6bb727696b0880152641a73",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1); editorial notes, media, external files and private referenced standards excluded. The non-authentic portal snapshot does not certify present force or authenticity of a promulgated original.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T15:17:48.004780+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T15:17:48.857441+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/einigvtrvbg/BJNR212390990.html",
+          "sha256": "e4d182a76060df855fb456bce2e4c6af12a42ab1bef9f07aca51b17ae4ac8f94",
+          "retrievedAt": "2026-12-13T15:17:50.275675+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/festlsockelprok/----.html",
+          "sha256": "de96cbf02b0529497358dee26c8df7e8e6cdc04bcbea30e970a163198ee4dd63",
+          "retrievedAt": "2026-12-13T15:20:32.832175+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/euratwahlg_1990/",
+        "sourceNode": 14,
+        "subtreeSha256": "98852abe96469d49c8106f980da9b7241ca8eee08ae0c52bece648fe77c6fa7d"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/8/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/euratwahlg_1990/",
+        "sourceNode": 52,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "75361a9de15ee3505a0d3c6c236f3c5a12332fb0e56b266fc13fc0f00249e74b",
+    "characters": 1213,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "484597e2cf474b575d481697318303f0cb406bb48d42c5cacdc1053e0982e361",
+      "sourceLeafSequenceSha256": "26b192392bffd5db4d0595b6d7484258941e24db11d829328440762dad6e7ae5",
+      "retainedLeafSequenceSha256": "77d46e61b4b938c3d6c1640aaf2481aea9a3082c16c6e41ab49a9d797b17b467",
+      "sourceTreeSha256": "01e1e8ab3404c70e301ab6b4d2c6bcda45791b02b1b66966085331f9e5d25988",
+      "textSha256": "75361a9de15ee3505a0d3c6c236f3c5a12332fb0e56b266fc13fc0f00249e74b",
+      "characters": 1213,
+      "sourceLeafCount": 29,
+      "retainedLeafCount": 28,
+      "sourceNodeCount": 53,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "amtabk": 1,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 5,
+        "text": 5,
+        "Content": 6,
+        "P": 9,
+        "fussnoten": 2,
+        "enbez": 4
+      }
+    },
+    "localPath": "world-laws/de-gii-euratwahlg-1990-20120625150805-1504079d9a42.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-euratwahlg-1990-20120625150805-1504079d9a42.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 28,
+      "retainedNodes": 49,
+      "outermostOmissions": 2,
+      "sourceLeaves": 29,
+      "sourceNodes": 53
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "euratwahlg_1990",
+      "title": "Gesetz über die Wahl der Vertreter der Bundesrepublik Deutschland zur\nParlamentarischen Versammlung des Europarates",
+      "sourceSha256": "1504079d9a4272d7d93aa5fd27ac924b7e8a9e67f6bb727696b0880152641a73",
+      "kind": "act",
+      "method": "Actual official title, promulgation and source-bound operative/adopting evidence; not an API type enumeration.",
+      "evidence": [
+        {
+          "sourceSlug": "euratwahlg_1990",
+          "sourceSha256": "1504079d9a4272d7d93aa5fd27ac924b7e8a9e67f6bb727696b0880152641a73",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Gesetz über die Wahl der Vertreter der Bundesrepublik Deutschland zur\nParlamentarischen Versammlung des Europarates",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "1990, 2586"
+            }
+          ],
+          "scope": "Own official title and promulgation citation, not a legal-form word occurring only in a cited instrument. Normative source body independently projected."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "1990, 2586"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1); editorial notes, media, external files and private referenced standards excluded. The non-authentic portal snapshot does not certify present force or authenticity of a promulgated original.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 962,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 830,
+    "retainedStatutoryBodySha256": "18c456887cd7d46596de7a62f1909c99c9d4701de860e09beb550ae6bcd9f4d8",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-euratwahlg-1990-20120625150805-1504079d9a42.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 5,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "faf96211d2b03d11e633f31cb628fa3a5b34d9c7",
+  "sourceHtmlSha256": "99105b4c254247a44605579c9ee454144b18a06eea93f6e26305a0d3a97d21b5",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">act</p><h1>Gesetz über die Wahl der Vertreter der Bundesrepublik Deutschland zur&#10;Parlamentarischen Versammlung des Europarates</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20120625150805; retrieved 2026-12-13T14:26:42.562003+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/euratwahlg_1990/\">Official source</a></dd><dt>Edition</dt><dd>BJNR025860990_20120625150805_1504079d9a42</dd><dt>XML build date</dt><dd>20120625150805</dd><dt>Retrieved</dt><dd>2026-12-13T14:26:42.562003+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1990-12-06</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>1504079d9a4272d7d93aa5fd27ac924b7e8a9e67f6bb727696b0880152641a73</dd><dt>Retained text SHA-256</dt><dd>75361a9de15ee3505a0d3c6c236f3c5a12332fb0e56b266fc13fc0f00249e74b</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">EuRatWahlG 1990</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">EuRatWahlG</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">1990-12-06</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">1990, 2586</span></div></div><div data-dn=\"langue:9\" data-da=\"{}\"><span data-dl=\"5\">Gesetz über die Wahl der Vertreter der Bundesrepublik Deutschland zur&#10;Parlamentarischen Versammlung des Europarates</span></div></div><div data-dn=\"textdaten:10\" data-da=\"{}\"><div data-dn=\"text:11\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:12\" data-da=\"{}\"><div data-dn=\"P:13\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"14\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/euratwahlg_1990/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990BJNE000100308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990BJNE000100308&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"8\">EuRatWahlG 1990</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"9\">Art 1</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"10\">(1) Die Vertreter der Bundesrepublik Deutschland in der Parlamentarischen Versammlung des Europarates und ihre Stellvertreter werden vom Deutschen Bundestag jeweils für die Dauer seiner Wahlperiode aus seiner Mitte gewählt.</span></div><div data-dn=\"P:25\" data-da=\"{}\"><span data-dl=\"11\">(2) Nach Ablauf der Wahlperiode eines Bundestages führt der neue Bundestag innerhalb von drei Monaten nach seinem ersten Zusammentritt eine Neuwahl durch.</span></div><div data-dn=\"P:26\" data-da=\"{}\"><span data-dl=\"12\">(3) Die Amtszeit der neugewählten Vertreter und Stellvertreter beginnt mit der Bestätigung der Mandate durch die Parlamentarische Versammlung und endet mit der Bestätigung der Mandate ihrer Nachfolger durch die Parlamentarische Versammlung.</span></div></div><span data-dl=\"13\">  </span></div></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:27\" data-da=\"{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990BJNE000200308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990BJNE000200308&quot;}</small><div data-dn=\"metadaten:28\" data-da=\"{}\"><div data-dn=\"jurabk:29\" data-da=\"{}\"><span data-dl=\"15\">EuRatWahlG 1990</span></div><div data-dn=\"enbez:30\" data-da=\"{}\"><span data-dl=\"16\">Art 2</span></div></div><div data-dn=\"textdaten:31\" data-da=\"{}\"><div data-dn=\"text:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:33\" data-da=\"{}\"><div data-dn=\"P:34\" data-da=\"{}\"><span data-dl=\"17\">Das Verfahren der Wahl sowie die Nachfolge im Fall des Ausscheidens eines Vertreters oder Stellvertreters infolge Tod oder aus sonstigen Gründen bestimmt der Deutsche Bundestag.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:35\" data-da=\"{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990BJNE000300308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990BJNE000300308&quot;}</small><div data-dn=\"metadaten:36\" data-da=\"{}\"><div data-dn=\"jurabk:37\" data-da=\"{}\"><span data-dl=\"19\">EuRatWahlG 1990</span></div><div data-dn=\"enbez:38\" data-da=\"{}\"><span data-dl=\"20\">Art 3</span></div></div><div data-dn=\"textdaten:39\" data-da=\"{}\"><div data-dn=\"text:40\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:41\" data-da=\"{}\"><div data-dn=\"P:42\" data-da=\"{}\"><span data-dl=\"21\">Dieses Gesetz gilt nach Maßgabe des § 13 Abs. 1 des Dritten Überleitungsgesetzes auch im Land Berlin.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:43\" data-da=\"{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990BJNE000400308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990BJNE000400308&quot;}</small><div data-dn=\"metadaten:44\" data-da=\"{}\"><div data-dn=\"jurabk:45\" data-da=\"{}\"><span data-dl=\"23\">EuRatWahlG 1990</span></div><div data-dn=\"enbez:46\" data-da=\"{}\"><span data-dl=\"24\">Art 4</span></div></div><div data-dn=\"textdaten:47\" data-da=\"{}\"><div data-dn=\"text:48\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:49\" data-da=\"{}\"><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"25\">(1) Dieses Gesetz tritt am Tage nach der Verkündung in Kraft.</span></div><div data-dn=\"P:51\" data-da=\"{}\"><span data-dl=\"26\">(2)</span></div></div><span data-dl=\"27\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"52\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/euratwahlg_1990/\">Official source</a></aside></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">EuRatWahlG 1990</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">EuRatWahlG</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">1990-12-06</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">1990, 2586</span></div></div><div data-dn=\"langue:9\" data-da=\"{}\"><span data-dl=\"5\">Gesetz über die Wahl der Vertreter der Bundesrepublik Deutschland zur&#10;Parlamentarischen Versammlung des Europarates</span></div></div><div data-dn=\"textdaten:10\" data-da=\"{}\"><div data-dn=\"text:11\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:12\" data-da=\"{}\"><div data-dn=\"P:13\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"14\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/euratwahlg_1990/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990BJNE000100308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990BJNE000100308&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"8\">EuRatWahlG 1990</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"9\">Art 1</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"10\">(1) Die Vertreter der Bundesrepublik Deutschland in der Parlamentarischen Versammlung des Europarates und ihre Stellvertreter werden vom Deutschen Bundestag jeweils für die Dauer seiner Wahlperiode aus seiner Mitte gewählt.</span></div><div data-dn=\"P:25\" data-da=\"{}\"><span data-dl=\"11\">(2) Nach Ablauf der Wahlperiode eines Bundestages führt der neue Bundestag innerhalb von drei Monaten nach seinem ersten Zusammentritt eine Neuwahl durch.</span></div><div data-dn=\"P:26\" data-da=\"{}\"><span data-dl=\"12\">(3) Die Amtszeit der neugewählten Vertreter und Stellvertreter beginnt mit der Bestätigung der Mandate durch die Parlamentarische Versammlung und endet mit der Bestätigung der Mandate ihrer Nachfolger durch die Parlamentarische Versammlung.</span></div></div><span data-dl=\"13\">  </span></div></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:27\" data-da=\"{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990BJNE000200308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990BJNE000200308&quot;}</small><div data-dn=\"metadaten:28\" data-da=\"{}\"><div data-dn=\"jurabk:29\" data-da=\"{}\"><span data-dl=\"15\">EuRatWahlG 1990</span></div><div data-dn=\"enbez:30\" data-da=\"{}\"><span data-dl=\"16\">Art 2</span></div></div><div data-dn=\"textdaten:31\" data-da=\"{}\"><div data-dn=\"text:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:33\" data-da=\"{}\"><div data-dn=\"P:34\" data-da=\"{}\"><span data-dl=\"17\">Das Verfahren der Wahl sowie die Nachfolge im Fall des Ausscheidens eines Vertreters oder Stellvertreters infolge Tod oder aus sonstigen Gründen bestimmt der Deutsche Bundestag.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:35\" data-da=\"{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990BJNE000300308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990BJNE000300308&quot;}</small><div data-dn=\"metadaten:36\" data-da=\"{}\"><div data-dn=\"jurabk:37\" data-da=\"{}\"><span data-dl=\"19\">EuRatWahlG 1990</span></div><div data-dn=\"enbez:38\" data-da=\"{}\"><span data-dl=\"20\">Art 3</span></div></div><div data-dn=\"textdaten:39\" data-da=\"{}\"><div data-dn=\"text:40\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:41\" data-da=\"{}\"><div data-dn=\"P:42\" data-da=\"{}\"><span data-dl=\"21\">Dieses Gesetz gilt nach Maßgabe des § 13 Abs. 1 des Dritten Überleitungsgesetzes auch im Land Berlin.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:43\" data-da=\"{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990BJNE000400308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990BJNE000400308&quot;}</small><div data-dn=\"metadaten:44\" data-da=\"{}\"><div data-dn=\"jurabk:45\" data-da=\"{}\"><span data-dl=\"23\">EuRatWahlG 1990</span></div><div data-dn=\"enbez:46\" data-da=\"{}\"><span data-dl=\"24\">Art 4</span></div></div><div data-dn=\"textdaten:47\" data-da=\"{}\"><div data-dn=\"text:48\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:49\" data-da=\"{}\"><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"25\">(1) Dieses Gesetz tritt am Tage nach der Verkündung in Kraft.</span></div><div data-dn=\"P:51\" data-da=\"{}\"><span data-dl=\"26\">(2)</span></div></div><span data-dl=\"27\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"52\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/euratwahlg_1990/\">Official source</a></aside></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">EuRatWahlG 1990</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">EuRatWahlG</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">1990-12-06</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">1990, 2586</span></div></div><div data-dn=\"langue:9\" data-da=\"{}\"><span data-dl=\"5\">Gesetz über die Wahl der Vertreter der Bundesrepublik Deutschland zur&#10;Parlamentarischen Versammlung des Europarates</span></div></div><div data-dn=\"textdaten:10\" data-da=\"{}\"><div data-dn=\"text:11\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:12\" data-da=\"{}\"><div data-dn=\"P:13\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"14\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/euratwahlg_1990/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990BJNE000100308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990BJNE000100308&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"8\">EuRatWahlG 1990</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"9\">Art 1</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"10\">(1) Die Vertreter der Bundesrepublik Deutschland in der Parlamentarischen Versammlung des Europarates und ihre Stellvertreter werden vom Deutschen Bundestag jeweils für die Dauer seiner Wahlperiode aus seiner Mitte gewählt.</span></div><div data-dn=\"P:25\" data-da=\"{}\"><span data-dl=\"11\">(2) Nach Ablauf der Wahlperiode eines Bundestages führt der neue Bundestag innerhalb von drei Monaten nach seinem ersten Zusammentritt eine Neuwahl durch.</span></div><div data-dn=\"P:26\" data-da=\"{}\"><span data-dl=\"12\">(3) Die Amtszeit der neugewählten Vertreter und Stellvertreter beginnt mit der Bestätigung der Mandate durch die Parlamentarische Versammlung und endet mit der Bestätigung der Mandate ihrer Nachfolger durch die Parlamentarische Versammlung.</span></div></div><span data-dl=\"13\">  </span></div></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:27\" data-da=\"{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990BJNE000200308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990BJNE000200308&quot;}</small><div data-dn=\"metadaten:28\" data-da=\"{}\"><div data-dn=\"jurabk:29\" data-da=\"{}\"><span data-dl=\"15\">EuRatWahlG 1990</span></div><div data-dn=\"enbez:30\" data-da=\"{}\"><span data-dl=\"16\">Art 2</span></div></div><div data-dn=\"textdaten:31\" data-da=\"{}\"><div data-dn=\"text:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:33\" data-da=\"{}\"><div data-dn=\"P:34\" data-da=\"{}\"><span data-dl=\"17\">Das Verfahren der Wahl sowie die Nachfolge im Fall des Ausscheidens eines Vertreters oder Stellvertreters infolge Tod oder aus sonstigen Gründen bestimmt der Deutsche Bundestag.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:35\" data-da=\"{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990BJNE000300308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990BJNE000300308&quot;}</small><div data-dn=\"metadaten:36\" data-da=\"{}\"><div data-dn=\"jurabk:37\" data-da=\"{}\"><span data-dl=\"19\">EuRatWahlG 1990</span></div><div data-dn=\"enbez:38\" data-da=\"{}\"><span data-dl=\"20\">Art 3</span></div></div><div data-dn=\"textdaten:39\" data-da=\"{}\"><div data-dn=\"text:40\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:41\" data-da=\"{}\"><div data-dn=\"P:42\" data-da=\"{}\"><span data-dl=\"21\">Dieses Gesetz gilt nach Maßgabe des § 13 Abs. 1 des Dritten Überleitungsgesetzes auch im Land Berlin.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:43\" data-da=\"{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990BJNE000400308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150805&quot;,&quot;doknr&quot;:&quot;BJNR025860990BJNE000400308&quot;}</small><div data-dn=\"metadaten:44\" data-da=\"{}\"><div data-dn=\"jurabk:45\" data-da=\"{}\"><span data-dl=\"23\">EuRatWahlG 1990</span></div><div data-dn=\"enbez:46\" data-da=\"{}\"><span data-dl=\"24\">Art 4</span></div></div><div data-dn=\"textdaten:47\" data-da=\"{}\"><div data-dn=\"text:48\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:49\" data-da=\"{}\"><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"25\">(1) Dieses Gesetz tritt am Tage nach der Verkündung in Kraft.</span></div><div data-dn=\"P:51\" data-da=\"{}\"><span data-dl=\"26\">(2)</span></div></div><span data-dl=\"27\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"52\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/euratwahlg_1990/\">Official source</a></aside></div></div><span data-dl=\"28\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "EuRatWahlG 1990",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "EuRatWahlG",
+      "sourceParentNode": "amtabk:4",
+      "sourceParentTag": "amtabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "1990-12-06",
+      "sourceParentNode": "ausfertigung-datum:5",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:7",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "1990, 2586",
+      "sourceParentNode": "zitstelle:8",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 5,
+      "text": "Gesetz über die Wahl der Vertreter der Bundesrepublik Deutschland zur\nParlamentarischen Versammlung des Europarates",
+      "sourceParentNode": "langue:9",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 7,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 8,
+      "text": "EuRatWahlG 1990",
+      "sourceParentNode": "jurabk:19",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 9,
+      "text": "Art 1",
+      "sourceParentNode": "enbez:20",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "(1) Die Vertreter der Bundesrepublik Deutschland in der Parlamentarischen Versammlung des Europarates und ihre Stellvertreter werden vom Deutschen Bundestag jeweils für die Dauer seiner Wahlperiode aus seiner Mitte gewählt.",
+      "sourceParentNode": "P:24",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "(2) Nach Ablauf der Wahlperiode eines Bundestages führt der neue Bundestag innerhalb von drei Monaten nach seinem ersten Zusammentritt eine Neuwahl durch.",
+      "sourceParentNode": "P:25",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "(3) Die Amtszeit der neugewählten Vertreter und Stellvertreter beginnt mit der Bestätigung der Mandate durch die Parlamentarische Versammlung und endet mit der Bestätigung der Mandate ihrer Nachfolger durch die Parlamentarische Versammlung.",
+      "sourceParentNode": "P:26",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "  ",
+      "sourceParentNode": "text:22",
+      "sourceParentTag": "text",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 14,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 15,
+      "text": "EuRatWahlG 1990",
+      "sourceParentNode": "jurabk:29",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 16,
+      "text": "Art 2",
+      "sourceParentNode": "enbez:30",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "Das Verfahren der Wahl sowie die Nachfolge im Fall des Ausscheidens eines Vertreters oder Stellvertreters infolge Tod oder aus sonstigen Gründen bestimmt der Deutsche Bundestag.",
+      "sourceParentNode": "P:34",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 19,
+      "text": "EuRatWahlG 1990",
+      "sourceParentNode": "jurabk:37",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 20,
+      "text": "Art 3",
+      "sourceParentNode": "enbez:38",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "Dieses Gesetz gilt nach Maßgabe des § 13 Abs. 1 des Dritten Überleitungsgesetzes auch im Land Berlin.",
+      "sourceParentNode": "P:42",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 23,
+      "text": "EuRatWahlG 1990",
+      "sourceParentNode": "jurabk:45",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 24,
+      "text": "Art 4",
+      "sourceParentNode": "enbez:46",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "(1) Dieses Gesetz tritt am Tage nach der Verkündung in Kraft.",
+      "sourceParentNode": "P:50",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "(2)",
+      "sourceParentNode": "P:51",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": " ",
+      "sourceParentNode": "text:48",
+      "sourceParentTag": "text",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 28,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "1504079d9a4272d7d93aa5fd27ac924b7e8a9e67f6bb727696b0880152641a73",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1); editorial notes, media, external files and private referenced standards excluded. The non-authentic portal snapshot does not certify present force or authenticity of a promulgated original.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T15:17:48.004780+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T15:17:48.857441+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/einigvtrvbg/BJNR212390990.html",
+        "sha256": "e4d182a76060df855fb456bce2e4c6af12a42ab1bef9f07aca51b17ae4ac8f94",
+        "retrievedAt": "2026-12-13T15:17:50.275675+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/festlsockelprok/----.html",
+        "sha256": "de96cbf02b0529497358dee26c8df7e8e6cdc04bcbea30e970a163198ee4dd63",
+        "retrievedAt": "2026-12-13T15:20:32.832175+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-euratwahlg-1990-20120625150805-1504079d9a42.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "484597e2cf474b575d481697318303f0cb406bb48d42c5cacdc1053e0982e361",
+    "rawSourceXmlSha256": "1504079d9a4272d7d93aa5fd27ac924b7e8a9e67f6bb727696b0880152641a73",
+    "sourceTreeSha256": "01e1e8ab3404c70e301ab6b4d2c6bcda45791b02b1b66966085331f9e5d25988",
+    "retainedLeafSequenceSha256": "77d46e61b4b938c3d6c1640aaf2481aea9a3082c16c6e41ab49a9d797b17b467",
+    "retainedTextSha256": "75361a9de15ee3505a0d3c6c236f3c5a12332fb0e56b266fc13fc0f00249e74b",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch169-private-de-gii-euratwahlg-1990-20120625150805-1504079d9a42/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 12
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-euratwahlg-1990-20120625150805-1504079d9a42.html",
+    "httpStatus": 200,
+    "entitySha256": "90cf1dd0844f78b32034d0460ddc98964d0b80c0cb7d351092e336abc2d5d53c",
+    "originEquivalentSha256": "99105b4c254247a44605579c9ee454144b18a06eea93f6e26305a0d3a97d21b5",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T02:58:34.823940+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

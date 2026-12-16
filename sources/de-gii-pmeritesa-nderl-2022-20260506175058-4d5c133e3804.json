@@ -1,0 +1,446 @@
+{
+  "document": {
+    "id": "de-gii-pmeritesa-nderl-2022-20260506175058-4d5c133e3804",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-02",
+    "documentLanguage": "de",
+    "title": "Erlass über die Genehmigung von Änderungen der Satzung des Ordens Pour le mérite für Wissenschaften und Künste",
+    "inventoryTitle": "Erlass über die Genehmigung von Änderungen der Satzung des Ordens Pour le mérite für Wissenschaften und Künste",
+    "kind": "official-decree",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR030500022",
+    "sourceSlug": "pmeritesa_nderl_2022",
+    "revisionIdentifier": "BJNR030500022_20260506175058_4d5c133e3804",
+    "sourcePage": "https://www.gesetze-im-internet.de/pmeritesa_nderl_2022/",
+    "sourceData": "https://www.gesetze-im-internet.de/pmeritesa_nderl_2022/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "4d5c133e38048e8b3cc8f52c6b0b6cef57a31b4e8fc975610d2ce2e93ff8001c",
+    "archiveSha256": "612fbde2787572d16c7a0d2231fa1b707bc323ac5287db0e17c2f99249538caf",
+    "retrievedAt": "2026-12-13T18:24:38.980622+00:00",
+    "scopeAsOf": "2026-12-13T18:24:38.980622+00:00",
+    "originalExecutionDate": "2022-01-31",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175058",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175058; retrieved 2026-12-13T18:24:38.980622+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "4d5c133e38048e8b3cc8f52c6b0b6cef57a31b4e8fc975610d2ce2e93ff8001c",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Exact officially promulgated law, ordinance, governmental decree/decision or notice wording and factual identifiers only under UrhG section5(1). Editorial/version annotations, all structured figures/tables/formulas, reviewed pre layouts, external files and referenced private standards excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present force. Exact presidential approval/amendment decree itself, including any quoted wording incorporated into that published decree. Not a blanket licence for an underlying private society constitution, subsequent amendments, medals or artwork.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T18:24:54.921870+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T18:24:55.764004+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/pmeritesa_nderl_2022/",
+        "sourceNode": 10,
+        "subtreeSha256": "c70cece09621ea2dc1edd17c76a1b3db502428d404faeb2ad551d5d7b4c3378d"
+      }
+    ],
+    "textSha256": "9f9d83eefae64416e6dffc636497b6baf39ece64916b8ee3bc86e0a3785a0803",
+    "characters": 1263,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "5bb4e9ca36c853da450a7e957546ed84be4e77fb13ad9fd60a176b6b749e7250",
+      "sourceLeafSequenceSha256": "5ffd2cbc993076cf9a2da7cb0647018ec6863f77938d7f9d865472e48aa8c079",
+      "retainedLeafSequenceSha256": "a2f7d127c58a49bdb9bf5c21141470d800c81e06c08057b78b091c115b5c20ee",
+      "sourceTreeSha256": "778f4c32a9d77c094ab010b4b70f89beae322e3b9c5b2d3958173f23eb272ef8",
+      "textSha256": "9f9d83eefae64416e6dffc636497b6baf39ece64916b8ee3bc86e0a3785a0803",
+      "characters": 1263,
+      "sourceLeafCount": 27,
+      "retainedLeafCount": 25,
+      "sourceNodeCount": 49,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 3,
+        "metadaten": 3,
+        "jurabk": 3,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 3,
+        "fussnoten": 1,
+        "Content": 3,
+        "P": 5,
+        "BR": 3,
+        "pre": 1,
+        "enbez": 2,
+        "text": 2,
+        "DL": 1,
+        "DT": 3,
+        "DD": 3,
+        "LA": 6,
+        "SP": 1
+      }
+    },
+    "localPath": "world-laws/de-gii-pmeritesa-nderl-2022-20260506175058-4d5c133e3804.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-pmeritesa-nderl-2022-20260506175058-4d5c133e3804.html",
+    "editionIntent": "new-law",
+    "norms": 3,
+    "projection": {
+      "retainedLeaves": 25,
+      "retainedNodes": 42,
+      "outermostOmissions": 1,
+      "sourceLeaves": 27,
+      "sourceNodes": 49
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "pmeritesa_nderl_2022",
+      "title": "Erlass über die Genehmigung von Änderungen der Satzung des Ordens Pour le mérite für Wissenschaften und Künste",
+      "sourceSha256": "4d5c133e38048e8b3cc8f52c6b0b6cef57a31b4e8fc975610d2ce2e93ff8001c",
+      "kind": "official-decree",
+      "method": "Own actual official form/promulgation and source-bound operative issuing/adoption/application evidence, with absent unknown forms restricted to factual bibliographic headings.",
+      "evidence": [
+        {
+          "sourceSlug": "pmeritesa_nderl_2022",
+          "sourceSha256": "4d5c133e38048e8b3cc8f52c6b0b6cef57a31b4e8fc975610d2ce2e93ff8001c",
+          "retrievedAt": "2026-12-13T18:24:38.980622+00:00",
+          "normIdentifier": "BJNR030500022BJNE000100000",
+          "normLabel": "(XXXX)",
+          "exactMarker": "genehmige ich",
+          "normTextSha256": "bac7a14726c842c16f492ade3ab40577f57965fdd1d9ed112297d28e2312d2e9"
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "2022, 305"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Exact officially promulgated law, ordinance, governmental decree/decision or notice wording and factual identifiers only under UrhG section5(1). Editorial/version annotations, all structured figures/tables/formulas, reviewed pre layouts, external files and referenced private standards excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present force. Exact presidential approval/amendment decree itself, including any quoted wording incorporated into that published decree. Not a blanket licence for an underlying private society constitution, subsequent amendments, medals or artwork.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1046,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 898,
+    "retainedStatutoryBodySha256": "658acbc5de932536776a3a6969a40cfd1a6e5170749dabfaef27ae1cf924b470",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-pmeritesa-nderl-2022-20260506175058-4d5c133e3804.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "4c0c8cc241ab31d12386f0fd852c2f922571cd06",
+  "sourceHtmlSha256": "5dc8feb9d1c3ed0d0ef62249adba1d201e220e27a397daaf8dab6d422f28744e",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">official-decree</p><h1>Erlass über die Genehmigung von Änderungen der Satzung des Ordens Pour le mérite für Wissenschaften und Künste</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175058; retrieved 2026-12-13T18:24:38.980622+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/pmeritesa_nderl_2022/\">Official source</a></dd><dt>Edition</dt><dd>BJNR030500022_20260506175058_4d5c133e3804</dd><dt>XML build date</dt><dd>20260506175058</dd><dt>Retrieved</dt><dd>2026-12-13T18:24:38.980622+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2022-01-31</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>4d5c133e38048e8b3cc8f52c6b0b6cef57a31b4e8fc975610d2ce2e93ff8001c</dd><dt>Retained text SHA-256</dt><dd>9f9d83eefae64416e6dffc636497b6baf39ece64916b8ee3bc86e0a3785a0803</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175058&quot;,&quot;doknr&quot;:&quot;BJNR030500022&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175058&quot;,&quot;doknr&quot;:&quot;BJNR030500022&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175058&quot;,&quot;doknr&quot;:&quot;BJNR030500022&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175058&quot;,&quot;doknr&quot;:&quot;BJNR030500022&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">PMeriteSaÄndErl 2022</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2022-01-31</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2022, 305</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Erlass über die Genehmigung von Änderungen der Satzung des Ordens Pour le mérite für Wissenschaften und Künste</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/pmeritesa_nderl_2022/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20260506175058&quot;,&quot;doknr&quot;:&quot;BJNR030500022BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175058&quot;,&quot;doknr&quot;:&quot;BJNR030500022BJNE000100000&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"8\">PMeriteSaÄndErl 2022</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"9\">(XXXX)</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"10\">Das Ordenskapitel des Ordens Pour le mérite für Wissenschaften und Künste hat am 26. September 2021 folgende Änderungen der Satzung des Ordens beschlossen: </span><div data-dn=\"DL:25\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;Dash&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;Dash&quot;}</small><div data-dn=\"DT:26\" data-da=\"{}\"><span data-dl=\"11\">–</span></div><div data-dn=\"DD:27\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:28\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"12\">§ 2 Absatz 3 wird um folgende Formulierung ergänzt:</span></div><div data-dn=\"LA:29\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"13\">„Mitglieder, welche das 90. Lebensjahr vollendet haben, werden in die Zahl der Mitglieder nicht eingerechnet; sie behalten ihre vollen Rechte.“</span></div></div><div data-dn=\"DT:30\" data-da=\"{}\"><span data-dl=\"14\">–</span></div><div data-dn=\"DD:31\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:32\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"15\">§ 4 Absatz 2 ist neu:</span></div><div data-dn=\"LA:33\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"16\">„(2) Sitzungen sind in der Regel physische Zusammenkünfte. Die Teilnahme per elektronischer Kommunikation wie Telefon- oder Videokonferenzen ist zulässig.“</span></div></div><div data-dn=\"DT:34\" data-da=\"{}\"><span data-dl=\"17\">–</span></div><div data-dn=\"DD:35\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:36\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"18\">§ 6 Absatz 4 wird neu gefasst:</span></div><div data-dn=\"LA:37\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"19\">„ (4) Eine Wahl kann nur stattfinden, wenn sich mindestens die Hälfte der inländischen Mitglieder des Kapitels an ihr beteiligt.“</span></div></div></div></div><div data-dn=\"P:38\" data-da=\"{}\"><span data-dl=\"20\">Nach Artikel 6 Absatz 1 des Erlasses über die Genehmigung der Stiftung und Verleihung von Orden und Ehrenzeichen und über die Anerkennung als Ehrenzeichen vom 4. Juli 1958 (BGBl. I S. 422) genehmige ich die Satzungsänderungen.</span></div><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"21\">Die Neufassung der Satzung wird vom Bundesministerium des Innern und für Heimat im Bundesanzeiger veröffentlicht.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20260506175058&quot;,&quot;doknr&quot;:&quot;BJNR030500022BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175058&quot;,&quot;doknr&quot;:&quot;BJNR030500022BJNE000200000&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"23\">PMeriteSaÄndErl 2022</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"24\">Schlussformel</span></div></div><div data-dn=\"textdaten:44\" data-da=\"{}\"><div data-dn=\"text:45\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:46\" data-da=\"{}\"><div data-dn=\"P:47\" data-da=\"{}\"><span data-dn=\"SP:48\" data-da=\"{}\"><span data-dl=\"25\">Der Bundespräsident</span></span></div></div></div></div></div><span data-dl=\"26\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175058&quot;,&quot;doknr&quot;:&quot;BJNR030500022&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175058&quot;,&quot;doknr&quot;:&quot;BJNR030500022&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175058&quot;,&quot;doknr&quot;:&quot;BJNR030500022&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175058&quot;,&quot;doknr&quot;:&quot;BJNR030500022&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">PMeriteSaÄndErl 2022</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2022-01-31</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2022, 305</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Erlass über die Genehmigung von Änderungen der Satzung des Ordens Pour le mérite für Wissenschaften und Künste</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/pmeritesa_nderl_2022/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20260506175058&quot;,&quot;doknr&quot;:&quot;BJNR030500022BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175058&quot;,&quot;doknr&quot;:&quot;BJNR030500022BJNE000100000&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"8\">PMeriteSaÄndErl 2022</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"9\">(XXXX)</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"10\">Das Ordenskapitel des Ordens Pour le mérite für Wissenschaften und Künste hat am 26. September 2021 folgende Änderungen der Satzung des Ordens beschlossen: </span><div data-dn=\"DL:25\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;Dash&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;Dash&quot;}</small><div data-dn=\"DT:26\" data-da=\"{}\"><span data-dl=\"11\">–</span></div><div data-dn=\"DD:27\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:28\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"12\">§ 2 Absatz 3 wird um folgende Formulierung ergänzt:</span></div><div data-dn=\"LA:29\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"13\">„Mitglieder, welche das 90. Lebensjahr vollendet haben, werden in die Zahl der Mitglieder nicht eingerechnet; sie behalten ihre vollen Rechte.“</span></div></div><div data-dn=\"DT:30\" data-da=\"{}\"><span data-dl=\"14\">–</span></div><div data-dn=\"DD:31\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:32\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"15\">§ 4 Absatz 2 ist neu:</span></div><div data-dn=\"LA:33\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"16\">„(2) Sitzungen sind in der Regel physische Zusammenkünfte. Die Teilnahme per elektronischer Kommunikation wie Telefon- oder Videokonferenzen ist zulässig.“</span></div></div><div data-dn=\"DT:34\" data-da=\"{}\"><span data-dl=\"17\">–</span></div><div data-dn=\"DD:35\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:36\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"18\">§ 6 Absatz 4 wird neu gefasst:</span></div><div data-dn=\"LA:37\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"19\">„ (4) Eine Wahl kann nur stattfinden, wenn sich mindestens die Hälfte der inländischen Mitglieder des Kapitels an ihr beteiligt.“</span></div></div></div></div><div data-dn=\"P:38\" data-da=\"{}\"><span data-dl=\"20\">Nach Artikel 6 Absatz 1 des Erlasses über die Genehmigung der Stiftung und Verleihung von Orden und Ehrenzeichen und über die Anerkennung als Ehrenzeichen vom 4. Juli 1958 (BGBl. I S. 422) genehmige ich die Satzungsänderungen.</span></div><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"21\">Die Neufassung der Satzung wird vom Bundesministerium des Innern und für Heimat im Bundesanzeiger veröffentlicht.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20260506175058&quot;,&quot;doknr&quot;:&quot;BJNR030500022BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175058&quot;,&quot;doknr&quot;:&quot;BJNR030500022BJNE000200000&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"23\">PMeriteSaÄndErl 2022</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"24\">Schlussformel</span></div></div><div data-dn=\"textdaten:44\" data-da=\"{}\"><div data-dn=\"text:45\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:46\" data-da=\"{}\"><div data-dn=\"P:47\" data-da=\"{}\"><span data-dn=\"SP:48\" data-da=\"{}\"><span data-dl=\"25\">Der Bundespräsident</span></span></div></div></div></div></div><span data-dl=\"26\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175058&quot;,&quot;doknr&quot;:&quot;BJNR030500022&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175058&quot;,&quot;doknr&quot;:&quot;BJNR030500022&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175058&quot;,&quot;doknr&quot;:&quot;BJNR030500022&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175058&quot;,&quot;doknr&quot;:&quot;BJNR030500022&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">PMeriteSaÄndErl 2022</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2022-01-31</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2022, 305</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Erlass über die Genehmigung von Änderungen der Satzung des Ordens Pour le mérite für Wissenschaften und Künste</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/pmeritesa_nderl_2022/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20260506175058&quot;,&quot;doknr&quot;:&quot;BJNR030500022BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175058&quot;,&quot;doknr&quot;:&quot;BJNR030500022BJNE000100000&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"8\">PMeriteSaÄndErl 2022</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"9\">(XXXX)</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"10\">Das Ordenskapitel des Ordens Pour le mérite für Wissenschaften und Künste hat am 26. September 2021 folgende Änderungen der Satzung des Ordens beschlossen: </span><div data-dn=\"DL:25\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;Dash&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;Dash&quot;}</small><div data-dn=\"DT:26\" data-da=\"{}\"><span data-dl=\"11\">–</span></div><div data-dn=\"DD:27\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:28\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"12\">§ 2 Absatz 3 wird um folgende Formulierung ergänzt:</span></div><div data-dn=\"LA:29\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"13\">„Mitglieder, welche das 90. Lebensjahr vollendet haben, werden in die Zahl der Mitglieder nicht eingerechnet; sie behalten ihre vollen Rechte.“</span></div></div><div data-dn=\"DT:30\" data-da=\"{}\"><span data-dl=\"14\">–</span></div><div data-dn=\"DD:31\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:32\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"15\">§ 4 Absatz 2 ist neu:</span></div><div data-dn=\"LA:33\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"16\">„(2) Sitzungen sind in der Regel physische Zusammenkünfte. Die Teilnahme per elektronischer Kommunikation wie Telefon- oder Videokonferenzen ist zulässig.“</span></div></div><div data-dn=\"DT:34\" data-da=\"{}\"><span data-dl=\"17\">–</span></div><div data-dn=\"DD:35\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:36\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"18\">§ 6 Absatz 4 wird neu gefasst:</span></div><div data-dn=\"LA:37\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"19\">„ (4) Eine Wahl kann nur stattfinden, wenn sich mindestens die Hälfte der inländischen Mitglieder des Kapitels an ihr beteiligt.“</span></div></div></div></div><div data-dn=\"P:38\" data-da=\"{}\"><span data-dl=\"20\">Nach Artikel 6 Absatz 1 des Erlasses über die Genehmigung der Stiftung und Verleihung von Orden und Ehrenzeichen und über die Anerkennung als Ehrenzeichen vom 4. Juli 1958 (BGBl. I S. 422) genehmige ich die Satzungsänderungen.</span></div><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"21\">Die Neufassung der Satzung wird vom Bundesministerium des Innern und für Heimat im Bundesanzeiger veröffentlicht.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20260506175058&quot;,&quot;doknr&quot;:&quot;BJNR030500022BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175058&quot;,&quot;doknr&quot;:&quot;BJNR030500022BJNE000200000&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"23\">PMeriteSaÄndErl 2022</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"24\">Schlussformel</span></div></div><div data-dn=\"textdaten:44\" data-da=\"{}\"><div data-dn=\"text:45\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:46\" data-da=\"{}\"><div data-dn=\"P:47\" data-da=\"{}\"><span data-dn=\"SP:48\" data-da=\"{}\"><span data-dl=\"25\">Der Bundespräsident</span></span></div></div></div></div></div><span data-dl=\"26\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "PMeriteSaÄndErl 2022",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "2022-01-31",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "2022, 305",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Erlass über die Genehmigung von Änderungen der Satzung des Ordens Pour le mérite für Wissenschaften und Künste",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 7,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 8,
+      "text": "PMeriteSaÄndErl 2022",
+      "sourceParentNode": "jurabk:19",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 9,
+      "text": "(XXXX)",
+      "sourceParentNode": "enbez:20",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "Das Ordenskapitel des Ordens Pour le mérite für Wissenschaften und Künste hat am 26. September 2021 folgende Änderungen der Satzung des Ordens beschlossen: ",
+      "sourceParentNode": "P:24",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "–",
+      "sourceParentNode": "DT:26",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "§ 2 Absatz 3 wird um folgende Formulierung ergänzt:",
+      "sourceParentNode": "LA:28",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "„Mitglieder, welche das 90. Lebensjahr vollendet haben, werden in die Zahl der Mitglieder nicht eingerechnet; sie behalten ihre vollen Rechte.“",
+      "sourceParentNode": "LA:29",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "–",
+      "sourceParentNode": "DT:30",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "§ 4 Absatz 2 ist neu:",
+      "sourceParentNode": "LA:32",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "„(2) Sitzungen sind in der Regel physische Zusammenkünfte. Die Teilnahme per elektronischer Kommunikation wie Telefon- oder Videokonferenzen ist zulässig.“",
+      "sourceParentNode": "LA:33",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "–",
+      "sourceParentNode": "DT:34",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "§ 6 Absatz 4 wird neu gefasst:",
+      "sourceParentNode": "LA:36",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "„ (4) Eine Wahl kann nur stattfinden, wenn sich mindestens die Hälfte der inländischen Mitglieder des Kapitels an ihr beteiligt.“",
+      "sourceParentNode": "LA:37",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "Nach Artikel 6 Absatz 1 des Erlasses über die Genehmigung der Stiftung und Verleihung von Orden und Ehrenzeichen und über die Anerkennung als Ehrenzeichen vom 4. Juli 1958 (BGBl. I S. 422) genehmige ich die Satzungsänderungen.",
+      "sourceParentNode": "P:38",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "Die Neufassung der Satzung wird vom Bundesministerium des Innern und für Heimat im Bundesanzeiger veröffentlicht.",
+      "sourceParentNode": "P:39",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 23,
+      "text": "PMeriteSaÄndErl 2022",
+      "sourceParentNode": "jurabk:42",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 24,
+      "text": "Schlussformel",
+      "sourceParentNode": "enbez:43",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "Der Bundespräsident",
+      "sourceParentNode": "SP:48",
+      "sourceParentTag": "SP",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "4d5c133e38048e8b3cc8f52c6b0b6cef57a31b4e8fc975610d2ce2e93ff8001c",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Exact officially promulgated law, ordinance, governmental decree/decision or notice wording and factual identifiers only under UrhG section5(1). Editorial/version annotations, all structured figures/tables/formulas, reviewed pre layouts, external files and referenced private standards excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present force. Exact presidential approval/amendment decree itself, including any quoted wording incorporated into that published decree. Not a blanket licence for an underlying private society constitution, subsequent amendments, medals or artwork.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T18:24:54.921870+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T18:24:55.764004+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-pmeritesa-nderl-2022-20260506175058-4d5c133e3804.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "5bb4e9ca36c853da450a7e957546ed84be4e77fb13ad9fd60a176b6b749e7250",
+    "rawSourceXmlSha256": "4d5c133e38048e8b3cc8f52c6b0b6cef57a31b4e8fc975610d2ce2e93ff8001c",
+    "sourceTreeSha256": "778f4c32a9d77c094ab010b4b70f89beae322e3b9c5b2d3958173f23eb272ef8",
+    "retainedLeafSequenceSha256": "a2f7d127c58a49bdb9bf5c21141470d800c81e06c08057b78b091c115b5c20ee",
+    "retainedTextSha256": "9f9d83eefae64416e6dffc636497b6baf39ece64916b8ee3bc86e0a3785a0803",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch170-private-de-gii-pmeritesa-nderl-2022-20260506175058-4d5c133e3804/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 16
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-pmeritesa-nderl-2022-20260506175058-4d5c133e3804.html",
+    "httpStatus": 200,
+    "entitySha256": "e7bef7658c4a457e21311e720faa1dbafa8a96f8b927585c6fcd1b1ae8cd812d",
+    "originEquivalentSha256": "5dc8feb9d1c3ed0d0ef62249adba1d201e220e27a397daaf8dab6d422f28744e",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T04:09:49.309429+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}
