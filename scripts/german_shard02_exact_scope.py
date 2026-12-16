@@ -1,4 +1,4 @@
-# Six exactly bound groups. Unknown sources receive no new preservation permission.
+# Eight exactly bound groups. Unknown sources receive no new preservation permission.
 import collections,re
 import german_shard02_authority_allowances_historical_scope as authority
 import german_shard02_transitions_authorities_consent_scope as transitions
@@ -6,9 +6,11 @@ import german_shard02_historical_authority_coins_treaties_scope as history
 import german_shard02_historical_transitions_rates_jurisdictions_scope as jurisdictions
 import german_shard02_jurisdictions_authorities_transitions_scope as administrative
 import german_shard02_votes_fiscal_trademarks_competence_scope as fiscal
-MODULES=(authority,transitions,history,jurisdictions,administrative,fiscal)
+import german_shard02_historical_transitions_jurisdictions_scope as historical_new
+import german_shard02_calendar_rates_reservations_claims_scope as calendar_new
+MODULES=(authority,transitions,history,jurisdictions,administrative,fiscal,historical_new,calendar_new)
 SCOPE=set().union(*(set(m.BIND) for m in MODULES))
-assert len(SCOPE)==144 and sum(len(m.BIND) for m in MODULES)==144
+assert len(SCOPE)==192 and sum(len(m.BIND) for m in MODULES)==192
 
 def selected(source,mapping,lang):
  sid=mapping['sourceId'];assert sid in SCOPE
@@ -28,7 +30,7 @@ def preserved_reviewed_nonlexical(source,mapping,lang,values):
  module=selected(source,mapping,lang);module.integrity(source,mapping,lang,values)
  out=module.preserved_historical_address_contact_facts(source,mapping,lang,values)
  if module is transitions:out.update(module.preserved_already_target_language_fragments(source,mapping,lang,values))
- if module in (jurisdictions,fiscal):out.update(module.preserved_reviewed_nonlexical_fragments(source,mapping,lang,values))
+ if module in (jurisdictions,fiscal,historical_new,calendar_new):out.update(module.preserved_reviewed_nonlexical_fragments(source,mapping,lang,values))
  pos={str(x['id']):i for i,x in enumerate(source['leaves'])}
  for key,value in mapping['preservedNumericListLabels'].items():
   if re.fullmatch(r'[IVXLCDM]+\.',value):

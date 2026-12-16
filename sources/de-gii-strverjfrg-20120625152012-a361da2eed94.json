@@ -1,0 +1,491 @@
+{
+  "document": {
+    "id": "de-gii-strverjfrg-20120625152012-a361da2eed94",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-03",
+    "documentLanguage": "de",
+    "title": "Gesetz über die Berechnung strafrechtlicher Verjährungsfristen",
+    "inventoryTitle": "Gesetz über die Berechnung strafrechtlicher Verjährungsfristen",
+    "kind": "act",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR003150965",
+    "sourceSlug": "strverjfrg",
+    "revisionIdentifier": "BJNR003150965_20120625152012_a361da2eed94",
+    "sourcePage": "https://www.gesetze-im-internet.de/strverjfrg/",
+    "sourceData": "https://www.gesetze-im-internet.de/strverjfrg/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "a361da2eed94830320967e3ce8b79e731013a5081c17fbea19c2f9bd84134448",
+    "archiveSha256": "39f3476516d31d90a0b06f850cbdb75471aac39643c50f57df925cab09daad3d",
+    "retrievedAt": "2026-12-13T19:51:09.118357+00:00",
+    "scopeAsOf": "2026-12-13T19:51:09.118357+00:00",
+    "originalExecutionDate": "1965-04-13",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20120625152012",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625152012; retrieved 2026-12-13T19:51:09.118357+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "a361da2eed94830320967e3ce8b79e731013a5081c17fbea19c2f9bd84134448",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only own officially promulgated legislative/ordinance/governmental order/decision/notice wording under UrhG section5(1) and factual identifiers. Official non-authentic portal XML snapshot; editorial prose, external documents, referenced private standards and all figures/tables/formulas excluded. Individual pre layouts source-bound separately. Execution/build/retrieval dates do not certify commencement or present force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T19:56:21.554921+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T19:56:22.398956+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-version-note",
+        "position": "/dokumente/children/0/children/0/children/4",
+        "scope": "Entire official standangabe subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: standangabe omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/strverjfrg/",
+        "sourceNode": 9,
+        "subtreeSha256": "3e1c27987efbb5cb5e6ccb4911afcc2c1c7e0c9cd6ec89b75fd89ba9bd318c71"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/strverjfrg/",
+        "sourceNode": 13,
+        "subtreeSha256": "52efd2458aa4100216b8962bff209045ae251eb9e4eebeb09e6601f3b2d9ed6d"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/2/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/strverjfrg/",
+        "sourceNode": 26,
+        "subtreeSha256": "b8eb4663b12fadbea97df0bb27bb9ffe75f0422a528b635b60665d172124db9b"
+      }
+    ],
+    "textSha256": "f1e068e7649b7a0310e7a42d425c156fa5359286a6d5770d5d025b74ea22888f",
+    "characters": 1050,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "8a2a9d229ca9683d70fff766f005e3ae1d093aa95aa12732caeb4332495c3230",
+      "sourceLeafSequenceSha256": "cb552f512028ffef5a255555ec491554164d4c5109acd7cdef3e957cef66456c",
+      "retainedLeafSequenceSha256": "cd28394c99cc0829dbddb62c933857d8b1af3be735f70dbcf881bb482d5afad2",
+      "sourceTreeSha256": "78873eeda5e412fc25621cf5f00fa4d927cc4a4f115a7bfc46b1343186fd1bd2",
+      "textSha256": "f1e068e7649b7a0310e7a42d425c156fa5359286a6d5770d5d025b74ea22888f",
+      "characters": 1050,
+      "sourceLeafCount": 32,
+      "retainedLeafCount": 28,
+      "sourceNodeCount": 57,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "standangabe": 1,
+        "standtyp": 1,
+        "standkommentar": 1,
+        "textdaten": 5,
+        "fussnoten": 2,
+        "Content": 6,
+        "P": 7,
+        "enbez": 4,
+        "titel": 4,
+        "text": 4,
+        "ABWFORMAT": 1
+      }
+    },
+    "localPath": "world-laws/de-gii-strverjfrg-20120625152012-a361da2eed94.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-strverjfrg-20120625152012-a361da2eed94.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 28,
+      "retainedNodes": 47,
+      "outermostOmissions": 3,
+      "sourceLeaves": 32,
+      "sourceNodes": 57
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "strverjfrg",
+      "title": "Gesetz über die Berechnung strafrechtlicher Verjährungsfristen",
+      "sourceSha256": "a361da2eed94830320967e3ce8b79e731013a5081c17fbea19c2f9bd84134448",
+      "kind": "act",
+      "method": "Actual own form and official promulgation with source-bound operative evidence for every exception.",
+      "evidence": [
+        {
+          "sourceSlug": "strverjfrg",
+          "sourceSha256": "a361da2eed94830320967e3ce8b79e731013a5081c17fbea19c2f9bd84134448",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Gesetz über die Berechnung strafrechtlicher Verjährungsfristen",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "1965, 315"
+            }
+          ],
+          "scope": "Own exact official law/ordinance/notice title and actual own official promulgation; absent body independently labelled without reconstruction."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "1965, 315"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only own officially promulgated legislative/ordinance/governmental order/decision/notice wording under UrhG section5(1) and factual identifiers. Official non-authentic portal XML snapshot; editorial prose, external documents, referenced private standards and all figures/tables/formulas excluded. Individual pre layouts source-bound separately. Execution/build/retrieval dates do not certify commencement or present force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 777,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 657,
+    "retainedStatutoryBodySha256": "f84b71ec1bd010bcdc8502376f6ee2b6a024a444de2ef7a8baafe3d7334ae064",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-strverjfrg-20120625152012-a361da2eed94.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "bc0a837f58ba03a2bdae9111a3abcee389f7fb33",
+  "sourceHtmlSha256": "00877451e5ed1917f8c802f94edc30061520a7cae1da758ae726521d62455662",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">act</p><h1>Gesetz über die Berechnung strafrechtlicher Verjährungsfristen</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20120625152012; retrieved 2026-12-13T19:51:09.118357+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/strverjfrg/\">Official source</a></dd><dt>Edition</dt><dd>BJNR003150965_20120625152012_a361da2eed94</dd><dt>XML build date</dt><dd>20120625152012</dd><dt>Retrieved</dt><dd>2026-12-13T19:51:09.118357+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1965-04-13</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>a361da2eed94830320967e3ce8b79e731013a5081c17fbea19c2f9bd84134448</dd><dt>Retained text SHA-256</dt><dd>f1e068e7649b7a0310e7a42d425c156fa5359286a6d5770d5d025b74ea22888f</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">StrVerjFrG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1965-04-13</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1965, 315</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz über die Berechnung strafrechtlicher Verjährungsfristen</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/strverjfrg/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/strverjfrg/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965BJNE000100304&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965BJNE000100304&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"9\">StrVerjFrG</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"10\">§ 1</span></div><div data-dn=\"titel:20\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"11\">Ruhen der Verfolgungsverjährung</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"12\">(1) Bei der Berechnung der Verjährungsfrist für die Verfolgung von Verbrechen, die mit lebenslanger Freiheitsstrafe bedroht sind, bleibt die Zeit vom 8. Mai 1945 bis zum 31. Dezember 1949 außer Ansatz. In dieser Zeit hat die Verjährung der Verfolgung dieser Verbrechen geruht.</span></div><div data-dn=\"P:25\" data-da=\"{}\"><span data-dl=\"13\">(2) Absatz 1 gilt nicht für Taten, deren Verfolgung beim Inkrafttreten dieses Gesetzes bereits verjährt ist.</span></div></div><span data-dl=\"14\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"26\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/strverjfrg/\">Official source</a></aside></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:30\" data-da=\"{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965BJNE000200304&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965BJNE000200304&quot;}</small><div data-dn=\"metadaten:31\" data-da=\"{}\"><div data-dn=\"jurabk:32\" data-da=\"{}\"><span data-dl=\"17\">StrVerjFrG</span></div><div data-dn=\"enbez:33\" data-da=\"{}\"><span data-dl=\"18\">§ 2</span></div><div data-dn=\"titel:34\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"19\">Anpassung des Ersten Gesetzes zur Aufhebung des Besatzungsrechts</span></div></div><div data-dn=\"textdaten:35\" data-da=\"{}\"><div data-dn=\"text:36\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:37\" data-da=\"{}\"><div data-dn=\"P:38\" data-da=\"{}\"><span data-dl=\"20\">Soweit die Verjährung der Strafverfolgung nach § 1 ruht, findet § 5 Abs. 1 des Ersten Gesetzes zur Aufhebung des Besatzungsrechts vom 30. Mai 1956 (Bundesgesetzbl. I S. 437) keine Anwendung.</span></div></div></div></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:39\" data-da=\"{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965BJNE000300304&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965BJNE000300304&quot;}</small><div data-dn=\"metadaten:40\" data-da=\"{}\"><div data-dn=\"jurabk:41\" data-da=\"{}\"><span data-dl=\"22\">StrVerjFrG</span></div><div data-dn=\"enbez:42\" data-da=\"{}\"><span data-dl=\"23\">§ 3</span></div><div data-dn=\"titel:43\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"24\">Land Berlin</span></div></div><div data-dn=\"textdaten:44\" data-da=\"{}\"><div data-dn=\"text:45\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:46\" data-da=\"{}\"><div data-dn=\"P:47\" data-da=\"{}\"><span data-dl=\"25\">Dieses Gesetz gilt nach Maßgabe des § 13 Abs. 1 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) auch im Land Berlin.</span></div></div></div></div></div><span data-dl=\"26\">&#10;</span><div data-dn=\"norm:48\" data-da=\"{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965BJNE000400304&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965BJNE000400304&quot;}</small><div data-dn=\"metadaten:49\" data-da=\"{}\"><div data-dn=\"jurabk:50\" data-da=\"{}\"><span data-dl=\"27\">StrVerjFrG</span></div><div data-dn=\"enbez:51\" data-da=\"{}\"><span data-dl=\"28\">§ 4</span></div><div data-dn=\"titel:52\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"29\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:53\" data-da=\"{}\"><div data-dn=\"text:54\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:55\" data-da=\"{}\"><div data-dn=\"P:56\" data-da=\"{}\"><span data-dl=\"30\">Dieses Gesetz tritt am Tage nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"31\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">StrVerjFrG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1965-04-13</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1965, 315</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz über die Berechnung strafrechtlicher Verjährungsfristen</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/strverjfrg/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/strverjfrg/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965BJNE000100304&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965BJNE000100304&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"9\">StrVerjFrG</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"10\">§ 1</span></div><div data-dn=\"titel:20\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"11\">Ruhen der Verfolgungsverjährung</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"12\">(1) Bei der Berechnung der Verjährungsfrist für die Verfolgung von Verbrechen, die mit lebenslanger Freiheitsstrafe bedroht sind, bleibt die Zeit vom 8. Mai 1945 bis zum 31. Dezember 1949 außer Ansatz. In dieser Zeit hat die Verjährung der Verfolgung dieser Verbrechen geruht.</span></div><div data-dn=\"P:25\" data-da=\"{}\"><span data-dl=\"13\">(2) Absatz 1 gilt nicht für Taten, deren Verfolgung beim Inkrafttreten dieses Gesetzes bereits verjährt ist.</span></div></div><span data-dl=\"14\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"26\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/strverjfrg/\">Official source</a></aside></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:30\" data-da=\"{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965BJNE000200304&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965BJNE000200304&quot;}</small><div data-dn=\"metadaten:31\" data-da=\"{}\"><div data-dn=\"jurabk:32\" data-da=\"{}\"><span data-dl=\"17\">StrVerjFrG</span></div><div data-dn=\"enbez:33\" data-da=\"{}\"><span data-dl=\"18\">§ 2</span></div><div data-dn=\"titel:34\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"19\">Anpassung des Ersten Gesetzes zur Aufhebung des Besatzungsrechts</span></div></div><div data-dn=\"textdaten:35\" data-da=\"{}\"><div data-dn=\"text:36\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:37\" data-da=\"{}\"><div data-dn=\"P:38\" data-da=\"{}\"><span data-dl=\"20\">Soweit die Verjährung der Strafverfolgung nach § 1 ruht, findet § 5 Abs. 1 des Ersten Gesetzes zur Aufhebung des Besatzungsrechts vom 30. Mai 1956 (Bundesgesetzbl. I S. 437) keine Anwendung.</span></div></div></div></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:39\" data-da=\"{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965BJNE000300304&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965BJNE000300304&quot;}</small><div data-dn=\"metadaten:40\" data-da=\"{}\"><div data-dn=\"jurabk:41\" data-da=\"{}\"><span data-dl=\"22\">StrVerjFrG</span></div><div data-dn=\"enbez:42\" data-da=\"{}\"><span data-dl=\"23\">§ 3</span></div><div data-dn=\"titel:43\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"24\">Land Berlin</span></div></div><div data-dn=\"textdaten:44\" data-da=\"{}\"><div data-dn=\"text:45\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:46\" data-da=\"{}\"><div data-dn=\"P:47\" data-da=\"{}\"><span data-dl=\"25\">Dieses Gesetz gilt nach Maßgabe des § 13 Abs. 1 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) auch im Land Berlin.</span></div></div></div></div></div><span data-dl=\"26\">&#10;</span><div data-dn=\"norm:48\" data-da=\"{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965BJNE000400304&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965BJNE000400304&quot;}</small><div data-dn=\"metadaten:49\" data-da=\"{}\"><div data-dn=\"jurabk:50\" data-da=\"{}\"><span data-dl=\"27\">StrVerjFrG</span></div><div data-dn=\"enbez:51\" data-da=\"{}\"><span data-dl=\"28\">§ 4</span></div><div data-dn=\"titel:52\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"29\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:53\" data-da=\"{}\"><div data-dn=\"text:54\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:55\" data-da=\"{}\"><div data-dn=\"P:56\" data-da=\"{}\"><span data-dl=\"30\">Dieses Gesetz tritt am Tage nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"31\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">StrVerjFrG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1965-04-13</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1965, 315</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz über die Berechnung strafrechtlicher Verjährungsfristen</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/strverjfrg/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/strverjfrg/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965BJNE000100304&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965BJNE000100304&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"9\">StrVerjFrG</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"10\">§ 1</span></div><div data-dn=\"titel:20\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"11\">Ruhen der Verfolgungsverjährung</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"12\">(1) Bei der Berechnung der Verjährungsfrist für die Verfolgung von Verbrechen, die mit lebenslanger Freiheitsstrafe bedroht sind, bleibt die Zeit vom 8. Mai 1945 bis zum 31. Dezember 1949 außer Ansatz. In dieser Zeit hat die Verjährung der Verfolgung dieser Verbrechen geruht.</span></div><div data-dn=\"P:25\" data-da=\"{}\"><span data-dl=\"13\">(2) Absatz 1 gilt nicht für Taten, deren Verfolgung beim Inkrafttreten dieses Gesetzes bereits verjährt ist.</span></div></div><span data-dl=\"14\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"26\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/strverjfrg/\">Official source</a></aside></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:30\" data-da=\"{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965BJNE000200304&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965BJNE000200304&quot;}</small><div data-dn=\"metadaten:31\" data-da=\"{}\"><div data-dn=\"jurabk:32\" data-da=\"{}\"><span data-dl=\"17\">StrVerjFrG</span></div><div data-dn=\"enbez:33\" data-da=\"{}\"><span data-dl=\"18\">§ 2</span></div><div data-dn=\"titel:34\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"19\">Anpassung des Ersten Gesetzes zur Aufhebung des Besatzungsrechts</span></div></div><div data-dn=\"textdaten:35\" data-da=\"{}\"><div data-dn=\"text:36\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:37\" data-da=\"{}\"><div data-dn=\"P:38\" data-da=\"{}\"><span data-dl=\"20\">Soweit die Verjährung der Strafverfolgung nach § 1 ruht, findet § 5 Abs. 1 des Ersten Gesetzes zur Aufhebung des Besatzungsrechts vom 30. Mai 1956 (Bundesgesetzbl. I S. 437) keine Anwendung.</span></div></div></div></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:39\" data-da=\"{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965BJNE000300304&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965BJNE000300304&quot;}</small><div data-dn=\"metadaten:40\" data-da=\"{}\"><div data-dn=\"jurabk:41\" data-da=\"{}\"><span data-dl=\"22\">StrVerjFrG</span></div><div data-dn=\"enbez:42\" data-da=\"{}\"><span data-dl=\"23\">§ 3</span></div><div data-dn=\"titel:43\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"24\">Land Berlin</span></div></div><div data-dn=\"textdaten:44\" data-da=\"{}\"><div data-dn=\"text:45\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:46\" data-da=\"{}\"><div data-dn=\"P:47\" data-da=\"{}\"><span data-dl=\"25\">Dieses Gesetz gilt nach Maßgabe des § 13 Abs. 1 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) auch im Land Berlin.</span></div></div></div></div></div><span data-dl=\"26\">&#10;</span><div data-dn=\"norm:48\" data-da=\"{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965BJNE000400304&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152012&quot;,&quot;doknr&quot;:&quot;BJNR003150965BJNE000400304&quot;}</small><div data-dn=\"metadaten:49\" data-da=\"{}\"><div data-dn=\"jurabk:50\" data-da=\"{}\"><span data-dl=\"27\">StrVerjFrG</span></div><div data-dn=\"enbez:51\" data-da=\"{}\"><span data-dl=\"28\">§ 4</span></div><div data-dn=\"titel:52\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"29\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:53\" data-da=\"{}\"><div data-dn=\"text:54\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:55\" data-da=\"{}\"><div data-dn=\"P:56\" data-da=\"{}\"><span data-dl=\"30\">Dieses Gesetz tritt am Tage nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"31\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "StrVerjFrG",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1965-04-13",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1965, 315",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Gesetz über die Berechnung strafrechtlicher Verjährungsfristen",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 8,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 9,
+      "text": "StrVerjFrG",
+      "sourceParentNode": "jurabk:18",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 10,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:19",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "Ruhen der Verfolgungsverjährung",
+      "sourceParentNode": "titel:20",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "(1) Bei der Berechnung der Verjährungsfrist für die Verfolgung von Verbrechen, die mit lebenslanger Freiheitsstrafe bedroht sind, bleibt die Zeit vom 8. Mai 1945 bis zum 31. Dezember 1949 außer Ansatz. In dieser Zeit hat die Verjährung der Verfolgung dieser Verbrechen geruht.",
+      "sourceParentNode": "P:24",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "(2) Absatz 1 gilt nicht für Taten, deren Verfolgung beim Inkrafttreten dieses Gesetzes bereits verjährt ist.",
+      "sourceParentNode": "P:25",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": " ",
+      "sourceParentNode": "text:22",
+      "sourceParentTag": "text",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 16,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 17,
+      "text": "StrVerjFrG",
+      "sourceParentNode": "jurabk:32",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 18,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:33",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "Anpassung des Ersten Gesetzes zur Aufhebung des Besatzungsrechts",
+      "sourceParentNode": "titel:34",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "Soweit die Verjährung der Strafverfolgung nach § 1 ruht, findet § 5 Abs. 1 des Ersten Gesetzes zur Aufhebung des Besatzungsrechts vom 30. Mai 1956 (Bundesgesetzbl. I S. 437) keine Anwendung.",
+      "sourceParentNode": "P:38",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 22,
+      "text": "StrVerjFrG",
+      "sourceParentNode": "jurabk:41",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 23,
+      "text": "§ 3",
+      "sourceParentNode": "enbez:42",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "Land Berlin",
+      "sourceParentNode": "titel:43",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "Dieses Gesetz gilt nach Maßgabe des § 13 Abs. 1 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) auch im Land Berlin.",
+      "sourceParentNode": "P:47",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 27,
+      "text": "StrVerjFrG",
+      "sourceParentNode": "jurabk:50",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 28,
+      "text": "§ 4",
+      "sourceParentNode": "enbez:51",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 29,
+      "text": "Inkrafttreten",
+      "sourceParentNode": "titel:52",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 30,
+      "text": "Dieses Gesetz tritt am Tage nach der Verkündung in Kraft.",
+      "sourceParentNode": "P:56",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 31,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "a361da2eed94830320967e3ce8b79e731013a5081c17fbea19c2f9bd84134448",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated legislative/ordinance/governmental order/decision/notice wording under UrhG section5(1) and factual identifiers. Official non-authentic portal XML snapshot; editorial prose, external documents, referenced private standards and all figures/tables/formulas excluded. Individual pre layouts source-bound separately. Execution/build/retrieval dates do not certify commencement or present force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T19:56:21.554921+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T19:56:22.398956+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-strverjfrg-20120625152012-a361da2eed94.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "8a2a9d229ca9683d70fff766f005e3ae1d093aa95aa12732caeb4332495c3230",
+    "rawSourceXmlSha256": "a361da2eed94830320967e3ce8b79e731013a5081c17fbea19c2f9bd84134448",
+    "sourceTreeSha256": "78873eeda5e412fc25621cf5f00fa4d927cc4a4f115a7bfc46b1343186fd1bd2",
+    "retainedLeafSequenceSha256": "cd28394c99cc0829dbddb62c933857d8b1af3be735f70dbcf881bb482d5afad2",
+    "retainedTextSha256": "f1e068e7649b7a0310e7a42d425c156fa5359286a6d5770d5d025b74ea22888f",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch167-private-de-gii-strverjfrg-20120625152012-a361da2eed94/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 14
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-strverjfrg-20120625152012-a361da2eed94.html",
+    "httpStatus": 200,
+    "entitySha256": "0a6692a15ded7078711a2308076727d70071a8b60144033f65827cf8418fa94b",
+    "originEquivalentSha256": "00877451e5ed1917f8c802f94edc30061520a7cae1da758ae726521d62455662",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T00:46:37.587369+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

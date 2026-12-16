@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-16T01:45:26.385571+00:00",
+  "scopeModuleSha256": "1c6c8b82d56af7c434c3035e8fdd21e38419c01ef7531ab636b159fdcfa1716c",
+  "sourceCases": 24,
+  "actualTargetMappings": 192,
+  "positiveChecks": {
+    "existingOmissionLabelSetCoveredWithoutNewTagPermission": 192,
+    "noNewUntranslatedProseOrDesignationPermission": 192,
+    "publishedDispatcherExactRomanLabelOccurrences": 48,
+    "exactStructuralNumericRomanOrPlaceholderOccurrencesNotNewWording": 208,
+    "predecessorSourceNoExtraPermissionChecks": 4792
+  },
+  "negativeChecks": {
+    "exact-bound-nonlexical-marker-corruption": 208,
+    "predecessor-or-pending-sibling-source-not-admitted-to-new-scope": 1198
+  },
+  "totalRejections": 1406,
+  "protectedPredecessorAndSiblingSourceIdsNotAdmitted": 1198,
+  "publicPredecessorSourceIdsNotAdmitted": 1174,
+  "pendingSiblingSourceIdsNotAdmitted": 24,
+  "predecessorSourceIdSetSha256": "9db93a86e4b15347f90d4add723aa73dc6e9a6fcbcf255d3781bd6dcb27065db",
+  "publishedInterfaceSourceCommit": "a03999ac2b5eda01fea52e937eb9ad466d5dc173",
+  "publishedBuilderSha256": "e5e4398bf300d619bc0a5f082894b65dc2aec824e91358dd69883e1cf36e850f",
+  "publishedDispatcherSha256": "25566e62c6df0c3cc5682fdfd675a8c59473d7272eaf2953d03852e06ca01114",
+  "publishedMarkerAssertionSha256": "84f215eeaf921f7435d7e5a3fdc9476d69cacd250e6b130cf461977d4f222e32",
+  "publishedRomanDispatcherFunctionSha256": "c1b2129129652642fb35a94c6436683e9bf23087e4e878d165cb6b280082904c",
+  "interfaceTestMeaning": "Evaluate only exact published builder marker assertion and exact dispatcher Roman-label function against private bound source/mapping data; do not execute builder or alter production scope.",
+  "allSourceAndMappingInputBytesUnchanged": true,
+  "newGenericCopyOrOmissionTagPermissions": 0,
+  "newSourceExclusions": 0,
+  "repositoryWrites": 0,
+  "sharedWrites": 0,
+  "newPublicCompletedTranslations": 0
+}

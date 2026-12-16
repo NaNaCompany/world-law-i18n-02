@@ -1,0 +1,437 @@
+{
+  "document": {
+    "id": "de-gii-bkorgerl-1991-01-20130405131014-dacc4df57bd3",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Organisationserlaß des Bundeskanzlers",
+    "inventoryTitle": "Organisationserlaß des Bundeskanzlers",
+    "kind": "official-decree",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR105300991",
+    "sourceSlug": "bkorgerl_1991-01",
+    "revisionIdentifier": "BJNR105300991_20130405131014_dacc4df57bd3",
+    "sourcePage": "https://www.gesetze-im-internet.de/bkorgerl_1991-01/",
+    "sourceData": "https://www.gesetze-im-internet.de/bkorgerl_1991-01/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "dacc4df57bd35fa1b3e7bccd4f28086db8d332aaecc2a64cf556525d510c4bf2",
+    "archiveSha256": "8dbfcc5a36c1df2a66e02904e37f7b48b5b3927ebdafa22f2de12cf05bdc0419",
+    "retrievedAt": "2026-12-13T13:06:22.147724+00:00",
+    "scopeAsOf": "2026-12-13T13:06:22.147724+00:00",
+    "originalExecutionDate": "1991-01-23",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20130405131014",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20130405131014; retrieved 2026-12-13T13:06:22.147724+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "dacc4df57bd35fa1b3e7bccd4f28086db8d332aaecc2a64cf556525d510c4bf2",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/bkorgerl_1991-01/",
+        "sourceNode": 13,
+        "subtreeSha256": "9a51b82028492effe9eaf34d796a7b1f5e7c60f9331785424e3da59e46239b7a"
+      }
+    ],
+    "textSha256": "a5203fb2880ddc2a11c1664beee9d720a01445d4e7b5a8b048e128f59fa0347d",
+    "characters": 987,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "94d4af4d89071f09e12c93c2537ddd01592c08558d1d9fce7ff89246b3c415d9",
+      "sourceLeafSequenceSha256": "f5fa7238607560a5a513e55b21511c201e8919395b2a0f8afaa80e9233352f81",
+      "retainedLeafSequenceSha256": "bb2a2ac5a8b652d38ced25f9b8309d007a03fea3c3447ab5a64c499285304412",
+      "sourceTreeSha256": "af1636792a955eb79ca354c0dac33b8b9c5a5aeaebff5eb6d8b9274a605406e0",
+      "textSha256": "a5203fb2880ddc2a11c1664beee9d720a01445d4e7b5a8b048e128f59fa0347d",
+      "characters": 987,
+      "sourceLeafCount": 28,
+      "retainedLeafCount": 27,
+      "sourceNodeCount": 55,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 5,
+        "text": 5,
+        "Content": 6,
+        "P": 6,
+        "fussnoten": 1,
+        "enbez": 4,
+        "DL": 1,
+        "DT": 2,
+        "DD": 2,
+        "LA": 2
+      }
+    },
+    "localPath": "world-laws/de-gii-bkorgerl-1991-01-20130405131014-dacc4df57bd3.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bkorgerl-1991-01-20130405131014-dacc4df57bd3.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 27,
+      "retainedNodes": 52,
+      "outermostOmissions": 1,
+      "sourceLeaves": 28,
+      "sourceNodes": 55
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "bkorgerl_1991-01",
+      "title": "Organisationserlaß des Bundeskanzlers",
+      "sourceSha256": "dacc4df57bd35fa1b3e7bccd4f28086db8d332aaecc2a64cf556525d510c4bf2",
+      "kind": "official-decree",
+      "method": "Individually inspected official title, promulgation citation, operative statutory wording or adopting/parent instrument; not an invented API type enumeration.",
+      "evidence": [
+        {
+          "sourceSlug": "bkorgerl_1991-01",
+          "sourceSha256": "dacc4df57bd35fa1b3e7bccd4f28086db8d332aaecc2a64cf556525d510c4bf2",
+          "normIdentifier": "BJNR105300991BJNE000100333",
+          "normLabel": "I.",
+          "exactMarker": "werden",
+          "normTextSha256": "87f01eee42aa6b969c513bd112636f8a598dded9cebc2d6c009e20d618e2950a"
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "1991, 530"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reuseBasis": "UrhG §5(1) official normative wording. Annexes/bylaw are part of the official statutory instrument; private referenced standards, figures/tables/formulas and editorial additions remain excluded.",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 828,
+    "officialSourceExcerpt": false,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 736,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "retainedStatutoryBodySha256": "999c7ccc3495361328047370be573c62634d2cf92844b49bbd6406deed47d421",
+    "html": "world-laws/de-gii-bkorgerl-1991-01-20130405131014-dacc4df57bd3.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+  "sourceHtmlSha256": "2ae28b592449d1377a63fd9ec7d61bb6cfd4f9f88e4e6c0511e9d734ff0fd8b9",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">official-decree</p><h1>Organisationserlaß des Bundeskanzlers</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20130405131014; retrieved 2026-12-13T13:06:22.147724+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/bkorgerl_1991-01/\">Official source</a></dd><dt>Edition</dt><dd>BJNR105300991_20130405131014_dacc4df57bd3</dd><dt>XML build date</dt><dd>20130405131014</dd><dt>Retrieved</dt><dd>2026-12-13T13:06:22.147724+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1991-01-23</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>dacc4df57bd35fa1b3e7bccd4f28086db8d332aaecc2a64cf556525d510c4bf2</dd><dt>Retained text SHA-256</dt><dd>a5203fb2880ddc2a11c1664beee9d720a01445d4e7b5a8b048e128f59fa0347d</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BKOrgErl 1991-01</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1991-01-23</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1991, 530</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Organisationserlaß des Bundeskanzlers</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bkorgerl_1991-01/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991BJNE000100333&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991BJNE000100333&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">BKOrgErl 1991-01</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">I.</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Dem Bundesministerium für Gesundheit werden übertragen: </span><div data-dn=\"DL:24\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:25\" data-da=\"{}\"><span data-dl=\"10\">-</span></div><div data-dn=\"DD:26\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:27\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"11\">aus dem Geschäftsbereich des ehemaligen Bundesministeriums für Jugend, Familie, Frauen und Gesundheit die Zuständigkeit für Gesundheit, Verbraucherschutz und Veterinärmedizin,</span></div></div><span data-dl=\"12\"> </span><div data-dn=\"DT:28\" data-da=\"{}\"><span data-dl=\"13\">-</span></div><div data-dn=\"DD:29\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:30\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"14\">aus dem Geschäftsbereich des Bundesministeriums für Arbeit und Sozialordnung die Zuständigkeit für Gesundheit und Krankenversicherung.</span></div></div></div></div></div></div></div></div><span data-dl=\"15\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991BJNE000200333&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991BJNE000200333&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"16\">BKOrgErl 1991-01</span></div><div data-dn=\"enbez:34\" data-da=\"{}\"><span data-dl=\"17\">II.</span></div></div><div data-dn=\"textdaten:35\" data-da=\"{}\"><div data-dn=\"text:36\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:37\" data-da=\"{}\"><div data-dn=\"P:38\" data-da=\"{}\"><span data-dl=\"18\">Dem Bundesministerium für Familie und Senioren wird aus dem Geschäftsbereich des ehemaligen Bundesministeriums für Jugend, Familie, Frauen und Gesundheit die Zuständigkeit für Familie und Soziales übertragen.</span></div></div></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:39\" data-da=\"{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991BJNE000300333&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991BJNE000300333&quot;}</small><div data-dn=\"metadaten:40\" data-da=\"{}\"><div data-dn=\"jurabk:41\" data-da=\"{}\"><span data-dl=\"20\">BKOrgErl 1991-01</span></div><div data-dn=\"enbez:42\" data-da=\"{}\"><span data-dl=\"21\">III.</span></div></div><div data-dn=\"textdaten:43\" data-da=\"{}\"><div data-dn=\"text:44\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:45\" data-da=\"{}\"><div data-dn=\"P:46\" data-da=\"{}\"><span data-dl=\"22\">Das Bundesministerium für Arbeit und Sozialordnung ist zuständig für Fragen der Absicherung bei Pflegebedürftigkeit.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:47\" data-da=\"{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991BJNE000400333&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991BJNE000400333&quot;}</small><div data-dn=\"metadaten:48\" data-da=\"{}\"><div data-dn=\"jurabk:49\" data-da=\"{}\"><span data-dl=\"24\">BKOrgErl 1991-01</span></div><div data-dn=\"enbez:50\" data-da=\"{}\"><span data-dl=\"25\">IV.</span></div></div><div data-dn=\"textdaten:51\" data-da=\"{}\"><div data-dn=\"text:52\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:53\" data-da=\"{}\"><div data-dn=\"P:54\" data-da=\"{}\"><span data-dl=\"26\">Die Einzelheiten des Überganges werden zwischen den beteiligten Bundesministern geregelt und dem Chef des Bundeskanzleramtes mitgeteilt.</span></div></div></div></div></div><span data-dl=\"27\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BKOrgErl 1991-01</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1991-01-23</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1991, 530</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Organisationserlaß des Bundeskanzlers</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bkorgerl_1991-01/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991BJNE000100333&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991BJNE000100333&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">BKOrgErl 1991-01</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">I.</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Dem Bundesministerium für Gesundheit werden übertragen: </span><div data-dn=\"DL:24\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:25\" data-da=\"{}\"><span data-dl=\"10\">-</span></div><div data-dn=\"DD:26\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:27\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"11\">aus dem Geschäftsbereich des ehemaligen Bundesministeriums für Jugend, Familie, Frauen und Gesundheit die Zuständigkeit für Gesundheit, Verbraucherschutz und Veterinärmedizin,</span></div></div><span data-dl=\"12\"> </span><div data-dn=\"DT:28\" data-da=\"{}\"><span data-dl=\"13\">-</span></div><div data-dn=\"DD:29\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:30\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"14\">aus dem Geschäftsbereich des Bundesministeriums für Arbeit und Sozialordnung die Zuständigkeit für Gesundheit und Krankenversicherung.</span></div></div></div></div></div></div></div></div><span data-dl=\"15\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991BJNE000200333&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991BJNE000200333&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"16\">BKOrgErl 1991-01</span></div><div data-dn=\"enbez:34\" data-da=\"{}\"><span data-dl=\"17\">II.</span></div></div><div data-dn=\"textdaten:35\" data-da=\"{}\"><div data-dn=\"text:36\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:37\" data-da=\"{}\"><div data-dn=\"P:38\" data-da=\"{}\"><span data-dl=\"18\">Dem Bundesministerium für Familie und Senioren wird aus dem Geschäftsbereich des ehemaligen Bundesministeriums für Jugend, Familie, Frauen und Gesundheit die Zuständigkeit für Familie und Soziales übertragen.</span></div></div></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:39\" data-da=\"{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991BJNE000300333&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991BJNE000300333&quot;}</small><div data-dn=\"metadaten:40\" data-da=\"{}\"><div data-dn=\"jurabk:41\" data-da=\"{}\"><span data-dl=\"20\">BKOrgErl 1991-01</span></div><div data-dn=\"enbez:42\" data-da=\"{}\"><span data-dl=\"21\">III.</span></div></div><div data-dn=\"textdaten:43\" data-da=\"{}\"><div data-dn=\"text:44\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:45\" data-da=\"{}\"><div data-dn=\"P:46\" data-da=\"{}\"><span data-dl=\"22\">Das Bundesministerium für Arbeit und Sozialordnung ist zuständig für Fragen der Absicherung bei Pflegebedürftigkeit.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:47\" data-da=\"{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991BJNE000400333&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991BJNE000400333&quot;}</small><div data-dn=\"metadaten:48\" data-da=\"{}\"><div data-dn=\"jurabk:49\" data-da=\"{}\"><span data-dl=\"24\">BKOrgErl 1991-01</span></div><div data-dn=\"enbez:50\" data-da=\"{}\"><span data-dl=\"25\">IV.</span></div></div><div data-dn=\"textdaten:51\" data-da=\"{}\"><div data-dn=\"text:52\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:53\" data-da=\"{}\"><div data-dn=\"P:54\" data-da=\"{}\"><span data-dl=\"26\">Die Einzelheiten des Überganges werden zwischen den beteiligten Bundesministern geregelt und dem Chef des Bundeskanzleramtes mitgeteilt.</span></div></div></div></div></div><span data-dl=\"27\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BKOrgErl 1991-01</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1991-01-23</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1991, 530</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Organisationserlaß des Bundeskanzlers</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bkorgerl_1991-01/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991BJNE000100333&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991BJNE000100333&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">BKOrgErl 1991-01</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">I.</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Dem Bundesministerium für Gesundheit werden übertragen: </span><div data-dn=\"DL:24\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:25\" data-da=\"{}\"><span data-dl=\"10\">-</span></div><div data-dn=\"DD:26\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:27\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"11\">aus dem Geschäftsbereich des ehemaligen Bundesministeriums für Jugend, Familie, Frauen und Gesundheit die Zuständigkeit für Gesundheit, Verbraucherschutz und Veterinärmedizin,</span></div></div><span data-dl=\"12\"> </span><div data-dn=\"DT:28\" data-da=\"{}\"><span data-dl=\"13\">-</span></div><div data-dn=\"DD:29\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:30\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"14\">aus dem Geschäftsbereich des Bundesministeriums für Arbeit und Sozialordnung die Zuständigkeit für Gesundheit und Krankenversicherung.</span></div></div></div></div></div></div></div></div><span data-dl=\"15\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991BJNE000200333&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991BJNE000200333&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"16\">BKOrgErl 1991-01</span></div><div data-dn=\"enbez:34\" data-da=\"{}\"><span data-dl=\"17\">II.</span></div></div><div data-dn=\"textdaten:35\" data-da=\"{}\"><div data-dn=\"text:36\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:37\" data-da=\"{}\"><div data-dn=\"P:38\" data-da=\"{}\"><span data-dl=\"18\">Dem Bundesministerium für Familie und Senioren wird aus dem Geschäftsbereich des ehemaligen Bundesministeriums für Jugend, Familie, Frauen und Gesundheit die Zuständigkeit für Familie und Soziales übertragen.</span></div></div></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:39\" data-da=\"{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991BJNE000300333&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991BJNE000300333&quot;}</small><div data-dn=\"metadaten:40\" data-da=\"{}\"><div data-dn=\"jurabk:41\" data-da=\"{}\"><span data-dl=\"20\">BKOrgErl 1991-01</span></div><div data-dn=\"enbez:42\" data-da=\"{}\"><span data-dl=\"21\">III.</span></div></div><div data-dn=\"textdaten:43\" data-da=\"{}\"><div data-dn=\"text:44\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:45\" data-da=\"{}\"><div data-dn=\"P:46\" data-da=\"{}\"><span data-dl=\"22\">Das Bundesministerium für Arbeit und Sozialordnung ist zuständig für Fragen der Absicherung bei Pflegebedürftigkeit.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:47\" data-da=\"{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991BJNE000400333&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405131014&quot;,&quot;doknr&quot;:&quot;BJNR105300991BJNE000400333&quot;}</small><div data-dn=\"metadaten:48\" data-da=\"{}\"><div data-dn=\"jurabk:49\" data-da=\"{}\"><span data-dl=\"24\">BKOrgErl 1991-01</span></div><div data-dn=\"enbez:50\" data-da=\"{}\"><span data-dl=\"25\">IV.</span></div></div><div data-dn=\"textdaten:51\" data-da=\"{}\"><div data-dn=\"text:52\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:53\" data-da=\"{}\"><div data-dn=\"P:54\" data-da=\"{}\"><span data-dl=\"26\">Die Einzelheiten des Überganges werden zwischen den beteiligten Bundesministern geregelt und dem Chef des Bundeskanzleramtes mitgeteilt.</span></div></div></div></div></div><span data-dl=\"27\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "BKOrgErl 1991-01",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1991-01-23",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1991, 530",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Organisationserlaß des Bundeskanzlers",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 7,
+      "text": "BKOrgErl 1991-01",
+      "sourceParentNode": "jurabk:18",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 8,
+      "text": "I.",
+      "sourceParentNode": "enbez:19",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "Dem Bundesministerium für Gesundheit werden übertragen: ",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "-",
+      "sourceParentNode": "DT:25",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "aus dem Geschäftsbereich des ehemaligen Bundesministeriums für Jugend, Familie, Frauen und Gesundheit die Zuständigkeit für Gesundheit, Verbraucherschutz und Veterinärmedizin,",
+      "sourceParentNode": "LA:27",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": " ",
+      "sourceParentNode": "DL:24",
+      "sourceParentTag": "DL",
+      "sourceInStatutoryContent": true,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 13,
+      "text": "-",
+      "sourceParentNode": "DT:28",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "aus dem Geschäftsbereich des Bundesministeriums für Arbeit und Sozialordnung die Zuständigkeit für Gesundheit und Krankenversicherung.",
+      "sourceParentNode": "LA:30",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 16,
+      "text": "BKOrgErl 1991-01",
+      "sourceParentNode": "jurabk:33",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 17,
+      "text": "II.",
+      "sourceParentNode": "enbez:34",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "Dem Bundesministerium für Familie und Senioren wird aus dem Geschäftsbereich des ehemaligen Bundesministeriums für Jugend, Familie, Frauen und Gesundheit die Zuständigkeit für Familie und Soziales übertragen.",
+      "sourceParentNode": "P:38",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 20,
+      "text": "BKOrgErl 1991-01",
+      "sourceParentNode": "jurabk:41",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 21,
+      "text": "III.",
+      "sourceParentNode": "enbez:42",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "Das Bundesministerium für Arbeit und Sozialordnung ist zuständig für Fragen der Absicherung bei Pflegebedürftigkeit.",
+      "sourceParentNode": "P:46",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 24,
+      "text": "BKOrgErl 1991-01",
+      "sourceParentNode": "jurabk:49",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 25,
+      "text": "IV.",
+      "sourceParentNode": "enbez:50",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "Die Einzelheiten des Überganges werden zwischen den beteiligten Bundesministern geregelt und dem Chef des Bundeskanzleramtes mitgeteilt.",
+      "sourceParentNode": "P:54",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "dacc4df57bd35fa1b3e7bccd4f28086db8d332aaecc2a64cf556525d510c4bf2",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-bkorgerl-1991-01-20130405131014-dacc4df57bd3.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "94d4af4d89071f09e12c93c2537ddd01592c08558d1d9fce7ff89246b3c415d9",
+    "rawSourceXmlSha256": "dacc4df57bd35fa1b3e7bccd4f28086db8d332aaecc2a64cf556525d510c4bf2",
+    "sourceTreeSha256": "af1636792a955eb79ca354c0dac33b8b9c5a5aeaebff5eb6d8b9274a605406e0",
+    "retainedLeafSequenceSha256": "bb2a2ac5a8b652d38ced25f9b8309d007a03fea3c3447ab5a64c499285304412",
+    "retainedTextSha256": "a5203fb2880ddc2a11c1664beee9d720a01445d4e7b5a8b048e128f59fa0347d",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch168-private-de-gii-bkorgerl-1991-01-20130405131014-dacc4df57bd3/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 13
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-bkorgerl-1991-01-20130405131014-dacc4df57bd3.html",
+    "httpStatus": 200,
+    "entitySha256": "0fea67e51184ee1f224718ffcb7303659b0eb18ec88232ccfb6778b2359266ae",
+    "originEquivalentSha256": "2ae28b592449d1377a63fd9ec7d61bb6cfd4f9f88e4e6c0511e9d734ff0fd8b9",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T01:02:57.319680+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

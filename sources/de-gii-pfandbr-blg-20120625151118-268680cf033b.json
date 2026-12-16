@@ -1,0 +1,475 @@
+{
+  "document": {
+    "id": "de-gii-pfandbr-blg-20120625151118-268680cf033b",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-02",
+    "documentLanguage": "de",
+    "title": "Gesetz zur Überleitung der Beteiligung des ehemaligen Landes Preußen am Grundkapital der Deutschen Pfandbriefanstalt auf den Bund",
+    "inventoryTitle": "Gesetz zur Überleitung der Beteiligung des ehemaligen Landes Preußen am Grundkapital der Deutschen Pfandbriefanstalt auf den Bund",
+    "kind": "act",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR004390954",
+    "sourceSlug": "pfandbr_blg",
+    "revisionIdentifier": "BJNR004390954_20120625151118_268680cf033b",
+    "sourcePage": "https://www.gesetze-im-internet.de/pfandbr_blg/",
+    "sourceData": "https://www.gesetze-im-internet.de/pfandbr_blg/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "268680cf033bd31a361ba7cd4b2e7bab0cf957b17381c3b7c64337df94d35120",
+    "archiveSha256": "e4421736c447411c3aaf4fb8e4a19a96c41a134e242173b89d554dd19a978fe5",
+    "retrievedAt": "2026-12-13T18:23:56.653132+00:00",
+    "scopeAsOf": "2026-12-13T18:23:56.653132+00:00",
+    "originalExecutionDate": "1954-12-16",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20120625151118",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625151118; retrieved 2026-12-13T18:23:56.653132+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "268680cf033bd31a361ba7cd4b2e7bab0cf957b17381c3b7c64337df94d35120",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Exact officially promulgated law, ordinance, governmental decree/decision or notice wording and factual identifiers only under UrhG section5(1). Editorial/version annotations, all structured figures/tables/formulas, reviewed pre layouts, external files and referenced private standards excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T18:24:54.921870+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T18:24:55.764004+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-version-note",
+        "position": "/dokumente/children/0/children/0/children/4",
+        "scope": "Entire official standangabe subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: standangabe omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/pfandbr_blg/",
+        "sourceNode": 9,
+        "subtreeSha256": "c8ff124d1cc9b9bb6c2d9f6251db5297208e886dfe1c12c35cd84d11fe891479"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/pfandbr_blg/",
+        "sourceNode": 13,
+        "subtreeSha256": "0e2e9e27bbe0c82a5df708aebd00436756498967f23116496055391b9bc52a27"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/8/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/pfandbr_blg/",
+        "sourceNode": 52,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "6d30202fa29b1aaa97db761a33c9b9f7062d8ac7fc90583f5a278de71d20a33f",
+    "characters": 1046,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "48e16f17ae3ffbcce607801d1bcc5306fc40b9760cc8614ce77d03b4254d1809",
+      "sourceLeafSequenceSha256": "5445a8c12f8c7c3f7b56451d0276e740a511622805a4d503e6b0cd6c7760f3e7",
+      "retainedLeafSequenceSha256": "14a15c39cf55dc34e0cac465cd008338f15e8e636a8cca4e13b02088aeacb523",
+      "sourceTreeSha256": "052254d9f009a837b5955526b6dd37b0eaae808e98cc33519da044297cc02e91",
+      "textSha256": "6d30202fa29b1aaa97db761a33c9b9f7062d8ac7fc90583f5a278de71d20a33f",
+      "characters": 1046,
+      "sourceLeafCount": 30,
+      "retainedLeafCount": 26,
+      "sourceNodeCount": 61,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 6,
+        "metadaten": 6,
+        "jurabk": 6,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "standangabe": 1,
+        "standtyp": 1,
+        "standkommentar": 1,
+        "textdaten": 6,
+        "fussnoten": 2,
+        "Content": 6,
+        "P": 6,
+        "BR": 3,
+        "pre": 1,
+        "enbez": 5,
+        "text": 5
+      }
+    },
+    "localPath": "world-laws/de-gii-pfandbr-blg-20120625151118-268680cf033b.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-pfandbr-blg-20120625151118-268680cf033b.html",
+    "editionIntent": "new-law",
+    "norms": 6,
+    "projection": {
+      "retainedLeaves": 26,
+      "retainedNodes": 50,
+      "outermostOmissions": 3,
+      "sourceLeaves": 30,
+      "sourceNodes": 61
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "pfandbr_blg",
+      "title": "Gesetz zur Überleitung der Beteiligung des ehemaligen Landes Preußen am Grundkapital der Deutschen Pfandbriefanstalt auf den Bund",
+      "sourceSha256": "268680cf033bd31a361ba7cd4b2e7bab0cf957b17381c3b7c64337df94d35120",
+      "kind": "act",
+      "method": "Own actual official form/promulgation and source-bound operative issuing/adoption/application evidence, with absent unknown forms restricted to factual bibliographic headings.",
+      "evidence": [
+        {
+          "sourceSlug": "pfandbr_blg",
+          "sourceSha256": "268680cf033bd31a361ba7cd4b2e7bab0cf957b17381c3b7c64337df94d35120",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Gesetz zur Überleitung der Beteiligung des ehemaligen Landes Preußen am Grundkapital der Deutschen Pfandbriefanstalt auf den Bund",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "1954, 439"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual official promulgation, with actual supplied body independently projected and absent bodies separately labelled. No inference from merely cited instrument."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "1954, 439"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Exact officially promulgated law, ordinance, governmental decree/decision or notice wording and factual identifiers only under UrhG section5(1). Editorial/version annotations, all structured figures/tables/formulas, reviewed pre layouts, external files and referenced private standards excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 805,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 703,
+    "retainedStatutoryBodySha256": "ef59f0bbb7dfa773c1ca8b172ba27070b3b7866d7dd4964ddbfdd06f11d0e3bc",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-pfandbr-blg-20120625151118-268680cf033b.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "4c0c8cc241ab31d12386f0fd852c2f922571cd06",
+  "sourceHtmlSha256": "482b015d7f3fd47bb4df6552ec3c606bad21e4e68c654ef5cdf61a2131306e01",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">act</p><h1>Gesetz zur Überleitung der Beteiligung des ehemaligen Landes Preußen am Grundkapital der Deutschen Pfandbriefanstalt auf den Bund</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20120625151118; retrieved 2026-12-13T18:23:56.653132+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/pfandbr_blg/\">Official source</a></dd><dt>Edition</dt><dd>BJNR004390954_20120625151118_268680cf033b</dd><dt>XML build date</dt><dd>20120625151118</dd><dt>Retrieved</dt><dd>2026-12-13T18:23:56.653132+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1954-12-16</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>268680cf033bd31a361ba7cd4b2e7bab0cf957b17381c3b7c64337df94d35120</dd><dt>Retained text SHA-256</dt><dd>6d30202fa29b1aaa97db761a33c9b9f7062d8ac7fc90583f5a278de71d20a33f</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">PfandBrÜblG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1954-12-16</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1954, 439</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zur Überleitung der Beteiligung des ehemaligen Landes Preußen am Grundkapital der Deutschen Pfandbriefanstalt auf den Bund</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/pfandbr_blg/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/pfandbr_blg/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:20\" data-da=\"{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000100328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000100328&quot;}</small><div data-dn=\"metadaten:21\" data-da=\"{}\"><div data-dn=\"jurabk:22\" data-da=\"{}\"><span data-dl=\"10\">PfandBrÜblG</span></div><div data-dn=\"enbez:23\" data-da=\"{}\"><span data-dl=\"11\">§ 1</span></div></div><div data-dn=\"textdaten:24\" data-da=\"{}\"><div data-dn=\"text:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:26\" data-da=\"{}\"><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"12\">Die Beteiligung des ehemaligen Landes Preußen am Grundkapital der Deutschen Pfandbriefanstalt (ehemals Preußischen Landespfandbriefanstalt) geht mit dem Inkrafttreten dieses Gesetzes auf den Bund über.</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:28\" data-da=\"{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000200328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000200328&quot;}</small><div data-dn=\"metadaten:29\" data-da=\"{}\"><div data-dn=\"jurabk:30\" data-da=\"{}\"><span data-dl=\"14\">PfandBrÜblG</span></div><div data-dn=\"enbez:31\" data-da=\"{}\"><span data-dl=\"15\">§ 2</span></div></div><div data-dn=\"textdaten:32\" data-da=\"{}\"><div data-dn=\"text:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:34\" data-da=\"{}\"><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"16\">Der Bund erstattet den Ländern die von ihnen für die Zeit nach dem Inkrafttreten des Gesetzes zu leistenden Aufwendungen (Zinsen und etwaige Tilgungsraten) für die Ausgleichsforderungen der Deutschen Pfandbriefanstalt.</span></div></div></div></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:36\" data-da=\"{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000300328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000300328&quot;}</small><div data-dn=\"metadaten:37\" data-da=\"{}\"><div data-dn=\"jurabk:38\" data-da=\"{}\"><span data-dl=\"18\">PfandBrÜblG</span></div><div data-dn=\"enbez:39\" data-da=\"{}\"><span data-dl=\"19\">§ 3</span></div></div><div data-dn=\"textdaten:40\" data-da=\"{}\"><div data-dn=\"text:41\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:42\" data-da=\"{}\"><div data-dn=\"P:43\" data-da=\"{}\"><span data-dl=\"20\">Die Deutsche Pfandbriefanstalt untersteht als bundesunmittelbare Körperschaft des öffentlichen Rechts der Aufsicht des zuständigen Bundesministers.</span></div></div></div></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:44\" data-da=\"{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000400328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000400328&quot;}</small><div data-dn=\"metadaten:45\" data-da=\"{}\"><div data-dn=\"jurabk:46\" data-da=\"{}\"><span data-dl=\"22\">PfandBrÜblG</span></div><div data-dn=\"enbez:47\" data-da=\"{}\"><span data-dl=\"23\">§ 4</span></div></div><div data-dn=\"textdaten:48\" data-da=\"{}\"><div data-dn=\"text:49\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:50\" data-da=\"{}\"><div data-dn=\"P:51\" data-da=\"{}\"><span data-dl=\"24\">Dieses Gesetz gilt nach Maßgabe des § 13 Abs. 1 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) auch im Land Berlin.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"52\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/pfandbr_blg/\">Official source</a></aside></div></div><span data-dl=\"25\">&#10;</span><div data-dn=\"norm:53\" data-da=\"{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000500328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000500328&quot;}</small><div data-dn=\"metadaten:54\" data-da=\"{}\"><div data-dn=\"jurabk:55\" data-da=\"{}\"><span data-dl=\"26\">PfandBrÜblG</span></div><div data-dn=\"enbez:56\" data-da=\"{}\"><span data-dl=\"27\">§ 5</span></div></div><div data-dn=\"textdaten:57\" data-da=\"{}\"><div data-dn=\"text:58\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:59\" data-da=\"{}\"><div data-dn=\"P:60\" data-da=\"{}\"><span data-dl=\"28\">Dieses Gesetz tritt am ersten Tage des zweiten Kalendermonats nach seiner Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"29\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">PfandBrÜblG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1954-12-16</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1954, 439</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zur Überleitung der Beteiligung des ehemaligen Landes Preußen am Grundkapital der Deutschen Pfandbriefanstalt auf den Bund</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/pfandbr_blg/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/pfandbr_blg/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:20\" data-da=\"{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000100328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000100328&quot;}</small><div data-dn=\"metadaten:21\" data-da=\"{}\"><div data-dn=\"jurabk:22\" data-da=\"{}\"><span data-dl=\"10\">PfandBrÜblG</span></div><div data-dn=\"enbez:23\" data-da=\"{}\"><span data-dl=\"11\">§ 1</span></div></div><div data-dn=\"textdaten:24\" data-da=\"{}\"><div data-dn=\"text:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:26\" data-da=\"{}\"><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"12\">Die Beteiligung des ehemaligen Landes Preußen am Grundkapital der Deutschen Pfandbriefanstalt (ehemals Preußischen Landespfandbriefanstalt) geht mit dem Inkrafttreten dieses Gesetzes auf den Bund über.</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:28\" data-da=\"{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000200328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000200328&quot;}</small><div data-dn=\"metadaten:29\" data-da=\"{}\"><div data-dn=\"jurabk:30\" data-da=\"{}\"><span data-dl=\"14\">PfandBrÜblG</span></div><div data-dn=\"enbez:31\" data-da=\"{}\"><span data-dl=\"15\">§ 2</span></div></div><div data-dn=\"textdaten:32\" data-da=\"{}\"><div data-dn=\"text:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:34\" data-da=\"{}\"><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"16\">Der Bund erstattet den Ländern die von ihnen für die Zeit nach dem Inkrafttreten des Gesetzes zu leistenden Aufwendungen (Zinsen und etwaige Tilgungsraten) für die Ausgleichsforderungen der Deutschen Pfandbriefanstalt.</span></div></div></div></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:36\" data-da=\"{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000300328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000300328&quot;}</small><div data-dn=\"metadaten:37\" data-da=\"{}\"><div data-dn=\"jurabk:38\" data-da=\"{}\"><span data-dl=\"18\">PfandBrÜblG</span></div><div data-dn=\"enbez:39\" data-da=\"{}\"><span data-dl=\"19\">§ 3</span></div></div><div data-dn=\"textdaten:40\" data-da=\"{}\"><div data-dn=\"text:41\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:42\" data-da=\"{}\"><div data-dn=\"P:43\" data-da=\"{}\"><span data-dl=\"20\">Die Deutsche Pfandbriefanstalt untersteht als bundesunmittelbare Körperschaft des öffentlichen Rechts der Aufsicht des zuständigen Bundesministers.</span></div></div></div></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:44\" data-da=\"{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000400328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000400328&quot;}</small><div data-dn=\"metadaten:45\" data-da=\"{}\"><div data-dn=\"jurabk:46\" data-da=\"{}\"><span data-dl=\"22\">PfandBrÜblG</span></div><div data-dn=\"enbez:47\" data-da=\"{}\"><span data-dl=\"23\">§ 4</span></div></div><div data-dn=\"textdaten:48\" data-da=\"{}\"><div data-dn=\"text:49\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:50\" data-da=\"{}\"><div data-dn=\"P:51\" data-da=\"{}\"><span data-dl=\"24\">Dieses Gesetz gilt nach Maßgabe des § 13 Abs. 1 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) auch im Land Berlin.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"52\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/pfandbr_blg/\">Official source</a></aside></div></div><span data-dl=\"25\">&#10;</span><div data-dn=\"norm:53\" data-da=\"{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000500328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000500328&quot;}</small><div data-dn=\"metadaten:54\" data-da=\"{}\"><div data-dn=\"jurabk:55\" data-da=\"{}\"><span data-dl=\"26\">PfandBrÜblG</span></div><div data-dn=\"enbez:56\" data-da=\"{}\"><span data-dl=\"27\">§ 5</span></div></div><div data-dn=\"textdaten:57\" data-da=\"{}\"><div data-dn=\"text:58\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:59\" data-da=\"{}\"><div data-dn=\"P:60\" data-da=\"{}\"><span data-dl=\"28\">Dieses Gesetz tritt am ersten Tage des zweiten Kalendermonats nach seiner Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"29\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">PfandBrÜblG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1954-12-16</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1954, 439</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zur Überleitung der Beteiligung des ehemaligen Landes Preußen am Grundkapital der Deutschen Pfandbriefanstalt auf den Bund</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/pfandbr_blg/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/pfandbr_blg/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:20\" data-da=\"{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000100328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000100328&quot;}</small><div data-dn=\"metadaten:21\" data-da=\"{}\"><div data-dn=\"jurabk:22\" data-da=\"{}\"><span data-dl=\"10\">PfandBrÜblG</span></div><div data-dn=\"enbez:23\" data-da=\"{}\"><span data-dl=\"11\">§ 1</span></div></div><div data-dn=\"textdaten:24\" data-da=\"{}\"><div data-dn=\"text:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:26\" data-da=\"{}\"><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"12\">Die Beteiligung des ehemaligen Landes Preußen am Grundkapital der Deutschen Pfandbriefanstalt (ehemals Preußischen Landespfandbriefanstalt) geht mit dem Inkrafttreten dieses Gesetzes auf den Bund über.</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:28\" data-da=\"{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000200328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000200328&quot;}</small><div data-dn=\"metadaten:29\" data-da=\"{}\"><div data-dn=\"jurabk:30\" data-da=\"{}\"><span data-dl=\"14\">PfandBrÜblG</span></div><div data-dn=\"enbez:31\" data-da=\"{}\"><span data-dl=\"15\">§ 2</span></div></div><div data-dn=\"textdaten:32\" data-da=\"{}\"><div data-dn=\"text:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:34\" data-da=\"{}\"><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"16\">Der Bund erstattet den Ländern die von ihnen für die Zeit nach dem Inkrafttreten des Gesetzes zu leistenden Aufwendungen (Zinsen und etwaige Tilgungsraten) für die Ausgleichsforderungen der Deutschen Pfandbriefanstalt.</span></div></div></div></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:36\" data-da=\"{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000300328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000300328&quot;}</small><div data-dn=\"metadaten:37\" data-da=\"{}\"><div data-dn=\"jurabk:38\" data-da=\"{}\"><span data-dl=\"18\">PfandBrÜblG</span></div><div data-dn=\"enbez:39\" data-da=\"{}\"><span data-dl=\"19\">§ 3</span></div></div><div data-dn=\"textdaten:40\" data-da=\"{}\"><div data-dn=\"text:41\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:42\" data-da=\"{}\"><div data-dn=\"P:43\" data-da=\"{}\"><span data-dl=\"20\">Die Deutsche Pfandbriefanstalt untersteht als bundesunmittelbare Körperschaft des öffentlichen Rechts der Aufsicht des zuständigen Bundesministers.</span></div></div></div></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:44\" data-da=\"{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000400328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000400328&quot;}</small><div data-dn=\"metadaten:45\" data-da=\"{}\"><div data-dn=\"jurabk:46\" data-da=\"{}\"><span data-dl=\"22\">PfandBrÜblG</span></div><div data-dn=\"enbez:47\" data-da=\"{}\"><span data-dl=\"23\">§ 4</span></div></div><div data-dn=\"textdaten:48\" data-da=\"{}\"><div data-dn=\"text:49\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:50\" data-da=\"{}\"><div data-dn=\"P:51\" data-da=\"{}\"><span data-dl=\"24\">Dieses Gesetz gilt nach Maßgabe des § 13 Abs. 1 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) auch im Land Berlin.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"52\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/pfandbr_blg/\">Official source</a></aside></div></div><span data-dl=\"25\">&#10;</span><div data-dn=\"norm:53\" data-da=\"{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000500328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151118&quot;,&quot;doknr&quot;:&quot;BJNR004390954BJNE000500328&quot;}</small><div data-dn=\"metadaten:54\" data-da=\"{}\"><div data-dn=\"jurabk:55\" data-da=\"{}\"><span data-dl=\"26\">PfandBrÜblG</span></div><div data-dn=\"enbez:56\" data-da=\"{}\"><span data-dl=\"27\">§ 5</span></div></div><div data-dn=\"textdaten:57\" data-da=\"{}\"><div data-dn=\"text:58\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:59\" data-da=\"{}\"><div data-dn=\"P:60\" data-da=\"{}\"><span data-dl=\"28\">Dieses Gesetz tritt am ersten Tage des zweiten Kalendermonats nach seiner Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"29\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "PfandBrÜblG",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1954-12-16",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1954, 439",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Gesetz zur Überleitung der Beteiligung des ehemaligen Landes Preußen am Grundkapital der Deutschen Pfandbriefanstalt auf den Bund",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 10,
+      "text": "PfandBrÜblG",
+      "sourceParentNode": "jurabk:22",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 11,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:23",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "Die Beteiligung des ehemaligen Landes Preußen am Grundkapital der Deutschen Pfandbriefanstalt (ehemals Preußischen Landespfandbriefanstalt) geht mit dem Inkrafttreten dieses Gesetzes auf den Bund über.",
+      "sourceParentNode": "P:27",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 14,
+      "text": "PfandBrÜblG",
+      "sourceParentNode": "jurabk:30",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 15,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:31",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "Der Bund erstattet den Ländern die von ihnen für die Zeit nach dem Inkrafttreten des Gesetzes zu leistenden Aufwendungen (Zinsen und etwaige Tilgungsraten) für die Ausgleichsforderungen der Deutschen Pfandbriefanstalt.",
+      "sourceParentNode": "P:35",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 18,
+      "text": "PfandBrÜblG",
+      "sourceParentNode": "jurabk:38",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 19,
+      "text": "§ 3",
+      "sourceParentNode": "enbez:39",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "Die Deutsche Pfandbriefanstalt untersteht als bundesunmittelbare Körperschaft des öffentlichen Rechts der Aufsicht des zuständigen Bundesministers.",
+      "sourceParentNode": "P:43",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 22,
+      "text": "PfandBrÜblG",
+      "sourceParentNode": "jurabk:46",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 23,
+      "text": "§ 4",
+      "sourceParentNode": "enbez:47",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "Dieses Gesetz gilt nach Maßgabe des § 13 Abs. 1 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) auch im Land Berlin.",
+      "sourceParentNode": "P:51",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 26,
+      "text": "PfandBrÜblG",
+      "sourceParentNode": "jurabk:55",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 27,
+      "text": "§ 5",
+      "sourceParentNode": "enbez:56",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 28,
+      "text": "Dieses Gesetz tritt am ersten Tage des zweiten Kalendermonats nach seiner Verkündung in Kraft.",
+      "sourceParentNode": "P:60",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 29,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "268680cf033bd31a361ba7cd4b2e7bab0cf957b17381c3b7c64337df94d35120",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Exact officially promulgated law, ordinance, governmental decree/decision or notice wording and factual identifiers only under UrhG section5(1). Editorial/version annotations, all structured figures/tables/formulas, reviewed pre layouts, external files and referenced private standards excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T18:24:54.921870+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T18:24:55.764004+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-pfandbr-blg-20120625151118-268680cf033b.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "48e16f17ae3ffbcce607801d1bcc5306fc40b9760cc8614ce77d03b4254d1809",
+    "rawSourceXmlSha256": "268680cf033bd31a361ba7cd4b2e7bab0cf957b17381c3b7c64337df94d35120",
+    "sourceTreeSha256": "052254d9f009a837b5955526b6dd37b0eaae808e98cc33519da044297cc02e91",
+    "retainedLeafSequenceSha256": "14a15c39cf55dc34e0cac465cd008338f15e8e636a8cca4e13b02088aeacb523",
+    "retainedTextSha256": "6d30202fa29b1aaa97db761a33c9b9f7062d8ac7fc90583f5a278de71d20a33f",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch168-private-de-gii-pfandbr-blg-20120625151118-268680cf033b/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 11
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-pfandbr-blg-20120625151118-268680cf033b.html",
+    "httpStatus": 200,
+    "entitySha256": "4c1a024b012aa007cd0730aa566a70f0b73ef7fb39f007394bb0c1c43627900f",
+    "originEquivalentSha256": "482b015d7f3fd47bb4df6552ec3c606bad21e4e68c654ef5cdf61a2131306e01",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T01:02:10.319329+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

@@ -1,0 +1,497 @@
+{
+  "document": {
+    "id": "de-gii-bmwiebverfpaktv-20260506175540-26af3e3084b1",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Verordnung zur Weiterführung papiergebundener Akten in Bußgeldverfahren im Geschäftsbereich des Bundesministeriums für Wirtschaft und Energie",
+    "inventoryTitle": "Verordnung zur Weiterführung papiergebundener Akten in Bußgeldverfahren im Geschäftsbereich des Bundesministeriums für Wirtschaft und Energie",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR1780A0025",
+    "sourceSlug": "bmwiebverfpaktv",
+    "revisionIdentifier": "BJNR1780A0025_20260506175540_26af3e3084b1",
+    "sourcePage": "https://www.gesetze-im-internet.de/bmwiebverfpaktv/",
+    "sourceData": "https://www.gesetze-im-internet.de/bmwiebverfpaktv/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "26af3e3084b158b3623208e7aec1f43950b0ea80b46e9d35e7234c74d3f549bd",
+    "archiveSha256": "0a3c6b38b6efae49c77f151118f6f1e43672a45da9cf5ccfc0271096dea8b2cd",
+    "retrievedAt": "2026-12-13T13:46:50.873891+00:00",
+    "scopeAsOf": "2026-12-13T13:46:50.873891+00:00",
+    "originalExecutionDate": "2025-12-18",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175540",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175540; retrieved 2026-12-13T13:46:50.873891+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "26af3e3084b158b3623208e7aec1f43950b0ea80b46e9d35e7234c74d3f549bd",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gg/art_40.html",
+          "sha256": "1338063a7a75ce4fd8487c84e927ab0c4c2ace7ce7a595eb3df371cf7f1c2afd",
+          "retrievedAt": "2026-12-13T13:53:08.463842+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gg/art_52.html",
+          "sha256": "60730ae4768676c8978acc64c198469aecac62d823c3e85c6bcf54265844c972",
+          "retrievedAt": "2026-12-13T13:53:09.305328+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/bverfgg/__1.html",
+          "sha256": "56cbecd5e926acd93a033a70a2e1e391326da4e7395164a4e910e995b5560e0e",
+          "retrievedAt": "2026-12-13T13:53:10.159789+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/btgo_2025/",
+          "sha256": "9f7539aae0664ef886d5135dfae2c45b70a9b215b2384941f20bb82005a3757e",
+          "retrievedAt": "2026-12-13T13:53:11.031384+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T13:53:11.890388+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T13:53:12.747040+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-version-note",
+        "position": "/dokumente/children/0/children/0/children/4",
+        "scope": "Entire official standangabe subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: standangabe omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/bmwiebverfpaktv/",
+        "sourceNode": 9,
+        "subtreeSha256": "05f853d0f7a74c18b936eb2e1ddecd3290235f4afbd561392c4c9d897ef658da"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/bmwiebverfpaktv/",
+        "sourceNode": 13,
+        "subtreeSha256": "4273b60d67d9b64e9822570aced7ea81577b27b6ce0afcde1f5b96b5d8c05fbd"
+      }
+    ],
+    "textSha256": "6e822b61e7bc77c0cc0188534130b0ecae9fefd4714c64eaa15c2f9feb8b1f00",
+    "characters": 1282,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "9eabd0d5f96ae74c6ad4ae8f9b829645f1bce114da5c65287f4ba978b3be308a",
+      "sourceLeafSequenceSha256": "fb9943033a1c97a760c497ee7748b027ca13c3e2ffaf574dac9b9497efdb8a5d",
+      "retainedLeafSequenceSha256": "6f4c5928ac368b9cba30415532ae960de00b4a7b40bf61a0975d076397889a46",
+      "sourceTreeSha256": "7d2799d52ce503e88579c3e87724786047fa242049f3885bdd2368f9c771f209",
+      "textSha256": "6e822b61e7bc77c0cc0188534130b0ecae9fefd4714c64eaa15c2f9feb8b1f00",
+      "characters": 1282,
+      "sourceLeafCount": 29,
+      "retainedLeafCount": 25,
+      "sourceNodeCount": 55,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "standangabe": 1,
+        "standtyp": 1,
+        "standkommentar": 1,
+        "textdaten": 5,
+        "fussnoten": 1,
+        "Content": 5,
+        "P": 5,
+        "BR": 3,
+        "pre": 1,
+        "enbez": 4,
+        "text": 4,
+        "titel": 3
+      }
+    },
+    "localPath": "world-laws/de-gii-bmwiebverfpaktv-20260506175540-26af3e3084b1.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bmwiebverfpaktv-20260506175540-26af3e3084b1.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 25,
+      "retainedNodes": 45,
+      "outermostOmissions": 2,
+      "sourceLeaves": 29,
+      "sourceNodes": 55
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "bmwiebverfpaktv",
+      "title": "Verordnung zur Weiterführung papiergebundener Akten in Bußgeldverfahren im Geschäftsbereich des Bundesministeriums für Wirtschaft und Energie",
+      "sourceSha256": "26af3e3084b158b3623208e7aec1f43950b0ea80b46e9d35e7234c74d3f549bd",
+      "kind": "ordinance",
+      "method": "Reviewed actual instrument title, official promulgation citation, operative/adopting wording and constitutional/statutory authority where needed; not an API legal-type enumeration. Bibliographic-only exceptions cannot be promoted to normative full text.",
+      "evidence": [
+        {
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Verordnung zur Weiterführung papiergebundener Akten in Bußgeldverfahren im Geschäftsbereich des Bundesministeriums für Wirtschaft und Energie",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl. I",
+              "citation": "2025, Nr. 376"
+            }
+          ],
+          "scope": "Official instrument form from its own title; cited legal forms do not replace the leading instrument form. Original XML body is independently projected separately."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl. I",
+          "citation": "2025, Nr. 376"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 764,
+    "officialSourceExcerpt": false,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 662,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "retainedStatutoryBodySha256": "a2da6cdda8cd4594a69b2a05153fb603e175fc52a77ddf63c2073e6fc3d47af8",
+    "html": "world-laws/de-gii-bmwiebverfpaktv-20260506175540-26af3e3084b1.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "b9974edccd706e093effda0f9c98e960c4ee6b4e",
+  "sourceHtmlSha256": "9681d9044f0549ee9ff207eb8b2f22049726af669d7e5522bb6fa325dd6eb521",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung zur Weiterführung papiergebundener Akten in Bußgeldverfahren im Geschäftsbereich des Bundesministeriums für Wirtschaft und Energie</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175540; retrieved 2026-12-13T13:46:50.873891+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/bmwiebverfpaktv/\">Official source</a></dd><dt>Edition</dt><dd>BJNR1780A0025_20260506175540_26af3e3084b1</dd><dt>XML build date</dt><dd>20260506175540</dd><dt>Retrieved</dt><dd>2026-12-13T13:46:50.873891+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2025-12-18</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>26af3e3084b158b3623208e7aec1f43950b0ea80b46e9d35e7234c74d3f549bd</dd><dt>Retained text SHA-256</dt><dd>6e822b61e7bc77c0cc0188534130b0ecae9fefd4714c64eaa15c2f9feb8b1f00</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BMWiEBVerfPAktV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2025-12-18</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl. I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2025, Nr. 376</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Weiterführung papiergebundener Akten in Bußgeldverfahren im Geschäftsbereich des Bundesministeriums für Wirtschaft und Energie</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bmwiebverfpaktv/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bmwiebverfpaktv/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:20\" data-da=\"{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025BJNE000100000&quot;}</small><div data-dn=\"metadaten:21\" data-da=\"{}\"><div data-dn=\"jurabk:22\" data-da=\"{}\"><span data-dl=\"10\">BMWiEBVerfPAktV</span></div><div data-dn=\"enbez:23\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:24\" data-da=\"{}\"><div data-dn=\"text:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:26\" data-da=\"{}\"><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"12\">Das Bundesministerium für Wirtschaft und Energie verordnet aufgrund der OWiG-Papierakte-Übertragungsverordnung vom 12. Dezember 2025 (BGBl. 2025 I Nr. 324):</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:28\" data-da=\"{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025BJNE000200000&quot;}</small><div data-dn=\"metadaten:29\" data-da=\"{}\"><div data-dn=\"jurabk:30\" data-da=\"{}\"><span data-dl=\"14\">BMWiEBVerfPAktV</span></div><div data-dn=\"enbez:31\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div><div data-dn=\"titel:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"16\">Anlegung, Führung und Weiterführung von papiergebundenen Akten in Bußgeldverfahren des Bundeskartellamtes, der Bundesanstalt für Materialforschung und -prüfung und des Bundesamtes für Wirtschaft und Ausfuhrkontrolle</span></div></div><div data-dn=\"textdaten:33\" data-da=\"{}\"><div data-dn=\"text:34\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:35\" data-da=\"{}\"><div data-dn=\"P:36\" data-da=\"{}\"><span data-dl=\"17\">Das Bundeskartellamt, die Bundesanstalt für Materialforschung und -prüfung und das Bundesamt für Wirtschaft und Ausfuhrkontrolle können abweichend von § 110a Absatz 1 Satz 1 und 2 des Gesetzes über Ordnungswidrigkeiten in der ab 1. Januar 2026 geltenden Fassung in Bußgeldverfahren Akten bis einschließlich 31. Dezember 2026 in Papierform anlegen sowie von anderer Stelle bis einschließlich 31. Dezember 2026 übermittelte elektronische Akten in Papierform führen oder weiterführen.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:37\" data-da=\"{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025BJNE000300000&quot;}</small><div data-dn=\"metadaten:38\" data-da=\"{}\"><div data-dn=\"jurabk:39\" data-da=\"{}\"><span data-dl=\"19\">BMWiEBVerfPAktV</span></div><div data-dn=\"enbez:40\" data-da=\"{}\"><span data-dl=\"20\">§ 2</span></div><div data-dn=\"titel:41\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"21\">Außerkrafttreten</span></div></div><div data-dn=\"textdaten:42\" data-da=\"{}\"><div data-dn=\"text:43\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:44\" data-da=\"{}\"><div data-dn=\"P:45\" data-da=\"{}\"><span data-dl=\"22\">Diese Verordnung tritt mit Ablauf des 31. Dezember 2026 außer Kraft.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:46\" data-da=\"{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025BJNE000400000&quot;}</small><div data-dn=\"metadaten:47\" data-da=\"{}\"><div data-dn=\"jurabk:48\" data-da=\"{}\"><span data-dl=\"24\">BMWiEBVerfPAktV</span></div><div data-dn=\"enbez:49\" data-da=\"{}\"><span data-dl=\"25\">§ 3</span></div><div data-dn=\"titel:50\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"26\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:51\" data-da=\"{}\"><div data-dn=\"text:52\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:53\" data-da=\"{}\"><div data-dn=\"P:54\" data-da=\"{}\"><span data-dl=\"27\">Diese Verordnung tritt am Tag nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BMWiEBVerfPAktV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2025-12-18</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl. I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2025, Nr. 376</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Weiterführung papiergebundener Akten in Bußgeldverfahren im Geschäftsbereich des Bundesministeriums für Wirtschaft und Energie</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bmwiebverfpaktv/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bmwiebverfpaktv/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:20\" data-da=\"{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025BJNE000100000&quot;}</small><div data-dn=\"metadaten:21\" data-da=\"{}\"><div data-dn=\"jurabk:22\" data-da=\"{}\"><span data-dl=\"10\">BMWiEBVerfPAktV</span></div><div data-dn=\"enbez:23\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:24\" data-da=\"{}\"><div data-dn=\"text:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:26\" data-da=\"{}\"><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"12\">Das Bundesministerium für Wirtschaft und Energie verordnet aufgrund der OWiG-Papierakte-Übertragungsverordnung vom 12. Dezember 2025 (BGBl. 2025 I Nr. 324):</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:28\" data-da=\"{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025BJNE000200000&quot;}</small><div data-dn=\"metadaten:29\" data-da=\"{}\"><div data-dn=\"jurabk:30\" data-da=\"{}\"><span data-dl=\"14\">BMWiEBVerfPAktV</span></div><div data-dn=\"enbez:31\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div><div data-dn=\"titel:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"16\">Anlegung, Führung und Weiterführung von papiergebundenen Akten in Bußgeldverfahren des Bundeskartellamtes, der Bundesanstalt für Materialforschung und -prüfung und des Bundesamtes für Wirtschaft und Ausfuhrkontrolle</span></div></div><div data-dn=\"textdaten:33\" data-da=\"{}\"><div data-dn=\"text:34\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:35\" data-da=\"{}\"><div data-dn=\"P:36\" data-da=\"{}\"><span data-dl=\"17\">Das Bundeskartellamt, die Bundesanstalt für Materialforschung und -prüfung und das Bundesamt für Wirtschaft und Ausfuhrkontrolle können abweichend von § 110a Absatz 1 Satz 1 und 2 des Gesetzes über Ordnungswidrigkeiten in der ab 1. Januar 2026 geltenden Fassung in Bußgeldverfahren Akten bis einschließlich 31. Dezember 2026 in Papierform anlegen sowie von anderer Stelle bis einschließlich 31. Dezember 2026 übermittelte elektronische Akten in Papierform führen oder weiterführen.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:37\" data-da=\"{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025BJNE000300000&quot;}</small><div data-dn=\"metadaten:38\" data-da=\"{}\"><div data-dn=\"jurabk:39\" data-da=\"{}\"><span data-dl=\"19\">BMWiEBVerfPAktV</span></div><div data-dn=\"enbez:40\" data-da=\"{}\"><span data-dl=\"20\">§ 2</span></div><div data-dn=\"titel:41\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"21\">Außerkrafttreten</span></div></div><div data-dn=\"textdaten:42\" data-da=\"{}\"><div data-dn=\"text:43\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:44\" data-da=\"{}\"><div data-dn=\"P:45\" data-da=\"{}\"><span data-dl=\"22\">Diese Verordnung tritt mit Ablauf des 31. Dezember 2026 außer Kraft.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:46\" data-da=\"{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025BJNE000400000&quot;}</small><div data-dn=\"metadaten:47\" data-da=\"{}\"><div data-dn=\"jurabk:48\" data-da=\"{}\"><span data-dl=\"24\">BMWiEBVerfPAktV</span></div><div data-dn=\"enbez:49\" data-da=\"{}\"><span data-dl=\"25\">§ 3</span></div><div data-dn=\"titel:50\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"26\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:51\" data-da=\"{}\"><div data-dn=\"text:52\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:53\" data-da=\"{}\"><div data-dn=\"P:54\" data-da=\"{}\"><span data-dl=\"27\">Diese Verordnung tritt am Tag nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BMWiEBVerfPAktV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2025-12-18</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl. I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2025, Nr. 376</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Weiterführung papiergebundener Akten in Bußgeldverfahren im Geschäftsbereich des Bundesministeriums für Wirtschaft und Energie</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bmwiebverfpaktv/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bmwiebverfpaktv/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:20\" data-da=\"{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025BJNE000100000&quot;}</small><div data-dn=\"metadaten:21\" data-da=\"{}\"><div data-dn=\"jurabk:22\" data-da=\"{}\"><span data-dl=\"10\">BMWiEBVerfPAktV</span></div><div data-dn=\"enbez:23\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:24\" data-da=\"{}\"><div data-dn=\"text:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:26\" data-da=\"{}\"><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"12\">Das Bundesministerium für Wirtschaft und Energie verordnet aufgrund der OWiG-Papierakte-Übertragungsverordnung vom 12. Dezember 2025 (BGBl. 2025 I Nr. 324):</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:28\" data-da=\"{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025BJNE000200000&quot;}</small><div data-dn=\"metadaten:29\" data-da=\"{}\"><div data-dn=\"jurabk:30\" data-da=\"{}\"><span data-dl=\"14\">BMWiEBVerfPAktV</span></div><div data-dn=\"enbez:31\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div><div data-dn=\"titel:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"16\">Anlegung, Führung und Weiterführung von papiergebundenen Akten in Bußgeldverfahren des Bundeskartellamtes, der Bundesanstalt für Materialforschung und -prüfung und des Bundesamtes für Wirtschaft und Ausfuhrkontrolle</span></div></div><div data-dn=\"textdaten:33\" data-da=\"{}\"><div data-dn=\"text:34\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:35\" data-da=\"{}\"><div data-dn=\"P:36\" data-da=\"{}\"><span data-dl=\"17\">Das Bundeskartellamt, die Bundesanstalt für Materialforschung und -prüfung und das Bundesamt für Wirtschaft und Ausfuhrkontrolle können abweichend von § 110a Absatz 1 Satz 1 und 2 des Gesetzes über Ordnungswidrigkeiten in der ab 1. Januar 2026 geltenden Fassung in Bußgeldverfahren Akten bis einschließlich 31. Dezember 2026 in Papierform anlegen sowie von anderer Stelle bis einschließlich 31. Dezember 2026 übermittelte elektronische Akten in Papierform führen oder weiterführen.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:37\" data-da=\"{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025BJNE000300000&quot;}</small><div data-dn=\"metadaten:38\" data-da=\"{}\"><div data-dn=\"jurabk:39\" data-da=\"{}\"><span data-dl=\"19\">BMWiEBVerfPAktV</span></div><div data-dn=\"enbez:40\" data-da=\"{}\"><span data-dl=\"20\">§ 2</span></div><div data-dn=\"titel:41\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"21\">Außerkrafttreten</span></div></div><div data-dn=\"textdaten:42\" data-da=\"{}\"><div data-dn=\"text:43\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:44\" data-da=\"{}\"><div data-dn=\"P:45\" data-da=\"{}\"><span data-dl=\"22\">Diese Verordnung tritt mit Ablauf des 31. Dezember 2026 außer Kraft.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:46\" data-da=\"{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175540&quot;,&quot;doknr&quot;:&quot;BJNR1780A0025BJNE000400000&quot;}</small><div data-dn=\"metadaten:47\" data-da=\"{}\"><div data-dn=\"jurabk:48\" data-da=\"{}\"><span data-dl=\"24\">BMWiEBVerfPAktV</span></div><div data-dn=\"enbez:49\" data-da=\"{}\"><span data-dl=\"25\">§ 3</span></div><div data-dn=\"titel:50\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"26\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:51\" data-da=\"{}\"><div data-dn=\"text:52\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:53\" data-da=\"{}\"><div data-dn=\"P:54\" data-da=\"{}\"><span data-dl=\"27\">Diese Verordnung tritt am Tag nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "BMWiEBVerfPAktV",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "2025-12-18",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl. I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "2025, Nr. 376",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Verordnung zur Weiterführung papiergebundener Akten in Bußgeldverfahren im Geschäftsbereich des Bundesministeriums für Wirtschaft und Energie",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 10,
+      "text": "BMWiEBVerfPAktV",
+      "sourceParentNode": "jurabk:22",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 11,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:23",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "Das Bundesministerium für Wirtschaft und Energie verordnet aufgrund der OWiG-Papierakte-Übertragungsverordnung vom 12. Dezember 2025 (BGBl. 2025 I Nr. 324):",
+      "sourceParentNode": "P:27",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 14,
+      "text": "BMWiEBVerfPAktV",
+      "sourceParentNode": "jurabk:30",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 15,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:31",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "Anlegung, Führung und Weiterführung von papiergebundenen Akten in Bußgeldverfahren des Bundeskartellamtes, der Bundesanstalt für Materialforschung und -prüfung und des Bundesamtes für Wirtschaft und Ausfuhrkontrolle",
+      "sourceParentNode": "titel:32",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "Das Bundeskartellamt, die Bundesanstalt für Materialforschung und -prüfung und das Bundesamt für Wirtschaft und Ausfuhrkontrolle können abweichend von § 110a Absatz 1 Satz 1 und 2 des Gesetzes über Ordnungswidrigkeiten in der ab 1. Januar 2026 geltenden Fassung in Bußgeldverfahren Akten bis einschließlich 31. Dezember 2026 in Papierform anlegen sowie von anderer Stelle bis einschließlich 31. Dezember 2026 übermittelte elektronische Akten in Papierform führen oder weiterführen.",
+      "sourceParentNode": "P:36",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 19,
+      "text": "BMWiEBVerfPAktV",
+      "sourceParentNode": "jurabk:39",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 20,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:40",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "Außerkrafttreten",
+      "sourceParentNode": "titel:41",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "Diese Verordnung tritt mit Ablauf des 31. Dezember 2026 außer Kraft.",
+      "sourceParentNode": "P:45",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 24,
+      "text": "BMWiEBVerfPAktV",
+      "sourceParentNode": "jurabk:48",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 25,
+      "text": "§ 3",
+      "sourceParentNode": "enbez:49",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "Inkrafttreten",
+      "sourceParentNode": "titel:50",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "Diese Verordnung tritt am Tag nach der Verkündung in Kraft.",
+      "sourceParentNode": "P:54",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 28,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "26af3e3084b158b3623208e7aec1f43950b0ea80b46e9d35e7234c74d3f549bd",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_40.html",
+        "sha256": "1338063a7a75ce4fd8487c84e927ab0c4c2ace7ce7a595eb3df371cf7f1c2afd",
+        "retrievedAt": "2026-12-13T13:53:08.463842+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_52.html",
+        "sha256": "60730ae4768676c8978acc64c198469aecac62d823c3e85c6bcf54265844c972",
+        "retrievedAt": "2026-12-13T13:53:09.305328+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/bverfgg/__1.html",
+        "sha256": "56cbecd5e926acd93a033a70a2e1e391326da4e7395164a4e910e995b5560e0e",
+        "retrievedAt": "2026-12-13T13:53:10.159789+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/btgo_2025/",
+        "sha256": "9f7539aae0664ef886d5135dfae2c45b70a9b215b2384941f20bb82005a3757e",
+        "retrievedAt": "2026-12-13T13:53:11.031384+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T13:53:11.890388+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T13:53:12.747040+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-bmwiebverfpaktv-20260506175540-26af3e3084b1.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "9eabd0d5f96ae74c6ad4ae8f9b829645f1bce114da5c65287f4ba978b3be308a",
+    "rawSourceXmlSha256": "26af3e3084b158b3623208e7aec1f43950b0ea80b46e9d35e7234c74d3f549bd",
+    "sourceTreeSha256": "7d2799d52ce503e88579c3e87724786047fa242049f3885bdd2368f9c771f209",
+    "retainedLeafSequenceSha256": "6f4c5928ac368b9cba30415532ae960de00b4a7b40bf61a0975d076397889a46",
+    "retainedTextSha256": "6e822b61e7bc77c0cc0188534130b0ecae9fefd4714c64eaa15c2f9feb8b1f00",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch167-private-de-gii-bmwiebverfpaktv-20260506175540-26af3e3084b1/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 12
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-bmwiebverfpaktv-20260506175540-26af3e3084b1.html",
+    "httpStatus": 200,
+    "entitySha256": "2679fda717da10e8b71e9cc469c064db1e8b379b3cff7b6704b5296eb7772fec",
+    "originEquivalentSha256": "9681d9044f0549ee9ff207eb8b2f22049726af669d7e5522bb6fa325dd6eb521",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T00:46:45.945207+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

@@ -1,0 +1,441 @@
+{
+  "document": {
+    "id": "de-gii-bebeamtano-1999-20120625145755-0459711ce25a",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Allgemeine Anordnung über die Vertretung bei Klagen aus dem\nBeamtenverhältnis im Bereich des Bundeseisenbahnvermögens",
+    "inventoryTitle": "Allgemeine Anordnung über die Vertretung bei Klagen aus dem Beamtenverhältnis im Bereich des Bundeseisenbahnvermögens",
+    "kind": "official-decree",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR094300999",
+    "sourceSlug": "bebeamtano_1999",
+    "revisionIdentifier": "BJNR094300999_20120625145755_0459711ce25a",
+    "sourcePage": "https://www.gesetze-im-internet.de/bebeamtano_1999/",
+    "sourceData": "https://www.gesetze-im-internet.de/bebeamtano_1999/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "0459711ce25ad626fad0ae57d97b5cb4d9693aad4b46495292ad92da2468c49e",
+    "archiveSha256": "79be31af6c5368b20db6e9d869bf5691864371edcf6b7fa0ef0084b5974e64f0",
+    "retrievedAt": "2026-12-13T13:04:39.205664+00:00",
+    "scopeAsOf": "2026-12-13T13:04:39.205664+00:00",
+    "originalExecutionDate": "1999-03-18",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20120625145755",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625145755; retrieved 2026-12-13T13:04:39.205664+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "0459711ce25ad626fad0ae57d97b5cb4d9693aad4b46495292ad92da2468c49e",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/bebeamtano_1999/",
+        "sourceNode": 13,
+        "subtreeSha256": "a5df7b95a15cb2d6e441a5e651ceba1aa1c6ad6c85d2cc9119c872135798a5c3"
+      },
+      {
+        "type": "table",
+        "position": "/dokumente/children/4/children/1/children/0/children/0/children/0/children/2",
+        "scope": "Entire official table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: table omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/bebeamtano_1999/",
+        "sourceNode": 33,
+        "subtreeSha256": "c2a6d33631325c5c7fc515fa8c35ecacfd51141cb23283de2f35a386bc7f6574"
+      }
+    ],
+    "textSha256": "aebd269733cb874fd9d0d4e112e5c92d67032a832d39a8e1ab8cf5fc32a24c97",
+    "characters": 1095,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "234c6a19298c23a6400adbd8f6cb34fe4aef5199f08c90f51b429ee4bb04d5a9",
+      "sourceLeafSequenceSha256": "d381f7f144104a3006e65bac0f3874ac5e33e0634532c93bd4d3c4a25ee288ce",
+      "retainedLeafSequenceSha256": "a25ede0da4e48f7ce4e4169c1f1116f6df758a275f0f285ac496c2d374bbd26c",
+      "sourceTreeSha256": "3acc84b939168b7443232c75b8fbaa71497190af424c650225ac760f563a637e",
+      "textSha256": "aebd269733cb874fd9d0d4e112e5c92d67032a832d39a8e1ab8cf5fc32a24c97",
+      "characters": 1095,
+      "sourceLeafCount": 65,
+      "retainedLeafCount": 26,
+      "sourceNodeCount": 72,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 5,
+        "text": 5,
+        "Content": 6,
+        "P": 6,
+        "fussnoten": 1,
+        "enbez": 4,
+        "BR": 4,
+        "table": 1,
+        "tgroup": 1,
+        "colspec": 1,
+        "tbody": 1,
+        "row": 8,
+        "entry": 8
+      }
+    },
+    "localPath": "world-laws/de-gii-bebeamtano-1999-20120625145755-0459711ce25a.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bebeamtano-1999-20120625145755-0459711ce25a.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 26,
+      "retainedNodes": 49,
+      "outermostOmissions": 2,
+      "sourceLeaves": 65,
+      "sourceNodes": 72
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "bebeamtano_1999",
+      "title": "Allgemeine Anordnung über die Vertretung bei Klagen aus dem\nBeamtenverhältnis im Bereich des Bundeseisenbahnvermögens",
+      "sourceSha256": "0459711ce25ad626fad0ae57d97b5cb4d9693aad4b46495292ad92da2468c49e",
+      "kind": "official-decree",
+      "method": "Individually inspected official title, promulgation citation, operative statutory wording or adopting/parent instrument; not an invented API type enumeration.",
+      "evidence": [
+        {
+          "sourceSlug": "bebeamtano_1999",
+          "sourceSha256": "0459711ce25ad626fad0ae57d97b5cb4d9693aad4b46495292ad92da2468c49e",
+          "normIdentifier": "BJNR094300999BJNE000100307",
+          "normLabel": "Eingangsformel",
+          "exactMarker": "Bekannt",
+          "normTextSha256": "616f0cf4356557ce7bd0f390510fd47de84032c6503b8d34d919cc0ab1c5d5bc"
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "1999, 943"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reuseBasis": "UrhG §5(1) official normative wording. Annexes/bylaw are part of the official statutory instrument; private referenced standards, figures/tables/formulas and editorial additions remain excluded.",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 842,
+    "officialSourceExcerpt": false,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 730,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "retainedStatutoryBodySha256": "fdeb717b29d347731ba18dc0c580aa12dc501938c08e8ddea73b4faeccc0cb14",
+    "html": "world-laws/de-gii-bebeamtano-1999-20120625145755-0459711ce25a.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+  "sourceHtmlSha256": "3f255a12526188ac2562e34b9364a552699f1462358fe12dad42ab66166f500c",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">official-decree</p><h1>Allgemeine Anordnung über die Vertretung bei Klagen aus dem&#10;Beamtenverhältnis im Bereich des Bundeseisenbahnvermögens</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20120625145755; retrieved 2026-12-13T13:04:39.205664+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/bebeamtano_1999/\">Official source</a></dd><dt>Edition</dt><dd>BJNR094300999_20120625145755_0459711ce25a</dd><dt>XML build date</dt><dd>20120625145755</dd><dt>Retrieved</dt><dd>2026-12-13T13:04:39.205664+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1999-03-18</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>0459711ce25ad626fad0ae57d97b5cb4d9693aad4b46495292ad92da2468c49e</dd><dt>Retained text SHA-256</dt><dd>aebd269733cb874fd9d0d4e112e5c92d67032a832d39a8e1ab8cf5fc32a24c97</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BEBeamtAnO 1999</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1999-03-18</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1999, 943</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Allgemeine Anordnung über die Vertretung bei Klagen aus dem&#10;Beamtenverhältnis im Bereich des Bundeseisenbahnvermögens</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bebeamtano_1999/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999BJNE000100307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999BJNE000100307&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">BEBeamtAnO 1999</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des § 174 Abs. 3 des Bundesbeamtengesetzes in der Fassung der Bekanntmachung vom 27. Februar 1985 (BGBl. I S. 479), das zuletzt durch Artikel 6 des Bundesbesoldungs- und -versorgungsanpassungsgesetzes 1998 vom 6. August 1998 (BGBl. I S. 2026) geändert worden ist, ordne ich an:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999BJNE000200307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999BJNE000200307&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">BEBeamtAnO 1999</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">I.</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"13\">Zur gerichtlichen Vertretung des Bundeseisenbahnvermögens sind je innerhalb ihres Geschäftsbereiches die nachstehenden Behörden berufen: </span><div data-dn=\"BR:32\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"33\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/0/children/0/children/2</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bebeamtano_1999/\">Official source</a></aside><span data-dl=\"52\"> </span><div data-dn=\"BR:53\" data-da=\"{}\"></div><span data-dl=\"53\">des Bundeseisenbahnvermögens. </span><div data-dn=\"BR:54\" data-da=\"{}\"></div><span data-dl=\"54\">Dies gilt nicht für die Fälle, in denen dem Präsidenten oder der Hauptverwaltung des Bundeseisenbahnvermögens die erste Entscheidung zusteht. Ich behalte mir im Einzelfall die gerichtliche Vertretung des Bundeseisenbahnvermögens in den Fällen des Satzes 1 dieser Allgemeinen Anordnung vor.</span></div></div></div></div></div><span data-dl=\"55\">&#10;</span><div data-dn=\"norm:55\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999BJNE000300307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999BJNE000300307&quot;}</small><div data-dn=\"metadaten:56\" data-da=\"{}\"><div data-dn=\"jurabk:57\" data-da=\"{}\"><span data-dl=\"56\">BEBeamtAnO 1999</span></div><div data-dn=\"enbez:58\" data-da=\"{}\"><span data-dl=\"57\">II.</span></div></div><div data-dn=\"textdaten:59\" data-da=\"{}\"><div data-dn=\"text:60\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:61\" data-da=\"{}\"><div data-dn=\"P:62\" data-da=\"{}\"><span data-dl=\"58\">Diese Anordnung tritt mit Wirkung vom 1. April 1999 in Kraft.</span></div></div></div></div></div><span data-dl=\"59\">&#10;</span><div data-dn=\"norm:63\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999BJNE000400307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999BJNE000400307&quot;}</small><div data-dn=\"metadaten:64\" data-da=\"{}\"><div data-dn=\"jurabk:65\" data-da=\"{}\"><span data-dl=\"60\">BEBeamtAnO 1999</span></div><div data-dn=\"enbez:66\" data-da=\"{}\"><span data-dl=\"61\">Schlußformel</span></div></div><div data-dn=\"textdaten:67\" data-da=\"{}\"><div data-dn=\"text:68\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:69\" data-da=\"{}\"><div data-dn=\"P:70\" data-da=\"{}\"><span data-dl=\"62\">Bundeseisenbahnvermögen </span><div data-dn=\"BR:71\" data-da=\"{}\"></div><span data-dl=\"63\">Der Präsident</span></div></div></div></div></div><span data-dl=\"64\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BEBeamtAnO 1999</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1999-03-18</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1999, 943</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Allgemeine Anordnung über die Vertretung bei Klagen aus dem&#10;Beamtenverhältnis im Bereich des Bundeseisenbahnvermögens</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bebeamtano_1999/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999BJNE000100307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999BJNE000100307&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">BEBeamtAnO 1999</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des § 174 Abs. 3 des Bundesbeamtengesetzes in der Fassung der Bekanntmachung vom 27. Februar 1985 (BGBl. I S. 479), das zuletzt durch Artikel 6 des Bundesbesoldungs- und -versorgungsanpassungsgesetzes 1998 vom 6. August 1998 (BGBl. I S. 2026) geändert worden ist, ordne ich an:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999BJNE000200307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999BJNE000200307&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">BEBeamtAnO 1999</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">I.</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"13\">Zur gerichtlichen Vertretung des Bundeseisenbahnvermögens sind je innerhalb ihres Geschäftsbereiches die nachstehenden Behörden berufen: </span><div data-dn=\"BR:32\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"33\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/0/children/0/children/2</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bebeamtano_1999/\">Official source</a></aside><span data-dl=\"52\"> </span><div data-dn=\"BR:53\" data-da=\"{}\"></div><span data-dl=\"53\">des Bundeseisenbahnvermögens. </span><div data-dn=\"BR:54\" data-da=\"{}\"></div><span data-dl=\"54\">Dies gilt nicht für die Fälle, in denen dem Präsidenten oder der Hauptverwaltung des Bundeseisenbahnvermögens die erste Entscheidung zusteht. Ich behalte mir im Einzelfall die gerichtliche Vertretung des Bundeseisenbahnvermögens in den Fällen des Satzes 1 dieser Allgemeinen Anordnung vor.</span></div></div></div></div></div><span data-dl=\"55\">&#10;</span><div data-dn=\"norm:55\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999BJNE000300307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999BJNE000300307&quot;}</small><div data-dn=\"metadaten:56\" data-da=\"{}\"><div data-dn=\"jurabk:57\" data-da=\"{}\"><span data-dl=\"56\">BEBeamtAnO 1999</span></div><div data-dn=\"enbez:58\" data-da=\"{}\"><span data-dl=\"57\">II.</span></div></div><div data-dn=\"textdaten:59\" data-da=\"{}\"><div data-dn=\"text:60\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:61\" data-da=\"{}\"><div data-dn=\"P:62\" data-da=\"{}\"><span data-dl=\"58\">Diese Anordnung tritt mit Wirkung vom 1. April 1999 in Kraft.</span></div></div></div></div></div><span data-dl=\"59\">&#10;</span><div data-dn=\"norm:63\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999BJNE000400307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999BJNE000400307&quot;}</small><div data-dn=\"metadaten:64\" data-da=\"{}\"><div data-dn=\"jurabk:65\" data-da=\"{}\"><span data-dl=\"60\">BEBeamtAnO 1999</span></div><div data-dn=\"enbez:66\" data-da=\"{}\"><span data-dl=\"61\">Schlußformel</span></div></div><div data-dn=\"textdaten:67\" data-da=\"{}\"><div data-dn=\"text:68\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:69\" data-da=\"{}\"><div data-dn=\"P:70\" data-da=\"{}\"><span data-dl=\"62\">Bundeseisenbahnvermögen </span><div data-dn=\"BR:71\" data-da=\"{}\"></div><span data-dl=\"63\">Der Präsident</span></div></div></div></div></div><span data-dl=\"64\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BEBeamtAnO 1999</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1999-03-18</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1999, 943</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Allgemeine Anordnung über die Vertretung bei Klagen aus dem&#10;Beamtenverhältnis im Bereich des Bundeseisenbahnvermögens</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bebeamtano_1999/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999BJNE000100307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999BJNE000100307&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">BEBeamtAnO 1999</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des § 174 Abs. 3 des Bundesbeamtengesetzes in der Fassung der Bekanntmachung vom 27. Februar 1985 (BGBl. I S. 479), das zuletzt durch Artikel 6 des Bundesbesoldungs- und -versorgungsanpassungsgesetzes 1998 vom 6. August 1998 (BGBl. I S. 2026) geändert worden ist, ordne ich an:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999BJNE000200307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999BJNE000200307&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">BEBeamtAnO 1999</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">I.</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"13\">Zur gerichtlichen Vertretung des Bundeseisenbahnvermögens sind je innerhalb ihres Geschäftsbereiches die nachstehenden Behörden berufen: </span><div data-dn=\"BR:32\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"33\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/0/children/0/children/2</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bebeamtano_1999/\">Official source</a></aside><span data-dl=\"52\"> </span><div data-dn=\"BR:53\" data-da=\"{}\"></div><span data-dl=\"53\">des Bundeseisenbahnvermögens. </span><div data-dn=\"BR:54\" data-da=\"{}\"></div><span data-dl=\"54\">Dies gilt nicht für die Fälle, in denen dem Präsidenten oder der Hauptverwaltung des Bundeseisenbahnvermögens die erste Entscheidung zusteht. Ich behalte mir im Einzelfall die gerichtliche Vertretung des Bundeseisenbahnvermögens in den Fällen des Satzes 1 dieser Allgemeinen Anordnung vor.</span></div></div></div></div></div><span data-dl=\"55\">&#10;</span><div data-dn=\"norm:55\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999BJNE000300307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999BJNE000300307&quot;}</small><div data-dn=\"metadaten:56\" data-da=\"{}\"><div data-dn=\"jurabk:57\" data-da=\"{}\"><span data-dl=\"56\">BEBeamtAnO 1999</span></div><div data-dn=\"enbez:58\" data-da=\"{}\"><span data-dl=\"57\">II.</span></div></div><div data-dn=\"textdaten:59\" data-da=\"{}\"><div data-dn=\"text:60\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:61\" data-da=\"{}\"><div data-dn=\"P:62\" data-da=\"{}\"><span data-dl=\"58\">Diese Anordnung tritt mit Wirkung vom 1. April 1999 in Kraft.</span></div></div></div></div></div><span data-dl=\"59\">&#10;</span><div data-dn=\"norm:63\" data-da=\"{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999BJNE000400307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145755&quot;,&quot;doknr&quot;:&quot;BJNR094300999BJNE000400307&quot;}</small><div data-dn=\"metadaten:64\" data-da=\"{}\"><div data-dn=\"jurabk:65\" data-da=\"{}\"><span data-dl=\"60\">BEBeamtAnO 1999</span></div><div data-dn=\"enbez:66\" data-da=\"{}\"><span data-dl=\"61\">Schlußformel</span></div></div><div data-dn=\"textdaten:67\" data-da=\"{}\"><div data-dn=\"text:68\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:69\" data-da=\"{}\"><div data-dn=\"P:70\" data-da=\"{}\"><span data-dl=\"62\">Bundeseisenbahnvermögen </span><div data-dn=\"BR:71\" data-da=\"{}\"></div><span data-dl=\"63\">Der Präsident</span></div></div></div></div></div><span data-dl=\"64\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "BEBeamtAnO 1999",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1999-03-18",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1999, 943",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Allgemeine Anordnung über die Vertretung bei Klagen aus dem\nBeamtenverhältnis im Bereich des Bundeseisenbahnvermögens",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 7,
+      "text": "BEBeamtAnO 1999",
+      "sourceParentNode": "jurabk:18",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 8,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:19",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "Auf Grund des § 174 Abs. 3 des Bundesbeamtengesetzes in der Fassung der Bekanntmachung vom 27. Februar 1985 (BGBl. I S. 479), das zuletzt durch Artikel 6 des Bundesbesoldungs- und -versorgungsanpassungsgesetzes 1998 vom 6. August 1998 (BGBl. I S. 2026) geändert worden ist, ordne ich an:",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 11,
+      "text": "BEBeamtAnO 1999",
+      "sourceParentNode": "jurabk:26",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 12,
+      "text": "I.",
+      "sourceParentNode": "enbez:27",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "Zur gerichtlichen Vertretung des Bundeseisenbahnvermögens sind je innerhalb ihres Geschäftsbereiches die nachstehenden Behörden berufen: ",
+      "sourceParentNode": "P:31",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 52,
+      "text": " ",
+      "sourceParentNode": "P:31",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 53,
+      "text": "des Bundeseisenbahnvermögens. ",
+      "sourceParentNode": "P:31",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 54,
+      "text": "Dies gilt nicht für die Fälle, in denen dem Präsidenten oder der Hauptverwaltung des Bundeseisenbahnvermögens die erste Entscheidung zusteht. Ich behalte mir im Einzelfall die gerichtliche Vertretung des Bundeseisenbahnvermögens in den Fällen des Satzes 1 dieser Allgemeinen Anordnung vor.",
+      "sourceParentNode": "P:31",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 55,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 56,
+      "text": "BEBeamtAnO 1999",
+      "sourceParentNode": "jurabk:57",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 57,
+      "text": "II.",
+      "sourceParentNode": "enbez:58",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 58,
+      "text": "Diese Anordnung tritt mit Wirkung vom 1. April 1999 in Kraft.",
+      "sourceParentNode": "P:62",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 59,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 60,
+      "text": "BEBeamtAnO 1999",
+      "sourceParentNode": "jurabk:65",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 61,
+      "text": "Schlußformel",
+      "sourceParentNode": "enbez:66",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 62,
+      "text": "Bundeseisenbahnvermögen ",
+      "sourceParentNode": "P:70",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 63,
+      "text": "Der Präsident",
+      "sourceParentNode": "P:70",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 64,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "0459711ce25ad626fad0ae57d97b5cb4d9693aad4b46495292ad92da2468c49e",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-bebeamtano-1999-20120625145755-0459711ce25a.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "234c6a19298c23a6400adbd8f6cb34fe4aef5199f08c90f51b429ee4bb04d5a9",
+    "rawSourceXmlSha256": "0459711ce25ad626fad0ae57d97b5cb4d9693aad4b46495292ad92da2468c49e",
+    "sourceTreeSha256": "3acc84b939168b7443232c75b8fbaa71497190af424c650225ac760f563a637e",
+    "retainedLeafSequenceSha256": "a25ede0da4e48f7ce4e4169c1f1116f6df758a275f0f285ac496c2d374bbd26c",
+    "retainedTextSha256": "aebd269733cb874fd9d0d4e112e5c92d67032a832d39a8e1ab8cf5fc32a24c97",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch168-private-de-gii-bebeamtano-1999-20120625145755-0459711ce25a/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 12
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-bebeamtano-1999-20120625145755-0459711ce25a.html",
+    "httpStatus": 200,
+    "entitySha256": "111af03a2024773bb1a28c8b377a6c30d82b8e978414f923eadcf12ae8a10e96",
+    "originEquivalentSha256": "3f255a12526188ac2562e34b9364a552699f1462358fe12dad42ab66166f500c",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T01:02:38.749513+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

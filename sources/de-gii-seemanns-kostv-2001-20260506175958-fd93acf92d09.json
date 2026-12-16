@@ -1,0 +1,499 @@
+{
+  "document": {
+    "id": "de-gii-seemanns-kostv-2001-20260506175958-fd93acf92d09",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-03",
+    "documentLanguage": "de",
+    "title": "Kostenverordnung für Amtshandlungen der Seemannsämter",
+    "inventoryTitle": "Kostenverordnung für Amtshandlungen der Seemannsämter",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR425500001",
+    "sourceSlug": "seemanns_kostv_2001",
+    "revisionIdentifier": "BJNR425500001_20260506175958_fd93acf92d09",
+    "sourcePage": "https://www.gesetze-im-internet.de/seemanns_kostv_2001/",
+    "sourceData": "https://www.gesetze-im-internet.de/seemanns_kostv_2001/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "fd93acf92d0951e5cecd761ea220ed712e6eae2fa5aa01ee92ef2f869b58e49e",
+    "archiveSha256": "2455ac95348188378212947abc585fe839aace8d7b09fa9651cbdadb2cb5525c",
+    "retrievedAt": "2026-12-13T19:49:25.348603+00:00",
+    "scopeAsOf": "2026-12-13T19:49:25.348603+00:00",
+    "originalExecutionDate": "2001-12-21",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175958",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175958; retrieved 2026-12-13T19:49:25.348603+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "fd93acf92d0951e5cecd761ea220ed712e6eae2fa5aa01ee92ef2f869b58e49e",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only own officially promulgated legislative/ordinance/governmental order/decision/notice wording under UrhG section5(1) and factual identifiers. Official non-authentic portal XML snapshot; editorial prose, external documents, referenced private standards and all figures/tables/formulas excluded. Individual pre layouts source-bound separately. Execution/build/retrieval dates do not certify commencement or present force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T19:56:21.554921+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T19:56:22.398956+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/seemanns_kostv_2001/",
+        "sourceNode": 14,
+        "subtreeSha256": "2d0a6dea180a07254afa12713198e2cc51fe16e4e08b819d3eb96df9a998d180"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/6/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/seemanns_kostv_2001/",
+        "sourceNode": 45,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/10/children/1/children/0/children/0/children/0/children/1",
+        "scope": "Entire official kommentar subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: kommentar omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/seemanns_kostv_2001/",
+        "sourceNode": 64,
+        "subtreeSha256": "61a12d8b2228b4434ffff224564ddf7e098e59f0e54192b957c6cef609b39efc"
+      },
+      {
+        "type": "table",
+        "position": "/dokumente/children/10/children/1/children/0/children/0/children/0/children/3",
+        "scope": "Entire official table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: table omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/seemanns_kostv_2001/",
+        "sourceNode": 66,
+        "subtreeSha256": "9c13cde2a52a8d919f0a0e72012a89bc801f55ee3396f357046bbec289be1fd7"
+      }
+    ],
+    "textSha256": "95a09c111322ba90d9c4fb9be1c954c279e7d6df8bc1d4017a480f201938e970",
+    "characters": 1127,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "6897152f8bb630a511cd15429f07163bdeb73b52a854d8bc3629174ffcaeee23",
+      "sourceLeafSequenceSha256": "bea15ead5e1b24942d348fb5166c21b0673efb58ec111ab9392f38cd95eeb817",
+      "retainedLeafSequenceSha256": "620a4a0b872cf93e0e41437a25bcbbe215c1f335c24070688aa902e67bbb5e1c",
+      "sourceTreeSha256": "08f8ae3b912f620eba01c88c579d1b219952acbdad27088d828a50e6d9161080",
+      "textSha256": "95a09c111322ba90d9c4fb9be1c954c279e7d6df8bc1d4017a480f201938e970",
+      "characters": 1127,
+      "sourceLeafCount": 138,
+      "retainedLeafCount": 27,
+      "sourceNodeCount": 208,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 6,
+        "metadaten": 6,
+        "jurabk": 6,
+        "amtabk": 1,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 6,
+        "text": 6,
+        "Content": 7,
+        "P": 7,
+        "fussnoten": 2,
+        "BR": 4,
+        "pre": 1,
+        "enbez": 5,
+        "titel": 1,
+        "ABWFORMAT": 1,
+        "kommentar": 1,
+        "table": 1,
+        "tgroup": 1,
+        "colspec": 4,
+        "tbody": 1,
+        "row": 28,
+        "entry": 107
+      }
+    },
+    "localPath": "world-laws/de-gii-seemanns-kostv-2001-20260506175958-fd93acf92d09.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-seemanns-kostv-2001-20260506175958-fd93acf92d09.html",
+    "editionIntent": "new-law",
+    "norms": 6,
+    "projection": {
+      "retainedLeaves": 27,
+      "retainedNodes": 57,
+      "outermostOmissions": 4,
+      "sourceLeaves": 138,
+      "sourceNodes": 208
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "seemanns_kostv_2001",
+      "title": "Kostenverordnung für Amtshandlungen der Seemannsämter",
+      "sourceSha256": "fd93acf92d0951e5cecd761ea220ed712e6eae2fa5aa01ee92ef2f869b58e49e",
+      "kind": "ordinance",
+      "method": "Actual own form and official promulgation with source-bound operative evidence for every exception.",
+      "evidence": [
+        {
+          "sourceSlug": "seemanns_kostv_2001",
+          "sourceSha256": "fd93acf92d0951e5cecd761ea220ed712e6eae2fa5aa01ee92ef2f869b58e49e",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Kostenverordnung für Amtshandlungen der Seemannsämter",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "2001, 4255"
+            }
+          ],
+          "scope": "Own exact official law/ordinance/notice title and actual own official promulgation; absent body independently labelled without reconstruction."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "2001, 4255"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only own officially promulgated legislative/ordinance/governmental order/decision/notice wording under UrhG section5(1) and factual identifiers. Official non-authentic portal XML snapshot; editorial prose, external documents, referenced private standards and all figures/tables/formulas excluded. Individual pre layouts source-bound separately. Execution/build/retrieval dates do not certify commencement or present force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 862,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 739,
+    "retainedStatutoryBodySha256": "c60c64ec536e9fb82fbd1853afb9fc160f89bf63d89d0ca13c6b7f7f3aadcc23",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-seemanns-kostv-2001-20260506175958-fd93acf92d09.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 5,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "bc0a837f58ba03a2bdae9111a3abcee389f7fb33",
+  "sourceHtmlSha256": "07739a075de7561a78d228bf9a41c41d7e46dffa21da72d0d6d4b0125094544e",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Kostenverordnung für Amtshandlungen der Seemannsämter</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175958; retrieved 2026-12-13T19:49:25.348603+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/seemanns_kostv_2001/\">Official source</a></dd><dt>Edition</dt><dd>BJNR425500001_20260506175958_fd93acf92d09</dd><dt>XML build date</dt><dd>20260506175958</dd><dt>Retrieved</dt><dd>2026-12-13T19:49:25.348603+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2001-12-21</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>fd93acf92d0951e5cecd761ea220ed712e6eae2fa5aa01ee92ef2f869b58e49e</dd><dt>Retained text SHA-256</dt><dd>95a09c111322ba90d9c4fb9be1c954c279e7d6df8bc1d4017a480f201938e970</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">SeemannsÄKostV 2001</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">SeemannsÄKostV 2001</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2001-12-21</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2001, 4255</span></div></div><div data-dn=\"langue:9\" data-da=\"{}\"><span data-dl=\"5\">Kostenverordnung für Amtshandlungen der Seemannsämter</span></div></div><div data-dn=\"textdaten:10\" data-da=\"{}\"><div data-dn=\"text:11\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:12\" data-da=\"{}\"><div data-dn=\"P:13\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"14\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/seemanns_kostv_2001/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:21\" data-da=\"{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000100305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000100305&quot;}</small><div data-dn=\"metadaten:22\" data-da=\"{}\"><div data-dn=\"jurabk:23\" data-da=\"{}\"><span data-dl=\"10\">SeemannsÄKostV 2001</span></div><div data-dn=\"enbez:24\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:25\" data-da=\"{}\"><div data-dn=\"text:26\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:27\" data-da=\"{}\"><div data-dn=\"P:28\" data-da=\"{}\"><span data-dl=\"12\">Auf Grund des § 143a Abs. 2 des Seemannsgesetzes in der im Bundesgesetzblatt Teil III, Gliederungsnummer 9513-1, veröffentlichten bereinigten Fassung, der durch Artikel 26 des Gesetzes vom 23. Juni 1970 (BGBl. I S. 805) eingefügt und zuletzt durch Artikel 279 der Verordnung vom 29. Oktober 2001 (BGBl. I S. 2785) geändert worden ist, in Verbindung mit dem 2. Abschnitt des Verwaltungskostengesetzes vom 23. Juni 1970 (BGBl. I S. 821), verordnen das Bundesministerium für Verkehr, Bau- und Wohnungswesen und das Bundesministerium für Arbeit und Sozialordnung im Einvernehmen mit dem Bundesministerium der Finanzen:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:29\" data-da=\"{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000200305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000200305&quot;}</small><div data-dn=\"metadaten:30\" data-da=\"{}\"><div data-dn=\"jurabk:31\" data-da=\"{}\"><span data-dl=\"14\">SeemannsÄKostV 2001</span></div><div data-dn=\"enbez:32\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div></div><div data-dn=\"textdaten:33\" data-da=\"{}\"><div data-dn=\"text:34\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:35\" data-da=\"{}\"><div data-dn=\"P:36\" data-da=\"{}\"><span data-dl=\"16\">Die Seemannsämter erheben für Amtshandlungen auf dem Gebiet des Seemannsrechts Gebühren nach der Anlage zu dieser Verordnung. Neben den Gebühren werden Auslagen erhoben.</span></div></div></div></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:37\" data-da=\"{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000300305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000300305&quot;}</small><div data-dn=\"metadaten:38\" data-da=\"{}\"><div data-dn=\"jurabk:39\" data-da=\"{}\"><span data-dl=\"18\">SeemannsÄKostV 2001</span></div><div data-dn=\"enbez:40\" data-da=\"{}\"><span data-dl=\"19\">§ 2</span></div></div><div data-dn=\"textdaten:41\" data-da=\"{}\"><div data-dn=\"text:42\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:43\" data-da=\"{}\"><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"20\">Diese Verordnung tritt am 1. Januar 2002 in Kraft.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"45\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/seemanns_kostv_2001/\">Official source</a></aside></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:46\" data-da=\"{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000400305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000400305&quot;}</small><div data-dn=\"metadaten:47\" data-da=\"{}\"><div data-dn=\"jurabk:48\" data-da=\"{}\"><span data-dl=\"22\">SeemannsÄKostV 2001</span></div><div data-dn=\"enbez:49\" data-da=\"{}\"><span data-dl=\"23\">Schlussformel</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"24\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"25\">&#10;</span><div data-dn=\"norm:54\" data-da=\"{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000500305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000500305&quot;}</small><div data-dn=\"metadaten:55\" data-da=\"{}\"><div data-dn=\"jurabk:56\" data-da=\"{}\"><span data-dl=\"26\">SeemannsÄKostV 2001</span></div><div data-dn=\"enbez:57\" data-da=\"{}\"><span data-dl=\"27\">Anlage</span></div><div data-dn=\"titel:58\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"28\">(zu § 1)</span></div></div><div data-dn=\"textdaten:59\" data-da=\"{}\"><div data-dn=\"text:60\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:61\" data-da=\"{}\"><div data-dn=\"P:62\" data-da=\"{}\"><div data-dn=\"ABWFORMAT:63\" data-da=\"{&quot;typ&quot;:&quot;A&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;A&quot;}</small></div><aside class=\"de-omission\" data-omitted-node=\"64\"><strong>Portal omission — kommentar</strong><span class=\"de-source-path\">/dokumente/children/10/children/1/children/0/children/0/children/0/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/seemanns_kostv_2001/\">Official source</a></aside><div data-dn=\"BR:65\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"66\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/10/children/1/children/0/children/0/children/0/children/3</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/seemanns_kostv_2001/\">Official source</a></aside></div></div></div></div></div><span data-dl=\"137\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">SeemannsÄKostV 2001</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">SeemannsÄKostV 2001</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2001-12-21</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2001, 4255</span></div></div><div data-dn=\"langue:9\" data-da=\"{}\"><span data-dl=\"5\">Kostenverordnung für Amtshandlungen der Seemannsämter</span></div></div><div data-dn=\"textdaten:10\" data-da=\"{}\"><div data-dn=\"text:11\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:12\" data-da=\"{}\"><div data-dn=\"P:13\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"14\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/seemanns_kostv_2001/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:21\" data-da=\"{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000100305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000100305&quot;}</small><div data-dn=\"metadaten:22\" data-da=\"{}\"><div data-dn=\"jurabk:23\" data-da=\"{}\"><span data-dl=\"10\">SeemannsÄKostV 2001</span></div><div data-dn=\"enbez:24\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:25\" data-da=\"{}\"><div data-dn=\"text:26\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:27\" data-da=\"{}\"><div data-dn=\"P:28\" data-da=\"{}\"><span data-dl=\"12\">Auf Grund des § 143a Abs. 2 des Seemannsgesetzes in der im Bundesgesetzblatt Teil III, Gliederungsnummer 9513-1, veröffentlichten bereinigten Fassung, der durch Artikel 26 des Gesetzes vom 23. Juni 1970 (BGBl. I S. 805) eingefügt und zuletzt durch Artikel 279 der Verordnung vom 29. Oktober 2001 (BGBl. I S. 2785) geändert worden ist, in Verbindung mit dem 2. Abschnitt des Verwaltungskostengesetzes vom 23. Juni 1970 (BGBl. I S. 821), verordnen das Bundesministerium für Verkehr, Bau- und Wohnungswesen und das Bundesministerium für Arbeit und Sozialordnung im Einvernehmen mit dem Bundesministerium der Finanzen:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:29\" data-da=\"{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000200305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000200305&quot;}</small><div data-dn=\"metadaten:30\" data-da=\"{}\"><div data-dn=\"jurabk:31\" data-da=\"{}\"><span data-dl=\"14\">SeemannsÄKostV 2001</span></div><div data-dn=\"enbez:32\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div></div><div data-dn=\"textdaten:33\" data-da=\"{}\"><div data-dn=\"text:34\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:35\" data-da=\"{}\"><div data-dn=\"P:36\" data-da=\"{}\"><span data-dl=\"16\">Die Seemannsämter erheben für Amtshandlungen auf dem Gebiet des Seemannsrechts Gebühren nach der Anlage zu dieser Verordnung. Neben den Gebühren werden Auslagen erhoben.</span></div></div></div></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:37\" data-da=\"{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000300305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000300305&quot;}</small><div data-dn=\"metadaten:38\" data-da=\"{}\"><div data-dn=\"jurabk:39\" data-da=\"{}\"><span data-dl=\"18\">SeemannsÄKostV 2001</span></div><div data-dn=\"enbez:40\" data-da=\"{}\"><span data-dl=\"19\">§ 2</span></div></div><div data-dn=\"textdaten:41\" data-da=\"{}\"><div data-dn=\"text:42\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:43\" data-da=\"{}\"><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"20\">Diese Verordnung tritt am 1. Januar 2002 in Kraft.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"45\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/seemanns_kostv_2001/\">Official source</a></aside></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:46\" data-da=\"{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000400305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000400305&quot;}</small><div data-dn=\"metadaten:47\" data-da=\"{}\"><div data-dn=\"jurabk:48\" data-da=\"{}\"><span data-dl=\"22\">SeemannsÄKostV 2001</span></div><div data-dn=\"enbez:49\" data-da=\"{}\"><span data-dl=\"23\">Schlussformel</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"24\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"25\">&#10;</span><div data-dn=\"norm:54\" data-da=\"{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000500305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000500305&quot;}</small><div data-dn=\"metadaten:55\" data-da=\"{}\"><div data-dn=\"jurabk:56\" data-da=\"{}\"><span data-dl=\"26\">SeemannsÄKostV 2001</span></div><div data-dn=\"enbez:57\" data-da=\"{}\"><span data-dl=\"27\">Anlage</span></div><div data-dn=\"titel:58\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"28\">(zu § 1)</span></div></div><div data-dn=\"textdaten:59\" data-da=\"{}\"><div data-dn=\"text:60\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:61\" data-da=\"{}\"><div data-dn=\"P:62\" data-da=\"{}\"><div data-dn=\"ABWFORMAT:63\" data-da=\"{&quot;typ&quot;:&quot;A&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;A&quot;}</small></div><aside class=\"de-omission\" data-omitted-node=\"64\"><strong>Portal omission — kommentar</strong><span class=\"de-source-path\">/dokumente/children/10/children/1/children/0/children/0/children/0/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/seemanns_kostv_2001/\">Official source</a></aside><div data-dn=\"BR:65\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"66\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/10/children/1/children/0/children/0/children/0/children/3</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/seemanns_kostv_2001/\">Official source</a></aside></div></div></div></div></div><span data-dl=\"137\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">SeemannsÄKostV 2001</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">SeemannsÄKostV 2001</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2001-12-21</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2001, 4255</span></div></div><div data-dn=\"langue:9\" data-da=\"{}\"><span data-dl=\"5\">Kostenverordnung für Amtshandlungen der Seemannsämter</span></div></div><div data-dn=\"textdaten:10\" data-da=\"{}\"><div data-dn=\"text:11\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:12\" data-da=\"{}\"><div data-dn=\"P:13\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"14\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/seemanns_kostv_2001/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:21\" data-da=\"{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000100305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000100305&quot;}</small><div data-dn=\"metadaten:22\" data-da=\"{}\"><div data-dn=\"jurabk:23\" data-da=\"{}\"><span data-dl=\"10\">SeemannsÄKostV 2001</span></div><div data-dn=\"enbez:24\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:25\" data-da=\"{}\"><div data-dn=\"text:26\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:27\" data-da=\"{}\"><div data-dn=\"P:28\" data-da=\"{}\"><span data-dl=\"12\">Auf Grund des § 143a Abs. 2 des Seemannsgesetzes in der im Bundesgesetzblatt Teil III, Gliederungsnummer 9513-1, veröffentlichten bereinigten Fassung, der durch Artikel 26 des Gesetzes vom 23. Juni 1970 (BGBl. I S. 805) eingefügt und zuletzt durch Artikel 279 der Verordnung vom 29. Oktober 2001 (BGBl. I S. 2785) geändert worden ist, in Verbindung mit dem 2. Abschnitt des Verwaltungskostengesetzes vom 23. Juni 1970 (BGBl. I S. 821), verordnen das Bundesministerium für Verkehr, Bau- und Wohnungswesen und das Bundesministerium für Arbeit und Sozialordnung im Einvernehmen mit dem Bundesministerium der Finanzen:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:29\" data-da=\"{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000200305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000200305&quot;}</small><div data-dn=\"metadaten:30\" data-da=\"{}\"><div data-dn=\"jurabk:31\" data-da=\"{}\"><span data-dl=\"14\">SeemannsÄKostV 2001</span></div><div data-dn=\"enbez:32\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div></div><div data-dn=\"textdaten:33\" data-da=\"{}\"><div data-dn=\"text:34\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:35\" data-da=\"{}\"><div data-dn=\"P:36\" data-da=\"{}\"><span data-dl=\"16\">Die Seemannsämter erheben für Amtshandlungen auf dem Gebiet des Seemannsrechts Gebühren nach der Anlage zu dieser Verordnung. Neben den Gebühren werden Auslagen erhoben.</span></div></div></div></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:37\" data-da=\"{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000300305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000300305&quot;}</small><div data-dn=\"metadaten:38\" data-da=\"{}\"><div data-dn=\"jurabk:39\" data-da=\"{}\"><span data-dl=\"18\">SeemannsÄKostV 2001</span></div><div data-dn=\"enbez:40\" data-da=\"{}\"><span data-dl=\"19\">§ 2</span></div></div><div data-dn=\"textdaten:41\" data-da=\"{}\"><div data-dn=\"text:42\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:43\" data-da=\"{}\"><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"20\">Diese Verordnung tritt am 1. Januar 2002 in Kraft.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"45\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/seemanns_kostv_2001/\">Official source</a></aside></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:46\" data-da=\"{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000400305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000400305&quot;}</small><div data-dn=\"metadaten:47\" data-da=\"{}\"><div data-dn=\"jurabk:48\" data-da=\"{}\"><span data-dl=\"22\">SeemannsÄKostV 2001</span></div><div data-dn=\"enbez:49\" data-da=\"{}\"><span data-dl=\"23\">Schlussformel</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"24\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"25\">&#10;</span><div data-dn=\"norm:54\" data-da=\"{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000500305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175958&quot;,&quot;doknr&quot;:&quot;BJNR425500001BJNE000500305&quot;}</small><div data-dn=\"metadaten:55\" data-da=\"{}\"><div data-dn=\"jurabk:56\" data-da=\"{}\"><span data-dl=\"26\">SeemannsÄKostV 2001</span></div><div data-dn=\"enbez:57\" data-da=\"{}\"><span data-dl=\"27\">Anlage</span></div><div data-dn=\"titel:58\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"28\">(zu § 1)</span></div></div><div data-dn=\"textdaten:59\" data-da=\"{}\"><div data-dn=\"text:60\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:61\" data-da=\"{}\"><div data-dn=\"P:62\" data-da=\"{}\"><div data-dn=\"ABWFORMAT:63\" data-da=\"{&quot;typ&quot;:&quot;A&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;A&quot;}</small></div><aside class=\"de-omission\" data-omitted-node=\"64\"><strong>Portal omission — kommentar</strong><span class=\"de-source-path\">/dokumente/children/10/children/1/children/0/children/0/children/0/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/seemanns_kostv_2001/\">Official source</a></aside><div data-dn=\"BR:65\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"66\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/10/children/1/children/0/children/0/children/0/children/3</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/seemanns_kostv_2001/\">Official source</a></aside></div></div></div></div></div><span data-dl=\"137\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "SeemannsÄKostV 2001",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "SeemannsÄKostV 2001",
+      "sourceParentNode": "amtabk:4",
+      "sourceParentTag": "amtabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "2001-12-21",
+      "sourceParentNode": "ausfertigung-datum:5",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:7",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "2001, 4255",
+      "sourceParentNode": "zitstelle:8",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 5,
+      "text": "Kostenverordnung für Amtshandlungen der Seemannsämter",
+      "sourceParentNode": "langue:9",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 10,
+      "text": "SeemannsÄKostV 2001",
+      "sourceParentNode": "jurabk:23",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 11,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:24",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "Auf Grund des § 143a Abs. 2 des Seemannsgesetzes in der im Bundesgesetzblatt Teil III, Gliederungsnummer 9513-1, veröffentlichten bereinigten Fassung, der durch Artikel 26 des Gesetzes vom 23. Juni 1970 (BGBl. I S. 805) eingefügt und zuletzt durch Artikel 279 der Verordnung vom 29. Oktober 2001 (BGBl. I S. 2785) geändert worden ist, in Verbindung mit dem 2. Abschnitt des Verwaltungskostengesetzes vom 23. Juni 1970 (BGBl. I S. 821), verordnen das Bundesministerium für Verkehr, Bau- und Wohnungswesen und das Bundesministerium für Arbeit und Sozialordnung im Einvernehmen mit dem Bundesministerium der Finanzen:",
+      "sourceParentNode": "P:28",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 14,
+      "text": "SeemannsÄKostV 2001",
+      "sourceParentNode": "jurabk:31",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 15,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:32",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "Die Seemannsämter erheben für Amtshandlungen auf dem Gebiet des Seemannsrechts Gebühren nach der Anlage zu dieser Verordnung. Neben den Gebühren werden Auslagen erhoben.",
+      "sourceParentNode": "P:36",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 18,
+      "text": "SeemannsÄKostV 2001",
+      "sourceParentNode": "jurabk:39",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 19,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:40",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "Diese Verordnung tritt am 1. Januar 2002 in Kraft.",
+      "sourceParentNode": "P:44",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 22,
+      "text": "SeemannsÄKostV 2001",
+      "sourceParentNode": "jurabk:48",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 23,
+      "text": "Schlussformel",
+      "sourceParentNode": "enbez:49",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "Der Bundesrat hat zugestimmt.",
+      "sourceParentNode": "P:53",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 26,
+      "text": "SeemannsÄKostV 2001",
+      "sourceParentNode": "jurabk:56",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 27,
+      "text": "Anlage",
+      "sourceParentNode": "enbez:57",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 28,
+      "text": "(zu § 1)",
+      "sourceParentNode": "titel:58",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 137,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "fd93acf92d0951e5cecd761ea220ed712e6eae2fa5aa01ee92ef2f869b58e49e",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated legislative/ordinance/governmental order/decision/notice wording under UrhG section5(1) and factual identifiers. Official non-authentic portal XML snapshot; editorial prose, external documents, referenced private standards and all figures/tables/formulas excluded. Individual pre layouts source-bound separately. Execution/build/retrieval dates do not certify commencement or present force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T19:56:21.554921+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T19:56:22.398956+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-seemanns-kostv-2001-20260506175958-fd93acf92d09.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "6897152f8bb630a511cd15429f07163bdeb73b52a854d8bc3629174ffcaeee23",
+    "rawSourceXmlSha256": "fd93acf92d0951e5cecd761ea220ed712e6eae2fa5aa01ee92ef2f869b58e49e",
+    "sourceTreeSha256": "08f8ae3b912f620eba01c88c579d1b219952acbdad27088d828a50e6d9161080",
+    "retainedLeafSequenceSha256": "620a4a0b872cf93e0e41437a25bcbbe215c1f335c24070688aa902e67bbb5e1c",
+    "retainedTextSha256": "95a09c111322ba90d9c4fb9be1c954c279e7d6df8bc1d4017a480f201938e970",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch168-private-de-gii-seemanns-kostv-2001-20260506175958-fd93acf92d09/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 11
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-seemanns-kostv-2001-20260506175958-fd93acf92d09.html",
+    "httpStatus": 200,
+    "entitySha256": "de01bf4980d2c8c0918bd8bca84a1a643a402c13f2a612039c81c94ac5d2dde6",
+    "originEquivalentSha256": "07739a075de7561a78d228bf9a41c41d7e46dffa21da72d0d6d4b0125094544e",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T01:03:00.886374+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

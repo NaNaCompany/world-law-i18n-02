@@ -1,0 +1,163 @@
+{
+  "sourceId": "de-gii-vafreistv-20260506174802-c484ee85b99f",
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "bc3f064ad3476eba29597fd7449e49112af6f532",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-vafreistv-20260506174802-c484ee85b99f.html",
+  "sourceHtmlSha256": "431d7e92867d55e721a1a27e981db7bfc319906d555eff367164323aa04cb298",
+  "sourceSha256": "c484ee85b99f92a4707f12e1a21e2dd7d59cf625bd13b1bd0e289ef2ef4ab599",
+  "sourceTextSha256": "d14c26aba9e53852cb2c1ce91ef961964c3c940c337fe5d0742b1947315e6882",
+  "sourceLanguage": "de",
+  "targetLanguage": "pt",
+  "revisionIdentifier": "BJNR005290988_20260506174802_c484ee85b99f",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506174802; retrieved 2026-12-13T21:10:38.859683+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1988-04-16",
+  "sourceXmlBuildDate": "20260506174802",
+  "sourceRetrievalAt": "2026-12-13T21:10:38.859683+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "c484ee85b99f92a4707f12e1a21e2dd7d59cf625bd13b1bd0e289ef2ef4ab599",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated law,ordinance,governmental decree/decision/notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation; source execution/build/retrieval facts do not certify commencement or present force. Editorial annotations,external files,referenced private standards,figures,tables,formulas and individually reviewed compound pre layouts excluded with source-position notices.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T21:12:24.154604+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T21:12:25.004494+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-vafreistv-20260506174802-c484ee85b99f.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "6928b9683aac0d3f753853009e057a947a95f2759e4be50ec358d8e4fe4ddd4b",
+  "sourceLeafCount": 26,
+  "translatedLeafCount": 26,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-16T01:39:56.335625+00:00",
+  "verifiedAt": "2026-12-16T02:48:04.773492+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 26,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 6,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 6,
+      "en": 6,
+      "ja": 6,
+      "zh": 6,
+      "es": 6,
+      "fr": 6,
+      "ru": 6,
+      "pt": 6
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "preservedAlreadyTargetLanguageFragmentCounts": {
+      "ko": 0,
+      "en": 0,
+      "ja": 0,
+      "zh": 0,
+      "es": 0,
+      "fr": 0,
+      "ru": 0,
+      "pt": 0
+    },
+    "sourceStructuralMarkersNotLexicalTranslation": 0,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "preservedStandaloneNumericAmountFragmentsNotLexicalTranslation": 0,
+    "preservedOfficialAbbreviationFragmentsNotLexicalTranslation": 0,
+    "translatedStructuralLabelsNotLexicalTranslation": 5,
+    "actualPrivateDraftVerificationAt": "2026-12-16T01:39:50.041468+00:00",
+    "actualFinalTextDraftWrittenAt": "2026-12-16T01:20:50.742266+00:00",
+    "actualIndividualSourceDraftVerifiedAt": "2026-12-16T01:22:32.864355+00:00",
+    "preservedExactSourceClassificationCodeCount": 0,
+    "preservedOfficialDesignationLiteralFragmentsNotNewWording": 0,
+    "reviewScope": "Complete actual retained text of24 independently recaptured immutable published German instruments in exactly eight non-German language families. Every source structure, original numbering, omission boundary, official source/reuse attribution and version/date distinction remains bound. Actual model review is machine-unreviewed, not human legal review or current-force certification. Excluded amount tables, external instruments, treaty text, medal designs, private contracts, personnel or social-insurance data are not reconstructed. Source punctuation, standalone paragraph and Roman-only labels are preserved and excluded from translated-word counts. Exact embedded corporate identity and classification references remain literal inside otherwise translated clauses, without being counted as new identifiers or permitting generic source copying. Two source-bound multi-leaf clauses retain their original node sequence and per-leaf numeric references; their collective target grammar has been reviewed. Original mark graphics and routing tables remain omitted. All individual source-specific legal-scope reviews below were executed before assembly.\n\nDistinct2021and2022publishedinstruments;GHGallowanceinclusionreducesnotincreasesrates;11(2)enablingversus11(1)nos1through3operative;FinanceAGREEMENTwithEnvironmentNatureNuclearSafety,TransportDigitalInfrastructure,EconomyEnergy,notconsultation;originalomittedrate/destinationcontentsremainunfilled;1Januaryofeachrespectiveyear,notcurrentrates.\n\nSoldier:retiredBECAUSEacceptanceofelectiontoMUNICIPALrepresentativebody;reappointmentrequestMUSTgrantedIFstillqualified,notdiscretion;fixed-termserviceONLYifcommittedperiodNOTYETexpired;publicserviceBundestagAct3(2)/(3)mutatismutandis;Art1missingellipsisunchanged,ONLYArt2nextdaydate. Housing:oldfavourablecompetentdecisionsandacquiredclaimsunderFirst38to40/Second25and76to81remainANDmustbasefurtherdecisionsFORsameDWELLINGSinpersonsFAVOUR;conditionalBerlinINCLUDED,SaarlandEXCLUDED;missingArt1/2deletionmarkersnotreconstructed,norepealdateinvented.\n\nDistinct2017reductionand2016settingheadingswithBOTHoperativebodyreductions;GHGallowanceinclusionreducesnotincreasesrates;11(2)enablingversus11(1)nos1through3operative;FinanceAGREEMENTwithEnvironmentNatureBuildingReactorSafety,TransportDigitalInfrastructure,EconomyEnergy,notconsultation;originalomittedrate/destinationcontentsremainunfilled;1Januaryofeachrespectiveyear,notcurrentrates.\n\nFederalGOVERNMENTordinanceandBundesratCONSENT;year-specificgeneralversusminerspensionrates2012=19,6/26,0;2018=18,6/24,7;2015=18,7/24,8;percentNOTpercentagepoints,nocurrentratesoremployer/employeesplitinferred.2015originalsplitbody17/18retainedwithconsecutivecontext,no mergingnodes.160no1/158paras1through3authorityandthree2004/2006amendmentreferencesunaltered;sixthbookwrittenordinal;each1Januaryofownyear.\n\nMalta4(2)3ANNOUNCESofficialMILKguaranteemarkofstateMilkMarketingAuthority/annex1andGOLDANDSILVERarticlesinspection-guaranteemarks/annex2,notregistrationBAN/generallicence;prior18May1972notice,separate1968version/1970amendment;originalgraphicsabsentnotreconstructed,XXXX/a/bmarkersboundexact. JubileeONLYwhileSTATUS-LAWpostPresidentBorderGuardPresidiumNOTYETestablished,THISorderREPRESENTATIONpowerassignedPresidentstocivilservantsENTRUSTEDwithHEADingpresidia,notappointments/allpowers/currentFederalPolice;1990underlyingversion/1963implementingorder+twoNovdates/1Apr1992entry;missingIunchanged.\n\nONLYIFundertakingtariffPROVIDESgroupBpublicauthorities,statisticsclassificationMUSTextendfromCALENDAR1968andrecordgroupoverview;notrequireallinsurerstoCREATEpricinggroup/notactualprivatetariffsorpolicydata. EnablingVIII(2)/Annex1(7(6))versusoperativeIII1/Annex1(7(6)),overviewAnnex2(10(2));fiveinlineleaves13to17fixedparentsandperleafnumericreferences,predicate/nominalgrammarcollectivelyrenderedwithoutnewmarkup/numbermovement. HistoricalInsuranceANDbuilding-savingssupervisorPresidentnotmodernBaFin;20Novordinance/1DecGaz225both1967/nextdayentry.\n\nAustriaadministrative/judicialassistanceTREATYconsentAct,notactualcompletedratification;Bonn31May1988signing;2(1)S3/9/10(1)S3tasksbyLANDgovernmentsDESIGNATEDbodies;BerlinIFLanddeterminesapplication;domesticACTnextdayentryversusTREATY20(2)datedistinctandMUSTannounced,nodateinvented/notreatytextreconstruction. SeparateinsuranceordinanceEXEMPTSexactRhinelandWestphaliachurchfundANDGermanDiocesesAssociationchurchfundONLY;1(2)S3added1986toversion1983,FourteenthamendingActwrittenordinal/Berlin14+Art4,1May1988,FinanceMinister.\n\nTransportHISTORICAL0,187DMperPASSENGER-kilometre,notvehicle-km/fare/pertrip/EUR;45a(5)S3authorityversusS1AND2companies;9240-1classificationliteralandIIIpartpreserved;witheffectFROM1Jan1989,ministerTransport/Bundesratconsent. DebtTASKSnotownershiptoexactGmbHINNAMEofFederationANDspecialfunds;FinanceMAYtemporarilyperformSOMEORALLitselfORtransfertoownportfolioauthorityORthirdpartyIFOTHERWISElawfulANDappropriateperformanceCANNOTensured;notunconditional/mandatory/generalpowers;1Aug2006separate12Julyenabling.\n\nHighFORESTvaluationnotmountainaltitude;1January1964valuationreference,10December1965enablingversion,27July1967otherordinance/annex2distinct;amounttableomittedandnotreconstructed;DeutscheMarkamountsCONTINUEafter31December2001ONLYasCALCULATIONquantities,notcurrentlegalcurrency/newpayment/EURconversion;FederalGovernmentwithBundesratconsent;nextdayentry.\n\nFilmstatistics:STRICTLYBELOWDM150.000annualTURNOVER,notprofit/notEURconversion;first3and6exemptionforrentalORdistributionORexhibition;second5ONLYexhibitorsandONLYtotalturnover/ticketturnover,notfullstatisticalexemption;1October1982. Training:cancelOCCUPATIONrecognitionmaleandfemaleglovemaker,notbanworkorrevokeindividualqualifications;previouslytrainedORalreadytrainingATentryANDcontinuingunder25(4),TRAININGSTATUSonly;EconomyTechnologyAGREEMENTEducationResearch;nextdayentry.\n\nHistoricalcalculationofPROSECUTIONlimitationforfeloniesPUNISHABLEwithlifeimprisonment,notallcrimesoractuallysentencedpersons;8May1945through31December1949EXCLUDED,SUSPENDEDnotinterrupt/restart;para1doesNOTapplytoactswheresuchprosecutionALREADYtimebarredatcommencement,noautomaticrevival;1956occupationlaw5(1)inapplicableONLYinsofaras1suspension;Berlin13(1)condition;nextdayentry,nocurrentlegaleffectcertification.\n\nPaperfilesONLYCartelOffice/MaterialsResearchTestingInstitute/EconomicAffairsExportControlOffice;MAYcreateTHROUGH31Dec2026inclusive,OTHERStransmittedelectronicfilesthroughsamedateinclusiveMAYkeepORcontinuepaper;versionFROM1Jan2026,expiryEND31Dec2026,nextdayentry,notpostexpirypermission. HistoricalBORDERGUARDdiscipline,no3superiorsUPTOoneQUARTER/no4UPTOoneFIFTHofLEGALMAXIMUMnotMONTHLYsalary;not166defenceoneeighthsalary;retiredCIVILservantdisciplinarypowerssupremeauthoritytoPREretirementinitiatingagency;30March1999;originalRomanI/II/IIIseparatelypreserved.\n\nFourteenexactcity/directorateidentitiesinTITLEonly;FinanceCONSULTATIONnotagreementwithLANDsupremefinanceauthorities;8(4)CUSTOMSandEXCISEversus8(5)FEDERALPROPERTY;actualroutingTABLESomittedatpositions,notinferredfromtitle/priorBremen-Hamburgcase;presidentsPROPERTYALLOCATION1(1)no2/(2)to(4)jurisdictionUNAFFECTED,1994version/1Aug1998entrydistinct. BondEIGHTHord21(2)+76(3)FedGovernmentNOBundesratconsentclaim;21(1)S1REGISTRATIONperiodONLYtypeslistedATentryinregister/1(1)annexsupplementedFIRSTord21Feb1953section1;extendedBYONEYEARnotfixeddate/maturity/payment/notSEVENTHreference-dateord;3inlineleaves16/17/18joincoherentlyandnumbersstayperleaf;Berlin14+78/nextday."
+  },
+  "sourceOmissionCount": 1,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {},
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "6": "structural-whitespace",
+    "7": "source-identifier",
+    "10": "structural-whitespace",
+    "11": "source-identifier",
+    "14": "structural-whitespace",
+    "15": "source-identifier",
+    "18": "structural-whitespace",
+    "19": "source-identifier",
+    "22": "structural-whitespace",
+    "23": "source-identifier",
+    "26": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 11,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "Omissão do original",
+    "types": {
+      "fussnoten": "Notas editoriais",
+      "kommentar": "Notas editoriais",
+      "preformatted table": "Tabela ASCII ou formulário em caixa com várias células"
+    },
+    "body": "A parte original aqui identificada é omitida na íntegra, incluindo o seu texto. O texto original adjacente fora dessa parte é conservado. Este aviso não faz parte do texto normativo.",
+    "officialSourceLabel": "Original oficial"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-02/pt/de-gii-vafreistv-20260506174802-c484ee85b99f.html",
+  "html": "pt/de-gii-vafreistv-20260506174802-c484ee85b99f.html",
+  "sourceBoundNewShardNonlexicalLeaves": {},
+  "sourceBoundNewShardScopeChecks": {
+    "editionDateFields": 3,
+    "actualTranslatedLexicalLeafOccurrences": 6,
+    "sourceLeafNumericReferenceMultisets": 26,
+    "sourceBoundDetailedAuthorityDateQuantityAndReferenceChecks": 1,
+    "exactStructuralClassificationCodeOccurrences": 0,
+    "preservedOfficialDesignationLiteralOccurrencesNotNewWording": 0,
+    "preservedGeographicalNameOccurrencesNotNewWording": 0,
+    "sourceBoundLegalMeaningChecks": 1,
+    "preservedTerritorialProperNamesNotNewlyTranslated": 0,
+    "sourceBoundNonlexicalPreservationOccurrences": 0
+  },
+  "actualTranslatedLexicalLeafCount": 6,
+  "htmlSha256": "7328450683334a47f63ef0f2251e6f72898b8d5d9bf0eeb79253cf8003470182"
+}

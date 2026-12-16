@@ -1,0 +1,446 @@
+{
+  "document": {
+    "id": "de-gii-wozsenkv-1986-20260506174957-db4eb868f4dc",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-03",
+    "documentLanguage": "de",
+    "title": "Wohnungsfürsorge-Zinssenkungsverordnung 1986",
+    "inventoryTitle": "Wohnungsfürsorge-Zinssenkungsverordnung 1986",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR017270986",
+    "sourceSlug": "wozsenkv_1986",
+    "revisionIdentifier": "BJNR017270986_20260506174957_db4eb868f4dc",
+    "sourcePage": "https://www.gesetze-im-internet.de/wozsenkv_1986/",
+    "sourceData": "https://www.gesetze-im-internet.de/wozsenkv_1986/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "db4eb868f4dceae50152c1d48ca989e7ad2334b902e1fdb7e361fdb2b25802ec",
+    "archiveSha256": "257170f2393c8ed9647d1756c5f28da375dd191b7d8226a42104bc962020057d",
+    "retrievedAt": "2026-12-13T22:57:06.901218+00:00",
+    "scopeAsOf": "2026-12-13T22:57:06.901218+00:00",
+    "originalExecutionDate": "1986-10-30",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506174957",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506174957; retrieved 2026-12-13T22:57:06.901218+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "db4eb868f4dceae50152c1d48ca989e7ad2334b902e1fdb7e361fdb2b25802ec",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only own officially promulgated governmental law,ordinance,decree,decision/notice and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation. Execution,signature,governmental consent,source XML build/retrieval and commencement are distinct facts;present force not certified. Editorial annotations,external files,referenced private standards,figures,tables,formulas and reviewed compound pre layouts excluded at their source positions.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T22:57:43.157342+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T22:57:43.993160+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/wozsenkv_1986/",
+        "sourceNode": 13,
+        "subtreeSha256": "3ff8c9431926728c825fa94233cf1343f570e4947275c351ea38671a9182967f"
+      }
+    ],
+    "textSha256": "e479e008545bc5964dd6818b2b531c469dc69e9c383a929e9bd2bf71a6f05f65",
+    "characters": 1046,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "5fcfccbc8e49b5db3c1708f714c44b640a46bf66aadd7e3c34b02ca0e61cc0ec",
+      "sourceLeafSequenceSha256": "445a7233dcafb58d559dc9571241b7a7d665cc1f6a06fc6b05d50368fd45c99e",
+      "retainedLeafSequenceSha256": "e7b0079c554de4cf152d112f05eee4f47264346246825651897d33988420f520",
+      "sourceTreeSha256": "0e248828d2184b21a03af6f30cff70dc15ac8b1e177af4a44345c68742270ba0",
+      "textSha256": "e479e008545bc5964dd6818b2b531c469dc69e9c383a929e9bd2bf71a6f05f65",
+      "characters": 1046,
+      "sourceLeafCount": 26,
+      "retainedLeafCount": 25,
+      "sourceNodeCount": 51,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 5,
+        "text": 5,
+        "Content": 6,
+        "P": 6,
+        "fussnoten": 1,
+        "enbez": 4,
+        "titel": 3
+      }
+    },
+    "localPath": "world-laws/de-gii-wozsenkv-1986-20260506174957-db4eb868f4dc.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-wozsenkv-1986-20260506174957-db4eb868f4dc.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 25,
+      "retainedNodes": 48,
+      "outermostOmissions": 1,
+      "sourceLeaves": 26,
+      "sourceNodes": 51
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "wozsenkv_1986",
+      "title": "Wohnungsfürsorge-Zinssenkungsverordnung 1986",
+      "sourceSha256": "db4eb868f4dceae50152c1d48ca989e7ad2334b902e1fdb7e361fdb2b25802ec",
+      "kind": "ordinance",
+      "method": "Actual own official form/promulgation and source-bound operative issuing/dated consent/approval/publication for each exception.",
+      "evidence": [
+        {
+          "sourceSlug": "wozsenkv_1986",
+          "sourceSha256": "db4eb868f4dceae50152c1d48ca989e7ad2334b902e1fdb7e361fdb2b25802ec",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Wohnungsfürsorge-Zinssenkungsverordnung 1986",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "1986, 1727"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual own promulgation,not a merely cited parent instrument. Body independently projected;missing or policy-excluded bodies differentiated separately."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "1986, 1727"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only own officially promulgated governmental law,ordinance,decree,decision/notice and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation. Execution,signature,governmental consent,source XML build/retrieval and commencement are distinct facts;present force not certified. Editorial annotations,external files,referenced private standards,figures,tables,formulas and reviewed compound pre layouts excluded at their source positions.",
+      "factualHeadingNotice": null,
+      "partialHistoricalSourceNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 834,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 709,
+    "retainedStatutoryBodySha256": "720b9960438677d44981398b9ab8a90d03b8c85cb891f5a5e46bbe01e2621a84",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-wozsenkv-1986-20260506174957-db4eb868f4dc.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "43de64a9e4f6c80ffb1b5b23f28e98bb0af055ee",
+  "sourceHtmlSha256": "c59d079471ad6bcaf4ae2192c2e3a472a894b2b1cdf11c159539fddda4913340",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Wohnungsfürsorge-Zinssenkungsverordnung 1986</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506174957; retrieved 2026-12-13T22:57:06.901218+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/wozsenkv_1986/\">Official source</a></dd><dt>Edition</dt><dd>BJNR017270986_20260506174957_db4eb868f4dc</dd><dt>XML build date</dt><dd>20260506174957</dd><dt>Retrieved</dt><dd>2026-12-13T22:57:06.901218+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1986-10-30</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>db4eb868f4dceae50152c1d48ca989e7ad2334b902e1fdb7e361fdb2b25802ec</dd><dt>Retained text SHA-256</dt><dd>e479e008545bc5964dd6818b2b531c469dc69e9c383a929e9bd2bf71a6f05f65</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">WoZSenkV 1986</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1986-10-30</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1986, 1727</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Wohnungsfürsorge-Zinssenkungsverordnung 1986</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wozsenkv_1986/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986BJNE000100325&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986BJNE000100325&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">WoZSenkV 1986</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des § 87a Abs. 5 Satz 2 des Zweiten Wohnungsbaugesetzes in der Fassung der Bekanntmachung vom 11. Juli 1985 (BGBl. I S. 1284) und auf Grund des § 38 des Wohnungsbaugesetzes für das Saarland in der Fassung der Bekanntmachung vom 10. September 1985 (Amtsblatt des Saarlandes S. 1185) verordnet die Bundesregierung mit Zustimmung des Bundesrates:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986BJNE000200325&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986BJNE000200325&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">WoZSenkV 1986</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">§ 1</span></div><div data-dn=\"titel:28\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"13\">Senkung des Zinssatzes</span></div></div><div data-dn=\"textdaten:29\" data-da=\"{}\"><div data-dn=\"text:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:31\" data-da=\"{}\"><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"14\">Ist der Zinssatz für Baudarlehen und Annuitätsdarlehen aus Wohnungsfürsorgemitteln durch die Erste Wohnungsfürsorge-Zinserhöhungsverordnung vom 26. Juli 1982 (BGBl. I S. 1009) auf über 7 vom Hundert erhöht worden, wird er vom 1. Oktober 1986 an auf 7 vom Hundert herabgesetzt.</span></div></div></div></div></div><span data-dl=\"15\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986BJNE000300325&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986BJNE000300325&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"16\">WoZSenkV 1986</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"17\">§ 2</span></div><div data-dn=\"titel:37\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"18\">Berlin-Klausel</span></div></div><div data-dn=\"textdaten:38\" data-da=\"{}\"><div data-dn=\"text:39\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:40\" data-da=\"{}\"><div data-dn=\"P:41\" data-da=\"{}\"><span data-dl=\"19\">Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung mit § 125 des Zweiten Wohnungsbaugesetzes auch im Land Berlin.</span></div></div></div></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986BJNE000400325&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986BJNE000400325&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"21\">WoZSenkV 1986</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"22\">§ 3</span></div><div data-dn=\"titel:46\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"23\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:47\" data-da=\"{}\"><div data-dn=\"text:48\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:49\" data-da=\"{}\"><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"24\">Diese Verordnung tritt mit Wirkung vom 1. Oktober 1986 in Kraft.</span></div></div></div></div></div><span data-dl=\"25\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">WoZSenkV 1986</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1986-10-30</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1986, 1727</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Wohnungsfürsorge-Zinssenkungsverordnung 1986</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wozsenkv_1986/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986BJNE000100325&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986BJNE000100325&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">WoZSenkV 1986</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des § 87a Abs. 5 Satz 2 des Zweiten Wohnungsbaugesetzes in der Fassung der Bekanntmachung vom 11. Juli 1985 (BGBl. I S. 1284) und auf Grund des § 38 des Wohnungsbaugesetzes für das Saarland in der Fassung der Bekanntmachung vom 10. September 1985 (Amtsblatt des Saarlandes S. 1185) verordnet die Bundesregierung mit Zustimmung des Bundesrates:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986BJNE000200325&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986BJNE000200325&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">WoZSenkV 1986</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">§ 1</span></div><div data-dn=\"titel:28\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"13\">Senkung des Zinssatzes</span></div></div><div data-dn=\"textdaten:29\" data-da=\"{}\"><div data-dn=\"text:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:31\" data-da=\"{}\"><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"14\">Ist der Zinssatz für Baudarlehen und Annuitätsdarlehen aus Wohnungsfürsorgemitteln durch die Erste Wohnungsfürsorge-Zinserhöhungsverordnung vom 26. Juli 1982 (BGBl. I S. 1009) auf über 7 vom Hundert erhöht worden, wird er vom 1. Oktober 1986 an auf 7 vom Hundert herabgesetzt.</span></div></div></div></div></div><span data-dl=\"15\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986BJNE000300325&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986BJNE000300325&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"16\">WoZSenkV 1986</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"17\">§ 2</span></div><div data-dn=\"titel:37\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"18\">Berlin-Klausel</span></div></div><div data-dn=\"textdaten:38\" data-da=\"{}\"><div data-dn=\"text:39\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:40\" data-da=\"{}\"><div data-dn=\"P:41\" data-da=\"{}\"><span data-dl=\"19\">Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung mit § 125 des Zweiten Wohnungsbaugesetzes auch im Land Berlin.</span></div></div></div></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986BJNE000400325&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986BJNE000400325&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"21\">WoZSenkV 1986</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"22\">§ 3</span></div><div data-dn=\"titel:46\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"23\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:47\" data-da=\"{}\"><div data-dn=\"text:48\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:49\" data-da=\"{}\"><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"24\">Diese Verordnung tritt mit Wirkung vom 1. Oktober 1986 in Kraft.</span></div></div></div></div></div><span data-dl=\"25\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">WoZSenkV 1986</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1986-10-30</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1986, 1727</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Wohnungsfürsorge-Zinssenkungsverordnung 1986</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wozsenkv_1986/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986BJNE000100325&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986BJNE000100325&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">WoZSenkV 1986</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des § 87a Abs. 5 Satz 2 des Zweiten Wohnungsbaugesetzes in der Fassung der Bekanntmachung vom 11. Juli 1985 (BGBl. I S. 1284) und auf Grund des § 38 des Wohnungsbaugesetzes für das Saarland in der Fassung der Bekanntmachung vom 10. September 1985 (Amtsblatt des Saarlandes S. 1185) verordnet die Bundesregierung mit Zustimmung des Bundesrates:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986BJNE000200325&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986BJNE000200325&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">WoZSenkV 1986</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">§ 1</span></div><div data-dn=\"titel:28\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"13\">Senkung des Zinssatzes</span></div></div><div data-dn=\"textdaten:29\" data-da=\"{}\"><div data-dn=\"text:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:31\" data-da=\"{}\"><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"14\">Ist der Zinssatz für Baudarlehen und Annuitätsdarlehen aus Wohnungsfürsorgemitteln durch die Erste Wohnungsfürsorge-Zinserhöhungsverordnung vom 26. Juli 1982 (BGBl. I S. 1009) auf über 7 vom Hundert erhöht worden, wird er vom 1. Oktober 1986 an auf 7 vom Hundert herabgesetzt.</span></div></div></div></div></div><span data-dl=\"15\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986BJNE000300325&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986BJNE000300325&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"16\">WoZSenkV 1986</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"17\">§ 2</span></div><div data-dn=\"titel:37\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"18\">Berlin-Klausel</span></div></div><div data-dn=\"textdaten:38\" data-da=\"{}\"><div data-dn=\"text:39\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:40\" data-da=\"{}\"><div data-dn=\"P:41\" data-da=\"{}\"><span data-dl=\"19\">Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung mit § 125 des Zweiten Wohnungsbaugesetzes auch im Land Berlin.</span></div></div></div></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986BJNE000400325&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174957&quot;,&quot;doknr&quot;:&quot;BJNR017270986BJNE000400325&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"21\">WoZSenkV 1986</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"22\">§ 3</span></div><div data-dn=\"titel:46\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"23\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:47\" data-da=\"{}\"><div data-dn=\"text:48\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:49\" data-da=\"{}\"><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"24\">Diese Verordnung tritt mit Wirkung vom 1. Oktober 1986 in Kraft.</span></div></div></div></div></div><span data-dl=\"25\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "WoZSenkV 1986",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1986-10-30",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1986, 1727",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Wohnungsfürsorge-Zinssenkungsverordnung 1986",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 7,
+      "text": "WoZSenkV 1986",
+      "sourceParentNode": "jurabk:18",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 8,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:19",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "Auf Grund des § 87a Abs. 5 Satz 2 des Zweiten Wohnungsbaugesetzes in der Fassung der Bekanntmachung vom 11. Juli 1985 (BGBl. I S. 1284) und auf Grund des § 38 des Wohnungsbaugesetzes für das Saarland in der Fassung der Bekanntmachung vom 10. September 1985 (Amtsblatt des Saarlandes S. 1185) verordnet die Bundesregierung mit Zustimmung des Bundesrates:",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 11,
+      "text": "WoZSenkV 1986",
+      "sourceParentNode": "jurabk:26",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 12,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:27",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "Senkung des Zinssatzes",
+      "sourceParentNode": "titel:28",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "Ist der Zinssatz für Baudarlehen und Annuitätsdarlehen aus Wohnungsfürsorgemitteln durch die Erste Wohnungsfürsorge-Zinserhöhungsverordnung vom 26. Juli 1982 (BGBl. I S. 1009) auf über 7 vom Hundert erhöht worden, wird er vom 1. Oktober 1986 an auf 7 vom Hundert herabgesetzt.",
+      "sourceParentNode": "P:32",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 16,
+      "text": "WoZSenkV 1986",
+      "sourceParentNode": "jurabk:35",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 17,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:36",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "Berlin-Klausel",
+      "sourceParentNode": "titel:37",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung mit § 125 des Zweiten Wohnungsbaugesetzes auch im Land Berlin.",
+      "sourceParentNode": "P:41",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 21,
+      "text": "WoZSenkV 1986",
+      "sourceParentNode": "jurabk:44",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 22,
+      "text": "§ 3",
+      "sourceParentNode": "enbez:45",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "Inkrafttreten",
+      "sourceParentNode": "titel:46",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "Diese Verordnung tritt mit Wirkung vom 1. Oktober 1986 in Kraft.",
+      "sourceParentNode": "P:50",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "db4eb868f4dceae50152c1d48ca989e7ad2334b902e1fdb7e361fdb2b25802ec",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated governmental law,ordinance,decree,decision/notice and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation. Execution,signature,governmental consent,source XML build/retrieval and commencement are distinct facts;present force not certified. Editorial annotations,external files,referenced private standards,figures,tables,formulas and reviewed compound pre layouts excluded at their source positions.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T22:57:43.157342+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T22:57:43.993160+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-wozsenkv-1986-20260506174957-db4eb868f4dc.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "5fcfccbc8e49b5db3c1708f714c44b640a46bf66aadd7e3c34b02ca0e61cc0ec",
+    "rawSourceXmlSha256": "db4eb868f4dceae50152c1d48ca989e7ad2334b902e1fdb7e361fdb2b25802ec",
+    "sourceTreeSha256": "0e248828d2184b21a03af6f30cff70dc15ac8b1e177af4a44345c68742270ba0",
+    "retainedLeafSequenceSha256": "e7b0079c554de4cf152d112f05eee4f47264346246825651897d33988420f520",
+    "retainedTextSha256": "e479e008545bc5964dd6818b2b531c469dc69e9c383a929e9bd2bf71a6f05f65",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch168-private-de-gii-wozsenkv-1986-20260506174957-db4eb868f4dc/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 12
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-wozsenkv-1986-20260506174957-db4eb868f4dc.html",
+    "httpStatus": 200,
+    "entitySha256": "72cf157f4d4c6db5057afa82b5db5a95db4172c765db871bd8823b19085f4528",
+    "originEquivalentSha256": "c59d079471ad6bcaf4ae2192c2e3a472a894b2b1cdf11c159539fddda4913340",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T01:02:17.435828+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

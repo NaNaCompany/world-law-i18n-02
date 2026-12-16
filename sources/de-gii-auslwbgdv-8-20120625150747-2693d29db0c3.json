@@ -1,0 +1,413 @@
+{
+  "document": {
+    "id": "de-gii-auslwbgdv-8-20120625150747-2693d29db0c3",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Achte Durchführungsverordnung zum Bereinigungsgesetz für deutsche\nAuslandsbonds (Verlängerung der Anmeldefrist)",
+    "inventoryTitle": "Achte Durchführungsverordnung zum Bereinigungsgesetz für deutsche Auslandsbonds (Verlängerung der Anmeldefrist)",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR002630954",
+    "sourceSlug": "auslwbgdv_8",
+    "revisionIdentifier": "BJNR002630954_20120625150747_2693d29db0c3",
+    "sourcePage": "https://www.gesetze-im-internet.de/auslwbgdv_8/",
+    "sourceData": "https://www.gesetze-im-internet.de/auslwbgdv_8/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "2693d29db0c354e483de4ef997c3de80d42f7b2fc48399ff0987be44d15225cf",
+    "archiveSha256": "3b716d58d6548c6ce22875207517b92a9fcb0a1e55ba7a45d4f9547bf78df6ac",
+    "retrievedAt": "2026-12-13T12:20:25.011114+00:00",
+    "scopeAsOf": "2026-12-13T12:20:25.011114+00:00",
+    "originalExecutionDate": "1954-08-16",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20120625150747",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625150747; retrieved 2026-12-13T12:20:25.011114+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "2693d29db0c354e483de4ef997c3de80d42f7b2fc48399ff0987be44d15225cf",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/auslwbgdv_8/",
+        "sourceNode": 13,
+        "subtreeSha256": "fb003b37f2d4eb70acb292b7954f5a0e6727d73881da7389849347b2fe4367aa"
+      }
+    ],
+    "textSha256": "1ad6876ba3a72921c6f7342831ea5177d190ec75bd733a19c04a418a7b11b487",
+    "characters": 1067,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "cfb2edf5f9595e3cad3a8fb8e51b5f4945cfd38e77d18c02f7c2cea46ff76e45",
+      "sourceLeafSequenceSha256": "a62302d586eea280fa58b14d7e8bead2214649e3fecf7d6ba6ff3257f4b2dd84",
+      "retainedLeafSequenceSha256": "94c6fa8e6b3d576b61e92816348f7981a1b64f9fe213818cac9c476cdb9b6cfe",
+      "sourceTreeSha256": "d01e3c04412ba4193619e234a867af74ba572bef7854bb7004ba40cea6e568fe",
+      "textSha256": "1ad6876ba3a72921c6f7342831ea5177d190ec75bd733a19c04a418a7b11b487",
+      "characters": 1067,
+      "sourceLeafCount": 30,
+      "retainedLeafCount": 27,
+      "sourceNodeCount": 56,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 5,
+        "text": 5,
+        "Content": 6,
+        "P": 6,
+        "fussnoten": 1,
+        "BR": 3,
+        "pre": 1,
+        "enbez": 4,
+        "titel": 3,
+        "I": 1
+      }
+    },
+    "localPath": "world-laws/de-gii-auslwbgdv-8-20120625150747-2693d29db0c3.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-auslwbgdv-8-20120625150747-2693d29db0c3.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 27,
+      "retainedNodes": 49,
+      "outermostOmissions": 1,
+      "sourceLeaves": 30,
+      "sourceNodes": 56
+    },
+    "sourceLawTypeReview": {
+      "method": "Reviewed statutory/ordinance/official-notice title and official XML body; not an API legal-type enumeration",
+      "title": "Achte Durchführungsverordnung zum Bereinigungsgesetz für deutsche\nAuslandsbonds (Verlängerung der Anmeldefrist)",
+      "sourceSha256": "2693d29db0c354e483de4ef997c3de80d42f7b2fc48399ff0987be44d15225cf"
+    },
+    "retainedStatutoryBodyCharacters": 795,
+    "officialSourceExcerpt": false,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 672,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-auslwbgdv-8-20120625150747-2693d29db0c3.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b",
+  "sourceHtmlSha256": "5440fb2db8d4e92b5d78c35fae22141b99cd174cee5dad6daadffe39285036a4",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Achte Durchführungsverordnung zum Bereinigungsgesetz für deutsche&#10;Auslandsbonds (Verlängerung der Anmeldefrist)</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20120625150747; retrieved 2026-12-13T12:20:25.011114+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/auslwbgdv_8/\">Official source</a></dd><dt>Edition</dt><dd>BJNR002630954_20120625150747_2693d29db0c3</dd><dt>XML build date</dt><dd>20120625150747</dd><dt>Retrieved</dt><dd>2026-12-13T12:20:25.011114+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1954-08-16</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>2693d29db0c354e483de4ef997c3de80d42f7b2fc48399ff0987be44d15225cf</dd><dt>Retained text SHA-256</dt><dd>1ad6876ba3a72921c6f7342831ea5177d190ec75bd733a19c04a418a7b11b487</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">AuslWBGDV 8</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1954-08-16</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1954, 263</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Achte Durchführungsverordnung zum Bereinigungsgesetz für deutsche&#10;Auslandsbonds (Verlängerung der Anmeldefrist)</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/auslwbgdv_8/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:20\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954BJNE000100306&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954BJNE000100306&quot;}</small><div data-dn=\"metadaten:21\" data-da=\"{}\"><div data-dn=\"jurabk:22\" data-da=\"{}\"><span data-dl=\"9\">AuslWBGDV 8</span></div><div data-dn=\"enbez:23\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:24\" data-da=\"{}\"><div data-dn=\"text:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:26\" data-da=\"{}\"><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"11\">Auf Grund des § 21 Abs. 2 in Verbindung mit § 76 Abs. 3 des Bereinigungsgesetzes für deutsche Auslandsbonds vom 25. August 1952 (Bundesgesetzbl. I S. 553) verordnet die Bundesregierung:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:28\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954BJNE000200306&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954BJNE000200306&quot;}</small><div data-dn=\"metadaten:29\" data-da=\"{}\"><div data-dn=\"jurabk:30\" data-da=\"{}\"><span data-dl=\"13\">AuslWBGDV 8</span></div><div data-dn=\"enbez:31\" data-da=\"{}\"><span data-dl=\"14\">§ 1</span></div><div data-dn=\"titel:32\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"15\">Verlängerung der Anmeldefrist</span></div></div><div data-dn=\"textdaten:33\" data-da=\"{}\"><div data-dn=\"text:34\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:35\" data-da=\"{}\"><div data-dn=\"P:36\" data-da=\"{}\"><span data-dl=\"16\">Die in § 21 Abs. 1 Satz 1 des Gesetzes bezeichnete Frist wird für die bei Inkrafttreten dieser Verordnung im Verzeichnis der Auslandsbonds (Anlage zu § 1 Abs. 1 des Gesetzes, </span><span data-dn=\"I:37\" data-da=\"{}\"><span data-dl=\"17\">ergänzt durch § 1 der Ersten Durchführungsverordnung vom 21. Februar 1953 - Bundesgesetzbl. I S. 31 -)</span></span><span data-dl=\"18\"> aufgeführten Arten von Auslandsbonds um ein Jahr verlängert.</span></div></div></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:38\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954BJNE000300306&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954BJNE000300306&quot;}</small><div data-dn=\"metadaten:39\" data-da=\"{}\"><div data-dn=\"jurabk:40\" data-da=\"{}\"><span data-dl=\"20\">AuslWBGDV 8</span></div><div data-dn=\"enbez:41\" data-da=\"{}\"><span data-dl=\"21\">§ 2</span></div><div data-dn=\"titel:42\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"22\">Land Berlin</span></div></div><div data-dn=\"textdaten:43\" data-da=\"{}\"><div data-dn=\"text:44\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:45\" data-da=\"{}\"><div data-dn=\"P:46\" data-da=\"{}\"><span data-dl=\"23\">Nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) in Verbindung mit § 78 des Bereinigungsgesetzes für deutsche Auslandsbonds gilt diese Rechtsverordnung auch im Land Berlin.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:47\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954BJNE000400306&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954BJNE000400306&quot;}</small><div data-dn=\"metadaten:48\" data-da=\"{}\"><div data-dn=\"jurabk:49\" data-da=\"{}\"><span data-dl=\"25\">AuslWBGDV 8</span></div><div data-dn=\"enbez:50\" data-da=\"{}\"><span data-dl=\"26\">§ 3</span></div><div data-dn=\"titel:51\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"27\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:52\" data-da=\"{}\"><div data-dn=\"text:53\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:54\" data-da=\"{}\"><div data-dn=\"P:55\" data-da=\"{}\"><span data-dl=\"28\">Diese Verordnung tritt am Tage nach ihrer Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"29\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">AuslWBGDV 8</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1954-08-16</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1954, 263</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Achte Durchführungsverordnung zum Bereinigungsgesetz für deutsche&#10;Auslandsbonds (Verlängerung der Anmeldefrist)</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/auslwbgdv_8/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:20\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954BJNE000100306&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954BJNE000100306&quot;}</small><div data-dn=\"metadaten:21\" data-da=\"{}\"><div data-dn=\"jurabk:22\" data-da=\"{}\"><span data-dl=\"9\">AuslWBGDV 8</span></div><div data-dn=\"enbez:23\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:24\" data-da=\"{}\"><div data-dn=\"text:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:26\" data-da=\"{}\"><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"11\">Auf Grund des § 21 Abs. 2 in Verbindung mit § 76 Abs. 3 des Bereinigungsgesetzes für deutsche Auslandsbonds vom 25. August 1952 (Bundesgesetzbl. I S. 553) verordnet die Bundesregierung:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:28\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954BJNE000200306&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954BJNE000200306&quot;}</small><div data-dn=\"metadaten:29\" data-da=\"{}\"><div data-dn=\"jurabk:30\" data-da=\"{}\"><span data-dl=\"13\">AuslWBGDV 8</span></div><div data-dn=\"enbez:31\" data-da=\"{}\"><span data-dl=\"14\">§ 1</span></div><div data-dn=\"titel:32\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"15\">Verlängerung der Anmeldefrist</span></div></div><div data-dn=\"textdaten:33\" data-da=\"{}\"><div data-dn=\"text:34\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:35\" data-da=\"{}\"><div data-dn=\"P:36\" data-da=\"{}\"><span data-dl=\"16\">Die in § 21 Abs. 1 Satz 1 des Gesetzes bezeichnete Frist wird für die bei Inkrafttreten dieser Verordnung im Verzeichnis der Auslandsbonds (Anlage zu § 1 Abs. 1 des Gesetzes, </span><span data-dn=\"I:37\" data-da=\"{}\"><span data-dl=\"17\">ergänzt durch § 1 der Ersten Durchführungsverordnung vom 21. Februar 1953 - Bundesgesetzbl. I S. 31 -)</span></span><span data-dl=\"18\"> aufgeführten Arten von Auslandsbonds um ein Jahr verlängert.</span></div></div></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:38\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954BJNE000300306&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954BJNE000300306&quot;}</small><div data-dn=\"metadaten:39\" data-da=\"{}\"><div data-dn=\"jurabk:40\" data-da=\"{}\"><span data-dl=\"20\">AuslWBGDV 8</span></div><div data-dn=\"enbez:41\" data-da=\"{}\"><span data-dl=\"21\">§ 2</span></div><div data-dn=\"titel:42\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"22\">Land Berlin</span></div></div><div data-dn=\"textdaten:43\" data-da=\"{}\"><div data-dn=\"text:44\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:45\" data-da=\"{}\"><div data-dn=\"P:46\" data-da=\"{}\"><span data-dl=\"23\">Nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) in Verbindung mit § 78 des Bereinigungsgesetzes für deutsche Auslandsbonds gilt diese Rechtsverordnung auch im Land Berlin.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:47\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954BJNE000400306&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954BJNE000400306&quot;}</small><div data-dn=\"metadaten:48\" data-da=\"{}\"><div data-dn=\"jurabk:49\" data-da=\"{}\"><span data-dl=\"25\">AuslWBGDV 8</span></div><div data-dn=\"enbez:50\" data-da=\"{}\"><span data-dl=\"26\">§ 3</span></div><div data-dn=\"titel:51\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"27\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:52\" data-da=\"{}\"><div data-dn=\"text:53\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:54\" data-da=\"{}\"><div data-dn=\"P:55\" data-da=\"{}\"><span data-dl=\"28\">Diese Verordnung tritt am Tage nach ihrer Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"29\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">AuslWBGDV 8</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1954-08-16</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1954, 263</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Achte Durchführungsverordnung zum Bereinigungsgesetz für deutsche&#10;Auslandsbonds (Verlängerung der Anmeldefrist)</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/auslwbgdv_8/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:20\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954BJNE000100306&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954BJNE000100306&quot;}</small><div data-dn=\"metadaten:21\" data-da=\"{}\"><div data-dn=\"jurabk:22\" data-da=\"{}\"><span data-dl=\"9\">AuslWBGDV 8</span></div><div data-dn=\"enbez:23\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:24\" data-da=\"{}\"><div data-dn=\"text:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:26\" data-da=\"{}\"><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"11\">Auf Grund des § 21 Abs. 2 in Verbindung mit § 76 Abs. 3 des Bereinigungsgesetzes für deutsche Auslandsbonds vom 25. August 1952 (Bundesgesetzbl. I S. 553) verordnet die Bundesregierung:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:28\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954BJNE000200306&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954BJNE000200306&quot;}</small><div data-dn=\"metadaten:29\" data-da=\"{}\"><div data-dn=\"jurabk:30\" data-da=\"{}\"><span data-dl=\"13\">AuslWBGDV 8</span></div><div data-dn=\"enbez:31\" data-da=\"{}\"><span data-dl=\"14\">§ 1</span></div><div data-dn=\"titel:32\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"15\">Verlängerung der Anmeldefrist</span></div></div><div data-dn=\"textdaten:33\" data-da=\"{}\"><div data-dn=\"text:34\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:35\" data-da=\"{}\"><div data-dn=\"P:36\" data-da=\"{}\"><span data-dl=\"16\">Die in § 21 Abs. 1 Satz 1 des Gesetzes bezeichnete Frist wird für die bei Inkrafttreten dieser Verordnung im Verzeichnis der Auslandsbonds (Anlage zu § 1 Abs. 1 des Gesetzes, </span><span data-dn=\"I:37\" data-da=\"{}\"><span data-dl=\"17\">ergänzt durch § 1 der Ersten Durchführungsverordnung vom 21. Februar 1953 - Bundesgesetzbl. I S. 31 -)</span></span><span data-dl=\"18\"> aufgeführten Arten von Auslandsbonds um ein Jahr verlängert.</span></div></div></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:38\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954BJNE000300306&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954BJNE000300306&quot;}</small><div data-dn=\"metadaten:39\" data-da=\"{}\"><div data-dn=\"jurabk:40\" data-da=\"{}\"><span data-dl=\"20\">AuslWBGDV 8</span></div><div data-dn=\"enbez:41\" data-da=\"{}\"><span data-dl=\"21\">§ 2</span></div><div data-dn=\"titel:42\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"22\">Land Berlin</span></div></div><div data-dn=\"textdaten:43\" data-da=\"{}\"><div data-dn=\"text:44\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:45\" data-da=\"{}\"><div data-dn=\"P:46\" data-da=\"{}\"><span data-dl=\"23\">Nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) in Verbindung mit § 78 des Bereinigungsgesetzes für deutsche Auslandsbonds gilt diese Rechtsverordnung auch im Land Berlin.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:47\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954BJNE000400306&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR002630954BJNE000400306&quot;}</small><div data-dn=\"metadaten:48\" data-da=\"{}\"><div data-dn=\"jurabk:49\" data-da=\"{}\"><span data-dl=\"25\">AuslWBGDV 8</span></div><div data-dn=\"enbez:50\" data-da=\"{}\"><span data-dl=\"26\">§ 3</span></div><div data-dn=\"titel:51\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"27\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:52\" data-da=\"{}\"><div data-dn=\"text:53\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:54\" data-da=\"{}\"><div data-dn=\"P:55\" data-da=\"{}\"><span data-dl=\"28\">Diese Verordnung tritt am Tage nach ihrer Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"29\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "AuslWBGDV 8",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1954-08-16",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1954, 263",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Achte Durchführungsverordnung zum Bereinigungsgesetz für deutsche\nAuslandsbonds (Verlängerung der Anmeldefrist)",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 8,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 9,
+      "text": "AuslWBGDV 8",
+      "sourceParentNode": "jurabk:22",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 10,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:23",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "Auf Grund des § 21 Abs. 2 in Verbindung mit § 76 Abs. 3 des Bereinigungsgesetzes für deutsche Auslandsbonds vom 25. August 1952 (Bundesgesetzbl. I S. 553) verordnet die Bundesregierung:",
+      "sourceParentNode": "P:27",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 13,
+      "text": "AuslWBGDV 8",
+      "sourceParentNode": "jurabk:30",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 14,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:31",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "Verlängerung der Anmeldefrist",
+      "sourceParentNode": "titel:32",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "Die in § 21 Abs. 1 Satz 1 des Gesetzes bezeichnete Frist wird für die bei Inkrafttreten dieser Verordnung im Verzeichnis der Auslandsbonds (Anlage zu § 1 Abs. 1 des Gesetzes, ",
+      "sourceParentNode": "P:36",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "ergänzt durch § 1 der Ersten Durchführungsverordnung vom 21. Februar 1953 - Bundesgesetzbl. I S. 31 -)",
+      "sourceParentNode": "I:37",
+      "sourceParentTag": "I",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": " aufgeführten Arten von Auslandsbonds um ein Jahr verlängert.",
+      "sourceParentNode": "P:36",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 20,
+      "text": "AuslWBGDV 8",
+      "sourceParentNode": "jurabk:40",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 21,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:41",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "Land Berlin",
+      "sourceParentNode": "titel:42",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "Nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) in Verbindung mit § 78 des Bereinigungsgesetzes für deutsche Auslandsbonds gilt diese Rechtsverordnung auch im Land Berlin.",
+      "sourceParentNode": "P:46",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 25,
+      "text": "AuslWBGDV 8",
+      "sourceParentNode": "jurabk:49",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 26,
+      "text": "§ 3",
+      "sourceParentNode": "enbez:50",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "Inkrafttreten",
+      "sourceParentNode": "titel:51",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 28,
+      "text": "Diese Verordnung tritt am Tage nach ihrer Verkündung in Kraft.",
+      "sourceParentNode": "P:55",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 29,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "2693d29db0c354e483de4ef997c3de80d42f7b2fc48399ff0987be44d15225cf",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-auslwbgdv-8-20120625150747-2693d29db0c3.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "cfb2edf5f9595e3cad3a8fb8e51b5f4945cfd38e77d18c02f7c2cea46ff76e45",
+    "rawSourceXmlSha256": "2693d29db0c354e483de4ef997c3de80d42f7b2fc48399ff0987be44d15225cf",
+    "sourceTreeSha256": "d01e3c04412ba4193619e234a867af74ba572bef7854bb7004ba40cea6e568fe",
+    "retainedLeafSequenceSha256": "94c6fa8e6b3d576b61e92816348f7981a1b64f9fe213818cac9c476cdb9b6cfe",
+    "retainedTextSha256": "1ad6876ba3a72921c6f7342831ea5177d190ec75bd733a19c04a418a7b11b487",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch167-private-de-gii-auslwbgdv-8-20120625150747-2693d29db0c3/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 14
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-auslwbgdv-8-20120625150747-2693d29db0c3.html",
+    "httpStatus": 200,
+    "entitySha256": "46ce4f4b9616b40354d10a4d30931eb64c7ce5d6fb2b9e677d323702d8c4432a",
+    "originEquivalentSha256": "5440fb2db8d4e92b5d78c35fae22141b99cd174cee5dad6daadffe39285036a4",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T00:47:01.657134+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

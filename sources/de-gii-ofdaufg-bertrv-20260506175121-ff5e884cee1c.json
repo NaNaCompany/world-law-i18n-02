@@ -1,0 +1,494 @@
+{
+  "document": {
+    "id": "de-gii-ofdaufg-bertrv-20260506175121-ff5e884cee1c",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-02",
+    "documentLanguage": "de",
+    "title": "Verordnung zur Übertragung von Aufgaben der\nOberfinanzdirektionen Berlin, Bremen, Chemnitz,\nDüsseldorf, Erfurt, Frankfurt am Main, Hannover,\nKiel, Magdeburg, München, Münster, Rostock,\nSaarbrücken und Stuttgart",
+    "inventoryTitle": "Verordnung zur Übertragung von Aufgaben der Oberfinanzdirektionen Berlin, Bremen, Chemnitz, Düsseldorf, Erfurt, Frankfurt am Main, Hannover, Kiel, Magdeburg, München, Münster, Rostock, Saarbrücken und Stuttgart",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR040700998",
+    "sourceSlug": "ofdaufg_bertrv",
+    "revisionIdentifier": "BJNR040700998_20260506175121_ff5e884cee1c",
+    "sourcePage": "https://www.gesetze-im-internet.de/ofdaufg_bertrv/",
+    "sourceData": "https://www.gesetze-im-internet.de/ofdaufg_bertrv/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "ff5e884cee1c0d3ba2aa33234847ceaf0a7038cf28c0e5a82f1e9338ee3ae4b9",
+    "archiveSha256": "87c2b65c1598e46030b4d41fd9fa60e408f49b83fb368379762dd44ff3ada0f3",
+    "retrievedAt": "2026-12-13T17:47:07.759437+00:00",
+    "scopeAsOf": "2026-12-13T17:47:07.759437+00:00",
+    "originalExecutionDate": "1998-03-04",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175121",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175121; retrieved 2026-12-13T17:47:07.759437+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "ff5e884cee1c0d3ba2aa33234847ceaf0a7038cf28c0e5a82f1e9338ee3ae4b9",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only exact officially promulgated normative wording, official governmental decree/decision/notice text and factual identifiers under UrhG section5(1). Source editorial/version annotations, figures/tables/formulas/external files and merely referenced private standards are excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present legal force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T17:46:56.782629+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T17:46:57.615622+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/ofdaufg_bertrv/",
+        "sourceNode": 13,
+        "subtreeSha256": "8aa1d45259829435b4b419425ab3de9edf82389d2b38aebed280575060e7ff04"
+      },
+      {
+        "type": "table",
+        "position": "/dokumente/children/4/children/1/children/0/children/0/children/0/children/2",
+        "scope": "Entire official table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: table omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/ofdaufg_bertrv/",
+        "sourceNode": 37,
+        "subtreeSha256": "96e5442dddb2be77194f76decb3596ec7ce56e7a831cb145725d9ae8f3c0b42e"
+      },
+      {
+        "type": "table",
+        "position": "/dokumente/children/6/children/1/children/0/children/0/children/0/children/2",
+        "scope": "Entire official table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: table omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/ofdaufg_bertrv/",
+        "sourceNode": 90,
+        "subtreeSha256": "c4457f60788cccadfa8c5243ecbf541d9c20b240da99190da06e7a330631236d"
+      }
+    ],
+    "textSha256": "df09f08a9f8f49888593e948400f537cc7a4657f70a97aef2030f664c33bf100",
+    "characters": 1120,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "5ba76f75b872c7005c0c9dbb6d2c1550baa661b0649abe625d53c9bfdfa54758",
+      "sourceLeafSequenceSha256": "4004b7560af4297cd92e70cbe22aadff4d0e77a99c7c9ec7bf0d09c59e138739",
+      "retainedLeafSequenceSha256": "b70226bbdcfa3721e61c340772016e53a1295ec0c28b46b23590845770f65668",
+      "sourceTreeSha256": "4f4029777904e93d34988636809cc5bad36556bce61b0ba01fdb324b6041a53e",
+      "textSha256": "df09f08a9f8f49888593e948400f537cc7a4657f70a97aef2030f664c33bf100",
+      "characters": 1120,
+      "sourceLeafCount": 171,
+      "retainedLeafCount": 28,
+      "sourceNodeCount": 135,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 6,
+        "metadaten": 6,
+        "jurabk": 6,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 6,
+        "text": 6,
+        "Content": 7,
+        "P": 7,
+        "fussnoten": 1,
+        "BR": 5,
+        "pre": 1,
+        "enbez": 5,
+        "table": 2,
+        "tgroup": 2,
+        "colspec": 4,
+        "tbody": 2,
+        "row": 21,
+        "entry": 42
+      }
+    },
+    "localPath": "world-laws/de-gii-ofdaufg-bertrv-20260506175121-ff5e884cee1c.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-ofdaufg-bertrv-20260506175121-ff5e884cee1c.html",
+    "editionIntent": "new-law",
+    "norms": 6,
+    "projection": {
+      "retainedLeaves": 28,
+      "retainedNodes": 55,
+      "outermostOmissions": 3,
+      "sourceLeaves": 171,
+      "sourceNodes": 135
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "ofdaufg_bertrv",
+      "title": "Verordnung zur Übertragung von Aufgaben der\nOberfinanzdirektionen Berlin, Bremen, Chemnitz,\nDüsseldorf, Erfurt, Frankfurt am Main, Hannover,\nKiel, Magdeburg, München, Münster, Rostock,\nSaarbrücken und Stuttgart",
+      "sourceSha256": "ff5e884cee1c0d3ba2aa33234847ceaf0a7038cf28c0e5a82f1e9338ee3ae4b9",
+      "kind": "ordinance",
+      "method": "Own official form/promulgation and actual operative issuing/assent/publication evidence where required, with factual-only source headings separately delimited.",
+      "evidence": [
+        {
+          "sourceSlug": "ofdaufg_bertrv",
+          "sourceSha256": "ff5e884cee1c0d3ba2aa33234847ceaf0a7038cf28c0e5a82f1e9338ee3ae4b9",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Verordnung zur Übertragung von Aufgaben der\nOberfinanzdirektionen Berlin, Bremen, Chemnitz,\nDüsseldorf, Erfurt, Frankfurt am Main, Hannover,\nKiel, Magdeburg, München, Münster, Rostock,\nSaarbrücken und Stuttgart",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "1998, 407"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual official promulgation reviewed. Cited instruments do not substitute for its own form; exact retained wording independently projected and source-empty records explicitly labelled."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "1998, 407"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only exact officially promulgated normative wording, official governmental decree/decision/notice text and factual identifiers under UrhG section5(1). Source editorial/version annotations, figures/tables/formulas/external files and merely referenced private standards are excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present legal force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 769,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 662,
+    "retainedStatutoryBodySha256": "2f7a16c5a5c6030aeed11bcad34b99e7ddaad53b4a1a57ef3fc1f2d5f7272847",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-ofdaufg-bertrv-20260506175121-ff5e884cee1c.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "bf725a810ee9653674461b31edce763728c63e5c",
+  "sourceHtmlSha256": "80502b3e68f234af0010f1040e736538d44d1bec77555b40060953239448ec05",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung zur Übertragung von Aufgaben der&#10;Oberfinanzdirektionen Berlin, Bremen, Chemnitz,&#10;Düsseldorf, Erfurt, Frankfurt am Main, Hannover,&#10;Kiel, Magdeburg, München, Münster, Rostock,&#10;Saarbrücken und Stuttgart</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175121; retrieved 2026-12-13T17:47:07.759437+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/ofdaufg_bertrv/\">Official source</a></dd><dt>Edition</dt><dd>BJNR040700998_20260506175121_ff5e884cee1c</dd><dt>XML build date</dt><dd>20260506175121</dd><dt>Retrieved</dt><dd>2026-12-13T17:47:07.759437+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1998-03-04</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>ff5e884cee1c0d3ba2aa33234847ceaf0a7038cf28c0e5a82f1e9338ee3ae4b9</dd><dt>Retained text SHA-256</dt><dd>df09f08a9f8f49888593e948400f537cc7a4657f70a97aef2030f664c33bf100</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">OFDAufgÜbertrV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1998-03-04</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1998, 407</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Übertragung von Aufgaben der&#10;Oberfinanzdirektionen Berlin, Bremen, Chemnitz,&#10;Düsseldorf, Erfurt, Frankfurt am Main, Hannover,&#10;Kiel, Magdeburg, München, Münster, Rostock,&#10;Saarbrücken und Stuttgart</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ofdaufg_bertrv/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:20\" data-da=\"{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000100310&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000100310&quot;}</small><div data-dn=\"metadaten:21\" data-da=\"{}\"><div data-dn=\"jurabk:22\" data-da=\"{}\"><span data-dl=\"9\">OFDAufgÜbertrV</span></div><div data-dn=\"enbez:23\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:24\" data-da=\"{}\"><div data-dn=\"text:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:26\" data-da=\"{}\"><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"11\">Auf Grund des § 8 Abs. 3 des Finanzverwaltungsgesetzes vom 30. August 1971 (BGBl. I S. 1426, 1427) verordnet das Bundesministerium der Finanzen im Benehmen mit den für die Finanzverwaltung zuständigen obersten Landesbehörden:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:28\" data-da=\"{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000200310&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000200310&quot;}</small><div data-dn=\"metadaten:29\" data-da=\"{}\"><div data-dn=\"jurabk:30\" data-da=\"{}\"><span data-dl=\"13\">OFDAufgÜbertrV</span></div><div data-dn=\"enbez:31\" data-da=\"{}\"><span data-dl=\"14\">§ 1</span></div></div><div data-dn=\"textdaten:32\" data-da=\"{}\"><div data-dn=\"text:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:34\" data-da=\"{}\"><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"15\">Die Aufgaben der Oberfinanzdirektionen gemäß § 8 Abs. 4 des Finanzverwaltungsgesetzes (Zoll- und Verbrauchsteuerabteilung) werden wie folgt übertragen: </span><div data-dn=\"BR:36\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"37\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/0/children/0/children/2</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ofdaufg_bertrv/\">Official source</a></aside><span data-dl=\"101\"> </span></div></div></div></div></div><span data-dl=\"102\">&#10;</span><div data-dn=\"norm:81\" data-da=\"{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000300310&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000300310&quot;}</small><div data-dn=\"metadaten:82\" data-da=\"{}\"><div data-dn=\"jurabk:83\" data-da=\"{}\"><span data-dl=\"103\">OFDAufgÜbertrV</span></div><div data-dn=\"enbez:84\" data-da=\"{}\"><span data-dl=\"104\">§ 2</span></div></div><div data-dn=\"textdaten:85\" data-da=\"{}\"><div data-dn=\"text:86\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:87\" data-da=\"{}\"><div data-dn=\"P:88\" data-da=\"{}\"><span data-dl=\"105\">Die Aufgaben der Oberfinanzdirektionen gemäß § 8 Abs. 5 des Finanzverwaltungsgesetzes (Bundesvermögensabteilung) werden wie folgt übertragen: </span><div data-dn=\"BR:89\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"90\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/0/children/0/children/0/children/2</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ofdaufg_bertrv/\">Official source</a></aside><span data-dl=\"161\"> </span></div></div></div></div></div><span data-dl=\"162\">&#10;</span><div data-dn=\"norm:119\" data-da=\"{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000400310&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000400310&quot;}</small><div data-dn=\"metadaten:120\" data-da=\"{}\"><div data-dn=\"jurabk:121\" data-da=\"{}\"><span data-dl=\"163\">OFDAufgÜbertrV</span></div><div data-dn=\"enbez:122\" data-da=\"{}\"><span data-dl=\"164\">§ 3</span></div></div><div data-dn=\"textdaten:123\" data-da=\"{}\"><div data-dn=\"text:124\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:125\" data-da=\"{}\"><div data-dn=\"P:126\" data-da=\"{}\"><span data-dl=\"165\">Die Zuständigkeit der Oberfinanzpräsidenten nach § 1 Abs. 1 Nr. 2, Abs. 2 bis 4 des Vermögenszuordnungsgesetzes in der Fassung der Bekanntmachung vom 29. März 1994 (BGBl. I S. 709) bleibt unberührt.</span></div></div></div></div></div><span data-dl=\"166\">&#10;</span><div data-dn=\"norm:127\" data-da=\"{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000500310&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000500310&quot;}</small><div data-dn=\"metadaten:128\" data-da=\"{}\"><div data-dn=\"jurabk:129\" data-da=\"{}\"><span data-dl=\"167\">OFDAufgÜbertrV</span></div><div data-dn=\"enbez:130\" data-da=\"{}\"><span data-dl=\"168\">§ 4</span></div></div><div data-dn=\"textdaten:131\" data-da=\"{}\"><div data-dn=\"text:132\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:133\" data-da=\"{}\"><div data-dn=\"P:134\" data-da=\"{}\"><span data-dl=\"169\">Diese Verordnung tritt am 1. August 1998 in Kraft.</span></div></div></div></div></div><span data-dl=\"170\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">OFDAufgÜbertrV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1998-03-04</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1998, 407</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Übertragung von Aufgaben der&#10;Oberfinanzdirektionen Berlin, Bremen, Chemnitz,&#10;Düsseldorf, Erfurt, Frankfurt am Main, Hannover,&#10;Kiel, Magdeburg, München, Münster, Rostock,&#10;Saarbrücken und Stuttgart</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ofdaufg_bertrv/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:20\" data-da=\"{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000100310&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000100310&quot;}</small><div data-dn=\"metadaten:21\" data-da=\"{}\"><div data-dn=\"jurabk:22\" data-da=\"{}\"><span data-dl=\"9\">OFDAufgÜbertrV</span></div><div data-dn=\"enbez:23\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:24\" data-da=\"{}\"><div data-dn=\"text:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:26\" data-da=\"{}\"><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"11\">Auf Grund des § 8 Abs. 3 des Finanzverwaltungsgesetzes vom 30. August 1971 (BGBl. I S. 1426, 1427) verordnet das Bundesministerium der Finanzen im Benehmen mit den für die Finanzverwaltung zuständigen obersten Landesbehörden:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:28\" data-da=\"{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000200310&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000200310&quot;}</small><div data-dn=\"metadaten:29\" data-da=\"{}\"><div data-dn=\"jurabk:30\" data-da=\"{}\"><span data-dl=\"13\">OFDAufgÜbertrV</span></div><div data-dn=\"enbez:31\" data-da=\"{}\"><span data-dl=\"14\">§ 1</span></div></div><div data-dn=\"textdaten:32\" data-da=\"{}\"><div data-dn=\"text:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:34\" data-da=\"{}\"><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"15\">Die Aufgaben der Oberfinanzdirektionen gemäß § 8 Abs. 4 des Finanzverwaltungsgesetzes (Zoll- und Verbrauchsteuerabteilung) werden wie folgt übertragen: </span><div data-dn=\"BR:36\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"37\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/0/children/0/children/2</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ofdaufg_bertrv/\">Official source</a></aside><span data-dl=\"101\"> </span></div></div></div></div></div><span data-dl=\"102\">&#10;</span><div data-dn=\"norm:81\" data-da=\"{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000300310&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000300310&quot;}</small><div data-dn=\"metadaten:82\" data-da=\"{}\"><div data-dn=\"jurabk:83\" data-da=\"{}\"><span data-dl=\"103\">OFDAufgÜbertrV</span></div><div data-dn=\"enbez:84\" data-da=\"{}\"><span data-dl=\"104\">§ 2</span></div></div><div data-dn=\"textdaten:85\" data-da=\"{}\"><div data-dn=\"text:86\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:87\" data-da=\"{}\"><div data-dn=\"P:88\" data-da=\"{}\"><span data-dl=\"105\">Die Aufgaben der Oberfinanzdirektionen gemäß § 8 Abs. 5 des Finanzverwaltungsgesetzes (Bundesvermögensabteilung) werden wie folgt übertragen: </span><div data-dn=\"BR:89\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"90\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/0/children/0/children/0/children/2</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ofdaufg_bertrv/\">Official source</a></aside><span data-dl=\"161\"> </span></div></div></div></div></div><span data-dl=\"162\">&#10;</span><div data-dn=\"norm:119\" data-da=\"{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000400310&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000400310&quot;}</small><div data-dn=\"metadaten:120\" data-da=\"{}\"><div data-dn=\"jurabk:121\" data-da=\"{}\"><span data-dl=\"163\">OFDAufgÜbertrV</span></div><div data-dn=\"enbez:122\" data-da=\"{}\"><span data-dl=\"164\">§ 3</span></div></div><div data-dn=\"textdaten:123\" data-da=\"{}\"><div data-dn=\"text:124\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:125\" data-da=\"{}\"><div data-dn=\"P:126\" data-da=\"{}\"><span data-dl=\"165\">Die Zuständigkeit der Oberfinanzpräsidenten nach § 1 Abs. 1 Nr. 2, Abs. 2 bis 4 des Vermögenszuordnungsgesetzes in der Fassung der Bekanntmachung vom 29. März 1994 (BGBl. I S. 709) bleibt unberührt.</span></div></div></div></div></div><span data-dl=\"166\">&#10;</span><div data-dn=\"norm:127\" data-da=\"{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000500310&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000500310&quot;}</small><div data-dn=\"metadaten:128\" data-da=\"{}\"><div data-dn=\"jurabk:129\" data-da=\"{}\"><span data-dl=\"167\">OFDAufgÜbertrV</span></div><div data-dn=\"enbez:130\" data-da=\"{}\"><span data-dl=\"168\">§ 4</span></div></div><div data-dn=\"textdaten:131\" data-da=\"{}\"><div data-dn=\"text:132\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:133\" data-da=\"{}\"><div data-dn=\"P:134\" data-da=\"{}\"><span data-dl=\"169\">Diese Verordnung tritt am 1. August 1998 in Kraft.</span></div></div></div></div></div><span data-dl=\"170\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">OFDAufgÜbertrV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1998-03-04</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1998, 407</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Übertragung von Aufgaben der&#10;Oberfinanzdirektionen Berlin, Bremen, Chemnitz,&#10;Düsseldorf, Erfurt, Frankfurt am Main, Hannover,&#10;Kiel, Magdeburg, München, Münster, Rostock,&#10;Saarbrücken und Stuttgart</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ofdaufg_bertrv/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:20\" data-da=\"{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000100310&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000100310&quot;}</small><div data-dn=\"metadaten:21\" data-da=\"{}\"><div data-dn=\"jurabk:22\" data-da=\"{}\"><span data-dl=\"9\">OFDAufgÜbertrV</span></div><div data-dn=\"enbez:23\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:24\" data-da=\"{}\"><div data-dn=\"text:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:26\" data-da=\"{}\"><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"11\">Auf Grund des § 8 Abs. 3 des Finanzverwaltungsgesetzes vom 30. August 1971 (BGBl. I S. 1426, 1427) verordnet das Bundesministerium der Finanzen im Benehmen mit den für die Finanzverwaltung zuständigen obersten Landesbehörden:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:28\" data-da=\"{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000200310&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000200310&quot;}</small><div data-dn=\"metadaten:29\" data-da=\"{}\"><div data-dn=\"jurabk:30\" data-da=\"{}\"><span data-dl=\"13\">OFDAufgÜbertrV</span></div><div data-dn=\"enbez:31\" data-da=\"{}\"><span data-dl=\"14\">§ 1</span></div></div><div data-dn=\"textdaten:32\" data-da=\"{}\"><div data-dn=\"text:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:34\" data-da=\"{}\"><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"15\">Die Aufgaben der Oberfinanzdirektionen gemäß § 8 Abs. 4 des Finanzverwaltungsgesetzes (Zoll- und Verbrauchsteuerabteilung) werden wie folgt übertragen: </span><div data-dn=\"BR:36\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"37\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/0/children/0/children/2</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ofdaufg_bertrv/\">Official source</a></aside><span data-dl=\"101\"> </span></div></div></div></div></div><span data-dl=\"102\">&#10;</span><div data-dn=\"norm:81\" data-da=\"{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000300310&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000300310&quot;}</small><div data-dn=\"metadaten:82\" data-da=\"{}\"><div data-dn=\"jurabk:83\" data-da=\"{}\"><span data-dl=\"103\">OFDAufgÜbertrV</span></div><div data-dn=\"enbez:84\" data-da=\"{}\"><span data-dl=\"104\">§ 2</span></div></div><div data-dn=\"textdaten:85\" data-da=\"{}\"><div data-dn=\"text:86\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:87\" data-da=\"{}\"><div data-dn=\"P:88\" data-da=\"{}\"><span data-dl=\"105\">Die Aufgaben der Oberfinanzdirektionen gemäß § 8 Abs. 5 des Finanzverwaltungsgesetzes (Bundesvermögensabteilung) werden wie folgt übertragen: </span><div data-dn=\"BR:89\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"90\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/0/children/0/children/0/children/2</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ofdaufg_bertrv/\">Official source</a></aside><span data-dl=\"161\"> </span></div></div></div></div></div><span data-dl=\"162\">&#10;</span><div data-dn=\"norm:119\" data-da=\"{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000400310&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000400310&quot;}</small><div data-dn=\"metadaten:120\" data-da=\"{}\"><div data-dn=\"jurabk:121\" data-da=\"{}\"><span data-dl=\"163\">OFDAufgÜbertrV</span></div><div data-dn=\"enbez:122\" data-da=\"{}\"><span data-dl=\"164\">§ 3</span></div></div><div data-dn=\"textdaten:123\" data-da=\"{}\"><div data-dn=\"text:124\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:125\" data-da=\"{}\"><div data-dn=\"P:126\" data-da=\"{}\"><span data-dl=\"165\">Die Zuständigkeit der Oberfinanzpräsidenten nach § 1 Abs. 1 Nr. 2, Abs. 2 bis 4 des Vermögenszuordnungsgesetzes in der Fassung der Bekanntmachung vom 29. März 1994 (BGBl. I S. 709) bleibt unberührt.</span></div></div></div></div></div><span data-dl=\"166\">&#10;</span><div data-dn=\"norm:127\" data-da=\"{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000500310&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175121&quot;,&quot;doknr&quot;:&quot;BJNR040700998BJNE000500310&quot;}</small><div data-dn=\"metadaten:128\" data-da=\"{}\"><div data-dn=\"jurabk:129\" data-da=\"{}\"><span data-dl=\"167\">OFDAufgÜbertrV</span></div><div data-dn=\"enbez:130\" data-da=\"{}\"><span data-dl=\"168\">§ 4</span></div></div><div data-dn=\"textdaten:131\" data-da=\"{}\"><div data-dn=\"text:132\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:133\" data-da=\"{}\"><div data-dn=\"P:134\" data-da=\"{}\"><span data-dl=\"169\">Diese Verordnung tritt am 1. August 1998 in Kraft.</span></div></div></div></div></div><span data-dl=\"170\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "OFDAufgÜbertrV",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1998-03-04",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1998, 407",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Verordnung zur Übertragung von Aufgaben der\nOberfinanzdirektionen Berlin, Bremen, Chemnitz,\nDüsseldorf, Erfurt, Frankfurt am Main, Hannover,\nKiel, Magdeburg, München, Münster, Rostock,\nSaarbrücken und Stuttgart",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 8,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 9,
+      "text": "OFDAufgÜbertrV",
+      "sourceParentNode": "jurabk:22",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 10,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:23",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "Auf Grund des § 8 Abs. 3 des Finanzverwaltungsgesetzes vom 30. August 1971 (BGBl. I S. 1426, 1427) verordnet das Bundesministerium der Finanzen im Benehmen mit den für die Finanzverwaltung zuständigen obersten Landesbehörden:",
+      "sourceParentNode": "P:27",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 13,
+      "text": "OFDAufgÜbertrV",
+      "sourceParentNode": "jurabk:30",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 14,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:31",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "Die Aufgaben der Oberfinanzdirektionen gemäß § 8 Abs. 4 des Finanzverwaltungsgesetzes (Zoll- und Verbrauchsteuerabteilung) werden wie folgt übertragen: ",
+      "sourceParentNode": "P:35",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 101,
+      "text": " ",
+      "sourceParentNode": "P:35",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 102,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 103,
+      "text": "OFDAufgÜbertrV",
+      "sourceParentNode": "jurabk:83",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 104,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:84",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 105,
+      "text": "Die Aufgaben der Oberfinanzdirektionen gemäß § 8 Abs. 5 des Finanzverwaltungsgesetzes (Bundesvermögensabteilung) werden wie folgt übertragen: ",
+      "sourceParentNode": "P:88",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 161,
+      "text": " ",
+      "sourceParentNode": "P:88",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 162,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 163,
+      "text": "OFDAufgÜbertrV",
+      "sourceParentNode": "jurabk:121",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 164,
+      "text": "§ 3",
+      "sourceParentNode": "enbez:122",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 165,
+      "text": "Die Zuständigkeit der Oberfinanzpräsidenten nach § 1 Abs. 1 Nr. 2, Abs. 2 bis 4 des Vermögenszuordnungsgesetzes in der Fassung der Bekanntmachung vom 29. März 1994 (BGBl. I S. 709) bleibt unberührt.",
+      "sourceParentNode": "P:126",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 166,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 167,
+      "text": "OFDAufgÜbertrV",
+      "sourceParentNode": "jurabk:129",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 168,
+      "text": "§ 4",
+      "sourceParentNode": "enbez:130",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 169,
+      "text": "Diese Verordnung tritt am 1. August 1998 in Kraft.",
+      "sourceParentNode": "P:134",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 170,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "ff5e884cee1c0d3ba2aa33234847ceaf0a7038cf28c0e5a82f1e9338ee3ae4b9",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only exact officially promulgated normative wording, official governmental decree/decision/notice text and factual identifiers under UrhG section5(1). Source editorial/version annotations, figures/tables/formulas/external files and merely referenced private standards are excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present legal force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T17:46:56.782629+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T17:46:57.615622+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-ofdaufg-bertrv-20260506175121-ff5e884cee1c.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "5ba76f75b872c7005c0c9dbb6d2c1550baa661b0649abe625d53c9bfdfa54758",
+    "rawSourceXmlSha256": "ff5e884cee1c0d3ba2aa33234847ceaf0a7038cf28c0e5a82f1e9338ee3ae4b9",
+    "sourceTreeSha256": "4f4029777904e93d34988636809cc5bad36556bce61b0ba01fdb324b6041a53e",
+    "retainedLeafSequenceSha256": "b70226bbdcfa3721e61c340772016e53a1295ec0c28b46b23590845770f65668",
+    "retainedTextSha256": "df09f08a9f8f49888593e948400f537cc7a4657f70a97aef2030f664c33bf100",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch167-private-de-gii-ofdaufg-bertrv-20260506175121-ff5e884cee1c/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 11
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-ofdaufg-bertrv-20260506175121-ff5e884cee1c.html",
+    "httpStatus": 200,
+    "entitySha256": "b041045a872db69eed66c1ce1cc60c450e0841aa2d19d13e5437a6e25b1e5922",
+    "originEquivalentSha256": "80502b3e68f234af0010f1040e736538d44d1bec77555b40060953239448ec05",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T00:46:50.076581+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}
