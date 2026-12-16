@@ -1,0 +1,402 @@
+{
+  "document": {
+    "id": "de-gii-aufg-bertrv-ofd-karlsr-20260506175008-f300177d9a37",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Verordnung zur Übertragung von Aufgaben der Oberfinanzdirektion Karlsruhe",
+    "inventoryTitle": "Verordnung zur Übertragung von Aufgaben der Oberfinanzdirektion Karlsruhe",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR019280973",
+    "sourceSlug": "aufg_bertrv_ofd_karlsr",
+    "revisionIdentifier": "BJNR019280973_20260506175008_f300177d9a37",
+    "sourcePage": "https://www.gesetze-im-internet.de/aufg_bertrv_ofd_karlsr/",
+    "sourceData": "https://www.gesetze-im-internet.de/aufg_bertrv_ofd_karlsr/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "f300177d9a37d0b75a38c38001a66a70d6fabab2ac78501e813cc8acd9312993",
+    "archiveSha256": "ae1821cbc3cbcdc61f7d0a0a17324f79d57868b9a723df643261af1a44e88373",
+    "retrievedAt": "2026-12-13T12:19:51.568845+00:00",
+    "scopeAsOf": "2026-12-13T12:19:51.568845+00:00",
+    "originalExecutionDate": "1973-12-17",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175008",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175008; retrieved 2026-12-13T12:19:51.568845+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "f300177d9a37d0b75a38c38001a66a70d6fabab2ac78501e813cc8acd9312993",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/aufg_bertrv_ofd_karlsr/",
+        "sourceNode": 13,
+        "subtreeSha256": "b82ba374fe02ee2df0df4b2e266f75dac6d2c76be9fc48c4cb5a0f24c7bb2280"
+      }
+    ],
+    "textSha256": "1f87ce71be133b3f042b810d4529a6414a3f198cbb325ddcf5f54c565c79fd8f",
+    "characters": 952,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "74ba86d8c39cd381955efaffeb2df9a6284dedad346f661d1b8ebeac41dead8a",
+      "sourceLeafSequenceSha256": "bdcc1d923da6825f8aee6846534da2441f6410a7d5331020473039bcd40b366d",
+      "retainedLeafSequenceSha256": "ea9ec21d816bdc072c6fda6bd055596f9faf73cd57d1ee6238ed79e4cd017a65",
+      "sourceTreeSha256": "101890c28771f9a7f8225c31824893aca15242689519d2e4aef9e4f48520447c",
+      "textSha256": "1f87ce71be133b3f042b810d4529a6414a3f198cbb325ddcf5f54c565c79fd8f",
+      "characters": 952,
+      "sourceLeafCount": 27,
+      "retainedLeafCount": 26,
+      "sourceNodeCount": 57,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 6,
+        "metadaten": 6,
+        "jurabk": 6,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 6,
+        "text": 6,
+        "Content": 7,
+        "P": 7,
+        "fussnoten": 1,
+        "enbez": 5,
+        "SP": 1
+      }
+    },
+    "localPath": "world-laws/de-gii-aufg-bertrv-ofd-karlsr-20260506175008-f300177d9a37.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-aufg-bertrv-ofd-karlsr-20260506175008-f300177d9a37.html",
+    "editionIntent": "new-law",
+    "norms": 6,
+    "projection": {
+      "retainedLeaves": 26,
+      "retainedNodes": 54,
+      "outermostOmissions": 1,
+      "sourceLeaves": 27,
+      "sourceNodes": 57
+    },
+    "sourceLawTypeReview": {
+      "method": "Reviewed statutory/ordinance/official-notice title and official XML body; not an API legal-type enumeration",
+      "title": "Verordnung zur Übertragung von Aufgaben der Oberfinanzdirektion Karlsruhe",
+      "sourceSha256": "f300177d9a37d0b75a38c38001a66a70d6fabab2ac78501e813cc8acd9312993"
+    },
+    "retainedStatutoryBodyCharacters": 680,
+    "officialSourceExcerpt": false,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 590,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-aufg-bertrv-ofd-karlsr-20260506175008-f300177d9a37.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b",
+  "sourceHtmlSha256": "259d4689109db748d0c142de67107ff892994747b5844059f96269091505b757",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung zur Übertragung von Aufgaben der Oberfinanzdirektion Karlsruhe</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175008; retrieved 2026-12-13T12:19:51.568845+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/aufg_bertrv_ofd_karlsr/\">Official source</a></dd><dt>Edition</dt><dd>BJNR019280973_20260506175008_f300177d9a37</dd><dt>XML build date</dt><dd>20260506175008</dd><dt>Retrieved</dt><dd>2026-12-13T12:19:51.568845+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1973-12-17</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>f300177d9a37d0b75a38c38001a66a70d6fabab2ac78501e813cc8acd9312993</dd><dt>Retained text SHA-256</dt><dd>1f87ce71be133b3f042b810d4529a6414a3f198cbb325ddcf5f54c565c79fd8f</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">AufgÜbertrV OFD Karlsr</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1973-12-17</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1973, 1928</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Übertragung von Aufgaben der Oberfinanzdirektion Karlsruhe</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/aufg_bertrv_ofd_karlsr/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000100311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000100311&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">AufgÜbertrV OFD Karlsr</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des § 8 Abs. 3 des Finanzverwaltungsgesetzes in der Fassung des Artikels 5 des Finanzanpassungsgesetzes vom 30. August 1971 (Bundesgesetzbl. I S. 1426) wird verordnet:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000200311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000200311&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">AufgÜbertrV OFD Karlsr</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">§ 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"13\">Die Aufgaben der Bundesvermögensabteilung der Oberfinanzdirektion Karlsruhe werden auf die Bundesvermögensabteilung der Oberfinanzdirektion Freiburg übertragen. Sitz und Bezirk der örtlichen Behörden ändern sich hierdurch nicht.</span></div></div></div></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:32\" data-da=\"{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000300311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000300311&quot;}</small><div data-dn=\"metadaten:33\" data-da=\"{}\"><div data-dn=\"jurabk:34\" data-da=\"{}\"><span data-dl=\"15\">AufgÜbertrV OFD Karlsr</span></div><div data-dn=\"enbez:35\" data-da=\"{}\"><span data-dl=\"16\">§ 2</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"17\">Diese Verordnung gilt nach Maßgabe des § 14 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) in Verbindung mit § 23 des Finanzverwaltungsgesetzes auch im Land Berlin.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000400311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000400311&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"19\">AufgÜbertrV OFD Karlsr</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"20\">§ 3</span></div></div><div data-dn=\"textdaten:44\" data-da=\"{}\"><div data-dn=\"text:45\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:46\" data-da=\"{}\"><div data-dn=\"P:47\" data-da=\"{}\"><span data-dl=\"21\">Diese Verordnung tritt am 1. Januar 1974 in Kraft.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:48\" data-da=\"{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000500311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000500311&quot;}</small><div data-dn=\"metadaten:49\" data-da=\"{}\"><div data-dn=\"jurabk:50\" data-da=\"{}\"><span data-dl=\"23\">AufgÜbertrV OFD Karlsr</span></div><div data-dn=\"enbez:51\" data-da=\"{}\"><span data-dl=\"24\">Schlußformel</span></div></div><div data-dn=\"textdaten:52\" data-da=\"{}\"><div data-dn=\"text:53\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:54\" data-da=\"{}\"><div data-dn=\"P:55\" data-da=\"{}\"><span data-dn=\"SP:56\" data-da=\"{}\"><span data-dl=\"25\">Der Bundesminister der Finanzen</span></span></div></div></div></div></div><span data-dl=\"26\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">AufgÜbertrV OFD Karlsr</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1973-12-17</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1973, 1928</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Übertragung von Aufgaben der Oberfinanzdirektion Karlsruhe</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/aufg_bertrv_ofd_karlsr/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000100311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000100311&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">AufgÜbertrV OFD Karlsr</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des § 8 Abs. 3 des Finanzverwaltungsgesetzes in der Fassung des Artikels 5 des Finanzanpassungsgesetzes vom 30. August 1971 (Bundesgesetzbl. I S. 1426) wird verordnet:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000200311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000200311&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">AufgÜbertrV OFD Karlsr</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">§ 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"13\">Die Aufgaben der Bundesvermögensabteilung der Oberfinanzdirektion Karlsruhe werden auf die Bundesvermögensabteilung der Oberfinanzdirektion Freiburg übertragen. Sitz und Bezirk der örtlichen Behörden ändern sich hierdurch nicht.</span></div></div></div></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:32\" data-da=\"{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000300311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000300311&quot;}</small><div data-dn=\"metadaten:33\" data-da=\"{}\"><div data-dn=\"jurabk:34\" data-da=\"{}\"><span data-dl=\"15\">AufgÜbertrV OFD Karlsr</span></div><div data-dn=\"enbez:35\" data-da=\"{}\"><span data-dl=\"16\">§ 2</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"17\">Diese Verordnung gilt nach Maßgabe des § 14 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) in Verbindung mit § 23 des Finanzverwaltungsgesetzes auch im Land Berlin.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000400311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000400311&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"19\">AufgÜbertrV OFD Karlsr</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"20\">§ 3</span></div></div><div data-dn=\"textdaten:44\" data-da=\"{}\"><div data-dn=\"text:45\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:46\" data-da=\"{}\"><div data-dn=\"P:47\" data-da=\"{}\"><span data-dl=\"21\">Diese Verordnung tritt am 1. Januar 1974 in Kraft.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:48\" data-da=\"{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000500311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000500311&quot;}</small><div data-dn=\"metadaten:49\" data-da=\"{}\"><div data-dn=\"jurabk:50\" data-da=\"{}\"><span data-dl=\"23\">AufgÜbertrV OFD Karlsr</span></div><div data-dn=\"enbez:51\" data-da=\"{}\"><span data-dl=\"24\">Schlußformel</span></div></div><div data-dn=\"textdaten:52\" data-da=\"{}\"><div data-dn=\"text:53\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:54\" data-da=\"{}\"><div data-dn=\"P:55\" data-da=\"{}\"><span data-dn=\"SP:56\" data-da=\"{}\"><span data-dl=\"25\">Der Bundesminister der Finanzen</span></span></div></div></div></div></div><span data-dl=\"26\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">AufgÜbertrV OFD Karlsr</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1973-12-17</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1973, 1928</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Übertragung von Aufgaben der Oberfinanzdirektion Karlsruhe</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/aufg_bertrv_ofd_karlsr/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000100311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000100311&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">AufgÜbertrV OFD Karlsr</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des § 8 Abs. 3 des Finanzverwaltungsgesetzes in der Fassung des Artikels 5 des Finanzanpassungsgesetzes vom 30. August 1971 (Bundesgesetzbl. I S. 1426) wird verordnet:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000200311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000200311&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">AufgÜbertrV OFD Karlsr</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">§ 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"13\">Die Aufgaben der Bundesvermögensabteilung der Oberfinanzdirektion Karlsruhe werden auf die Bundesvermögensabteilung der Oberfinanzdirektion Freiburg übertragen. Sitz und Bezirk der örtlichen Behörden ändern sich hierdurch nicht.</span></div></div></div></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:32\" data-da=\"{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000300311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000300311&quot;}</small><div data-dn=\"metadaten:33\" data-da=\"{}\"><div data-dn=\"jurabk:34\" data-da=\"{}\"><span data-dl=\"15\">AufgÜbertrV OFD Karlsr</span></div><div data-dn=\"enbez:35\" data-da=\"{}\"><span data-dl=\"16\">§ 2</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"17\">Diese Verordnung gilt nach Maßgabe des § 14 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) in Verbindung mit § 23 des Finanzverwaltungsgesetzes auch im Land Berlin.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000400311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000400311&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"19\">AufgÜbertrV OFD Karlsr</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"20\">§ 3</span></div></div><div data-dn=\"textdaten:44\" data-da=\"{}\"><div data-dn=\"text:45\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:46\" data-da=\"{}\"><div data-dn=\"P:47\" data-da=\"{}\"><span data-dl=\"21\">Diese Verordnung tritt am 1. Januar 1974 in Kraft.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:48\" data-da=\"{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000500311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175008&quot;,&quot;doknr&quot;:&quot;BJNR019280973BJNE000500311&quot;}</small><div data-dn=\"metadaten:49\" data-da=\"{}\"><div data-dn=\"jurabk:50\" data-da=\"{}\"><span data-dl=\"23\">AufgÜbertrV OFD Karlsr</span></div><div data-dn=\"enbez:51\" data-da=\"{}\"><span data-dl=\"24\">Schlußformel</span></div></div><div data-dn=\"textdaten:52\" data-da=\"{}\"><div data-dn=\"text:53\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:54\" data-da=\"{}\"><div data-dn=\"P:55\" data-da=\"{}\"><span data-dn=\"SP:56\" data-da=\"{}\"><span data-dl=\"25\">Der Bundesminister der Finanzen</span></span></div></div></div></div></div><span data-dl=\"26\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "AufgÜbertrV OFD Karlsr",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1973-12-17",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1973, 1928",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Verordnung zur Übertragung von Aufgaben der Oberfinanzdirektion Karlsruhe",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 7,
+      "text": "AufgÜbertrV OFD Karlsr",
+      "sourceParentNode": "jurabk:18",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 8,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:19",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "Auf Grund des § 8 Abs. 3 des Finanzverwaltungsgesetzes in der Fassung des Artikels 5 des Finanzanpassungsgesetzes vom 30. August 1971 (Bundesgesetzbl. I S. 1426) wird verordnet:",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 11,
+      "text": "AufgÜbertrV OFD Karlsr",
+      "sourceParentNode": "jurabk:26",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 12,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:27",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "Die Aufgaben der Bundesvermögensabteilung der Oberfinanzdirektion Karlsruhe werden auf die Bundesvermögensabteilung der Oberfinanzdirektion Freiburg übertragen. Sitz und Bezirk der örtlichen Behörden ändern sich hierdurch nicht.",
+      "sourceParentNode": "P:31",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 15,
+      "text": "AufgÜbertrV OFD Karlsr",
+      "sourceParentNode": "jurabk:34",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 16,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:35",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "Diese Verordnung gilt nach Maßgabe des § 14 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) in Verbindung mit § 23 des Finanzverwaltungsgesetzes auch im Land Berlin.",
+      "sourceParentNode": "P:39",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 19,
+      "text": "AufgÜbertrV OFD Karlsr",
+      "sourceParentNode": "jurabk:42",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 20,
+      "text": "§ 3",
+      "sourceParentNode": "enbez:43",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "Diese Verordnung tritt am 1. Januar 1974 in Kraft.",
+      "sourceParentNode": "P:47",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 23,
+      "text": "AufgÜbertrV OFD Karlsr",
+      "sourceParentNode": "jurabk:50",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 24,
+      "text": "Schlußformel",
+      "sourceParentNode": "enbez:51",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "Der Bundesminister der Finanzen",
+      "sourceParentNode": "SP:56",
+      "sourceParentTag": "SP",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "f300177d9a37d0b75a38c38001a66a70d6fabab2ac78501e813cc8acd9312993",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-aufg-bertrv-ofd-karlsr-20260506175008-f300177d9a37.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "74ba86d8c39cd381955efaffeb2df9a6284dedad346f661d1b8ebeac41dead8a",
+    "rawSourceXmlSha256": "f300177d9a37d0b75a38c38001a66a70d6fabab2ac78501e813cc8acd9312993",
+    "sourceTreeSha256": "101890c28771f9a7f8225c31824893aca15242689519d2e4aef9e4f48520447c",
+    "retainedLeafSequenceSha256": "ea9ec21d816bdc072c6fda6bd055596f9faf73cd57d1ee6238ed79e4cd017a65",
+    "retainedTextSha256": "1f87ce71be133b3f042b810d4529a6414a3f198cbb325ddcf5f54c565c79fd8f",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch166-private-de-gii-aufg-bertrv-ofd-karlsr-20260506175008-f300177d9a37/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 11
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-aufg-bertrv-ofd-karlsr-20260506175008-f300177d9a37.html",
+    "httpStatus": 200,
+    "entitySha256": "689f724a9b9f319f4e421cf92f663bb90abc5f21c08a1e840ae4fe11c24ae712",
+    "originEquivalentSha256": "259d4689109db748d0c142de67107ff892994747b5844059f96269091505b757",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-15T23:28:44.563579+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

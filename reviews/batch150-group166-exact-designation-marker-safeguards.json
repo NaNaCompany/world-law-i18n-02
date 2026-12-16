@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-16T00:27:07.535348+00:00",
+  "scopeModuleSha256": "b8950065b74bc1e2dc4cdf4b197f0b8b721f5e4db90479b47b864edc60dc3de1",
+  "sourceCases": 24,
+  "actualTargetMappings": 192,
+  "positiveChecks": {
+    "existingOmissionLabelSetCoveredWithoutNewTagPermission": 192,
+    "exactPunctuationParagraphOrRomanMarkerOccurrencesNotNewWording": 176,
+    "exactProtectedOfficialDesignationLiteralOccurrencesNotNewWording": 80,
+    "predecessorSourceNoExtraPermissionChecks": 4600
+  },
+  "negativeChecks": {
+    "exact-bound-nonlexical-marker-corruption": 176,
+    "exact-official-designation-literal-corruption": 80,
+    "original-protected-name-accent-normalisation-rejected": 24,
+    "predecessor-source-not-admitted-to-new-scope": 1150
+  },
+  "totalRejections": 1430,
+  "protectedPredecessorAndSiblingSourceIdsNotAdmitted": 1150,
+  "publicPredecessorSourceIdsNotAdmitted": 1126,
+  "pendingSiblingSourceIdsNotAdmitted": 24,
+  "predecessorSourceIdSetSha256": "41b952dac57cca11bf5db0b3ff03c670b37816a03c90cc6a7c773791e823e37f",
+  "allSourceAndMappingInputBytesUnchanged": true,
+  "newGenericCopyOrOmissionTagPermissions": 0,
+  "newSourceExclusions": 0,
+  "repositoryWrites": 0,
+  "sharedWrites": 0,
+  "newPublicCompletedTranslations": 0
+}

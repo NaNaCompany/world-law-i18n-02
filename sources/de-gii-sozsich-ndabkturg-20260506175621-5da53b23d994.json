@@ -1,0 +1,486 @@
+{
+  "document": {
+    "id": "de-gii-sozsich-ndabkturg-20260506175621-5da53b23d994",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-03",
+    "documentLanguage": "de",
+    "title": "Gesetz zu dem Abkommen vom 28. Mai 1969 zwischen der Bundesrepublik\nDeutschland und der Republik Türkei zur Änderung des Abkommens vom 30. April\n1964 über Soziale Sicherheit",
+    "inventoryTitle": "Gesetz zu dem Abkommen vom 28. Mai 1969 zwischen der Bundesrepublik Deutschland und der Republik Türkei zur Änderung des Abkommens vom 30. April 1964 über Soziale Sicherheit",
+    "kind": "act",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR200010972",
+    "sourceSlug": "sozsich_ndabkturg",
+    "revisionIdentifier": "BJNR200010972_20260506175621_5da53b23d994",
+    "sourcePage": "https://www.gesetze-im-internet.de/sozsich_ndabkturg/",
+    "sourceData": "https://www.gesetze-im-internet.de/sozsich_ndabkturg/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "5da53b23d9942610d4a9abed7044c42d995c6f402cbf4bc8dd32e2487a59c697",
+    "archiveSha256": "0c3097f54003addc32db148e8aec7ff9d7d2de7aa69756ed80a81a89700cb9ec",
+    "retrievedAt": "2026-12-13T19:50:23.476640+00:00",
+    "scopeAsOf": "2026-12-13T19:50:23.476640+00:00",
+    "originalExecutionDate": "1972-01-03",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175621",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175621; retrieved 2026-12-13T19:50:23.476640+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "5da53b23d9942610d4a9abed7044c42d995c6f402cbf4bc8dd32e2487a59c697",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only own officially promulgated legislative/ordinance/governmental order/decision/notice wording under UrhG section5(1) and factual identifiers. Official non-authentic portal XML snapshot; editorial prose, external documents, referenced private standards and all figures/tables/formulas excluded. Individual pre layouts source-bound separately. Execution/build/retrieval dates do not certify commencement or present force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T19:56:21.554921+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T19:56:22.398956+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/sozsich_ndabkturg/",
+        "sourceNode": 13,
+        "subtreeSha256": "d92445af53aa5ceffb176eb112b41323ffba2a1dcee9bab19666abeb7fa14b65"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/4/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/sozsich_ndabkturg/",
+        "sourceNode": 32,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/10/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/sozsich_ndabkturg/",
+        "sourceNode": 58,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "6d366f7388d2cb076717a14222dc93a9559fb7ecdf23e9c0c4c6c9dcad06569c",
+    "characters": 963,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "30d89653a82da73242fc4d42bf2f17b5623774fb96525ae7720783a9b83664b8",
+      "sourceLeafSequenceSha256": "faf1243e4710818cc8998411db2dbf0e8a8deb3147aa5ffe61828cc127b74efc",
+      "retainedLeafSequenceSha256": "fe92f8dd3be84e78bee2955b8e42d371e77511b44a8dfe22ec1896b9744e3a13",
+      "sourceTreeSha256": "a8069a4ab99320afb900bc9c1c80b4b4f1a4bd95d0c8d288fb54dba25d82c5f6",
+      "textSha256": "6d366f7388d2cb076717a14222dc93a9559fb7ecdf23e9c0c4c6c9dcad06569c",
+      "characters": 963,
+      "sourceLeafCount": 29,
+      "retainedLeafCount": 28,
+      "sourceNodeCount": 59,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 6,
+        "metadaten": 6,
+        "jurabk": 6,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 6,
+        "text": 6,
+        "Content": 7,
+        "P": 8,
+        "fussnoten": 3,
+        "enbez": 5
+      }
+    },
+    "localPath": "world-laws/de-gii-sozsich-ndabkturg-20260506175621-5da53b23d994.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-sozsich-ndabkturg-20260506175621-5da53b23d994.html",
+    "editionIntent": "new-law",
+    "norms": 6,
+    "projection": {
+      "retainedLeaves": 28,
+      "retainedNodes": 54,
+      "outermostOmissions": 3,
+      "sourceLeaves": 29,
+      "sourceNodes": 59
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "sozsich_ndabkturg",
+      "title": "Gesetz zu dem Abkommen vom 28. Mai 1969 zwischen der Bundesrepublik\nDeutschland und der Republik Türkei zur Änderung des Abkommens vom 30. April\n1964 über Soziale Sicherheit",
+      "sourceSha256": "5da53b23d9942610d4a9abed7044c42d995c6f402cbf4bc8dd32e2487a59c697",
+      "kind": "act",
+      "method": "Actual own form and official promulgation with source-bound operative evidence for every exception.",
+      "evidence": [
+        {
+          "sourceSlug": "sozsich_ndabkturg",
+          "sourceSha256": "5da53b23d9942610d4a9abed7044c42d995c6f402cbf4bc8dd32e2487a59c697",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Gesetz zu dem Abkommen vom 28. Mai 1969 zwischen der Bundesrepublik\nDeutschland und der Republik Türkei zur Änderung des Abkommens vom 30. April\n1964 über Soziale Sicherheit",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl II",
+              "citation": "1972, 1"
+            }
+          ],
+          "scope": "Own exact official law/ordinance/notice title and actual own official promulgation; absent body independently labelled without reconstruction."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl II",
+          "citation": "1972, 1"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only own officially promulgated legislative/ordinance/governmental order/decision/notice wording under UrhG section5(1) and factual identifiers. Official non-authentic portal XML snapshot; editorial prose, external documents, referenced private standards and all figures/tables/formulas excluded. Individual pre layouts source-bound separately. Execution/build/retrieval dates do not certify commencement or present force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 624,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 535,
+    "retainedStatutoryBodySha256": "8390f4a1fa0d0afe08cd9ea2ecb092d4de644bb56b810671ea9eb20a46bfa096",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-sozsich-ndabkturg-20260506175621-5da53b23d994.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "bc0a837f58ba03a2bdae9111a3abcee389f7fb33",
+  "sourceHtmlSha256": "b8113e251d3ac9db65df2338034f274573ec5ee26b03a05357de1c9df00fbe76",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">act</p><h1>Gesetz zu dem Abkommen vom 28. Mai 1969 zwischen der Bundesrepublik&#10;Deutschland und der Republik Türkei zur Änderung des Abkommens vom 30. April&#10;1964 über Soziale Sicherheit</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175621; retrieved 2026-12-13T19:50:23.476640+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/sozsich_ndabkturg/\">Official source</a></dd><dt>Edition</dt><dd>BJNR200010972_20260506175621_5da53b23d994</dd><dt>XML build date</dt><dd>20260506175621</dd><dt>Retrieved</dt><dd>2026-12-13T19:50:23.476640+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1972-01-03</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>5da53b23d9942610d4a9abed7044c42d995c6f402cbf4bc8dd32e2487a59c697</dd><dt>Retained text SHA-256</dt><dd>6d366f7388d2cb076717a14222dc93a9559fb7ecdf23e9c0c4c6c9dcad06569c</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">SozSichÄndAbkTURG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1972-01-03</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1972, 1</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu dem Abkommen vom 28. Mai 1969 zwischen der Bundesrepublik&#10;Deutschland und der Republik Türkei zur Änderung des Abkommens vom 30. April&#10;1964 über Soziale Sicherheit</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/sozsich_ndabkturg/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000100314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000100314&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">SozSichÄndAbkTURG</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000200314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000200314&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">SozSichÄndAbkTURG</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">Art 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"13\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"32\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/sozsich_ndabkturg/\">Official source</a></aside></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000300314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000300314&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"15\">SozSichÄndAbkTURG</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"16\">Art 2</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"17\">Die in Artikel 43 des Abkommens vom 30. April 1964 genannten deutschen Stellen können zur Vorbereitung ihrer im Einzelfall zu treffenden Entscheidung die Stellungnahme des Bundesministers für Arbeit und Sozialordnung als deutsche zuständige Behörde im Sinne von Artikel 1 Nr. 3 des Abkommens einholen, wenn Zweifel über die Anwendung und Auslegung des Abkommens bestehen.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000400314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000400314&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"19\">SozSichÄndAbkTURG</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"20\">Art 3</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"21\">Dieses Gesetz gilt auch im Land Berlin, sofern das Land Berlin die Anwendung dieses Gesetzes feststellt.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:49\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000500314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000500314&quot;}</small><div data-dn=\"metadaten:50\" data-da=\"{}\"><div data-dn=\"jurabk:51\" data-da=\"{}\"><span data-dl=\"23\">SozSichÄndAbkTURG</span></div><div data-dn=\"enbez:52\" data-da=\"{}\"><span data-dl=\"24\">Art 4</span></div></div><div data-dn=\"textdaten:53\" data-da=\"{}\"><div data-dn=\"text:54\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:55\" data-da=\"{}\"><div data-dn=\"P:56\" data-da=\"{}\"><span data-dl=\"25\">(1) Dieses Gesetz tritt am Tag nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:57\" data-da=\"{}\"><span data-dl=\"26\">(2)</span></div></div><span data-dl=\"27\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"58\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/10/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/sozsich_ndabkturg/\">Official source</a></aside></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">SozSichÄndAbkTURG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1972-01-03</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1972, 1</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu dem Abkommen vom 28. Mai 1969 zwischen der Bundesrepublik&#10;Deutschland und der Republik Türkei zur Änderung des Abkommens vom 30. April&#10;1964 über Soziale Sicherheit</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/sozsich_ndabkturg/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000100314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000100314&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">SozSichÄndAbkTURG</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000200314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000200314&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">SozSichÄndAbkTURG</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">Art 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"13\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"32\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/sozsich_ndabkturg/\">Official source</a></aside></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000300314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000300314&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"15\">SozSichÄndAbkTURG</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"16\">Art 2</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"17\">Die in Artikel 43 des Abkommens vom 30. April 1964 genannten deutschen Stellen können zur Vorbereitung ihrer im Einzelfall zu treffenden Entscheidung die Stellungnahme des Bundesministers für Arbeit und Sozialordnung als deutsche zuständige Behörde im Sinne von Artikel 1 Nr. 3 des Abkommens einholen, wenn Zweifel über die Anwendung und Auslegung des Abkommens bestehen.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000400314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000400314&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"19\">SozSichÄndAbkTURG</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"20\">Art 3</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"21\">Dieses Gesetz gilt auch im Land Berlin, sofern das Land Berlin die Anwendung dieses Gesetzes feststellt.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:49\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000500314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000500314&quot;}</small><div data-dn=\"metadaten:50\" data-da=\"{}\"><div data-dn=\"jurabk:51\" data-da=\"{}\"><span data-dl=\"23\">SozSichÄndAbkTURG</span></div><div data-dn=\"enbez:52\" data-da=\"{}\"><span data-dl=\"24\">Art 4</span></div></div><div data-dn=\"textdaten:53\" data-da=\"{}\"><div data-dn=\"text:54\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:55\" data-da=\"{}\"><div data-dn=\"P:56\" data-da=\"{}\"><span data-dl=\"25\">(1) Dieses Gesetz tritt am Tag nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:57\" data-da=\"{}\"><span data-dl=\"26\">(2)</span></div></div><span data-dl=\"27\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"58\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/10/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/sozsich_ndabkturg/\">Official source</a></aside></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">SozSichÄndAbkTURG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1972-01-03</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1972, 1</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu dem Abkommen vom 28. Mai 1969 zwischen der Bundesrepublik&#10;Deutschland und der Republik Türkei zur Änderung des Abkommens vom 30. April&#10;1964 über Soziale Sicherheit</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/sozsich_ndabkturg/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000100314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000100314&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">SozSichÄndAbkTURG</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000200314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000200314&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">SozSichÄndAbkTURG</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">Art 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"13\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"32\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/sozsich_ndabkturg/\">Official source</a></aside></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000300314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000300314&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"15\">SozSichÄndAbkTURG</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"16\">Art 2</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"17\">Die in Artikel 43 des Abkommens vom 30. April 1964 genannten deutschen Stellen können zur Vorbereitung ihrer im Einzelfall zu treffenden Entscheidung die Stellungnahme des Bundesministers für Arbeit und Sozialordnung als deutsche zuständige Behörde im Sinne von Artikel 1 Nr. 3 des Abkommens einholen, wenn Zweifel über die Anwendung und Auslegung des Abkommens bestehen.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000400314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000400314&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"19\">SozSichÄndAbkTURG</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"20\">Art 3</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"21\">Dieses Gesetz gilt auch im Land Berlin, sofern das Land Berlin die Anwendung dieses Gesetzes feststellt.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:49\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000500314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR200010972BJNE000500314&quot;}</small><div data-dn=\"metadaten:50\" data-da=\"{}\"><div data-dn=\"jurabk:51\" data-da=\"{}\"><span data-dl=\"23\">SozSichÄndAbkTURG</span></div><div data-dn=\"enbez:52\" data-da=\"{}\"><span data-dl=\"24\">Art 4</span></div></div><div data-dn=\"textdaten:53\" data-da=\"{}\"><div data-dn=\"text:54\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:55\" data-da=\"{}\"><div data-dn=\"P:56\" data-da=\"{}\"><span data-dl=\"25\">(1) Dieses Gesetz tritt am Tag nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:57\" data-da=\"{}\"><span data-dl=\"26\">(2)</span></div></div><span data-dl=\"27\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"58\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/10/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/sozsich_ndabkturg/\">Official source</a></aside></div></div><span data-dl=\"28\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "SozSichÄndAbkTURG",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1972-01-03",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl II",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1972, 1",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Gesetz zu dem Abkommen vom 28. Mai 1969 zwischen der Bundesrepublik\nDeutschland und der Republik Türkei zur Änderung des Abkommens vom 30. April\n1964 über Soziale Sicherheit",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 7,
+      "text": "SozSichÄndAbkTURG",
+      "sourceParentNode": "jurabk:18",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 8,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:19",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 11,
+      "text": "SozSichÄndAbkTURG",
+      "sourceParentNode": "jurabk:26",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 12,
+      "text": "Art 1",
+      "sourceParentNode": "enbez:27",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "-",
+      "sourceParentNode": "P:31",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 15,
+      "text": "SozSichÄndAbkTURG",
+      "sourceParentNode": "jurabk:35",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 16,
+      "text": "Art 2",
+      "sourceParentNode": "enbez:36",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "Die in Artikel 43 des Abkommens vom 30. April 1964 genannten deutschen Stellen können zur Vorbereitung ihrer im Einzelfall zu treffenden Entscheidung die Stellungnahme des Bundesministers für Arbeit und Sozialordnung als deutsche zuständige Behörde im Sinne von Artikel 1 Nr. 3 des Abkommens einholen, wenn Zweifel über die Anwendung und Auslegung des Abkommens bestehen.",
+      "sourceParentNode": "P:40",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 19,
+      "text": "SozSichÄndAbkTURG",
+      "sourceParentNode": "jurabk:43",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 20,
+      "text": "Art 3",
+      "sourceParentNode": "enbez:44",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "Dieses Gesetz gilt auch im Land Berlin, sofern das Land Berlin die Anwendung dieses Gesetzes feststellt.",
+      "sourceParentNode": "P:48",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 23,
+      "text": "SozSichÄndAbkTURG",
+      "sourceParentNode": "jurabk:51",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 24,
+      "text": "Art 4",
+      "sourceParentNode": "enbez:52",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "(1) Dieses Gesetz tritt am Tag nach seiner Verkündung in Kraft.",
+      "sourceParentNode": "P:56",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "(2)",
+      "sourceParentNode": "P:57",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": " ",
+      "sourceParentNode": "text:54",
+      "sourceParentTag": "text",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 28,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "5da53b23d9942610d4a9abed7044c42d995c6f402cbf4bc8dd32e2487a59c697",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated legislative/ordinance/governmental order/decision/notice wording under UrhG section5(1) and factual identifiers. Official non-authentic portal XML snapshot; editorial prose, external documents, referenced private standards and all figures/tables/formulas excluded. Individual pre layouts source-bound separately. Execution/build/retrieval dates do not certify commencement or present force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T19:56:21.554921+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T19:56:22.398956+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-sozsich-ndabkturg-20260506175621-5da53b23d994.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "30d89653a82da73242fc4d42bf2f17b5623774fb96525ae7720783a9b83664b8",
+    "rawSourceXmlSha256": "5da53b23d9942610d4a9abed7044c42d995c6f402cbf4bc8dd32e2487a59c697",
+    "sourceTreeSha256": "a8069a4ab99320afb900bc9c1c80b4b4f1a4bd95d0c8d288fb54dba25d82c5f6",
+    "retainedLeafSequenceSha256": "fe92f8dd3be84e78bee2955b8e42d371e77511b44a8dfe22ec1896b9744e3a13",
+    "retainedTextSha256": "6d366f7388d2cb076717a14222dc93a9559fb7ecdf23e9c0c4c6c9dcad06569c",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch165-private-de-gii-sozsich-ndabkturg-20260506175621-5da53b23d994/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 12
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-sozsich-ndabkturg-20260506175621-5da53b23d994.html",
+    "httpStatus": 200,
+    "entitySha256": "6b949d9653a22b9de9f90b0d724a53ccdcdafb2bb933c534226244f115e5400e",
+    "originEquivalentSha256": "b8113e251d3ac9db65df2338034f274573ec5ee26b03a05357de1c9df00fbe76",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-15T22:35:00.015568+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

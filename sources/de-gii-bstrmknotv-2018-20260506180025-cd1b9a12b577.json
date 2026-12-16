@@ -1,0 +1,559 @@
+{
+  "document": {
+    "id": "de-gii-bstrmknotv-2018-20260506180025-cd1b9a12b577",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Verordnung zur Festlegung abweichender Maut-Knotenpunkte für Bundesstraßen",
+    "inventoryTitle": "Verordnung zur Festlegung abweichender Maut-Knotenpunkte für Bundesstraßen",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR622900018",
+    "sourceSlug": "bstrmknotv_2018",
+    "revisionIdentifier": "BJNR622900018_20260506180025_cd1b9a12b577",
+    "sourcePage": "https://www.gesetze-im-internet.de/bstrmknotv_2018/",
+    "sourceData": "https://www.gesetze-im-internet.de/bstrmknotv_2018/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "cd1b9a12b577413d94b5ec8d819d16236d193dd5b930f433fe733fb58059fa41",
+    "archiveSha256": "c2197d5b3221f7141bec0f7f0889f0b1163b63166eb32f3fcd9459a49e881b60",
+    "retrievedAt": "2026-12-13T13:47:47.204955+00:00",
+    "scopeAsOf": "2026-12-13T13:47:47.204955+00:00",
+    "originalExecutionDate": "2018-07-31",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506180025",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506180025; retrieved 2026-12-13T13:47:47.204955+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "cd1b9a12b577413d94b5ec8d819d16236d193dd5b930f433fe733fb58059fa41",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gg/art_40.html",
+          "sha256": "1338063a7a75ce4fd8487c84e927ab0c4c2ace7ce7a595eb3df371cf7f1c2afd",
+          "retrievedAt": "2026-12-13T13:53:08.463842+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gg/art_52.html",
+          "sha256": "60730ae4768676c8978acc64c198469aecac62d823c3e85c6bcf54265844c972",
+          "retrievedAt": "2026-12-13T13:53:09.305328+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/bverfgg/__1.html",
+          "sha256": "56cbecd5e926acd93a033a70a2e1e391326da4e7395164a4e910e995b5560e0e",
+          "retrievedAt": "2026-12-13T13:53:10.159789+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/btgo_2025/",
+          "sha256": "9f7539aae0664ef886d5135dfae2c45b70a9b215b2384941f20bb82005a3757e",
+          "retrievedAt": "2026-12-13T13:53:11.031384+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T13:53:11.890388+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T13:53:12.747040+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-version-note",
+        "position": "/dokumente/children/0/children/0/children/6",
+        "scope": "Entire official standangabe subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: standangabe omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/bstrmknotv_2018/",
+        "sourceNode": 11,
+        "subtreeSha256": "2078bba412e65ac9f1175d09b6619ca8e74d7011a0e6eef0b22bc1d60c01075c"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/bstrmknotv_2018/",
+        "sourceNode": 15,
+        "subtreeSha256": "6e616e3a31a10039f4d18c484f83b4781d45005bd20c7d811de2cc18eb8792c7"
+      },
+      {
+        "type": "source-annotation",
+        "position": "/dokumente/children/8/children/1/children/0/children/0/children/0/children/0",
+        "scope": "Entire official noindex subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: noindex omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/bstrmknotv_2018/",
+        "sourceNode": 59,
+        "subtreeSha256": "757c2c489d69ecee5bec67a724236340184ae19d592007390ff66bad3f88ce21"
+      },
+      {
+        "type": "table",
+        "position": "/dokumente/children/8/children/1/children/0/children/0/children/1/children/0",
+        "scope": "Entire official table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: table omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/bstrmknotv_2018/",
+        "sourceNode": 62,
+        "subtreeSha256": "49a514b7890affdbe288ea4a9512639ce41551dcdc61feb07b44b3467d312b2d"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/8/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/bstrmknotv_2018/",
+        "sourceNode": 17369,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "d737ee1b8fe03a685cc78b096d76bf3d1d27118c0baaa30020617287d6e26178",
+    "characters": 1131,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "446f73c741a78cc7b2410660c69d9180a12448cef2f5bc39ec962dfe1097aaa7",
+      "sourceLeafSequenceSha256": "614f6bba5158130c9f4ff9e3d2df9c36adb66cd64d0c9305284f2c3473909e94",
+      "retainedLeafSequenceSha256": "48f421f2d8ed58b82558d465b05e7193a6aaf80b4b568c7ec1d6604edc5e1884",
+      "sourceTreeSha256": "871df827aa240ee506906329192410035c313405c5717fb92e8202e9b798ee34",
+      "textSha256": "d737ee1b8fe03a685cc78b096d76bf3d1d27118c0baaa30020617287d6e26178",
+      "characters": 1131,
+      "sourceLeafCount": 14448,
+      "retainedLeafCount": 28,
+      "sourceNodeCount": 17370,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 9,
+        "amtabk": 1,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "kurzue": 1,
+        "langue": 1,
+        "standangabe": 1,
+        "standtyp": 1,
+        "standkommentar": 1,
+        "textdaten": 5,
+        "fussnoten": 2,
+        "Content": 5,
+        "P": 6,
+        "BR": 3,
+        "pre": 1,
+        "enbez": 4,
+        "text": 4,
+        "titel": 1,
+        "noindex": 1,
+        "kommentar": 1,
+        "table": 1,
+        "tgroup": 1,
+        "colspec": 5,
+        "thead": 1,
+        "row": 2883,
+        "entry": 14415,
+        "tbody": 1
+      }
+    },
+    "localPath": "world-laws/de-gii-bstrmknotv-2018-20260506180025-cd1b9a12b577.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bstrmknotv-2018-20260506180025-cd1b9a12b577.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 28,
+      "retainedNodes": 50,
+      "outermostOmissions": 5,
+      "sourceLeaves": 14448,
+      "sourceNodes": 17370
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "bstrmknotv_2018",
+      "title": "Verordnung zur Festlegung abweichender Maut-Knotenpunkte für Bundesstraßen",
+      "sourceSha256": "cd1b9a12b577413d94b5ec8d819d16236d193dd5b930f433fe733fb58059fa41",
+      "kind": "ordinance",
+      "method": "Reviewed actual instrument title, official promulgation citation, operative/adopting wording and constitutional/statutory authority where needed; not an API legal-type enumeration. Bibliographic-only exceptions cannot be promoted to normative full text.",
+      "evidence": [
+        {
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Verordnung zur Festlegung abweichender Maut-Knotenpunkte für Bundesstraßen",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BAnz",
+              "citation": "AT 17.08.2018 V1"
+            }
+          ],
+          "scope": "Official instrument form from its own title; cited legal forms do not replace the leading instrument form. Original XML body is independently projected separately."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BAnz",
+          "citation": "AT 17.08.2018 V1"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 723,
+    "officialSourceExcerpt": false,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 604,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "retainedStatutoryBodySha256": "2ecb9ff38117337fae80cd83d25fc44ce682233a3b2b19588cd70e45b013c019",
+    "html": "world-laws/de-gii-bstrmknotv-2018-20260506180025-cd1b9a12b577.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 6,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "b9974edccd706e093effda0f9c98e960c4ee6b4e",
+  "sourceHtmlSha256": "32243394106bffbd227122f273719cb4269b20b26bc98722680aacaf10a45706",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung zur Festlegung abweichender Maut-Knotenpunkte für Bundesstraßen</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506180025; retrieved 2026-12-13T13:47:47.204955+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/bstrmknotv_2018/\">Official source</a></dd><dt>Edition</dt><dd>BJNR622900018_20260506180025_cd1b9a12b577</dd><dt>XML build date</dt><dd>20260506180025</dd><dt>Retrieved</dt><dd>2026-12-13T13:47:47.204955+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2018-07-31</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>cd1b9a12b577413d94b5ec8d819d16236d193dd5b930f433fe733fb58059fa41</dd><dt>Retained text SHA-256</dt><dd>d737ee1b8fe03a685cc78b096d76bf3d1d27118c0baaa30020617287d6e26178</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BStrMKnotV 2018</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">BStrMKnotV</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2018-07-31</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BAnz</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">AT 17.08.2018 V1</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Bundesstraßenmaut-Knotenpunkteverordnung</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung zur Festlegung abweichender Maut-Knotenpunkte für Bundesstraßen</span></div><aside class=\"de-omission\" data-omitted-node=\"11\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/6</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bstrmknotv_2018/\">Official source</a></aside></div><div data-dn=\"textdaten:14\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"15\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bstrmknotv_2018/\">Official source</a></aside></div></div><span data-dl=\"11\">&#10;</span><div data-dn=\"norm:22\" data-da=\"{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018BJNE000100000&quot;}</small><div data-dn=\"metadaten:23\" data-da=\"{}\"><div data-dn=\"jurabk:24\" data-da=\"{}\"><span data-dl=\"12\">BStrMKnotV 2018</span></div><div data-dn=\"jurabk:25\" data-da=\"{}\"><span data-dl=\"13\">BStrMKnotV</span></div><div data-dn=\"enbez:26\" data-da=\"{}\"><span data-dl=\"14\">Eingangsformel</span></div></div><div data-dn=\"textdaten:27\" data-da=\"{}\"><div data-dn=\"text:28\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:29\" data-da=\"{}\"><div data-dn=\"P:30\" data-da=\"{}\"><span data-dl=\"15\">Auf Grund des § 3a Absatz 2 Satz 1 in Verbindung mit Satz 2 des Bundesfernstraßenmautgesetzes vom 12. Juli 2011 (BGBl. I S. 1378), der durch Artikel 1 Nummer 3 des Gesetzes vom 27. März 2017 (BGBl. I S. 564) neu gefasst worden ist, sowie in Verbindung mit § 1 Nummer 1 der BAG-Übertragungsverordnung vom 14. Januar 2016 (BAnz AT 26.01.2016 V1), die durch Artikel 1 der Verordnung vom 11. Juli 2018 (BAnz AT 30.07.2018 V1) geändert worden ist, verordnet das Bundesamt für Güterverkehr:</span></div></div></div></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018BJNE000200000&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"17\">BStrMKnotV 2018</span></div><div data-dn=\"jurabk:34\" data-da=\"{}\"><span data-dl=\"18\">BStrMKnotV</span></div><div data-dn=\"enbez:35\" data-da=\"{}\"><span data-dl=\"19\">§ 1</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"20\">Die Knotenpunkte für Bundesstraßen werden abweichend von § 3a Absatz 1 Satz 1 Nummer 2 und Satz 2 bis 4 des Bundesfernstraßenmautgesetzes wie aus der Anlage ersichtlich festgelegt.</span></div></div></div></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018BJNE000300000&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"22\">BStrMKnotV 2018</span></div><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"23\">BStrMKnotV</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"24\">§ 2</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"25\">Diese Verordnung tritt am Tag nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"26\">&#10;</span><div data-dn=\"norm:49\" data-da=\"{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018BJNE000406123&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018BJNE000406123&quot;}</small><div data-dn=\"metadaten:50\" data-da=\"{}\"><div data-dn=\"jurabk:51\" data-da=\"{}\"><span data-dl=\"27\">BStrMKnotV 2018</span></div><div data-dn=\"jurabk:52\" data-da=\"{}\"><span data-dl=\"28\">BStrMKnotV</span></div><div data-dn=\"enbez:53\" data-da=\"{}\"><span data-dl=\"29\">Anlage</span></div><div data-dn=\"titel:54\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"30\">(zu § 1) Festlegung der von § 3a Absatz 1 Satz 1 Nummer 2 und Satz 2 bis 4 BFStrMG abweichenden Knotenpunkte</span></div></div><div data-dn=\"textdaten:55\" data-da=\"{}\"><div data-dn=\"text:56\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:57\" data-da=\"{}\"><div data-dn=\"P:58\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"59\"><strong>Portal omission — noindex</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/0/children/0/children/0/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bstrmknotv_2018/\">Official source</a></aside></div><div data-dn=\"P:61\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"62\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/0/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bstrmknotv_2018/\">Official source</a></aside></div></div></div><aside class=\"de-omission\" data-omitted-node=\"17369\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bstrmknotv_2018/\">Official source</a></aside></div></div><span data-dl=\"14447\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BStrMKnotV 2018</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">BStrMKnotV</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2018-07-31</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BAnz</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">AT 17.08.2018 V1</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Bundesstraßenmaut-Knotenpunkteverordnung</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung zur Festlegung abweichender Maut-Knotenpunkte für Bundesstraßen</span></div><aside class=\"de-omission\" data-omitted-node=\"11\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/6</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bstrmknotv_2018/\">Official source</a></aside></div><div data-dn=\"textdaten:14\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"15\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bstrmknotv_2018/\">Official source</a></aside></div></div><span data-dl=\"11\">&#10;</span><div data-dn=\"norm:22\" data-da=\"{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018BJNE000100000&quot;}</small><div data-dn=\"metadaten:23\" data-da=\"{}\"><div data-dn=\"jurabk:24\" data-da=\"{}\"><span data-dl=\"12\">BStrMKnotV 2018</span></div><div data-dn=\"jurabk:25\" data-da=\"{}\"><span data-dl=\"13\">BStrMKnotV</span></div><div data-dn=\"enbez:26\" data-da=\"{}\"><span data-dl=\"14\">Eingangsformel</span></div></div><div data-dn=\"textdaten:27\" data-da=\"{}\"><div data-dn=\"text:28\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:29\" data-da=\"{}\"><div data-dn=\"P:30\" data-da=\"{}\"><span data-dl=\"15\">Auf Grund des § 3a Absatz 2 Satz 1 in Verbindung mit Satz 2 des Bundesfernstraßenmautgesetzes vom 12. Juli 2011 (BGBl. I S. 1378), der durch Artikel 1 Nummer 3 des Gesetzes vom 27. März 2017 (BGBl. I S. 564) neu gefasst worden ist, sowie in Verbindung mit § 1 Nummer 1 der BAG-Übertragungsverordnung vom 14. Januar 2016 (BAnz AT 26.01.2016 V1), die durch Artikel 1 der Verordnung vom 11. Juli 2018 (BAnz AT 30.07.2018 V1) geändert worden ist, verordnet das Bundesamt für Güterverkehr:</span></div></div></div></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018BJNE000200000&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"17\">BStrMKnotV 2018</span></div><div data-dn=\"jurabk:34\" data-da=\"{}\"><span data-dl=\"18\">BStrMKnotV</span></div><div data-dn=\"enbez:35\" data-da=\"{}\"><span data-dl=\"19\">§ 1</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"20\">Die Knotenpunkte für Bundesstraßen werden abweichend von § 3a Absatz 1 Satz 1 Nummer 2 und Satz 2 bis 4 des Bundesfernstraßenmautgesetzes wie aus der Anlage ersichtlich festgelegt.</span></div></div></div></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018BJNE000300000&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"22\">BStrMKnotV 2018</span></div><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"23\">BStrMKnotV</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"24\">§ 2</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"25\">Diese Verordnung tritt am Tag nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"26\">&#10;</span><div data-dn=\"norm:49\" data-da=\"{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018BJNE000406123&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018BJNE000406123&quot;}</small><div data-dn=\"metadaten:50\" data-da=\"{}\"><div data-dn=\"jurabk:51\" data-da=\"{}\"><span data-dl=\"27\">BStrMKnotV 2018</span></div><div data-dn=\"jurabk:52\" data-da=\"{}\"><span data-dl=\"28\">BStrMKnotV</span></div><div data-dn=\"enbez:53\" data-da=\"{}\"><span data-dl=\"29\">Anlage</span></div><div data-dn=\"titel:54\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"30\">(zu § 1) Festlegung der von § 3a Absatz 1 Satz 1 Nummer 2 und Satz 2 bis 4 BFStrMG abweichenden Knotenpunkte</span></div></div><div data-dn=\"textdaten:55\" data-da=\"{}\"><div data-dn=\"text:56\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:57\" data-da=\"{}\"><div data-dn=\"P:58\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"59\"><strong>Portal omission — noindex</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/0/children/0/children/0/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bstrmknotv_2018/\">Official source</a></aside></div><div data-dn=\"P:61\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"62\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/0/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bstrmknotv_2018/\">Official source</a></aside></div></div></div><aside class=\"de-omission\" data-omitted-node=\"17369\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bstrmknotv_2018/\">Official source</a></aside></div></div><span data-dl=\"14447\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BStrMKnotV 2018</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">BStrMKnotV</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2018-07-31</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BAnz</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">AT 17.08.2018 V1</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Bundesstraßenmaut-Knotenpunkteverordnung</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung zur Festlegung abweichender Maut-Knotenpunkte für Bundesstraßen</span></div><aside class=\"de-omission\" data-omitted-node=\"11\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/6</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bstrmknotv_2018/\">Official source</a></aside></div><div data-dn=\"textdaten:14\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"15\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bstrmknotv_2018/\">Official source</a></aside></div></div><span data-dl=\"11\">&#10;</span><div data-dn=\"norm:22\" data-da=\"{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018BJNE000100000&quot;}</small><div data-dn=\"metadaten:23\" data-da=\"{}\"><div data-dn=\"jurabk:24\" data-da=\"{}\"><span data-dl=\"12\">BStrMKnotV 2018</span></div><div data-dn=\"jurabk:25\" data-da=\"{}\"><span data-dl=\"13\">BStrMKnotV</span></div><div data-dn=\"enbez:26\" data-da=\"{}\"><span data-dl=\"14\">Eingangsformel</span></div></div><div data-dn=\"textdaten:27\" data-da=\"{}\"><div data-dn=\"text:28\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:29\" data-da=\"{}\"><div data-dn=\"P:30\" data-da=\"{}\"><span data-dl=\"15\">Auf Grund des § 3a Absatz 2 Satz 1 in Verbindung mit Satz 2 des Bundesfernstraßenmautgesetzes vom 12. Juli 2011 (BGBl. I S. 1378), der durch Artikel 1 Nummer 3 des Gesetzes vom 27. März 2017 (BGBl. I S. 564) neu gefasst worden ist, sowie in Verbindung mit § 1 Nummer 1 der BAG-Übertragungsverordnung vom 14. Januar 2016 (BAnz AT 26.01.2016 V1), die durch Artikel 1 der Verordnung vom 11. Juli 2018 (BAnz AT 30.07.2018 V1) geändert worden ist, verordnet das Bundesamt für Güterverkehr:</span></div></div></div></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018BJNE000200000&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"17\">BStrMKnotV 2018</span></div><div data-dn=\"jurabk:34\" data-da=\"{}\"><span data-dl=\"18\">BStrMKnotV</span></div><div data-dn=\"enbez:35\" data-da=\"{}\"><span data-dl=\"19\">§ 1</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"20\">Die Knotenpunkte für Bundesstraßen werden abweichend von § 3a Absatz 1 Satz 1 Nummer 2 und Satz 2 bis 4 des Bundesfernstraßenmautgesetzes wie aus der Anlage ersichtlich festgelegt.</span></div></div></div></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018BJNE000300000&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"22\">BStrMKnotV 2018</span></div><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"23\">BStrMKnotV</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"24\">§ 2</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"25\">Diese Verordnung tritt am Tag nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"26\">&#10;</span><div data-dn=\"norm:49\" data-da=\"{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018BJNE000406123&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506180025&quot;,&quot;doknr&quot;:&quot;BJNR622900018BJNE000406123&quot;}</small><div data-dn=\"metadaten:50\" data-da=\"{}\"><div data-dn=\"jurabk:51\" data-da=\"{}\"><span data-dl=\"27\">BStrMKnotV 2018</span></div><div data-dn=\"jurabk:52\" data-da=\"{}\"><span data-dl=\"28\">BStrMKnotV</span></div><div data-dn=\"enbez:53\" data-da=\"{}\"><span data-dl=\"29\">Anlage</span></div><div data-dn=\"titel:54\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"30\">(zu § 1) Festlegung der von § 3a Absatz 1 Satz 1 Nummer 2 und Satz 2 bis 4 BFStrMG abweichenden Knotenpunkte</span></div></div><div data-dn=\"textdaten:55\" data-da=\"{}\"><div data-dn=\"text:56\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:57\" data-da=\"{}\"><div data-dn=\"P:58\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"59\"><strong>Portal omission — noindex</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/0/children/0/children/0/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bstrmknotv_2018/\">Official source</a></aside></div><div data-dn=\"P:61\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"62\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/0/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bstrmknotv_2018/\">Official source</a></aside></div></div></div><aside class=\"de-omission\" data-omitted-node=\"17369\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bstrmknotv_2018/\">Official source</a></aside></div></div><span data-dl=\"14447\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "BStrMKnotV 2018",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "BStrMKnotV",
+      "sourceParentNode": "amtabk:4",
+      "sourceParentTag": "amtabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "2018-07-31",
+      "sourceParentNode": "ausfertigung-datum:5",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "BAnz",
+      "sourceParentNode": "periodikum:7",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "AT 17.08.2018 V1",
+      "sourceParentNode": "zitstelle:8",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 5,
+      "text": "Bundesstraßenmaut-Knotenpunkteverordnung",
+      "sourceParentNode": "kurzue:9",
+      "sourceParentTag": "kurzue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "Verordnung zur Festlegung abweichender Maut-Knotenpunkte für Bundesstraßen",
+      "sourceParentNode": "langue:10",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 12,
+      "text": "BStrMKnotV 2018",
+      "sourceParentNode": "jurabk:24",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 13,
+      "text": "BStrMKnotV",
+      "sourceParentNode": "jurabk:25",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 14,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:26",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "Auf Grund des § 3a Absatz 2 Satz 1 in Verbindung mit Satz 2 des Bundesfernstraßenmautgesetzes vom 12. Juli 2011 (BGBl. I S. 1378), der durch Artikel 1 Nummer 3 des Gesetzes vom 27. März 2017 (BGBl. I S. 564) neu gefasst worden ist, sowie in Verbindung mit § 1 Nummer 1 der BAG-Übertragungsverordnung vom 14. Januar 2016 (BAnz AT 26.01.2016 V1), die durch Artikel 1 der Verordnung vom 11. Juli 2018 (BAnz AT 30.07.2018 V1) geändert worden ist, verordnet das Bundesamt für Güterverkehr:",
+      "sourceParentNode": "P:30",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 17,
+      "text": "BStrMKnotV 2018",
+      "sourceParentNode": "jurabk:33",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 18,
+      "text": "BStrMKnotV",
+      "sourceParentNode": "jurabk:34",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 19,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:35",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "Die Knotenpunkte für Bundesstraßen werden abweichend von § 3a Absatz 1 Satz 1 Nummer 2 und Satz 2 bis 4 des Bundesfernstraßenmautgesetzes wie aus der Anlage ersichtlich festgelegt.",
+      "sourceParentNode": "P:39",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 22,
+      "text": "BStrMKnotV 2018",
+      "sourceParentNode": "jurabk:42",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 23,
+      "text": "BStrMKnotV",
+      "sourceParentNode": "jurabk:43",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 24,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:44",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "Diese Verordnung tritt am Tag nach der Verkündung in Kraft.",
+      "sourceParentNode": "P:48",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 27,
+      "text": "BStrMKnotV 2018",
+      "sourceParentNode": "jurabk:51",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 28,
+      "text": "BStrMKnotV",
+      "sourceParentNode": "jurabk:52",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 29,
+      "text": "Anlage",
+      "sourceParentNode": "enbez:53",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 30,
+      "text": "(zu § 1) Festlegung der von § 3a Absatz 1 Satz 1 Nummer 2 und Satz 2 bis 4 BFStrMG abweichenden Knotenpunkte",
+      "sourceParentNode": "titel:54",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14447,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "cd1b9a12b577413d94b5ec8d819d16236d193dd5b930f433fe733fb58059fa41",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_40.html",
+        "sha256": "1338063a7a75ce4fd8487c84e927ab0c4c2ace7ce7a595eb3df371cf7f1c2afd",
+        "retrievedAt": "2026-12-13T13:53:08.463842+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_52.html",
+        "sha256": "60730ae4768676c8978acc64c198469aecac62d823c3e85c6bcf54265844c972",
+        "retrievedAt": "2026-12-13T13:53:09.305328+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/bverfgg/__1.html",
+        "sha256": "56cbecd5e926acd93a033a70a2e1e391326da4e7395164a4e910e995b5560e0e",
+        "retrievedAt": "2026-12-13T13:53:10.159789+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/btgo_2025/",
+        "sha256": "9f7539aae0664ef886d5135dfae2c45b70a9b215b2384941f20bb82005a3757e",
+        "retrievedAt": "2026-12-13T13:53:11.031384+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T13:53:11.890388+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T13:53:12.747040+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-bstrmknotv-2018-20260506180025-cd1b9a12b577.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "446f73c741a78cc7b2410660c69d9180a12448cef2f5bc39ec962dfe1097aaa7",
+    "rawSourceXmlSha256": "cd1b9a12b577413d94b5ec8d819d16236d193dd5b930f433fe733fb58059fa41",
+    "sourceTreeSha256": "871df827aa240ee506906329192410035c313405c5717fb92e8202e9b798ee34",
+    "retainedLeafSequenceSha256": "48f421f2d8ed58b82558d465b05e7193a6aaf80b4b568c7ec1d6604edc5e1884",
+    "retainedTextSha256": "d737ee1b8fe03a685cc78b096d76bf3d1d27118c0baaa30020617287d6e26178",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch166-private-de-gii-bstrmknotv-2018-20260506180025-cd1b9a12b577/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 10
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-bstrmknotv-2018-20260506180025-cd1b9a12b577.html",
+    "httpStatus": 200,
+    "entitySha256": "0cecc79c0a30c658bb95f5d64dfe90c77051678482b00c8aa37b152e96125330",
+    "originEquivalentSha256": "32243394106bffbd227122f273719cb4269b20b26bc98722680aacaf10a45706",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-15T23:29:19.707774+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

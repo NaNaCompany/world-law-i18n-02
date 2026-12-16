@@ -1,0 +1,174 @@
+{
+  "sourceId": "de-gii-erd-lbevvbdstirv-20121024214502-292ed9d3fdfd",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "faf96211d2b03d11e633f31cb628fa3a5b34d9c7",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-erd-lbevvbdstirv-20121024214502-292ed9d3fdfd.html",
+  "sourceHtmlSha256": "49b8b3b4ee5a2133fd697312a6effba18af9a8ce2e1ae0f78575634ff8930a7c",
+  "sourceSha256": "292ed9d3fdfd9caa5db1c74a15986e57045232a857c31e152393c79d488adeb4",
+  "sourceTextSha256": "651ae1a75aacfd29e6878d026d39b0f44f53e8c90a473f1c2c0cdf7b68ed02c1",
+  "sourceLanguage": "de",
+  "targetLanguage": "zh",
+  "revisionIdentifier": "BJNR011570978_20121024214502_292ed9d3fdfd",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20121024214502; retrieved 2026-12-13T14:26:15.805111+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1978-08-01",
+  "sourceXmlBuildDate": "20121024214502",
+  "sourceRetrievalAt": "2026-12-13T14:26:15.805111+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "292ed9d3fdfd9caa5db1c74a15986e57045232a857c31e152393c79d488adeb4",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1); editorial notes, media, external files and private referenced standards excluded. The non-authentic portal snapshot does not certify present force or authenticity of a promulgated original.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T15:17:48.004780+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T15:17:48.857441+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/einigvtrvbg/BJNR212390990.html",
+        "sha256": "e4d182a76060df855fb456bce2e4c6af12a42ab1bef9f07aca51b17ae4ac8f94",
+        "retrievedAt": "2026-12-13T15:17:50.275675+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/festlsockelprok/----.html",
+        "sha256": "de96cbf02b0529497358dee26c8df7e8e6cdc04bcbea30e970a163198ee4dd63",
+        "retrievedAt": "2026-12-13T15:20:32.832175+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-erd-lbevvbdstirv-20121024214502-292ed9d3fdfd.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "545ef257ba1e4a3e984c486b5409819b92be5d133376cd1f6bf23552c3dc82da",
+  "sourceLeafCount": 26,
+  "translatedLeafCount": 26,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-16T00:22:27.075670+00:00",
+  "verifiedAt": "2026-12-16T00:34:13.015362+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 26,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 6,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 6,
+      "en": 6,
+      "ja": 6,
+      "zh": 6,
+      "es": 6,
+      "fr": 6,
+      "ru": 6,
+      "pt": 6
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "preservedAlreadyTargetLanguageFragmentCounts": {
+      "ko": 0,
+      "en": 0,
+      "ja": 0,
+      "zh": 0,
+      "es": 0,
+      "fr": 0,
+      "ru": 0,
+      "pt": 0
+    },
+    "sourceStructuralMarkersNotLexicalTranslation": 0,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "preservedStandaloneNumericAmountFragmentsNotLexicalTranslation": 0,
+    "preservedOfficialAbbreviationFragmentsNotLexicalTranslation": 0,
+    "translatedStructuralLabelsNotLexicalTranslation": 5,
+    "actualPrivateDraftVerificationAt": "2026-12-16T00:21:37.643549+00:00",
+    "actualFinalTextDraftWrittenAt": "2026-12-15T23:38:11.031737+00:00",
+    "actualIndividualSourceDraftVerifiedAt": "2026-12-15T23:39:15.205639+00:00",
+    "preservedExactSourceClassificationCodeCount": 0,
+    "preservedOfficialDesignationLiteralFragmentsNotNewWording": 0,
+    "reviewScope": "Complete actual retained text of24 independently recaptured immutable published German instruments in exactly eight non-German language families. Every source structure, original numbering, omission boundary, official source/reuse attribution and version/date distinction remains bound. Actual model review is machine-unreviewed, not human legal review or current-force certification. Excluded amount tables, external instruments, treaty text, medal designs, private contracts, personnel or social-insurance data are not reconstructed. Source punctuation, standalone paragraph and Roman-only labels are preserved and excluded from translated-word counts. Ten legally protected name/abbreviation fragments in two trademark notices remain literal in all8targets:80identities not newly translated wording, no general same-language or logo-copy permission. These are separately classified official-designation identities even where the literal language matches a target. All individual source-specific legal-scope reviews below were executed before assembly.\n\nPetroleumassociation priorCALENDARyear netmanufacturedORimported quantity after23(2)sentence1nos1to3 deductions:above300000tonnes,oneADDITIONALvoteperSTARTED300000tonnesofEXCESS,not completedblocks/not firstthreshold block;threshold/fractional boundary examples independently checked withDecimalceil,not extra published law. Three300NBSP000 literals/tonne units retained. 2012aviationtax reduction follows inclusion inGHGallowance trading;11(2)enabling versus11(1)nos1to3 operative;FinanceinAGREEMENTwithEnvironmentNatureNuclearSafety,TransportBuildingUrbanDevelopment,EconomyTechnology. Three destination/rate contents omitted atoriginalpositions;no amounts,zeroexemption,destinationgroups or currentrates supplied.1January2012 retained.\n\nStructureAidActrepealEND31December1991 distinctthisActentryON31December1991;OLDprovisions stillapplyAFTERdate toaidgrantedunderoldlawBYdate ANDone-off1992lump-sumbridgingaidunderparagraph2. OmittedLandamounttable/Art2and3fundincreaseamount notfilled;DeutscheEinheit name preserved. Defenceburdenadministration staff transferBYOPERATIONOFLAWandfederaltakeoverofpensionrecipients EXCLUDED,not compulsorymovement/not abolitionofpensionrights. THIRTEENnamedLaender1January2003 versusBavaria/Hesse/LowerSaxony1January2005,all16identities/order/groupassignmentschecked. BothActsBundesratconsent/retaineddeletedarticlemarkers unchanged.\n\nSwisssupplement16March1962/baseagreement26August1952:applicationfromENTRYofActDATED14August1952/375,not assume14Augustactualentry;ONLYspecified266/272/273/280/282 applyfrom1June1961. TreatyentryforGermanyArticle3sentence3separatelyannounced,domesticActnextday,Berlinconditional;originalenactingformulahasNOBundesratconsent. NSvictimcompensationaccessionterritory:persons3(1)notreceivingThirdPensionOrdinancecalculatedpensionON30June1990for specifiedreasons receiveequivalentPENSIONLAWtreatment. ArticlebenefitsALSOperiodsbefore1January1992BUTNOTbefore3October1990;not limitallfutureperiods/not banotherbenefits. Ordinance9October1985/GDRGBlI27p313notFederalBGBl,Actentry1May1992distinctJanthreshold;3b/SIXTHbook/no personalrecords preserved.\n\nCustomstariffor dinance definitionincludesAnnexintheversionvalidFROMTIMETOTIME,not frozenoriginaltariff;21December1992definitionreference preserved alongside1October1986originalentrywithoutmodernisingdates.77(1)2c/1970/1986FoodAgricultureForestryagreement and77(2)1/(4)/(5) retained;Financeissuer,no tarifftable reconstruction. ElectioncostFIXEDamount0.51EURfor municipalitiesUPTO100000ELIGIBLEvotersinclusive versus0.79EURforMOREthan100000,not residentpopulation/actualvotes. No per-voterpaymentruleinferredfromunprovided50(3)sentence2;2001authority,2009priorordinanceexpirySIMULTANEOUSwithnextdaynewentry,Bundesratconsent retained,not currentratecertification.\n\nCompanysicknessfundfederalassociation allocates RESEARCHmanufacturer solidarityamount PLUSinterest by2001 pharmaceuticalexpenditure percentageKJ1/accountgroup43 tocentralfundassociations;secondtier tofundsofOWNtype bysame sentence1share. Not equalitybyheadcount/currentyear/guaranteedprivatepayment. DRG2023caseflatfees9(1)1,supplementarycharges2,nursingREVENUE2a prescribedbyALLAnnexes1THROUGH8;17b(7)1no1 authority/doubleaa/tripleaaa preserved. Annexheading not underlyingfee/diseasecatalogue/personaltreatmentdata or privateDRGmaterials;nextdaycommencementdistinct2023application;unfilledamendingheadings/(2)marker retained.\n\nMilitaryservicepayNOTICE7sentence2:basicamount/childsupplement/foreignremuneration applicableFROM1APRIL2021AND1APRIL2022,notJanuary/currentall-soldier salary;2019Act/2020article4amendment/2024sourcebuild distinct;twoAnnex4and6headersretained,no omittedamountfilled. ForeignBONDS(not broadloans)seventhimplementingordinance setsLATERREFERENCEdate1September1953ONLYlistedbondTYPES,not maturity/paymentdeadline/allGermanforeignbonds. Register1(1)supplemented1Firstordinance21February1953/Gaz31,source19(2)2/1952Act/Berlin14with78/nextdayentrydistinct. Three connectedsourceleaves16/17/18remaininorder;some targetgrammar fronts nounphrasebutno node/numbermergedor sourceexcluded. No underlyingprivatebondinstrument/registerdata reconstructed.\n\nHistoricalWZG4(2)3a:BIRPIandINTELSATdesignations/abbreviations/emblems EXCLUDEDfromtrademarkREGISTRATION, not general-useban/free-logo-use/currentlawcertification. BIRPI1961version9May/Gaz549574 distinct INTELSAT1968version2Jan/Gaz1,29 and1983priornotice19Jan/Gaz47,433. CaseCanadaFIRSTparagraph4(2)3 merelyannouncesofficialtesting/guaranteemarks forCalgary1988coinprogramme inAnnex1;SECONDparagraph3a excludesIntergovernmentalBureauforInformatics names/abbreviations/emblems Annex2. No1988commencement/coinvalue/material/licence/actualemblem invented. Ten legally protected literalname/abbreviation fragments acrossBIRPI/INTELSAT retain originalcase/spelling/Frenchsplitspaces without accentsmodernisation;80literaloccurrences notnewtranslationwording. SourceGermanlawbodystillactuallytranslated in8nonGermantargets.\n\nHistoricalDefencedisciplinarycode:servicesuperiors NOTDIRECTLYsubordinatetominister MAYfineuptoONEEIGHTH MONTHLYremuneration;not criminalclassification,not onequarter/annualamount. RetiredCIVILservantproceedings supremeauthoritypowers delegate LASTcompetentINITIATINGauthorityBEFOREretirement,notcurrentpensionpayoffice. Tollnodes forFEDERALROADSsetBYANNEX DEROGATING3a(1)sentence1no2/sentences2THROUGH4;issuerhistoricalGOODStransportoffice,not modernrenamedagency/motorwayextension;BAnz26.01.2016V1and30.07.2018V1literal preserved;no nodes/mapcoordinatesfilled. Privacycockpit establishingANDoperating publicbodyBVA,notconsultedITPlanningCouncil;InteriorCommunityacts inCONSULTATIONnotAGREEMENT,withseparateBundesratconsent;2017/2021/2002/2023citationsnotentrydates. Onlystatutoryrules,no actualdisciplinary/personalregistryfiles/underlyingsoftware copied;nextdayentry retained.\n\n1962anniversarypayments:A2throughA10PLUSpostmasters/assistants, powerGRANTorDECIDEREFUSAL toFIVEpostal/telecomtechnical/social/federalprintingbodies,eachrespectivearea,retrospective7August1962distinct24May1962authority;not guaranteedbenefit. POSTDIENST1991appointment/dismissal:A1throughA13ONLYgehobenerDienst higherintermediatecategory,not higherDienst;THREErecipientbodies,boardreservesSPECIALcases,sectionIofTHISorder,1July1991notnextday. President1975/1978authoritydates distinct. Historicalinstitution notmodernDHL/TelekomAG, no personnelrecords/contracts/amounts invented. Roman-onlysectionlabels preserved asnumbers,nottranslatedwords.\n\nTransfer ONLY federal-property division tasks:Karlsruhe toFreiburg from1January1974, signedFinanceMinister, versusDuesseldorf toCologne from1July1972,signedtheSINGLEcombinedEconomyFinanceMinister. Seats and districts of local authorities doNOTchange. HistoricalBerlin14/23 includes printed4January1952law/GazetteI1, enabling8(3)/Article5/30August1971/1426 preserved. Separate original source IDs/versions/publicationdates, no current government reform certified.\n\nTwo limited paper-file exceptions in administrativeFINEproceedings,not criminalcases or a universalrecordpolicy. Transport:GDWSANDBSH;AgricultureFoodCommunity:BLEONLY. Derogation110a(1)sentences1AND2;ONLYagriculturaltext binds version1January2026. Maycreatepaperfiles THROUGH31December2026inclusive AND keep/continuepaperform electronicfiles transmittedbyOTHERbody THROUGHsameinclusive date. ExpiryEND31December2026,nextdaycommencement,12December2025delegation/2025GazetteI324 distinct. No after-expirypermission/automaticdigitisationdeadline/destroyfiles instruction or actualpersonalcasefiles invented; source headingORversusAND preserved."
+  },
+  "sourceOmissionCount": 4,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {},
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "9": "structural-whitespace",
+    "10": "source-identifier",
+    "13": "structural-whitespace",
+    "14": "source-identifier",
+    "17": "structural-whitespace",
+    "18": "source-identifier",
+    "21": "structural-whitespace",
+    "22": "source-identifier",
+    "25": "structural-whitespace",
+    "26": "source-identifier",
+    "29": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 11,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "原文省略",
+    "types": {
+      "fussnoten": "编辑注释",
+      "kommentar": "编辑注释",
+      "preformatted table": "ASCII表格或带框多单元格表单",
+      "standangabe": "版本状态信息"
+    },
+    "body": "已省略此处标明的整段原文及其内部文本；该范围外相邻的原文予以保留。本说明并非法令正文。",
+    "officialSourceLabel": "官方原文"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-02/zh/de-gii-erd-lbevvbdstirv-20121024214502-292ed9d3fdfd.html",
+  "html": "zh/de-gii-erd-lbevvbdstirv-20121024214502-292ed9d3fdfd.html",
+  "sourceBoundNewShardNonlexicalLeaves": {},
+  "sourceBoundNewShardScopeChecks": {
+    "editionDateFields": 3,
+    "actualTranslatedLexicalLeafOccurrences": 6,
+    "sourceLeafNumericReferenceMultisets": 26,
+    "sourceBoundDetailedAuthorityDateQuantityAndReferenceChecks": 1,
+    "exactStructuralClassificationCodeOccurrences": 0,
+    "preservedOfficialDesignationLiteralOccurrencesNotNewWording": 0,
+    "preservedGeographicalNameOccurrencesNotNewWording": 0,
+    "sourceBoundLegalMeaningChecks": 1,
+    "preservedTerritorialProperNamesNotNewlyTranslated": 0,
+    "sourceBoundNonlexicalPreservationOccurrences": 0
+  },
+  "actualTranslatedLexicalLeafCount": 6,
+  "htmlSha256": "f821eefc2691c3471f7f2eb98b665f3e65b22982f980a572b27e890cc9e9de7a"
+}

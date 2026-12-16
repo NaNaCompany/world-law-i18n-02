@@ -1,0 +1,462 @@
+{
+  "document": {
+    "id": "de-gii-enwg-118asubv-20230705213505-897ad1406445",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-03",
+    "documentLanguage": "de",
+    "title": "Verordnung zur Subdelegation der Verordnungsermächtigung über regulatorische Rahmenbedingungen für LNG-Anlagen nach § 118a des Energiewirtschaftsgesetzes",
+    "inventoryTitle": "Verordnung zur Subdelegation der Verordnungsermächtigung über regulatorische Rahmenbedingungen für LNG-Anlagen nach § 118a des Energiewirtschaftsgesetzes",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR200200022",
+    "sourceSlug": "enwg_118asubv",
+    "revisionIdentifier": "BJNR200200022_20230705213505_897ad1406445",
+    "sourcePage": "https://www.gesetze-im-internet.de/enwg_118asubv/",
+    "sourceData": "https://www.gesetze-im-internet.de/enwg_118asubv/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "897ad140644576f9eb37671bfc02596424e147dade89202943b46b06dfe3ee5e",
+    "archiveSha256": "3e9e46594cf20c98a831229ea726dfc9dcf5d7c35d966dc18777d703074dfe2e",
+    "retrievedAt": "2026-12-13T23:45:38.059078+00:00",
+    "scopeAsOf": "2026-12-13T23:45:38.059078+00:00",
+    "originalExecutionDate": "2022-11-07",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20230705213505",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20230705213505; retrieved 2026-12-13T23:45:38.059078+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "897ad140644576f9eb37671bfc02596424e147dade89202943b46b06dfe3ee5e",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only own officially promulgated governmental law,ordinance,decree/official-notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation;source execution,XML build/retrieval and commencement/current force are distinct facts. Editorial annotations,external files,private referenced standards,figures,tables,formulas and individually reviewed compound pre blocks excluded with source-position notices. No blanket private works clearance.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T23:51:03.716000+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T23:51:04.548940+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-version-note",
+        "position": "/dokumente/children/0/children/0/children/6",
+        "scope": "Entire official standangabe subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: standangabe omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/enwg_118asubv/",
+        "sourceNode": 11,
+        "subtreeSha256": "e9d8235cac8b7dfbea4f1f7c581fd3d85d3a7102adbb73dace679862eb62e923"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/enwg_118asubv/",
+        "sourceNode": 15,
+        "subtreeSha256": "75172dbee3fa2b5378a9b39e6e6290e40cf3699c55953c143c78c405f02462a8"
+      }
+    ],
+    "textSha256": "0445459fd54b69af2c7f88f45783aab06a805354b0a617f6b4cba98858f811d0",
+    "characters": 980,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "029a0971c53781020b62ac8bdb57a4cf8e22f379287e8db4e50b2a611b483671",
+      "sourceLeafSequenceSha256": "4531168ee9b7555e40cc9393b60cfb3fd01b3fe7aec864186c0ba1baa5982bdf",
+      "retainedLeafSequenceSha256": "5ed1182131c886fa49754141e44b64447054e0aee74575c4c04ed4f1600bb5ae",
+      "sourceTreeSha256": "520426d591374085db8f34b8bf85867050ee0e62be4d744ef688b485bd95ce44",
+      "textSha256": "0445459fd54b69af2c7f88f45783aab06a805354b0a617f6b4cba98858f811d0",
+      "characters": 980,
+      "sourceLeafCount": 29,
+      "retainedLeafCount": 25,
+      "sourceNodeCount": 51,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 4,
+        "metadaten": 4,
+        "jurabk": 7,
+        "amtabk": 1,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "kurzue": 1,
+        "langue": 1,
+        "standangabe": 1,
+        "standtyp": 1,
+        "standkommentar": 1,
+        "textdaten": 4,
+        "fussnoten": 1,
+        "Content": 4,
+        "P": 4,
+        "BR": 3,
+        "pre": 1,
+        "enbez": 3,
+        "text": 3,
+        "titel": 2
+      }
+    },
+    "localPath": "world-laws/de-gii-enwg-118asubv-20230705213505-897ad1406445.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-enwg-118asubv-20230705213505-897ad1406445.html",
+    "editionIntent": "new-law",
+    "norms": 4,
+    "projection": {
+      "retainedLeaves": 25,
+      "retainedNodes": 41,
+      "outermostOmissions": 2,
+      "sourceLeaves": 29,
+      "sourceNodes": 51
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "enwg_118asubv",
+      "title": "Verordnung zur Subdelegation der Verordnungsermächtigung über regulatorische Rahmenbedingungen für LNG-Anlagen nach § 118a des Energiewirtschaftsgesetzes",
+      "sourceSha256": "897ad140644576f9eb37671bfc02596424e147dade89202943b46b06dfe3ee5e",
+      "kind": "ordinance",
+      "method": "Own official form/promulgation,source-bound operative wording for every decree/statutory-code exception;unprovided ambiguous bodies restricted to factual metadata.",
+      "evidence": [
+        {
+          "sourceSlug": "enwg_118asubv",
+          "sourceSha256": "897ad140644576f9eb37671bfc02596424e147dade89202943b46b06dfe3ee5e",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Verordnung zur Subdelegation der Verordnungsermächtigung über regulatorische Rahmenbedingungen für LNG-Anlagen nach § 118a des Energiewirtschaftsgesetzes",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "2022, 2002"
+            }
+          ],
+          "scope": "Own officially promulgated law/ordinance/notice and supplied legislative wording,not merely a cited parent instrument. Normative body independently projected;actual absences separately labelled."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "2022, 2002"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only own officially promulgated governmental law,ordinance,decree/official-notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation;source execution,XML build/retrieval and commencement/current force are distinct facts. Editorial annotations,external files,private referenced standards,figures,tables,formulas and individually reviewed compound pre blocks excluded with source-position notices. No blanket private works clearance.",
+      "factualHeadingNotice": null,
+      "partialHistoricalSourceNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 577,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 491,
+    "retainedStatutoryBodySha256": "82a2fdd7f50ed6f2922ce034660998ccb5df1439d9d1f44ee889446f51ffd1f4",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-enwg-118asubv-20230705213505-897ad1406445.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 6,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "6b57be4ea7aaf632ca8ab000bcd91e31458a733a",
+  "sourceHtmlSha256": "7df41b9cbc8a69a652e42c4f85f2d7937be8f2a39880cac77c89775b01e712ec",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung zur Subdelegation der Verordnungsermächtigung über regulatorische Rahmenbedingungen für LNG-Anlagen nach § 118a des Energiewirtschaftsgesetzes</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20230705213505; retrieved 2026-12-13T23:45:38.059078+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/enwg_118asubv/\">Official source</a></dd><dt>Edition</dt><dd>BJNR200200022_20230705213505_897ad1406445</dd><dt>XML build date</dt><dd>20230705213505</dd><dt>Retrieved</dt><dd>2026-12-13T23:45:38.059078+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2022-11-07</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>897ad140644576f9eb37671bfc02596424e147dade89202943b46b06dfe3ee5e</dd><dt>Retained text SHA-256</dt><dd>0445459fd54b69af2c7f88f45783aab06a805354b0a617f6b4cba98858f811d0</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">EnWG§118aSubV</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">§ 118a EnWG-SubVO</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2022-11-07</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2022, 2002</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">§ 118a EnWG-Subdelegationsverordnung</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung zur Subdelegation der Verordnungsermächtigung über regulatorische Rahmenbedingungen für LNG-Anlagen nach § 118a des Energiewirtschaftsgesetzes</span></div><aside class=\"de-omission\" data-omitted-node=\"11\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/6</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/enwg_118asubv/\">Official source</a></aside></div><div data-dn=\"textdaten:14\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"15\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/enwg_118asubv/\">Official source</a></aside></div></div><span data-dl=\"11\">&#10;</span><div data-dn=\"norm:22\" data-da=\"{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022BJNE000100000&quot;}</small><div data-dn=\"metadaten:23\" data-da=\"{}\"><div data-dn=\"jurabk:24\" data-da=\"{}\"><span data-dl=\"12\">EnWG§118aSubV</span></div><div data-dn=\"jurabk:25\" data-da=\"{}\"><span data-dl=\"13\">§ 118a EnWG-SubVO</span></div><div data-dn=\"enbez:26\" data-da=\"{}\"><span data-dl=\"14\">Eingangsformel</span></div></div><div data-dn=\"textdaten:27\" data-da=\"{}\"><div data-dn=\"text:28\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:29\" data-da=\"{}\"><div data-dn=\"P:30\" data-da=\"{}\"><span data-dl=\"15\">Auf Grund des § 118a Satz 1 und 2 des Energiewirtschaftsgesetzes vom 7. Juli 2005 (BGBl. I S. 1970, 3621), der durch Artikel 3 Nummer 20 des Gesetzes vom 8. Oktober 2022 (BGBl. I S. 1726) eingefügt worden ist, verordnet das Bundesministerium für Wirtschaft und Klimaschutz:</span></div></div></div></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022BJNE000200000&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"17\">EnWG§118aSubV</span></div><div data-dn=\"jurabk:34\" data-da=\"{}\"><span data-dl=\"18\">§ 118a EnWG-SubVO</span></div><div data-dn=\"enbez:35\" data-da=\"{}\"><span data-dl=\"19\">§ 1</span></div><div data-dn=\"titel:36\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"20\">Subdelegation</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"21\">Die Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen wird ermächtigt, Verordnungen nach Maßgabe des § 118a Satz 1 des Energiewirtschaftsgesetzes zu erlassen.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022BJNE000300000&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"23\">EnWG§118aSubV</span></div><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"24\">§ 118a EnWG-SubVO</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"25\">§ 2</span></div><div data-dn=\"titel:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"26\">Inkrafttreten, Außerkrafttreten</span></div></div><div data-dn=\"textdaten:47\" data-da=\"{}\"><div data-dn=\"text:48\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:49\" data-da=\"{}\"><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"27\">Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Sie tritt mit Ablauf des 31. Dezember 2027 außer Kraft.</span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">EnWG§118aSubV</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">§ 118a EnWG-SubVO</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2022-11-07</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2022, 2002</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">§ 118a EnWG-Subdelegationsverordnung</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung zur Subdelegation der Verordnungsermächtigung über regulatorische Rahmenbedingungen für LNG-Anlagen nach § 118a des Energiewirtschaftsgesetzes</span></div><aside class=\"de-omission\" data-omitted-node=\"11\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/6</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/enwg_118asubv/\">Official source</a></aside></div><div data-dn=\"textdaten:14\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"15\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/enwg_118asubv/\">Official source</a></aside></div></div><span data-dl=\"11\">&#10;</span><div data-dn=\"norm:22\" data-da=\"{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022BJNE000100000&quot;}</small><div data-dn=\"metadaten:23\" data-da=\"{}\"><div data-dn=\"jurabk:24\" data-da=\"{}\"><span data-dl=\"12\">EnWG§118aSubV</span></div><div data-dn=\"jurabk:25\" data-da=\"{}\"><span data-dl=\"13\">§ 118a EnWG-SubVO</span></div><div data-dn=\"enbez:26\" data-da=\"{}\"><span data-dl=\"14\">Eingangsformel</span></div></div><div data-dn=\"textdaten:27\" data-da=\"{}\"><div data-dn=\"text:28\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:29\" data-da=\"{}\"><div data-dn=\"P:30\" data-da=\"{}\"><span data-dl=\"15\">Auf Grund des § 118a Satz 1 und 2 des Energiewirtschaftsgesetzes vom 7. Juli 2005 (BGBl. I S. 1970, 3621), der durch Artikel 3 Nummer 20 des Gesetzes vom 8. Oktober 2022 (BGBl. I S. 1726) eingefügt worden ist, verordnet das Bundesministerium für Wirtschaft und Klimaschutz:</span></div></div></div></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022BJNE000200000&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"17\">EnWG§118aSubV</span></div><div data-dn=\"jurabk:34\" data-da=\"{}\"><span data-dl=\"18\">§ 118a EnWG-SubVO</span></div><div data-dn=\"enbez:35\" data-da=\"{}\"><span data-dl=\"19\">§ 1</span></div><div data-dn=\"titel:36\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"20\">Subdelegation</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"21\">Die Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen wird ermächtigt, Verordnungen nach Maßgabe des § 118a Satz 1 des Energiewirtschaftsgesetzes zu erlassen.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022BJNE000300000&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"23\">EnWG§118aSubV</span></div><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"24\">§ 118a EnWG-SubVO</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"25\">§ 2</span></div><div data-dn=\"titel:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"26\">Inkrafttreten, Außerkrafttreten</span></div></div><div data-dn=\"textdaten:47\" data-da=\"{}\"><div data-dn=\"text:48\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:49\" data-da=\"{}\"><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"27\">Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Sie tritt mit Ablauf des 31. Dezember 2027 außer Kraft.</span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">EnWG§118aSubV</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">§ 118a EnWG-SubVO</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2022-11-07</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2022, 2002</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">§ 118a EnWG-Subdelegationsverordnung</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung zur Subdelegation der Verordnungsermächtigung über regulatorische Rahmenbedingungen für LNG-Anlagen nach § 118a des Energiewirtschaftsgesetzes</span></div><aside class=\"de-omission\" data-omitted-node=\"11\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/6</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/enwg_118asubv/\">Official source</a></aside></div><div data-dn=\"textdaten:14\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"15\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/enwg_118asubv/\">Official source</a></aside></div></div><span data-dl=\"11\">&#10;</span><div data-dn=\"norm:22\" data-da=\"{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022BJNE000100000&quot;}</small><div data-dn=\"metadaten:23\" data-da=\"{}\"><div data-dn=\"jurabk:24\" data-da=\"{}\"><span data-dl=\"12\">EnWG§118aSubV</span></div><div data-dn=\"jurabk:25\" data-da=\"{}\"><span data-dl=\"13\">§ 118a EnWG-SubVO</span></div><div data-dn=\"enbez:26\" data-da=\"{}\"><span data-dl=\"14\">Eingangsformel</span></div></div><div data-dn=\"textdaten:27\" data-da=\"{}\"><div data-dn=\"text:28\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:29\" data-da=\"{}\"><div data-dn=\"P:30\" data-da=\"{}\"><span data-dl=\"15\">Auf Grund des § 118a Satz 1 und 2 des Energiewirtschaftsgesetzes vom 7. Juli 2005 (BGBl. I S. 1970, 3621), der durch Artikel 3 Nummer 20 des Gesetzes vom 8. Oktober 2022 (BGBl. I S. 1726) eingefügt worden ist, verordnet das Bundesministerium für Wirtschaft und Klimaschutz:</span></div></div></div></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022BJNE000200000&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"17\">EnWG§118aSubV</span></div><div data-dn=\"jurabk:34\" data-da=\"{}\"><span data-dl=\"18\">§ 118a EnWG-SubVO</span></div><div data-dn=\"enbez:35\" data-da=\"{}\"><span data-dl=\"19\">§ 1</span></div><div data-dn=\"titel:36\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"20\">Subdelegation</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"21\">Die Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen wird ermächtigt, Verordnungen nach Maßgabe des § 118a Satz 1 des Energiewirtschaftsgesetzes zu erlassen.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20230705213505&quot;,&quot;doknr&quot;:&quot;BJNR200200022BJNE000300000&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"23\">EnWG§118aSubV</span></div><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"24\">§ 118a EnWG-SubVO</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"25\">§ 2</span></div><div data-dn=\"titel:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"26\">Inkrafttreten, Außerkrafttreten</span></div></div><div data-dn=\"textdaten:47\" data-da=\"{}\"><div data-dn=\"text:48\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:49\" data-da=\"{}\"><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"27\">Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Sie tritt mit Ablauf des 31. Dezember 2027 außer Kraft.</span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "EnWG§118aSubV",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "§ 118a EnWG-SubVO",
+      "sourceParentNode": "amtabk:4",
+      "sourceParentTag": "amtabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "2022-11-07",
+      "sourceParentNode": "ausfertigung-datum:5",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:7",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "2022, 2002",
+      "sourceParentNode": "zitstelle:8",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 5,
+      "text": "§ 118a EnWG-Subdelegationsverordnung",
+      "sourceParentNode": "kurzue:9",
+      "sourceParentTag": "kurzue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "Verordnung zur Subdelegation der Verordnungsermächtigung über regulatorische Rahmenbedingungen für LNG-Anlagen nach § 118a des Energiewirtschaftsgesetzes",
+      "sourceParentNode": "langue:10",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 12,
+      "text": "EnWG§118aSubV",
+      "sourceParentNode": "jurabk:24",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 13,
+      "text": "§ 118a EnWG-SubVO",
+      "sourceParentNode": "jurabk:25",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 14,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:26",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "Auf Grund des § 118a Satz 1 und 2 des Energiewirtschaftsgesetzes vom 7. Juli 2005 (BGBl. I S. 1970, 3621), der durch Artikel 3 Nummer 20 des Gesetzes vom 8. Oktober 2022 (BGBl. I S. 1726) eingefügt worden ist, verordnet das Bundesministerium für Wirtschaft und Klimaschutz:",
+      "sourceParentNode": "P:30",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 17,
+      "text": "EnWG§118aSubV",
+      "sourceParentNode": "jurabk:33",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 18,
+      "text": "§ 118a EnWG-SubVO",
+      "sourceParentNode": "jurabk:34",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 19,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:35",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "Subdelegation",
+      "sourceParentNode": "titel:36",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "Die Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen wird ermächtigt, Verordnungen nach Maßgabe des § 118a Satz 1 des Energiewirtschaftsgesetzes zu erlassen.",
+      "sourceParentNode": "P:40",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 23,
+      "text": "EnWG§118aSubV",
+      "sourceParentNode": "jurabk:43",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 24,
+      "text": "§ 118a EnWG-SubVO",
+      "sourceParentNode": "jurabk:44",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 25,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:45",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "Inkrafttreten, Außerkrafttreten",
+      "sourceParentNode": "titel:46",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Sie tritt mit Ablauf des 31. Dezember 2027 außer Kraft.",
+      "sourceParentNode": "P:50",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 28,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "897ad140644576f9eb37671bfc02596424e147dade89202943b46b06dfe3ee5e",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated governmental law,ordinance,decree/official-notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation;source execution,XML build/retrieval and commencement/current force are distinct facts. Editorial annotations,external files,private referenced standards,figures,tables,formulas and individually reviewed compound pre blocks excluded with source-position notices. No blanket private works clearance.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T23:51:03.716000+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T23:51:04.548940+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-enwg-118asubv-20230705213505-897ad1406445.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "029a0971c53781020b62ac8bdb57a4cf8e22f379287e8db4e50b2a611b483671",
+    "rawSourceXmlSha256": "897ad140644576f9eb37671bfc02596424e147dade89202943b46b06dfe3ee5e",
+    "sourceTreeSha256": "520426d591374085db8f34b8bf85867050ee0e62be4d744ef688b485bd95ce44",
+    "retainedLeafSequenceSha256": "5ed1182131c886fa49754141e44b64447054e0aee74575c4c04ed4f1600bb5ae",
+    "retainedTextSha256": "0445459fd54b69af2c7f88f45783aab06a805354b0a617f6b4cba98858f811d0",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch165-private-de-gii-enwg-118asubv-20230705213505-897ad1406445/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 10
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-enwg-118asubv-20230705213505-897ad1406445.html",
+    "httpStatus": 200,
+    "entitySha256": "9983f8e1d4d2a7ef280868bbb7cd1871b9632e6cc71087ed6ae103965165b180",
+    "originEquivalentSha256": "7df41b9cbc8a69a652e42c4f85f2d7937be8f2a39880cac77c89775b01e712ec",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-15T22:34:12.475507+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

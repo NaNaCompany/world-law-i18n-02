@@ -1,0 +1,165 @@
+{
+  "sourceId": "de-gii-telekomernanoergano-20260506174900-67f5da2762bd",
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "bc3f064ad3476eba29597fd7449e49112af6f532",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-telekomernanoergano-20260506174900-67f5da2762bd.html",
+  "sourceHtmlSha256": "4077b1311f97db83b49e31d003ea0a84974735dcb1afd6f485e1a497355d7c19",
+  "sourceSha256": "67f5da2762bdb9ef4841b398476d825c31d22eaa4c98b1fb1268d9f9b8c47d4f",
+  "sourceTextSha256": "20579c794b24e3ccb44d7fff6c79c5e5b4256165e36727c9de0b56c50f3acc57",
+  "sourceLanguage": "de",
+  "targetLanguage": "es",
+  "revisionIdentifier": "BJNR009810992_20260506174900_67f5da2762bd",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506174900; retrieved 2026-12-13T21:09:20.541765+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1992-04-05",
+  "sourceXmlBuildDate": "20260506174900",
+  "sourceRetrievalAt": "2026-12-13T21:09:20.541765+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "67f5da2762bdb9ef4841b398476d825c31d22eaa4c98b1fb1268d9f9b8c47d4f",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated law,ordinance,governmental decree/decision/notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation; source execution/build/retrieval facts do not certify commencement or present force. Editorial annotations,external files,referenced private standards,figures,tables,formulas and individually reviewed compound pre layouts excluded with source-position notices. Exact own governmental administrative delegation or historical DDR regulatory order,not merely a cited parent law or licence for independent private materials.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T21:12:24.154604+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T21:12:25.004494+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-telekomernanoergano-20260506174900-67f5da2762bd.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "023b0a8e826c04686916e4bf9cad074fbd0d6d9915094522dbbf7882d05b7e46",
+  "sourceLeafCount": 26,
+  "translatedLeafCount": 26,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-15T23:25:30.901723+00:00",
+  "verifiedAt": "2026-12-16T00:34:13.015362+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 26,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 7,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 7,
+      "en": 7,
+      "ja": 7,
+      "zh": 7,
+      "es": 7,
+      "fr": 7,
+      "ru": 7,
+      "pt": 7
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "preservedAlreadyTargetLanguageFragmentCounts": {
+      "ko": 0,
+      "en": 0,
+      "ja": 0,
+      "zh": 0,
+      "es": 0,
+      "fr": 0,
+      "ru": 0,
+      "pt": 0
+    },
+    "sourceStructuralMarkersNotLexicalTranslation": 0,
+    "preservedNumericListLabelsNotLexicalTranslation": 3,
+    "preservedStandaloneNumericAmountFragmentsNotLexicalTranslation": 0,
+    "preservedOfficialAbbreviationFragmentsNotLexicalTranslation": 0,
+    "translatedStructuralLabelsNotLexicalTranslation": 1,
+    "actualPrivateDraftVerificationAt": "2026-12-15T23:24:42.990708+00:00",
+    "actualFinalTextDraftWrittenAt": "2026-12-15T23:22:28.934959+00:00",
+    "actualIndividualSourceDraftVerifiedAt": "2026-12-15T23:23:27.545736+00:00",
+    "preservedExactSourceClassificationCodeCount": 0,
+    "reviewScope": "Complete actual retained text of24 independently recaptured immutable published German instruments in exactly eight non-German language families. Every source structure, original numbering, omission boundary, official source/reuse attribution and version/date distinction remains bound. Actual model review is machine-unreviewed, not human legal review or current-force certification. Excluded amount tables, external instruments, treaty text, medal designs, private contracts, personnel or social-insurance data are not reconstructed. Source punctuation, standalone paragraph and Roman-only labels are preserved and excluded from translated-word counts. All individual source-specific legal-scope reviews below were executed before assembly.\n\nJurisdiction belongs to the Federal Maritime and Hydrographic Agency for both research and supervisory contexts; enabling references145(5)/132/134(1) preserved; promulgation next day. Fisheries levies with collection periods ending by the close of31December1997 continue under BOTH instruments as in force31December1997; permission to republish from Second Amendment commencement distinct from this Act1January1998. Deleted/dash content not reconstructed.\n\nDigitaltachograph law:ONLY WHILE personnelOrdinancesections8to11 remainUNCHANGEDAFTERentry, oldPersonnelAct8(1)nos1AND2/(2) versionthrough19May2004 continues forTHOSEfineprovisions;1969/1998sourcecitations andnextdaylawentry preserved. Brokers/developers obliged to secureclientassets under3(2)OR3 versionthrough31May1997 MAYperformexistingcontracts underOLDprovisions, not mandatorynewrules;ordinance starts1June1997. Enabling34c(3)/1987/1994lettera,Economyissuer/Bundesratconsent/omittedArt1 unchanged.\n\nHistoricalTransportBuildingUrbanDevelopment issues committee procedure INAGREEMENTwithBOTH FoodAgricultureConsumerProtection ANDHealth;1August2013,GO-MEDAS external-annex reference retained without reconstructing that separate instrument. HistoricalGermanPatentOffice inMunich receives/forwards requests ORIGINATINGfromEPO, not addressedtoEPO;no power to determine merits invented. ArticleII11/ArticleXI2/Berlin14/next-day commencement preserved; agency not renamed to currentDPMA.\n\nLNG regulatory ordinance power118a sentence1 delegated to full five-sector FederalNetworkAgency, distinct EconomyClimate issuer/enabling sentences1AND2;next-day commencement, expiry END31December2027. Waterway common-use ordinance power46no3 to DirectorateGeneralWaterwaysShipping covers regulation,restrictionORprohibition;1968law/amendment citations,deletedsection2,nextday and historicalTransportMinister retained. No individual plant or navigation licence invented.\n\n1970USArmyagreement coversCERTAINemployees/pensioninsurance, not allsoldiers; implementingbodies MAYseek LabourSocialAFFAIRS MINISTRY opinion on individualdoubts, distinct TurkeySocialORDERMINISTERcase; conditionalBerlin/nextday/unfilled(2). DeutscheBundespostTelekom1990historicalorder ALSOpasses exercise toDIRECTORATEpresidents only respectivebusinessareas;board reservesSPECIALcases, notexclusivegeneralpower. SectionIrefersto ORIGINAL28February1990order, publicationnextday, institutionnotmodernised toDeutscheTelekomAG; no privatecontracts/personnelrecords copied.\n\nSGBVIII survey of children gradesONEtoFOUR suspended ONLY for2023; written book/grade ordinals not new Arabic numbers; Government issues and Bundesrat consents; next-day promulgation commencement. Separate artists levy2026 is4.9PERCENT, not percentagepoints; LabourSocialAffairs acts IN AGREEMENTwithFinance;2024 ordinance expires END31December2025, this ordinance starts1January2026; original1981/2024authority and2023publication dates distinct. No personal statistical data reconstructed.\n\n1957Protestantchaplaincy treaty signedBonn22February; ONLYcivil-service-law provisions apply mutatismutandis toCatholicchaplains. DomesticAct nextday distinct treatyArticle28 date announced separately, no treatytext reconstructed. President approves establishment ofMEDALFluthilfe2021, not privatefoundation, in jointdecree ofTHREEministers InteriorCommunity,Defence,DigitalTransport; not older two-minister2002/2013cases. GazetteIII1132-1/2020amendment/sourcepublicationyear2022 distinct. Annexheading only, no medalimage/design/underlyingdecree invented.\n\nPatent convention power ArticleII section2(2)sentence1 delegated to PRESIDENTofGERMANPatentOffice; enabling sentence2 distinct, Berlin14/ArticleXI2 retained. SocialCodeFIFTHbook enabling171e(3)sentence2/(5)sentence5 with171f distinct from operative delegated170(4)sentence1 with162; recipientFederalOfficeSocialSecurity, issuerHealthMinistry, Bundesratconsent. No individual pension/insurance/patent claim or officeholder identity reconstructed; next-day promulgation commencement preserved.\n\nDataConvention28January1981 assistance13(2)(a):FederalInteriorBuildingCommunity minister ONLY federal sphere;Landgovernment-designated bodies forLand sphere. Turkey amendment28May1969/baseagreement30April1964:Germanbodies43 MAYseek LabourSocialORDER minister opinion for individual decision IFdoubts application/interpretation;not mandatory ministerapproval. BOTH historicalBerlin clauses conditional onBerlin determininglawapplication. Bothnextday domesticAct dates, unfilledArticle1dash/Article4(2)markers retained;no conventionfulltext/personaldata/pensionrecords/inventedtreatycommencement.\n\nPublished1March2020 BASICsalary rates for DISCONTINUED pay gradesA2/R1/R4;2019annex recast distinct2009lawversion;historicalInteriorBuildingCommunity minister retained. Graves reimbursement to Laender is PER budget year2025AND2026, not combined;1January2025 commencement simultaneous expiry of2019/2020ordinance. Finance agreement and Bundesrat consent retained. Existing omitted salary/lump-sum tables remain absent; no amount/year/current force reconstructed.\n\nTwo different FOURTHamendment ordinances:SECONDimplementationAct42 with retrospective1January1961 versus THIRDimplementationAct126(2) with retrospective1April1957. Prior decision unchallengeability ORfinalbindingforce doesNOTpreclude newdecision; decisions beforePROMULGATION, not before effective date; no automatic reversal/payment/claim entitlement invented. Written ordinals,RomanI/II/III/IV,Berlin14with240BEG/1952law,GovernmentBundesrat consent unchanged.\n\nTransfer ONLY federal-property division tasks: Bremen to Hamburg from1November1977 versus Saarbruecken to Koblenz from1July1977. Seats and districts of local authorities do NOT change. Historical Berlin extension14/23 and enabling8(3),Article5,30August1971 preserved. Separate instruments, original publication dates and source identifiers retained; not a new/current reform."
+  },
+  "sourceOmissionCount": 1,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {},
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "6": "structural-whitespace",
+    "7": "source-identifier",
+    "10": "structural-whitespace",
+    "11": "source-identifier",
+    "14": "structural-whitespace",
+    "15": "source-identifier",
+    "18": "structural-whitespace",
+    "19": "source-identifier",
+    "22": "structural-whitespace",
+    "24": "structural-whitespace",
+    "26": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 11,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "Omisión del original",
+    "types": {
+      "fussnoten": "Notas editoriales",
+      "kommentar": "Notas editoriales",
+      "preformatted table": "Tabla ASCII o formulario multicelda enmarcado"
+    },
+    "body": "Se omite íntegramente la parte original identificada aquí, incluido su texto. Se conserva el texto original adyacente fuera de ese ámbito. Este aviso no forma parte del texto normativo.",
+    "officialSourceLabel": "Original oficial"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-02/es/de-gii-telekomernanoergano-20260506174900-67f5da2762bd.html",
+  "html": "es/de-gii-telekomernanoergano-20260506174900-67f5da2762bd.html",
+  "sourceBoundNewShardNonlexicalLeaves": {
+    "8": "I.",
+    "12": "II.",
+    "16": "III."
+  },
+  "sourceBoundNewShardScopeChecks": {
+    "editionDateFields": 3,
+    "actualTranslatedLexicalLeafOccurrences": 7,
+    "sourceLeafNumericReferenceMultisets": 26,
+    "sourceBoundDetailedAuthorityDateQuantityAndReferenceChecks": 1,
+    "exactStructuralClassificationCodeOccurrences": 0,
+    "preservedGeographicalNameOccurrencesNotNewWording": 0,
+    "sourceBoundLegalMeaningChecks": 1,
+    "preservedTerritorialProperNamesNotNewlyTranslated": 0,
+    "sourceBoundNonlexicalPreservationOccurrences": 3
+  },
+  "actualTranslatedLexicalLeafCount": 7,
+  "htmlSha256": "022bf3c4026ad08b085f92f99be7347f93ea395b76e34d63feb9c1949779e744"
+}

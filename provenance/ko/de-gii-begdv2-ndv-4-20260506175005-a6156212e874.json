@@ -1,0 +1,153 @@
+{
+  "sourceId": "de-gii-begdv2-ndv-4-20260506175005-a6156212e874",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-begdv2-ndv-4-20260506175005-a6156212e874.html",
+  "sourceHtmlSha256": "ff6bf9bea41caad1612a76c0c5651517af341a7f855fe4f166d36f4272fbb181",
+  "sourceSha256": "a6156212e874095150fad60355ac80a9084b57f9f029c5cfc1bb9da56e2bbcd9",
+  "sourceTextSha256": "cf68db6eca8865684cc53c4afdb0207504583ad97bcee93146bbb397ec2ccbcf",
+  "sourceLanguage": "de",
+  "targetLanguage": "ko",
+  "revisionIdentifier": "BJNR018600961_20260506175005_a6156212e874",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175005; retrieved 2026-12-13T13:04:45.071169+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1961-10-02",
+  "sourceXmlBuildDate": "20260506175005",
+  "sourceRetrievalAt": "2026-12-13T13:04:45.071169+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "a6156212e874095150fad60355ac80a9084b57f9f029c5cfc1bb9da56e2bbcd9",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-begdv2-ndv-4-20260506175005-a6156212e874.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "4f625d9fa1034e73d37bf4a2d4332c699b89df3fe680f55903a02e5ac4f3820b",
+  "sourceLeafCount": 26,
+  "translatedLeafCount": 26,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-15T23:25:30.926550+00:00",
+  "verifiedAt": "2026-12-16T00:34:13.015362+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 26,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 5,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 5,
+      "en": 5,
+      "ja": 5,
+      "zh": 5,
+      "es": 5,
+      "fr": 5,
+      "ru": 5,
+      "pt": 5
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "preservedAlreadyTargetLanguageFragmentCounts": {
+      "ko": 0,
+      "en": 0,
+      "ja": 0,
+      "zh": 0,
+      "es": 0,
+      "fr": 0,
+      "ru": 0,
+      "pt": 0
+    },
+    "sourceStructuralMarkersNotLexicalTranslation": 1,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "preservedStandaloneNumericAmountFragmentsNotLexicalTranslation": 0,
+    "preservedOfficialAbbreviationFragmentsNotLexicalTranslation": 0,
+    "translatedStructuralLabelsNotLexicalTranslation": 5,
+    "actualPrivateDraftVerificationAt": "2026-12-15T23:24:42.990708+00:00",
+    "actualFinalTextDraftWrittenAt": "2026-12-15T23:16:05.310627+00:00",
+    "actualIndividualSourceDraftVerifiedAt": "2026-12-15T23:17:11.562362+00:00",
+    "preservedExactSourceClassificationCodeCount": 0,
+    "reviewScope": "Complete actual retained text of24 independently recaptured immutable published German instruments in exactly eight non-German language families. Every source structure, original numbering, omission boundary, official source/reuse attribution and version/date distinction remains bound. Actual model review is machine-unreviewed, not human legal review or current-force certification. Excluded amount tables, external instruments, treaty text, medal designs, private contracts, personnel or social-insurance data are not reconstructed. Source punctuation, standalone paragraph and Roman-only labels are preserved and excluded from translated-word counts. All individual source-specific legal-scope reviews below were executed before assembly.\n\nJurisdiction belongs to the Federal Maritime and Hydrographic Agency for both research and supervisory contexts; enabling references145(5)/132/134(1) preserved; promulgation next day. Fisheries levies with collection periods ending by the close of31December1997 continue under BOTH instruments as in force31December1997; permission to republish from Second Amendment commencement distinct from this Act1January1998. Deleted/dash content not reconstructed.\n\nDigitaltachograph law:ONLY WHILE personnelOrdinancesections8to11 remainUNCHANGEDAFTERentry, oldPersonnelAct8(1)nos1AND2/(2) versionthrough19May2004 continues forTHOSEfineprovisions;1969/1998sourcecitations andnextdaylawentry preserved. Brokers/developers obliged to secureclientassets under3(2)OR3 versionthrough31May1997 MAYperformexistingcontracts underOLDprovisions, not mandatorynewrules;ordinance starts1June1997. Enabling34c(3)/1987/1994lettera,Economyissuer/Bundesratconsent/omittedArt1 unchanged.\n\nHistoricalTransportBuildingUrbanDevelopment issues committee procedure INAGREEMENTwithBOTH FoodAgricultureConsumerProtection ANDHealth;1August2013,GO-MEDAS external-annex reference retained without reconstructing that separate instrument. HistoricalGermanPatentOffice inMunich receives/forwards requests ORIGINATINGfromEPO, not addressedtoEPO;no power to determine merits invented. ArticleII11/ArticleXI2/Berlin14/next-day commencement preserved; agency not renamed to currentDPMA.\n\nLNG regulatory ordinance power118a sentence1 delegated to full five-sector FederalNetworkAgency, distinct EconomyClimate issuer/enabling sentences1AND2;next-day commencement, expiry END31December2027. Waterway common-use ordinance power46no3 to DirectorateGeneralWaterwaysShipping covers regulation,restrictionORprohibition;1968law/amendment citations,deletedsection2,nextday and historicalTransportMinister retained. No individual plant or navigation licence invented.\n\n1970USArmyagreement coversCERTAINemployees/pensioninsurance, not allsoldiers; implementingbodies MAYseek LabourSocialAFFAIRS MINISTRY opinion on individualdoubts, distinct TurkeySocialORDERMINISTERcase; conditionalBerlin/nextday/unfilled(2). DeutscheBundespostTelekom1990historicalorder ALSOpasses exercise toDIRECTORATEpresidents only respectivebusinessareas;board reservesSPECIALcases, notexclusivegeneralpower. SectionIrefersto ORIGINAL28February1990order, publicationnextday, institutionnotmodernised toDeutscheTelekomAG; no privatecontracts/personnelrecords copied.\n\nSGBVIII survey of children gradesONEtoFOUR suspended ONLY for2023; written book/grade ordinals not new Arabic numbers; Government issues and Bundesrat consents; next-day promulgation commencement. Separate artists levy2026 is4.9PERCENT, not percentagepoints; LabourSocialAffairs acts IN AGREEMENTwithFinance;2024 ordinance expires END31December2025, this ordinance starts1January2026; original1981/2024authority and2023publication dates distinct. No personal statistical data reconstructed.\n\n1957Protestantchaplaincy treaty signedBonn22February; ONLYcivil-service-law provisions apply mutatismutandis toCatholicchaplains. DomesticAct nextday distinct treatyArticle28 date announced separately, no treatytext reconstructed. President approves establishment ofMEDALFluthilfe2021, not privatefoundation, in jointdecree ofTHREEministers InteriorCommunity,Defence,DigitalTransport; not older two-minister2002/2013cases. GazetteIII1132-1/2020amendment/sourcepublicationyear2022 distinct. Annexheading only, no medalimage/design/underlyingdecree invented.\n\nPatent convention power ArticleII section2(2)sentence1 delegated to PRESIDENTofGERMANPatentOffice; enabling sentence2 distinct, Berlin14/ArticleXI2 retained. SocialCodeFIFTHbook enabling171e(3)sentence2/(5)sentence5 with171f distinct from operative delegated170(4)sentence1 with162; recipientFederalOfficeSocialSecurity, issuerHealthMinistry, Bundesratconsent. No individual pension/insurance/patent claim or officeholder identity reconstructed; next-day promulgation commencement preserved.\n\nDataConvention28January1981 assistance13(2)(a):FederalInteriorBuildingCommunity minister ONLY federal sphere;Landgovernment-designated bodies forLand sphere. Turkey amendment28May1969/baseagreement30April1964:Germanbodies43 MAYseek LabourSocialORDER minister opinion for individual decision IFdoubts application/interpretation;not mandatory ministerapproval. BOTH historicalBerlin clauses conditional onBerlin determininglawapplication. Bothnextday domesticAct dates, unfilledArticle1dash/Article4(2)markers retained;no conventionfulltext/personaldata/pensionrecords/inventedtreatycommencement.\n\nPublished1March2020 BASICsalary rates for DISCONTINUED pay gradesA2/R1/R4;2019annex recast distinct2009lawversion;historicalInteriorBuildingCommunity minister retained. Graves reimbursement to Laender is PER budget year2025AND2026, not combined;1January2025 commencement simultaneous expiry of2019/2020ordinance. Finance agreement and Bundesrat consent retained. Existing omitted salary/lump-sum tables remain absent; no amount/year/current force reconstructed.\n\nTwo different FOURTHamendment ordinances:SECONDimplementationAct42 with retrospective1January1961 versus THIRDimplementationAct126(2) with retrospective1April1957. Prior decision unchallengeability ORfinalbindingforce doesNOTpreclude newdecision; decisions beforePROMULGATION, not before effective date; no automatic reversal/payment/claim entitlement invented. Written ordinals,RomanI/II/III/IV,Berlin14with240BEG/1952law,GovernmentBundesrat consent unchanged.\n\nTransfer ONLY federal-property division tasks: Bremen to Hamburg from1November1977 versus Saarbruecken to Koblenz from1July1977. Seats and districts of local authorities do NOT change. Historical Berlin extension14/23 and enabling8(3),Article5,30August1971 preserved. Separate instruments, original publication dates and source identifiers retained; not a new/current reform."
+  },
+  "sourceOmissionCount": 2,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {
+    "13": "-"
+  },
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "6": "structural-whitespace",
+    "7": "source-identifier",
+    "10": "structural-whitespace",
+    "11": "source-identifier",
+    "14": "structural-whitespace",
+    "15": "source-identifier",
+    "18": "structural-whitespace",
+    "19": "source-identifier",
+    "22": "structural-whitespace",
+    "23": "source-identifier",
+    "26": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 11,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "원문 생략",
+    "types": {
+      "fussnoten": "편집 주석",
+      "kommentar": "편집 주석",
+      "preformatted table": "ASCII 표·상자형 다중 셀 서식"
+    },
+    "body": "이 위치에 명시된 원문 부분 전체와 그 안의 텍스트를 생략했습니다. 범위 밖의 인접 원문은 유지했습니다. 이 안내는 법령 본문이 아닙니다.",
+    "officialSourceLabel": "공식 원문"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-02/ko/de-gii-begdv2-ndv-4-20260506175005-a6156212e874.html",
+  "html": "ko/de-gii-begdv2-ndv-4-20260506175005-a6156212e874.html",
+  "sourceBoundNewShardNonlexicalLeaves": {},
+  "sourceBoundNewShardScopeChecks": {
+    "editionDateFields": 3,
+    "actualTranslatedLexicalLeafOccurrences": 5,
+    "sourceLeafNumericReferenceMultisets": 26,
+    "sourceBoundDetailedAuthorityDateQuantityAndReferenceChecks": 1,
+    "exactStructuralClassificationCodeOccurrences": 0,
+    "preservedGeographicalNameOccurrencesNotNewWording": 0,
+    "sourceBoundLegalMeaningChecks": 1,
+    "preservedTerritorialProperNamesNotNewlyTranslated": 0,
+    "sourceBoundNonlexicalPreservationOccurrences": 0
+  },
+  "actualTranslatedLexicalLeafCount": 5,
+  "htmlSha256": "dd8c16394959a9a4b0a8a8526f50628026ba99a2a0953a7486892c45b4ae6c5b"
+}

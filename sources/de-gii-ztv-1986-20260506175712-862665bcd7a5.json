@@ -1,0 +1,493 @@
+{
+  "document": {
+    "id": "de-gii-ztv-1986-20260506175712-862665bcd7a5",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-03",
+    "documentLanguage": "de",
+    "title": "Zolltarifverordnung",
+    "inventoryTitle": "Zolltarifverordnung",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR208960986",
+    "sourceSlug": "ztv_1986",
+    "revisionIdentifier": "BJNR208960986_20260506175712_862665bcd7a5",
+    "sourcePage": "https://www.gesetze-im-internet.de/ztv_1986/",
+    "sourceData": "https://www.gesetze-im-internet.de/ztv_1986/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "862665bcd7a53b54790d5e4ada25d87528ddf28caa69c0285e902853455dde8e",
+    "archiveSha256": "a4ee05f0d951206906ebe6e9d17e85238ae2b20b8078cc8ea7ba1f90859b4b2c",
+    "retrievedAt": "2026-12-13T23:45:24.115125+00:00",
+    "scopeAsOf": "2026-12-13T23:45:24.115125+00:00",
+    "originalExecutionDate": "1986-09-24",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175712",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175712; retrieved 2026-12-13T23:45:24.115125+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "862665bcd7a53b54790d5e4ada25d87528ddf28caa69c0285e902853455dde8e",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only own officially promulgated governmental law,ordinance,decree/official-notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation;source execution,XML build/retrieval and commencement/current force are distinct facts. Editorial annotations,external files,private referenced standards,figures,tables,formulas and individually reviewed compound pre blocks excluded with source-position notices. No blanket private works clearance.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T23:51:03.716000+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T23:51:04.548940+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-version-note",
+        "position": "/dokumente/children/0/children/0/children/4",
+        "scope": "Entire official standangabe subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: standangabe omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/ztv_1986/",
+        "sourceNode": 9,
+        "subtreeSha256": "00f3838a5b265c1af236ad9868e2ad9c08490ca7d962f1c2b06c0f7b14e7ecb2"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/ztv_1986/",
+        "sourceNode": 13,
+        "subtreeSha256": "3ff8c9431926728c825fa94233cf1343f570e4947275c351ea38671a9182967f"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/4/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/ztv_1986/",
+        "sourceNode": 32,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/6/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/ztv_1986/",
+        "sourceNode": 41,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/8/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/ztv_1986/",
+        "sourceNode": 50,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "3a4cbfacbbf311bab97a38574a3b1b78f070a05d961a0c1e18d302a0ddf67aca",
+    "characters": 797,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "7b756b8a440dedace3ef66ea14c1c54380c96f775ecf00e279a2191f8e03a5bf",
+      "sourceLeafSequenceSha256": "4ca26ed1cd83a9cfde13b8b4d2967a276a8121726567d9ab90b7579ec23c5046",
+      "retainedLeafSequenceSha256": "74624873bbd88424cd0f2bb9fa5fc57ff5692229a18117ccdc4a38b7054bd1ce",
+      "sourceTreeSha256": "19c8be553b06ba0e4cd8d48788ccb809aee8f0c7612d89916e76df91dc31f4b2",
+      "textSha256": "3a4cbfacbbf311bab97a38574a3b1b78f070a05d961a0c1e18d302a0ddf67aca",
+      "characters": 797,
+      "sourceLeafCount": 29,
+      "retainedLeafCount": 26,
+      "sourceNodeCount": 60,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 6,
+        "metadaten": 6,
+        "jurabk": 6,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "standangabe": 1,
+        "standtyp": 1,
+        "standkommentar": 1,
+        "textdaten": 6,
+        "fussnoten": 4,
+        "Content": 6,
+        "P": 6,
+        "enbez": 5,
+        "text": 5,
+        "SP": 1
+      }
+    },
+    "localPath": "world-laws/de-gii-ztv-1986-20260506175712-862665bcd7a5.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-ztv-1986-20260506175712-862665bcd7a5.html",
+    "editionIntent": "new-law",
+    "norms": 6,
+    "projection": {
+      "retainedLeaves": 26,
+      "retainedNodes": 51,
+      "outermostOmissions": 5,
+      "sourceLeaves": 29,
+      "sourceNodes": 60
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "ztv_1986",
+      "title": "Zolltarifverordnung",
+      "sourceSha256": "862665bcd7a53b54790d5e4ada25d87528ddf28caa69c0285e902853455dde8e",
+      "kind": "ordinance",
+      "method": "Own official form/promulgation,source-bound operative wording for every decree/statutory-code exception;unprovided ambiguous bodies restricted to factual metadata.",
+      "evidence": [
+        {
+          "sourceSlug": "ztv_1986",
+          "sourceSha256": "862665bcd7a53b54790d5e4ada25d87528ddf28caa69c0285e902853455dde8e",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Zolltarifverordnung",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl II",
+              "citation": "1986, 896"
+            }
+          ],
+          "scope": "Own officially promulgated law/ordinance/notice and supplied legislative wording,not merely a cited parent instrument. Normative body independently projected;actual absences separately labelled."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl II",
+          "citation": "1986, 896"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only own officially promulgated governmental law,ordinance,decree/official-notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation;source execution,XML build/retrieval and commencement/current force are distinct facts. Editorial annotations,external files,private referenced standards,figures,tables,formulas and individually reviewed compound pre blocks excluded with source-position notices. No blanket private works clearance.",
+      "factualHeadingNotice": null,
+      "partialHistoricalSourceNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 663,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 553,
+    "retainedStatutoryBodySha256": "e91dd342df39b4e09fc133064a222947367d141a783a6c722b5c5bc55efeed99",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-ztv-1986-20260506175712-862665bcd7a5.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "6b57be4ea7aaf632ca8ab000bcd91e31458a733a",
+  "sourceHtmlSha256": "b3e0278ace522b4b195dd1fd5583cb18ff18ec803bcb7187ea26df11d58e550b",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Zolltarifverordnung</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175712; retrieved 2026-12-13T23:45:24.115125+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/ztv_1986/\">Official source</a></dd><dt>Edition</dt><dd>BJNR208960986_20260506175712_862665bcd7a5</dd><dt>XML build date</dt><dd>20260506175712</dd><dt>Retrieved</dt><dd>2026-12-13T23:45:24.115125+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1986-09-24</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>862665bcd7a53b54790d5e4ada25d87528ddf28caa69c0285e902853455dde8e</dd><dt>Retained text SHA-256</dt><dd>3a4cbfacbbf311bab97a38574a3b1b78f070a05d961a0c1e18d302a0ddf67aca</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">ZTV 1986</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1986-09-24</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1986, 896</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Zolltarifverordnung</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ztv_1986/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ztv_1986/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000100307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000100307&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"9\">ZTV 1986</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"11\">Auf Grund des § 77 Abs. 1 Nr. 2 Buchst. c des Zollgesetzes in der Fassung der Bekanntmachung vom 18. Mai 1970 (BGBl. I S. 529), der durch Artikel 30 des Gesetzes vom 24. April 1986 (BGBl. I S. 560) neu gefaßt worden ist, wird im Einvernehmen mit dem Bundesminister für Ernährung, Landwirtschaft und Forsten, auf Grund des § 77 Abs. 2 Nr. 1, Abs. 4 und 5 des Zollgesetzes wird verordnet:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000201301&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000201301&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"13\">ZTV 1986</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"14\">§ 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"15\">Zolltarifverordnung im Sinne des § 6 Abs. 1 des Zollverwaltungsgesetzes vom 21. Dezember 1992 (BGBl. I S. 2125) ist diese Verordnung einschließlich der Anlage in ihrer jeweils geltenden Fassung.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"32\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ztv_1986/\">Official source</a></aside></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000301301&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000301301&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"17\">ZTV 1986</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"18\">§ 2</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"19\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"41\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ztv_1986/\">Official source</a></aside></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000400307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000400307&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"21\">ZTV 1986</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"22\">§ 3</span></div></div><div data-dn=\"textdaten:46\" data-da=\"{}\"><div data-dn=\"text:47\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:48\" data-da=\"{}\"><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"23\">Diese Verordnung tritt am 1. Oktober 1986 in Kraft.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"50\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ztv_1986/\">Official source</a></aside></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:51\" data-da=\"{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000500307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000500307&quot;}</small><div data-dn=\"metadaten:52\" data-da=\"{}\"><div data-dn=\"jurabk:53\" data-da=\"{}\"><span data-dl=\"25\">ZTV 1986</span></div><div data-dn=\"enbez:54\" data-da=\"{}\"><span data-dl=\"26\">Schlußformel</span></div></div><div data-dn=\"textdaten:55\" data-da=\"{}\"><div data-dn=\"text:56\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:57\" data-da=\"{}\"><div data-dn=\"P:58\" data-da=\"{}\"><span data-dn=\"SP:59\" data-da=\"{}\"><span data-dl=\"27\">Der Bundesminister der Finanzen</span></span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">ZTV 1986</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1986-09-24</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1986, 896</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Zolltarifverordnung</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ztv_1986/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ztv_1986/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000100307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000100307&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"9\">ZTV 1986</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"11\">Auf Grund des § 77 Abs. 1 Nr. 2 Buchst. c des Zollgesetzes in der Fassung der Bekanntmachung vom 18. Mai 1970 (BGBl. I S. 529), der durch Artikel 30 des Gesetzes vom 24. April 1986 (BGBl. I S. 560) neu gefaßt worden ist, wird im Einvernehmen mit dem Bundesminister für Ernährung, Landwirtschaft und Forsten, auf Grund des § 77 Abs. 2 Nr. 1, Abs. 4 und 5 des Zollgesetzes wird verordnet:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000201301&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000201301&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"13\">ZTV 1986</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"14\">§ 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"15\">Zolltarifverordnung im Sinne des § 6 Abs. 1 des Zollverwaltungsgesetzes vom 21. Dezember 1992 (BGBl. I S. 2125) ist diese Verordnung einschließlich der Anlage in ihrer jeweils geltenden Fassung.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"32\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ztv_1986/\">Official source</a></aside></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000301301&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000301301&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"17\">ZTV 1986</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"18\">§ 2</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"19\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"41\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ztv_1986/\">Official source</a></aside></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000400307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000400307&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"21\">ZTV 1986</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"22\">§ 3</span></div></div><div data-dn=\"textdaten:46\" data-da=\"{}\"><div data-dn=\"text:47\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:48\" data-da=\"{}\"><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"23\">Diese Verordnung tritt am 1. Oktober 1986 in Kraft.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"50\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ztv_1986/\">Official source</a></aside></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:51\" data-da=\"{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000500307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000500307&quot;}</small><div data-dn=\"metadaten:52\" data-da=\"{}\"><div data-dn=\"jurabk:53\" data-da=\"{}\"><span data-dl=\"25\">ZTV 1986</span></div><div data-dn=\"enbez:54\" data-da=\"{}\"><span data-dl=\"26\">Schlußformel</span></div></div><div data-dn=\"textdaten:55\" data-da=\"{}\"><div data-dn=\"text:56\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:57\" data-da=\"{}\"><div data-dn=\"P:58\" data-da=\"{}\"><span data-dn=\"SP:59\" data-da=\"{}\"><span data-dl=\"27\">Der Bundesminister der Finanzen</span></span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">ZTV 1986</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1986-09-24</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1986, 896</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Zolltarifverordnung</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ztv_1986/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ztv_1986/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000100307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000100307&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"9\">ZTV 1986</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"11\">Auf Grund des § 77 Abs. 1 Nr. 2 Buchst. c des Zollgesetzes in der Fassung der Bekanntmachung vom 18. Mai 1970 (BGBl. I S. 529), der durch Artikel 30 des Gesetzes vom 24. April 1986 (BGBl. I S. 560) neu gefaßt worden ist, wird im Einvernehmen mit dem Bundesminister für Ernährung, Landwirtschaft und Forsten, auf Grund des § 77 Abs. 2 Nr. 1, Abs. 4 und 5 des Zollgesetzes wird verordnet:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000201301&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000201301&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"13\">ZTV 1986</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"14\">§ 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"15\">Zolltarifverordnung im Sinne des § 6 Abs. 1 des Zollverwaltungsgesetzes vom 21. Dezember 1992 (BGBl. I S. 2125) ist diese Verordnung einschließlich der Anlage in ihrer jeweils geltenden Fassung.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"32\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ztv_1986/\">Official source</a></aside></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000301301&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000301301&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"17\">ZTV 1986</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"18\">§ 2</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"19\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"41\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ztv_1986/\">Official source</a></aside></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000400307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000400307&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"21\">ZTV 1986</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"22\">§ 3</span></div></div><div data-dn=\"textdaten:46\" data-da=\"{}\"><div data-dn=\"text:47\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:48\" data-da=\"{}\"><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"23\">Diese Verordnung tritt am 1. Oktober 1986 in Kraft.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"50\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/ztv_1986/\">Official source</a></aside></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:51\" data-da=\"{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000500307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175712&quot;,&quot;doknr&quot;:&quot;BJNR208960986BJNE000500307&quot;}</small><div data-dn=\"metadaten:52\" data-da=\"{}\"><div data-dn=\"jurabk:53\" data-da=\"{}\"><span data-dl=\"25\">ZTV 1986</span></div><div data-dn=\"enbez:54\" data-da=\"{}\"><span data-dl=\"26\">Schlußformel</span></div></div><div data-dn=\"textdaten:55\" data-da=\"{}\"><div data-dn=\"text:56\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:57\" data-da=\"{}\"><div data-dn=\"P:58\" data-da=\"{}\"><span data-dn=\"SP:59\" data-da=\"{}\"><span data-dl=\"27\">Der Bundesminister der Finanzen</span></span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "ZTV 1986",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1986-09-24",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl II",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1986, 896",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Zolltarifverordnung",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 8,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 9,
+      "text": "ZTV 1986",
+      "sourceParentNode": "jurabk:18",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 10,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:19",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "Auf Grund des § 77 Abs. 1 Nr. 2 Buchst. c des Zollgesetzes in der Fassung der Bekanntmachung vom 18. Mai 1970 (BGBl. I S. 529), der durch Artikel 30 des Gesetzes vom 24. April 1986 (BGBl. I S. 560) neu gefaßt worden ist, wird im Einvernehmen mit dem Bundesminister für Ernährung, Landwirtschaft und Forsten, auf Grund des § 77 Abs. 2 Nr. 1, Abs. 4 und 5 des Zollgesetzes wird verordnet:",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 13,
+      "text": "ZTV 1986",
+      "sourceParentNode": "jurabk:26",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 14,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:27",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "Zolltarifverordnung im Sinne des § 6 Abs. 1 des Zollverwaltungsgesetzes vom 21. Dezember 1992 (BGBl. I S. 2125) ist diese Verordnung einschließlich der Anlage in ihrer jeweils geltenden Fassung.",
+      "sourceParentNode": "P:31",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 17,
+      "text": "ZTV 1986",
+      "sourceParentNode": "jurabk:35",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 18,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:36",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "-",
+      "sourceParentNode": "P:40",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 21,
+      "text": "ZTV 1986",
+      "sourceParentNode": "jurabk:44",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 22,
+      "text": "§ 3",
+      "sourceParentNode": "enbez:45",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "Diese Verordnung tritt am 1. Oktober 1986 in Kraft.",
+      "sourceParentNode": "P:49",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 25,
+      "text": "ZTV 1986",
+      "sourceParentNode": "jurabk:53",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 26,
+      "text": "Schlußformel",
+      "sourceParentNode": "enbez:54",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "Der Bundesminister der Finanzen",
+      "sourceParentNode": "SP:59",
+      "sourceParentTag": "SP",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 28,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "862665bcd7a53b54790d5e4ada25d87528ddf28caa69c0285e902853455dde8e",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated governmental law,ordinance,decree/official-notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation;source execution,XML build/retrieval and commencement/current force are distinct facts. Editorial annotations,external files,private referenced standards,figures,tables,formulas and individually reviewed compound pre blocks excluded with source-position notices. No blanket private works clearance.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T23:51:03.716000+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T23:51:04.548940+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-ztv-1986-20260506175712-862665bcd7a5.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "7b756b8a440dedace3ef66ea14c1c54380c96f775ecf00e279a2191f8e03a5bf",
+    "rawSourceXmlSha256": "862665bcd7a53b54790d5e4ada25d87528ddf28caa69c0285e902853455dde8e",
+    "sourceTreeSha256": "19c8be553b06ba0e4cd8d48788ccb809aee8f0c7612d89916e76df91dc31f4b2",
+    "retainedLeafSequenceSha256": "74624873bbd88424cd0f2bb9fa5fc57ff5692229a18117ccdc4a38b7054bd1ce",
+    "retainedTextSha256": "3a4cbfacbbf311bab97a38574a3b1b78f070a05d961a0c1e18d302a0ddf67aca",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch166-private-de-gii-ztv-1986-20260506175712-862665bcd7a5/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 11
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-ztv-1986-20260506175712-862665bcd7a5.html",
+    "httpStatus": 200,
+    "entitySha256": "db28e6d18d51542410e96b89e47d4092faab71ae3c086a55fef988949ec83bdd",
+    "originEquivalentSha256": "b3e0278ace522b4b195dd1fd5583cb18ff18ec803bcb7187ea26df11d58e550b",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-15T23:28:06.780438+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

@@ -1,0 +1,458 @@
+{
+  "document": {
+    "id": "de-gii-kontrger-tbeglg-20120625150426-6e1f36caa7a0",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-02",
+    "documentLanguage": "de",
+    "title": "Gesetz über Begleitregelungen zur Einführung des digitalen\nKontrollgeräts zur Kontrolle der Lenk- und Ruhezeiten",
+    "inventoryTitle": "Gesetz über Begleitregelungen zur Einführung des digitalen Kontrollgeräts zur Kontrolle der Lenk- und Ruhezeiten",
+    "kind": "act",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR095400004",
+    "sourceSlug": "kontrger_tbeglg",
+    "revisionIdentifier": "BJNR095400004_20120625150426_6e1f36caa7a0",
+    "sourcePage": "https://www.gesetze-im-internet.de/kontrger_tbeglg/",
+    "sourceData": "https://www.gesetze-im-internet.de/kontrger_tbeglg/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "6e1f36caa7a0bdd7ecdacf7c06b245b86e5efe4c1badf6d1f099919603cf9ae0",
+    "archiveSha256": "cba0c943087d1231267f1e90aec0a86572e29e08d4cb4f762f661a5d0242a664",
+    "retrievedAt": "2026-12-13T16:38:45.044447+00:00",
+    "scopeAsOf": "2026-12-13T16:38:45.044447+00:00",
+    "originalExecutionDate": "2004-05-15",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20120625150426",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625150426; retrieved 2026-12-13T16:38:45.044447+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "6e1f36caa7a0bdd7ecdacf7c06b245b86e5efe4c1badf6d1f099919603cf9ae0",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; source execution/build/retrieval facts do not certify present legal force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T16:51:17.679925+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T16:51:18.532935+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/kontrger_tbeglg/",
+        "sourceNode": 15,
+        "subtreeSha256": "a88271481fc1f2b8abbf791ed8ec32288e0505d78ff66949bffa862d6e2f7ade"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/4/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/kontrger_tbeglg/",
+        "sourceNode": 38,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "316c39aa085ff89f7d3b69342d150914a042c22011807422bb04d5d2ff4d9aea",
+    "characters": 885,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "788676adbb5fecbe548b73848aff31a19b1d4f2ae5fa2846d9578b014e5cd9c0",
+      "sourceLeafSequenceSha256": "8c0742c0f383e5b2bebf86cd0f2b8a089097bc844be65ea95f598d3a029efc72",
+      "retainedLeafSequenceSha256": "83dda65251bbcb431d423fa4b6193f5cd7804a95ee54247b67d824843f9079e9",
+      "sourceTreeSha256": "98abc88f0762c330342571ce5ea930e5bdb9947e1e536917354f74ca7ebf7e2a",
+      "textSha256": "316c39aa085ff89f7d3b69342d150914a042c22011807422bb04d5d2ff4d9aea",
+      "characters": 885,
+      "sourceLeafCount": 27,
+      "retainedLeafCount": 25,
+      "sourceNodeCount": 57,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "amtabk": 1,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "kurzue": 1,
+        "langue": 1,
+        "textdaten": 5,
+        "text": 5,
+        "Content": 6,
+        "P": 6,
+        "fussnoten": 2,
+        "BR": 3,
+        "pre": 1,
+        "enbez": 4,
+        "titel": 2
+      }
+    },
+    "localPath": "world-laws/de-gii-kontrger-tbeglg-20120625150426-6e1f36caa7a0.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-kontrger-tbeglg-20120625150426-6e1f36caa7a0.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 25,
+      "retainedNodes": 49,
+      "outermostOmissions": 2,
+      "sourceLeaves": 27,
+      "sourceNodes": 57
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "kontrger_tbeglg",
+      "title": "Gesetz über Begleitregelungen zur Einführung des digitalen\nKontrollgeräts zur Kontrolle der Lenk- und Ruhezeiten",
+      "sourceSha256": "6e1f36caa7a0bdd7ecdacf7c06b245b86e5efe4c1badf6d1f099919603cf9ae0",
+      "kind": "act",
+      "method": "Reviewed own official form/promulgation, operative legal self-identification and actual parliamentary assent/publication where needed. No inference of present legal force.",
+      "evidence": [
+        {
+          "sourceSlug": "kontrger_tbeglg",
+          "sourceSha256": "6e1f36caa7a0bdd7ecdacf7c06b245b86e5efe4c1badf6d1f099919603cf9ae0",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Gesetz über Begleitregelungen zur Einführung des digitalen\nKontrollgeräts zur Kontrolle der Lenk- und Ruhezeiten",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "2004, 954"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual official publication reviewed. A merely cited instrument does not establish the own legal form. All retained body leaves are independently projected."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "2004, 954"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; source execution/build/retrieval facts do not certify present legal force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 553,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 465,
+    "retainedStatutoryBodySha256": "6ad61a5450df0f610dac92d6cf735fd013c4bd5d038b195998821b18328a9f4b",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-kontrger-tbeglg-20120625150426-6e1f36caa7a0.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 6,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "a22354d4d4dee206ec5ae4cb7592da95f920f6d3",
+  "sourceHtmlSha256": "4bbd1261c330f784edbf6075badcb6fa1ed8f413aca6d725ca0f65beb473f37c",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">act</p><h1>Gesetz über Begleitregelungen zur Einführung des digitalen&#10;Kontrollgeräts zur Kontrolle der Lenk- und Ruhezeiten</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20120625150426; retrieved 2026-12-13T16:38:45.044447+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/kontrger_tbeglg/\">Official source</a></dd><dt>Edition</dt><dd>BJNR095400004_20120625150426_6e1f36caa7a0</dd><dt>XML build date</dt><dd>20120625150426</dd><dt>Retrieved</dt><dd>2026-12-13T16:38:45.044447+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2004-05-15</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>6e1f36caa7a0bdd7ecdacf7c06b245b86e5efe4c1badf6d1f099919603cf9ae0</dd><dt>Retained text SHA-256</dt><dd>316c39aa085ff89f7d3b69342d150914a042c22011807422bb04d5d2ff4d9aea</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">KontrGerätBeglG</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">KontrGerätBeglG</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2004-05-15</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2004, 954</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Kontrollgerätebegleitgesetz</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Gesetz über Begleitregelungen zur Einführung des digitalen&#10;Kontrollgeräts zur Kontrolle der Lenk- und Ruhezeiten</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><div data-dn=\"text:12\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:13\" data-da=\"{}\"><div data-dn=\"P:14\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"15\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/kontrger_tbeglg/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:22\" data-da=\"{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004BJNE000100000&quot;}</small><div data-dn=\"metadaten:23\" data-da=\"{}\"><div data-dn=\"jurabk:24\" data-da=\"{}\"><span data-dl=\"10\">KontrGerätBeglG</span></div><div data-dn=\"enbez:25\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:26\" data-da=\"{}\"><div data-dn=\"text:27\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:28\" data-da=\"{}\"><div data-dn=\"P:29\" data-da=\"{}\"><span data-dl=\"12\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:30\" data-da=\"{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004BJNE000200000&quot;}</small><div data-dn=\"metadaten:31\" data-da=\"{}\"><div data-dn=\"jurabk:32\" data-da=\"{}\"><span data-dl=\"14\">KontrGerätBeglG</span></div><div data-dn=\"enbez:33\" data-da=\"{}\"><span data-dl=\"15\">(XXXX) Art 1 u. 2</span></div></div><div data-dn=\"textdaten:34\" data-da=\"{}\"><div data-dn=\"text:35\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:36\" data-da=\"{}\"><div data-dn=\"P:37\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"38\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/kontrger_tbeglg/\">Official source</a></aside></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:39\" data-da=\"{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004BJNE000300000&quot;}</small><div data-dn=\"metadaten:40\" data-da=\"{}\"><div data-dn=\"jurabk:41\" data-da=\"{}\"><span data-dl=\"17\">KontrGerätBeglG</span></div><div data-dn=\"enbez:42\" data-da=\"{}\"><span data-dl=\"18\">Art 3</span></div><div data-dn=\"titel:43\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"19\">Übergangsvorschrift</span></div></div><div data-dn=\"textdaten:44\" data-da=\"{}\"><div data-dn=\"text:45\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:46\" data-da=\"{}\"><div data-dn=\"P:47\" data-da=\"{}\"><span data-dl=\"20\">Solange die §§ 8 bis 11 der Fahrpersonalverordnung vom 22. August 1969 (BGBl. I S. 1307, 1791), die zuletzt durch Artikel 5 der Verordnung vom 18. August 1998 (BGBl. I S. 2307) geändert worden ist, nach Inkrafttreten dieses Gesetzes nicht geändert werden, ist auf diese Bußgeldvorschriften § 8 Abs. 1 Nr. 1 und 2 sowie Abs. 2 des Fahrpersonalgesetzes in der bis zum 19. Mai 2004 geltenden Fassung weiter anzuwenden.</span></div></div></div></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:48\" data-da=\"{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004BJNE000400000&quot;}</small><div data-dn=\"metadaten:49\" data-da=\"{}\"><div data-dn=\"jurabk:50\" data-da=\"{}\"><span data-dl=\"22\">KontrGerätBeglG</span></div><div data-dn=\"enbez:51\" data-da=\"{}\"><span data-dl=\"23\">Art 4</span></div><div data-dn=\"titel:52\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"24\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:53\" data-da=\"{}\"><div data-dn=\"text:54\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:55\" data-da=\"{}\"><div data-dn=\"P:56\" data-da=\"{}\"><span data-dl=\"25\">Dieses Gesetz tritt am Tage nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"26\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">KontrGerätBeglG</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">KontrGerätBeglG</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2004-05-15</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2004, 954</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Kontrollgerätebegleitgesetz</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Gesetz über Begleitregelungen zur Einführung des digitalen&#10;Kontrollgeräts zur Kontrolle der Lenk- und Ruhezeiten</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><div data-dn=\"text:12\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:13\" data-da=\"{}\"><div data-dn=\"P:14\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"15\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/kontrger_tbeglg/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:22\" data-da=\"{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004BJNE000100000&quot;}</small><div data-dn=\"metadaten:23\" data-da=\"{}\"><div data-dn=\"jurabk:24\" data-da=\"{}\"><span data-dl=\"10\">KontrGerätBeglG</span></div><div data-dn=\"enbez:25\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:26\" data-da=\"{}\"><div data-dn=\"text:27\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:28\" data-da=\"{}\"><div data-dn=\"P:29\" data-da=\"{}\"><span data-dl=\"12\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:30\" data-da=\"{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004BJNE000200000&quot;}</small><div data-dn=\"metadaten:31\" data-da=\"{}\"><div data-dn=\"jurabk:32\" data-da=\"{}\"><span data-dl=\"14\">KontrGerätBeglG</span></div><div data-dn=\"enbez:33\" data-da=\"{}\"><span data-dl=\"15\">(XXXX) Art 1 u. 2</span></div></div><div data-dn=\"textdaten:34\" data-da=\"{}\"><div data-dn=\"text:35\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:36\" data-da=\"{}\"><div data-dn=\"P:37\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"38\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/kontrger_tbeglg/\">Official source</a></aside></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:39\" data-da=\"{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004BJNE000300000&quot;}</small><div data-dn=\"metadaten:40\" data-da=\"{}\"><div data-dn=\"jurabk:41\" data-da=\"{}\"><span data-dl=\"17\">KontrGerätBeglG</span></div><div data-dn=\"enbez:42\" data-da=\"{}\"><span data-dl=\"18\">Art 3</span></div><div data-dn=\"titel:43\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"19\">Übergangsvorschrift</span></div></div><div data-dn=\"textdaten:44\" data-da=\"{}\"><div data-dn=\"text:45\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:46\" data-da=\"{}\"><div data-dn=\"P:47\" data-da=\"{}\"><span data-dl=\"20\">Solange die §§ 8 bis 11 der Fahrpersonalverordnung vom 22. August 1969 (BGBl. I S. 1307, 1791), die zuletzt durch Artikel 5 der Verordnung vom 18. August 1998 (BGBl. I S. 2307) geändert worden ist, nach Inkrafttreten dieses Gesetzes nicht geändert werden, ist auf diese Bußgeldvorschriften § 8 Abs. 1 Nr. 1 und 2 sowie Abs. 2 des Fahrpersonalgesetzes in der bis zum 19. Mai 2004 geltenden Fassung weiter anzuwenden.</span></div></div></div></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:48\" data-da=\"{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004BJNE000400000&quot;}</small><div data-dn=\"metadaten:49\" data-da=\"{}\"><div data-dn=\"jurabk:50\" data-da=\"{}\"><span data-dl=\"22\">KontrGerätBeglG</span></div><div data-dn=\"enbez:51\" data-da=\"{}\"><span data-dl=\"23\">Art 4</span></div><div data-dn=\"titel:52\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"24\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:53\" data-da=\"{}\"><div data-dn=\"text:54\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:55\" data-da=\"{}\"><div data-dn=\"P:56\" data-da=\"{}\"><span data-dl=\"25\">Dieses Gesetz tritt am Tage nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"26\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">KontrGerätBeglG</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">KontrGerätBeglG</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2004-05-15</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2004, 954</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Kontrollgerätebegleitgesetz</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Gesetz über Begleitregelungen zur Einführung des digitalen&#10;Kontrollgeräts zur Kontrolle der Lenk- und Ruhezeiten</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><div data-dn=\"text:12\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:13\" data-da=\"{}\"><div data-dn=\"P:14\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"15\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/kontrger_tbeglg/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:22\" data-da=\"{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004BJNE000100000&quot;}</small><div data-dn=\"metadaten:23\" data-da=\"{}\"><div data-dn=\"jurabk:24\" data-da=\"{}\"><span data-dl=\"10\">KontrGerätBeglG</span></div><div data-dn=\"enbez:25\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:26\" data-da=\"{}\"><div data-dn=\"text:27\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:28\" data-da=\"{}\"><div data-dn=\"P:29\" data-da=\"{}\"><span data-dl=\"12\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:30\" data-da=\"{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004BJNE000200000&quot;}</small><div data-dn=\"metadaten:31\" data-da=\"{}\"><div data-dn=\"jurabk:32\" data-da=\"{}\"><span data-dl=\"14\">KontrGerätBeglG</span></div><div data-dn=\"enbez:33\" data-da=\"{}\"><span data-dl=\"15\">(XXXX) Art 1 u. 2</span></div></div><div data-dn=\"textdaten:34\" data-da=\"{}\"><div data-dn=\"text:35\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:36\" data-da=\"{}\"><div data-dn=\"P:37\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"38\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/kontrger_tbeglg/\">Official source</a></aside></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:39\" data-da=\"{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004BJNE000300000&quot;}</small><div data-dn=\"metadaten:40\" data-da=\"{}\"><div data-dn=\"jurabk:41\" data-da=\"{}\"><span data-dl=\"17\">KontrGerätBeglG</span></div><div data-dn=\"enbez:42\" data-da=\"{}\"><span data-dl=\"18\">Art 3</span></div><div data-dn=\"titel:43\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"19\">Übergangsvorschrift</span></div></div><div data-dn=\"textdaten:44\" data-da=\"{}\"><div data-dn=\"text:45\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:46\" data-da=\"{}\"><div data-dn=\"P:47\" data-da=\"{}\"><span data-dl=\"20\">Solange die §§ 8 bis 11 der Fahrpersonalverordnung vom 22. August 1969 (BGBl. I S. 1307, 1791), die zuletzt durch Artikel 5 der Verordnung vom 18. August 1998 (BGBl. I S. 2307) geändert worden ist, nach Inkrafttreten dieses Gesetzes nicht geändert werden, ist auf diese Bußgeldvorschriften § 8 Abs. 1 Nr. 1 und 2 sowie Abs. 2 des Fahrpersonalgesetzes in der bis zum 19. Mai 2004 geltenden Fassung weiter anzuwenden.</span></div></div></div></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:48\" data-da=\"{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150426&quot;,&quot;doknr&quot;:&quot;BJNR095400004BJNE000400000&quot;}</small><div data-dn=\"metadaten:49\" data-da=\"{}\"><div data-dn=\"jurabk:50\" data-da=\"{}\"><span data-dl=\"22\">KontrGerätBeglG</span></div><div data-dn=\"enbez:51\" data-da=\"{}\"><span data-dl=\"23\">Art 4</span></div><div data-dn=\"titel:52\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"24\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:53\" data-da=\"{}\"><div data-dn=\"text:54\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:55\" data-da=\"{}\"><div data-dn=\"P:56\" data-da=\"{}\"><span data-dl=\"25\">Dieses Gesetz tritt am Tage nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"26\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "KontrGerätBeglG",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "KontrGerätBeglG",
+      "sourceParentNode": "amtabk:4",
+      "sourceParentTag": "amtabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "2004-05-15",
+      "sourceParentNode": "ausfertigung-datum:5",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:7",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "2004, 954",
+      "sourceParentNode": "zitstelle:8",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 5,
+      "text": "Kontrollgerätebegleitgesetz",
+      "sourceParentNode": "kurzue:9",
+      "sourceParentTag": "kurzue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "Gesetz über Begleitregelungen zur Einführung des digitalen\nKontrollgeräts zur Kontrolle der Lenk- und Ruhezeiten",
+      "sourceParentNode": "langue:10",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 10,
+      "text": "KontrGerätBeglG",
+      "sourceParentNode": "jurabk:24",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 11,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:25",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:",
+      "sourceParentNode": "P:29",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 14,
+      "text": "KontrGerätBeglG",
+      "sourceParentNode": "jurabk:32",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 15,
+      "text": "(XXXX) Art 1 u. 2",
+      "sourceParentNode": "enbez:33",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 17,
+      "text": "KontrGerätBeglG",
+      "sourceParentNode": "jurabk:41",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 18,
+      "text": "Art 3",
+      "sourceParentNode": "enbez:42",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "Übergangsvorschrift",
+      "sourceParentNode": "titel:43",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "Solange die §§ 8 bis 11 der Fahrpersonalverordnung vom 22. August 1969 (BGBl. I S. 1307, 1791), die zuletzt durch Artikel 5 der Verordnung vom 18. August 1998 (BGBl. I S. 2307) geändert worden ist, nach Inkrafttreten dieses Gesetzes nicht geändert werden, ist auf diese Bußgeldvorschriften § 8 Abs. 1 Nr. 1 und 2 sowie Abs. 2 des Fahrpersonalgesetzes in der bis zum 19. Mai 2004 geltenden Fassung weiter anzuwenden.",
+      "sourceParentNode": "P:47",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 22,
+      "text": "KontrGerätBeglG",
+      "sourceParentNode": "jurabk:50",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 23,
+      "text": "Art 4",
+      "sourceParentNode": "enbez:51",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "Inkrafttreten",
+      "sourceParentNode": "titel:52",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "Dieses Gesetz tritt am Tage nach der Verkündung in Kraft.",
+      "sourceParentNode": "P:56",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "6e1f36caa7a0bdd7ecdacf7c06b245b86e5efe4c1badf6d1f099919603cf9ae0",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; source execution/build/retrieval facts do not certify present legal force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T16:51:17.679925+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T16:51:18.532935+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-kontrger-tbeglg-20120625150426-6e1f36caa7a0.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "788676adbb5fecbe548b73848aff31a19b1d4f2ae5fa2846d9578b014e5cd9c0",
+    "rawSourceXmlSha256": "6e1f36caa7a0bdd7ecdacf7c06b245b86e5efe4c1badf6d1f099919603cf9ae0",
+    "sourceTreeSha256": "98abc88f0762c330342571ce5ea930e5bdb9947e1e536917354f74ca7ebf7e2a",
+    "retainedLeafSequenceSha256": "83dda65251bbcb431d423fa4b6193f5cd7804a95ee54247b67d824843f9079e9",
+    "retainedTextSha256": "316c39aa085ff89f7d3b69342d150914a042c22011807422bb04d5d2ff4d9aea",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch165-private-de-gii-kontrger-tbeglg-20120625150426-6e1f36caa7a0/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 11
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-kontrger-tbeglg-20120625150426-6e1f36caa7a0.html",
+    "httpStatus": 200,
+    "entitySha256": "95ea41430f7834427a4ed82db02eab187a155eb6e14dab7602258ab6a28f296a",
+    "originEquivalentSha256": "4bbd1261c330f784edbf6075badcb6fa1ed8f413aca6d725ca0f65beb473f37c",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-15T22:33:38.863359+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

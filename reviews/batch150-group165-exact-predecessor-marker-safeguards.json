@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-15T23:32:05.317672+00:00",
+  "scopeModuleSha256": "9346ddb656df2a65aa284569aa6df7abe1f3897db4a371492fad4a5268668831",
+  "sourceCases": 24,
+  "actualTargetMappings": 192,
+  "positiveChecks": {
+    "existingOmissionLabelSetCoveredWithoutNewTagPermission": 192,
+    "exactPunctuationParagraphOrRomanMarkerOccurrencesNotNewWording": 128,
+    "predecessorSourceNoExtraPermissionChecks": 4504
+  },
+  "negativeChecks": {
+    "exact-bound-nonlexical-marker-corruption": 128,
+    "predecessor-source-not-admitted-to-new-scope": 1126
+  },
+  "totalRejections": 1254,
+  "predecessorSourceIdsNotAdmitted": 1126,
+  "predecessorSourceIdSetSha256": "bb0f9a047d9bec09e3a45c91c414d1d4349de11b2774cabb884eceeb8a9996ae",
+  "allSourceAndMappingInputBytesUnchanged": true,
+  "newGenericCopyOrOmissionTagPermissions": 0,
+  "newSourceExclusions": 0,
+  "repositoryWrites": 0,
+  "sharedWrites": 0,
+  "newPublicCompletedTranslations": 0
+}

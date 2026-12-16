@@ -1,0 +1,534 @@
+{
+  "document": {
+    "id": "de-gii-wzg-4canbek-20120625150747-bd42c2686575",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-03",
+    "documentLanguage": "de",
+    "title": "Bekanntmachung zu § 4 des Warenzeichengesetzes",
+    "inventoryTitle": "Bekanntmachung zu § 4 des Warenzeichengesetzes",
+    "kind": "official-notice",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR020950986",
+    "sourceSlug": "wzg_4canbek",
+    "revisionIdentifier": "BJNR020950986_20120625150747_bd42c2686575",
+    "sourcePage": "https://www.gesetze-im-internet.de/wzg_4canbek/",
+    "sourceData": "https://www.gesetze-im-internet.de/wzg_4canbek/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "bd42c2686575cb79c9c096133a4622e011e451696682b3af342804021d5dd2ed",
+    "archiveSha256": "940da8070ca85853257e48b41bc51e2ebe25cbc5f5348a4a2d225f86798aed60",
+    "retrievedAt": "2026-12-13T22:58:03.524477+00:00",
+    "scopeAsOf": "2026-12-13T22:58:03.524477+00:00",
+    "originalExecutionDate": "1986-11-20",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20120625150747",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625150747; retrieved 2026-12-13T22:58:03.524477+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "bd42c2686575cb79c9c096133a4622e011e451696682b3af342804021d5dd2ed",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only own officially promulgated governmental law,ordinance,decree,decision/notice and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation. Execution,signature,governmental consent,source XML build/retrieval and commencement are distinct facts;present force not certified. Editorial annotations,external files,referenced private standards,figures,tables,formulas and reviewed compound pre layouts excluded at their source positions.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T22:57:43.157342+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T22:57:43.993160+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/wzg_4canbek/",
+        "sourceNode": 13,
+        "subtreeSha256": "8f379edca2e4fa2e8bbb18490a540e54b359d9bced15e2c84e58f1e04b642f58"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/4/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/wzg_4canbek/",
+        "sourceNode": 32,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "source-annotation",
+        "position": "/dokumente/children/10/children/1/children/0/children/0/children/0/children/0",
+        "scope": "Entire official noindex subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: noindex omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/wzg_4canbek/",
+        "sourceNode": 58,
+        "subtreeSha256": "8829ce4fb362c07e86e3fa52326963d134c44b667c65ef2ac471c74ac83d6e6d"
+      },
+      {
+        "type": "source-annotation",
+        "position": "/dokumente/children/10/children/1/children/0/children/0/children/0/children/2",
+        "scope": "Entire official noindex subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: noindex omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/wzg_4canbek/",
+        "sourceNode": 61,
+        "subtreeSha256": "f0e1d35c13b6fd35e4d9f35ef1f476f00a9d0f18673511aaac28731a0fea47ec"
+      },
+      {
+        "type": "source-annotation",
+        "position": "/dokumente/children/12/children/1/children/0/children/0/children/0/children/0",
+        "scope": "Entire official noindex subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: noindex omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/wzg_4canbek/",
+        "sourceNode": 71,
+        "subtreeSha256": "981db4dcef498be26cbaf68320cd7a8c843cf9d214a961dd5f824d0cc8c10825"
+      },
+      {
+        "type": "table",
+        "position": "/dokumente/children/12/children/1/children/0/children/0/children/0/children/3",
+        "scope": "Entire official table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: table omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/wzg_4canbek/",
+        "sourceNode": 75,
+        "subtreeSha256": "eae192266cacd824a3336db340d55c605578705bb7dc051798041a7e02b2ed23"
+      },
+      {
+        "type": "table",
+        "position": "/dokumente/children/12/children/1/children/0/children/0/children/1/children/2",
+        "scope": "Entire official table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: table omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/wzg_4canbek/",
+        "sourceNode": 125,
+        "subtreeSha256": "fc6cbf4e10d539bfd519be6746d6f539ad9ed076422360bcde0e75de97ea31ea"
+      }
+    ],
+    "textSha256": "941fe8e2f7a1812f87edcba90d0de667db89675b067e065bd6fcfaf01db6988f",
+    "characters": 880,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "fc2eeb6e1cc5a79192ca46d536911ded14d821dd18a19c4290a1bfce5c74d464",
+      "sourceLeafSequenceSha256": "00cfd0079e623e1b215b5135410a990c63de8f44ed6ca11bd7c4693f30f6e251",
+      "retainedLeafSequenceSha256": "2db1134f60b22653d9440562c0ea603925938cf0795fa1c6aeddc34b0f852b69",
+      "sourceTreeSha256": "e752287fda8460c976ca55dba65062df80b8fef29747b3a9aa0ff113b8bd5bdd",
+      "textSha256": "941fe8e2f7a1812f87edcba90d0de667db89675b067e065bd6fcfaf01db6988f",
+      "characters": 880,
+      "sourceLeafCount": 56,
+      "retainedLeafCount": 28,
+      "sourceNodeCount": 146,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 7,
+        "metadaten": 7,
+        "jurabk": 7,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 7,
+        "text": 7,
+        "Content": 8,
+        "P": 9,
+        "fussnoten": 2,
+        "enbez": 6,
+        "SP": 1,
+        "noindex": 7,
+        "kommentar": 7,
+        "BR": 9,
+        "table": 2,
+        "tgroup": 2,
+        "colspec": 5,
+        "tbody": 2,
+        "row": 11,
+        "entry": 30,
+        "B": 4
+      }
+    },
+    "localPath": "world-laws/de-gii-wzg-4canbek-20120625150747-bd42c2686575.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-wzg-4canbek-20120625150747-bd42c2686575.html",
+    "editionIntent": "new-law",
+    "norms": 7,
+    "projection": {
+      "retainedLeaves": 28,
+      "retainedNodes": 68,
+      "outermostOmissions": 7,
+      "sourceLeaves": 56,
+      "sourceNodes": 146
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "wzg_4canbek",
+      "title": "Bekanntmachung zu § 4 des Warenzeichengesetzes",
+      "sourceSha256": "bd42c2686575cb79c9c096133a4622e011e451696682b3af342804021d5dd2ed",
+      "kind": "official-notice",
+      "method": "Actual own official form/promulgation and source-bound operative issuing/dated consent/approval/publication for each exception.",
+      "evidence": [
+        {
+          "sourceSlug": "wzg_4canbek",
+          "sourceSha256": "bd42c2686575cb79c9c096133a4622e011e451696682b3af342804021d5dd2ed",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Bekanntmachung zu § 4 des Warenzeichengesetzes",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "1986, 2095"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual own promulgation,not a merely cited parent instrument. Body independently projected;missing or policy-excluded bodies differentiated separately."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "1986, 2095"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only own officially promulgated governmental law,ordinance,decree,decision/notice and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation. Execution,signature,governmental consent,source XML build/retrieval and commencement are distinct facts;present force not certified. Editorial annotations,external files,referenced private standards,figures,tables,formulas and reviewed compound pre layouts excluded at their source positions.",
+      "factualHeadingNotice": null,
+      "partialHistoricalSourceNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 687,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 585,
+    "retainedStatutoryBodySha256": "d673584a8ad64ad695407146f5f88302658b6f3d2521e5c75f817c0f27dcf318",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-wzg-4canbek-20120625150747-bd42c2686575.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "43de64a9e4f6c80ffb1b5b23f28e98bb0af055ee",
+  "sourceHtmlSha256": "14d55df54639beeed9e9f377c5ac11ac0e90a91019e12cad395b6be6afa55a0e",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">official-notice</p><h1>Bekanntmachung zu § 4 des Warenzeichengesetzes</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20120625150747; retrieved 2026-12-13T22:58:03.524477+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/wzg_4canbek/\">Official source</a></dd><dt>Edition</dt><dd>BJNR020950986_20120625150747_bd42c2686575</dd><dt>XML build date</dt><dd>20120625150747</dd><dt>Retrieved</dt><dd>2026-12-13T22:58:03.524477+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1986-11-20</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>bd42c2686575cb79c9c096133a4622e011e451696682b3af342804021d5dd2ed</dd><dt>Retained text SHA-256</dt><dd>941fe8e2f7a1812f87edcba90d0de667db89675b067e065bd6fcfaf01db6988f</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">WZG§4CANBek</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1986-11-20</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1986, 2095</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Bekanntmachung zu § 4 des Warenzeichengesetzes</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4canbek/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000100307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000100307&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">WZG§4CANBek</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">I.</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des § 4 Abs. 2 Nr. 3 des Warenzeichengesetzes in der Fassung der Bekanntmachung vom 2. Januar 1968 (BGBl. I S. 1, 29) werden in der Anlage 1 amtliche Prüf- und Gewährzeichen bekanntgemacht, die in Kanada für ein Münzprogramm anläßlich der Olympischen Spiele 1988 in Calgary eingeführt sind.</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000200307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000200307&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">WZG§4CANBek</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">II.</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"13\">Auf Grund des § 4 Abs. 2 Nr. 3a des Warenzeichengesetzes wird bekanntgemacht, daß die in der Anlage 2 wiedergegebenen Bezeichnungen, Abkürzungen und Kennzeichen des Intergovernmental Bureau for Informatics von der Eintragung als Warenzeichen ausgeschlossen sind.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"32\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4canbek/\">Official source</a></aside></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000300307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000300307&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"15\">WZG§4CANBek</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"16\">III.</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"17\">Diese Bekanntmachung ergeht im Anschluß an die Bekanntmachung vom 2. Juni 1986 (BGBl. I S. 912).</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000400307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000400307&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"19\">WZG§4CANBek</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"20\">Schlußformel</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dn=\"SP:49\" data-da=\"{}\"><span data-dl=\"21\">Der Bundesminister der Justiz</span></span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:50\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000500307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000500307&quot;}</small><div data-dn=\"metadaten:51\" data-da=\"{}\"><div data-dn=\"jurabk:52\" data-da=\"{}\"><span data-dl=\"23\">WZG§4CANBek</span></div><div data-dn=\"enbez:53\" data-da=\"{}\"><span data-dl=\"24\">Anlage 1</span></div></div><div data-dn=\"textdaten:54\" data-da=\"{}\"><div data-dn=\"text:55\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:56\" data-da=\"{}\"><div data-dn=\"P:57\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"58\"><strong>Portal omission — noindex</strong><span class=\"de-source-path\">/dokumente/children/10/children/1/children/0/children/0/children/0/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4canbek/\">Official source</a></aside><div data-dn=\"BR:60\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"61\"><strong>Portal omission — noindex</strong><span class=\"de-source-path\">/dokumente/children/10/children/1/children/0/children/0/children/0/children/2</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4canbek/\">Official source</a></aside></div></div></div></div></div><span data-dl=\"27\">&#10;</span><div data-dn=\"norm:63\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000600307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000600307&quot;}</small><div data-dn=\"metadaten:64\" data-da=\"{}\"><div data-dn=\"jurabk:65\" data-da=\"{}\"><span data-dl=\"28\">WZG§4CANBek</span></div><div data-dn=\"enbez:66\" data-da=\"{}\"><span data-dl=\"29\">Anlage 2</span></div></div><div data-dn=\"textdaten:67\" data-da=\"{}\"><div data-dn=\"text:68\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:69\" data-da=\"{}\"><div data-dn=\"P:70\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"71\"><strong>Portal omission — noindex</strong><span class=\"de-source-path\">/dokumente/children/12/children/1/children/0/children/0/children/0/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4canbek/\">Official source</a></aside><div data-dn=\"BR:73\" data-da=\"{}\"></div><div data-dn=\"BR:74\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"75\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/12/children/1/children/0/children/0/children/0/children/3</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4canbek/\">Official source</a></aside></div><div data-dn=\"P:122\" data-da=\"{}\"><div data-dn=\"BR:123\" data-da=\"{}\"></div><div data-dn=\"BR:124\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"125\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/12/children/1/children/0/children/0/children/1/children/2</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4canbek/\">Official source</a></aside></div></div></div></div></div><span data-dl=\"55\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">WZG§4CANBek</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1986-11-20</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1986, 2095</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Bekanntmachung zu § 4 des Warenzeichengesetzes</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4canbek/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000100307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000100307&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">WZG§4CANBek</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">I.</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des § 4 Abs. 2 Nr. 3 des Warenzeichengesetzes in der Fassung der Bekanntmachung vom 2. Januar 1968 (BGBl. I S. 1, 29) werden in der Anlage 1 amtliche Prüf- und Gewährzeichen bekanntgemacht, die in Kanada für ein Münzprogramm anläßlich der Olympischen Spiele 1988 in Calgary eingeführt sind.</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000200307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000200307&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">WZG§4CANBek</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">II.</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"13\">Auf Grund des § 4 Abs. 2 Nr. 3a des Warenzeichengesetzes wird bekanntgemacht, daß die in der Anlage 2 wiedergegebenen Bezeichnungen, Abkürzungen und Kennzeichen des Intergovernmental Bureau for Informatics von der Eintragung als Warenzeichen ausgeschlossen sind.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"32\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4canbek/\">Official source</a></aside></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000300307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000300307&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"15\">WZG§4CANBek</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"16\">III.</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"17\">Diese Bekanntmachung ergeht im Anschluß an die Bekanntmachung vom 2. Juni 1986 (BGBl. I S. 912).</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000400307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000400307&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"19\">WZG§4CANBek</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"20\">Schlußformel</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dn=\"SP:49\" data-da=\"{}\"><span data-dl=\"21\">Der Bundesminister der Justiz</span></span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:50\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000500307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000500307&quot;}</small><div data-dn=\"metadaten:51\" data-da=\"{}\"><div data-dn=\"jurabk:52\" data-da=\"{}\"><span data-dl=\"23\">WZG§4CANBek</span></div><div data-dn=\"enbez:53\" data-da=\"{}\"><span data-dl=\"24\">Anlage 1</span></div></div><div data-dn=\"textdaten:54\" data-da=\"{}\"><div data-dn=\"text:55\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:56\" data-da=\"{}\"><div data-dn=\"P:57\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"58\"><strong>Portal omission — noindex</strong><span class=\"de-source-path\">/dokumente/children/10/children/1/children/0/children/0/children/0/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4canbek/\">Official source</a></aside><div data-dn=\"BR:60\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"61\"><strong>Portal omission — noindex</strong><span class=\"de-source-path\">/dokumente/children/10/children/1/children/0/children/0/children/0/children/2</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4canbek/\">Official source</a></aside></div></div></div></div></div><span data-dl=\"27\">&#10;</span><div data-dn=\"norm:63\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000600307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000600307&quot;}</small><div data-dn=\"metadaten:64\" data-da=\"{}\"><div data-dn=\"jurabk:65\" data-da=\"{}\"><span data-dl=\"28\">WZG§4CANBek</span></div><div data-dn=\"enbez:66\" data-da=\"{}\"><span data-dl=\"29\">Anlage 2</span></div></div><div data-dn=\"textdaten:67\" data-da=\"{}\"><div data-dn=\"text:68\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:69\" data-da=\"{}\"><div data-dn=\"P:70\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"71\"><strong>Portal omission — noindex</strong><span class=\"de-source-path\">/dokumente/children/12/children/1/children/0/children/0/children/0/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4canbek/\">Official source</a></aside><div data-dn=\"BR:73\" data-da=\"{}\"></div><div data-dn=\"BR:74\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"75\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/12/children/1/children/0/children/0/children/0/children/3</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4canbek/\">Official source</a></aside></div><div data-dn=\"P:122\" data-da=\"{}\"><div data-dn=\"BR:123\" data-da=\"{}\"></div><div data-dn=\"BR:124\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"125\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/12/children/1/children/0/children/0/children/1/children/2</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4canbek/\">Official source</a></aside></div></div></div></div></div><span data-dl=\"55\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">WZG§4CANBek</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1986-11-20</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1986, 2095</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Bekanntmachung zu § 4 des Warenzeichengesetzes</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4canbek/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000100307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000100307&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">WZG§4CANBek</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">I.</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des § 4 Abs. 2 Nr. 3 des Warenzeichengesetzes in der Fassung der Bekanntmachung vom 2. Januar 1968 (BGBl. I S. 1, 29) werden in der Anlage 1 amtliche Prüf- und Gewährzeichen bekanntgemacht, die in Kanada für ein Münzprogramm anläßlich der Olympischen Spiele 1988 in Calgary eingeführt sind.</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000200307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000200307&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">WZG§4CANBek</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">II.</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"13\">Auf Grund des § 4 Abs. 2 Nr. 3a des Warenzeichengesetzes wird bekanntgemacht, daß die in der Anlage 2 wiedergegebenen Bezeichnungen, Abkürzungen und Kennzeichen des Intergovernmental Bureau for Informatics von der Eintragung als Warenzeichen ausgeschlossen sind.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"32\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4canbek/\">Official source</a></aside></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000300307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000300307&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"15\">WZG§4CANBek</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"16\">III.</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"17\">Diese Bekanntmachung ergeht im Anschluß an die Bekanntmachung vom 2. Juni 1986 (BGBl. I S. 912).</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000400307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000400307&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"19\">WZG§4CANBek</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"20\">Schlußformel</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dn=\"SP:49\" data-da=\"{}\"><span data-dl=\"21\">Der Bundesminister der Justiz</span></span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:50\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000500307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000500307&quot;}</small><div data-dn=\"metadaten:51\" data-da=\"{}\"><div data-dn=\"jurabk:52\" data-da=\"{}\"><span data-dl=\"23\">WZG§4CANBek</span></div><div data-dn=\"enbez:53\" data-da=\"{}\"><span data-dl=\"24\">Anlage 1</span></div></div><div data-dn=\"textdaten:54\" data-da=\"{}\"><div data-dn=\"text:55\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:56\" data-da=\"{}\"><div data-dn=\"P:57\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"58\"><strong>Portal omission — noindex</strong><span class=\"de-source-path\">/dokumente/children/10/children/1/children/0/children/0/children/0/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4canbek/\">Official source</a></aside><div data-dn=\"BR:60\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"61\"><strong>Portal omission — noindex</strong><span class=\"de-source-path\">/dokumente/children/10/children/1/children/0/children/0/children/0/children/2</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4canbek/\">Official source</a></aside></div></div></div></div></div><span data-dl=\"27\">&#10;</span><div data-dn=\"norm:63\" data-da=\"{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000600307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150747&quot;,&quot;doknr&quot;:&quot;BJNR020950986BJNE000600307&quot;}</small><div data-dn=\"metadaten:64\" data-da=\"{}\"><div data-dn=\"jurabk:65\" data-da=\"{}\"><span data-dl=\"28\">WZG§4CANBek</span></div><div data-dn=\"enbez:66\" data-da=\"{}\"><span data-dl=\"29\">Anlage 2</span></div></div><div data-dn=\"textdaten:67\" data-da=\"{}\"><div data-dn=\"text:68\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:69\" data-da=\"{}\"><div data-dn=\"P:70\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"71\"><strong>Portal omission — noindex</strong><span class=\"de-source-path\">/dokumente/children/12/children/1/children/0/children/0/children/0/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4canbek/\">Official source</a></aside><div data-dn=\"BR:73\" data-da=\"{}\"></div><div data-dn=\"BR:74\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"75\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/12/children/1/children/0/children/0/children/0/children/3</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4canbek/\">Official source</a></aside></div><div data-dn=\"P:122\" data-da=\"{}\"><div data-dn=\"BR:123\" data-da=\"{}\"></div><div data-dn=\"BR:124\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"125\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/12/children/1/children/0/children/0/children/1/children/2</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wzg_4canbek/\">Official source</a></aside></div></div></div></div></div><span data-dl=\"55\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "WZG§4CANBek",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1986-11-20",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1986, 2095",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Bekanntmachung zu § 4 des Warenzeichengesetzes",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 7,
+      "text": "WZG§4CANBek",
+      "sourceParentNode": "jurabk:18",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 8,
+      "text": "I.",
+      "sourceParentNode": "enbez:19",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "Auf Grund des § 4 Abs. 2 Nr. 3 des Warenzeichengesetzes in der Fassung der Bekanntmachung vom 2. Januar 1968 (BGBl. I S. 1, 29) werden in der Anlage 1 amtliche Prüf- und Gewährzeichen bekanntgemacht, die in Kanada für ein Münzprogramm anläßlich der Olympischen Spiele 1988 in Calgary eingeführt sind.",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 11,
+      "text": "WZG§4CANBek",
+      "sourceParentNode": "jurabk:26",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 12,
+      "text": "II.",
+      "sourceParentNode": "enbez:27",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "Auf Grund des § 4 Abs. 2 Nr. 3a des Warenzeichengesetzes wird bekanntgemacht, daß die in der Anlage 2 wiedergegebenen Bezeichnungen, Abkürzungen und Kennzeichen des Intergovernmental Bureau for Informatics von der Eintragung als Warenzeichen ausgeschlossen sind.",
+      "sourceParentNode": "P:31",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 15,
+      "text": "WZG§4CANBek",
+      "sourceParentNode": "jurabk:35",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 16,
+      "text": "III.",
+      "sourceParentNode": "enbez:36",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "Diese Bekanntmachung ergeht im Anschluß an die Bekanntmachung vom 2. Juni 1986 (BGBl. I S. 912).",
+      "sourceParentNode": "P:40",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 19,
+      "text": "WZG§4CANBek",
+      "sourceParentNode": "jurabk:43",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 20,
+      "text": "Schlußformel",
+      "sourceParentNode": "enbez:44",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "Der Bundesminister der Justiz",
+      "sourceParentNode": "SP:49",
+      "sourceParentTag": "SP",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 23,
+      "text": "WZG§4CANBek",
+      "sourceParentNode": "jurabk:52",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 24,
+      "text": "Anlage 1",
+      "sourceParentNode": "enbez:53",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 28,
+      "text": "WZG§4CANBek",
+      "sourceParentNode": "jurabk:65",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 29,
+      "text": "Anlage 2",
+      "sourceParentNode": "enbez:66",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 55,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "bd42c2686575cb79c9c096133a4622e011e451696682b3af342804021d5dd2ed",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated governmental law,ordinance,decree,decision/notice and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation. Execution,signature,governmental consent,source XML build/retrieval and commencement are distinct facts;present force not certified. Editorial annotations,external files,referenced private standards,figures,tables,formulas and reviewed compound pre layouts excluded at their source positions.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T22:57:43.157342+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T22:57:43.993160+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-wzg-4canbek-20120625150747-bd42c2686575.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "fc2eeb6e1cc5a79192ca46d536911ded14d821dd18a19c4290a1bfce5c74d464",
+    "rawSourceXmlSha256": "bd42c2686575cb79c9c096133a4622e011e451696682b3af342804021d5dd2ed",
+    "sourceTreeSha256": "e752287fda8460c976ca55dba65062df80b8fef29747b3a9aa0ff113b8bd5bdd",
+    "retainedLeafSequenceSha256": "2db1134f60b22653d9440562c0ea603925938cf0795fa1c6aeddc34b0f852b69",
+    "retainedTextSha256": "941fe8e2f7a1812f87edcba90d0de667db89675b067e065bd6fcfaf01db6988f",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch166-private-de-gii-wzg-4canbek-20120625150747-bd42c2686575/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 11
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-wzg-4canbek-20120625150747-bd42c2686575.html",
+    "httpStatus": 200,
+    "entitySha256": "b4ee6f723070e6c645d4d89e33b10c0a2eaf05796842c490cfadc948ece2846c",
+    "originEquivalentSha256": "14d55df54639beeed9e9f377c5ac11ac0e90a91019e12cad395b6be6afa55a0e",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-15T23:28:35.279323+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

@@ -1,0 +1,507 @@
+{
+  "document": {
+    "id": "de-gii-rvstreitkrabkusag-20120625150309-e78ebd68a5e3",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-02",
+    "documentLanguage": "de",
+    "title": "Gesetz zu dem Abkommen vom 11. September 1970 zwischen der Bundesrepublik\nDeutschland und den Vereinigten Staaten von Amerika über die Rentenversicherung\ngewisser Arbeitnehmer der Landstreitkräfte der Vereinigten Staaten von Amerika",
+    "inventoryTitle": "Gesetz zu dem Abkommen vom 11. September 1970 zwischen der Bundesrepublik Deutschland und den Vereinigten Staaten von Amerika über die Rentenversicherung gewisser Arbeitnehmer der Landstreitkräfte der Vereinigten Staaten von Amerika",
+    "kind": "act",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR200970972",
+    "sourceSlug": "rvstreitkrabkusag",
+    "revisionIdentifier": "BJNR200970972_20120625150309_e78ebd68a5e3",
+    "sourcePage": "https://www.gesetze-im-internet.de/rvstreitkrabkusag/",
+    "sourceData": "https://www.gesetze-im-internet.de/rvstreitkrabkusag/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "e78ebd68a5e398b14b6cb6802abc327d31c9a44a7fd4b21ee021cf996e0d4ed0",
+    "archiveSha256": "620f40491684fd65fa7752729598790347839d2ae6d4debd85e1b869b41e814b",
+    "retrievedAt": "2026-12-13T18:29:36.431870+00:00",
+    "scopeAsOf": "2026-12-13T18:29:36.431870+00:00",
+    "originalExecutionDate": "1972-03-03",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20120625150309",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625150309; retrieved 2026-12-13T18:29:36.431870+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "e78ebd68a5e398b14b6cb6802abc327d31c9a44a7fd4b21ee021cf996e0d4ed0",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Exact officially promulgated law, ordinance, governmental decree/decision or notice wording and factual identifiers only under UrhG section5(1). Editorial/version annotations, all structured figures/tables/formulas, reviewed pre layouts, external files and referenced private standards excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T18:24:54.921870+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T18:24:55.764004+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-version-note",
+        "position": "/dokumente/children/0/children/0/children/4",
+        "scope": "Entire official standangabe subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: standangabe omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/rvstreitkrabkusag/",
+        "sourceNode": 9,
+        "subtreeSha256": "92a0881d5f77abb3b6334328591ff69277a469aa1cef160d658d6808dfadf2f7"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/rvstreitkrabkusag/",
+        "sourceNode": 13,
+        "subtreeSha256": "2b7911db7880a90496d25a9991929da3b7725e47ce6716c99dc462eacc33d2a0"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/4/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/rvstreitkrabkusag/",
+        "sourceNode": 32,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/6/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/rvstreitkrabkusag/",
+        "sourceNode": 41,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/10/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/rvstreitkrabkusag/",
+        "sourceNode": 59,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "b2c4285614ff5d10ae12cf8df88459d39e2cea9c2f21c87e2f8615ea038f0555",
+    "characters": 956,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "22906d7f433a6e9623851106f76aa849f0500e0cf7c5baea3309da27a95b4200",
+      "sourceLeafSequenceSha256": "f06dd5982f3513c7538bb4879f3b844ce3797cb6860cb3372a9aa1abcc8715a5",
+      "retainedLeafSequenceSha256": "06e8659c93bb50c3bbf47ba2f2e1270991265c282bebf3055ab4691272e73aed",
+      "sourceTreeSha256": "cc4f488f04f0c073185d3ff513d17343fb45c967301e82040ad497350789f307",
+      "textSha256": "b2c4285614ff5d10ae12cf8df88459d39e2cea9c2f21c87e2f8615ea038f0555",
+      "characters": 956,
+      "sourceLeafCount": 31,
+      "retainedLeafCount": 28,
+      "sourceNodeCount": 60,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 6,
+        "metadaten": 6,
+        "jurabk": 6,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "standangabe": 1,
+        "standtyp": 1,
+        "standkommentar": 1,
+        "textdaten": 6,
+        "fussnoten": 4,
+        "Content": 6,
+        "P": 7,
+        "enbez": 5,
+        "text": 5
+      }
+    },
+    "localPath": "world-laws/de-gii-rvstreitkrabkusag-20120625150309-e78ebd68a5e3.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-rvstreitkrabkusag-20120625150309-e78ebd68a5e3.html",
+    "editionIntent": "new-law",
+    "norms": 6,
+    "projection": {
+      "retainedLeaves": 28,
+      "retainedNodes": 51,
+      "outermostOmissions": 5,
+      "sourceLeaves": 31,
+      "sourceNodes": 60
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "rvstreitkrabkusag",
+      "title": "Gesetz zu dem Abkommen vom 11. September 1970 zwischen der Bundesrepublik\nDeutschland und den Vereinigten Staaten von Amerika über die Rentenversicherung\ngewisser Arbeitnehmer der Landstreitkräfte der Vereinigten Staaten von Amerika",
+      "sourceSha256": "e78ebd68a5e398b14b6cb6802abc327d31c9a44a7fd4b21ee021cf996e0d4ed0",
+      "kind": "act",
+      "method": "Own actual official form/promulgation and source-bound operative issuing/adoption/application evidence, with absent unknown forms restricted to factual bibliographic headings.",
+      "evidence": [
+        {
+          "sourceSlug": "rvstreitkrabkusag",
+          "sourceSha256": "e78ebd68a5e398b14b6cb6802abc327d31c9a44a7fd4b21ee021cf996e0d4ed0",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Gesetz zu dem Abkommen vom 11. September 1970 zwischen der Bundesrepublik\nDeutschland und den Vereinigten Staaten von Amerika über die Rentenversicherung\ngewisser Arbeitnehmer der Landstreitkräfte der Vereinigten Staaten von Amerika",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl II",
+              "citation": "1972, 97"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual official promulgation, with actual supplied body independently projected and absent bodies separately labelled. No inference from merely cited instrument."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl II",
+          "citation": "1972, 97"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Exact officially promulgated law, ordinance, governmental decree/decision or notice wording and factual identifiers only under UrhG section5(1). Editorial/version annotations, all structured figures/tables/formulas, reviewed pre layouts, external files and referenced private standards excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 557,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 481,
+    "retainedStatutoryBodySha256": "6ce3bc2865725960f3ab6e77832ab55c361f5b01839c7c09d0079c10c14fd2f2",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-rvstreitkrabkusag-20120625150309-e78ebd68a5e3.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "4c0c8cc241ab31d12386f0fd852c2f922571cd06",
+  "sourceHtmlSha256": "52b3c8934a488761b2bb0646d0812a4872c7d087d8a54bdb1c7b6c64b6093bb6",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">act</p><h1>Gesetz zu dem Abkommen vom 11. September 1970 zwischen der Bundesrepublik&#10;Deutschland und den Vereinigten Staaten von Amerika über die Rentenversicherung&#10;gewisser Arbeitnehmer der Landstreitkräfte der Vereinigten Staaten von Amerika</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20120625150309; retrieved 2026-12-13T18:29:36.431870+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/rvstreitkrabkusag/\">Official source</a></dd><dt>Edition</dt><dd>BJNR200970972_20120625150309_e78ebd68a5e3</dd><dt>XML build date</dt><dd>20120625150309</dd><dt>Retrieved</dt><dd>2026-12-13T18:29:36.431870+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1972-03-03</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>e78ebd68a5e398b14b6cb6802abc327d31c9a44a7fd4b21ee021cf996e0d4ed0</dd><dt>Retained text SHA-256</dt><dd>b2c4285614ff5d10ae12cf8df88459d39e2cea9c2f21c87e2f8615ea038f0555</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">RVStreitkrAbkUSAG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1972-03-03</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1972, 97</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu dem Abkommen vom 11. September 1970 zwischen der Bundesrepublik&#10;Deutschland und den Vereinigten Staaten von Amerika über die Rentenversicherung&#10;gewisser Arbeitnehmer der Landstreitkräfte der Vereinigten Staaten von Amerika</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rvstreitkrabkusag/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rvstreitkrabkusag/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000100314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000100314&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"9\">RVStreitkrAbkUSAG</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"11\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000200314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000200314&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"13\">RVStreitkrAbkUSAG</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"14\">Art 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"15\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"32\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rvstreitkrabkusag/\">Official source</a></aside></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000302308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000302308&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"17\">RVStreitkrAbkUSAG</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"18\">Art 2</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"19\">Die mit der Durchführung des Abkommens vom 11. September 1970 befaßten deutschen Stellen können zur Vorbereitung ihrer im Einzelfall zu treffenden Entscheidung die Stellungnahme des Bundesministeriums für Arbeit und Soziales einholen, wenn Zweifel über die Auslegung und Anwendung des Abkommens bestehen.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"41\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rvstreitkrabkusag/\">Official source</a></aside></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000400314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000400314&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"21\">RVStreitkrAbkUSAG</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"22\">Art 3</span></div></div><div data-dn=\"textdaten:46\" data-da=\"{}\"><div data-dn=\"text:47\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:48\" data-da=\"{}\"><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"23\">Dieses Gesetz gilt auch im Land Berlin, sofern das Land Berlin die Anwendung dieses Gesetzes feststellt.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:50\" data-da=\"{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000500314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000500314&quot;}</small><div data-dn=\"metadaten:51\" data-da=\"{}\"><div data-dn=\"jurabk:52\" data-da=\"{}\"><span data-dl=\"25\">RVStreitkrAbkUSAG</span></div><div data-dn=\"enbez:53\" data-da=\"{}\"><span data-dl=\"26\">Art 4</span></div></div><div data-dn=\"textdaten:54\" data-da=\"{}\"><div data-dn=\"text:55\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:56\" data-da=\"{}\"><div data-dn=\"P:57\" data-da=\"{}\"><span data-dl=\"27\">(1) Dieses Gesetz tritt am Tag nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:58\" data-da=\"{}\"><span data-dl=\"28\">(2)</span></div></div><span data-dl=\"29\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"59\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/10/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rvstreitkrabkusag/\">Official source</a></aside></div></div><span data-dl=\"30\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">RVStreitkrAbkUSAG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1972-03-03</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1972, 97</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu dem Abkommen vom 11. September 1970 zwischen der Bundesrepublik&#10;Deutschland und den Vereinigten Staaten von Amerika über die Rentenversicherung&#10;gewisser Arbeitnehmer der Landstreitkräfte der Vereinigten Staaten von Amerika</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rvstreitkrabkusag/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rvstreitkrabkusag/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000100314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000100314&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"9\">RVStreitkrAbkUSAG</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"11\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000200314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000200314&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"13\">RVStreitkrAbkUSAG</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"14\">Art 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"15\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"32\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rvstreitkrabkusag/\">Official source</a></aside></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000302308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000302308&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"17\">RVStreitkrAbkUSAG</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"18\">Art 2</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"19\">Die mit der Durchführung des Abkommens vom 11. September 1970 befaßten deutschen Stellen können zur Vorbereitung ihrer im Einzelfall zu treffenden Entscheidung die Stellungnahme des Bundesministeriums für Arbeit und Soziales einholen, wenn Zweifel über die Auslegung und Anwendung des Abkommens bestehen.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"41\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rvstreitkrabkusag/\">Official source</a></aside></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000400314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000400314&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"21\">RVStreitkrAbkUSAG</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"22\">Art 3</span></div></div><div data-dn=\"textdaten:46\" data-da=\"{}\"><div data-dn=\"text:47\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:48\" data-da=\"{}\"><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"23\">Dieses Gesetz gilt auch im Land Berlin, sofern das Land Berlin die Anwendung dieses Gesetzes feststellt.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:50\" data-da=\"{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000500314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000500314&quot;}</small><div data-dn=\"metadaten:51\" data-da=\"{}\"><div data-dn=\"jurabk:52\" data-da=\"{}\"><span data-dl=\"25\">RVStreitkrAbkUSAG</span></div><div data-dn=\"enbez:53\" data-da=\"{}\"><span data-dl=\"26\">Art 4</span></div></div><div data-dn=\"textdaten:54\" data-da=\"{}\"><div data-dn=\"text:55\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:56\" data-da=\"{}\"><div data-dn=\"P:57\" data-da=\"{}\"><span data-dl=\"27\">(1) Dieses Gesetz tritt am Tag nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:58\" data-da=\"{}\"><span data-dl=\"28\">(2)</span></div></div><span data-dl=\"29\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"59\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/10/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rvstreitkrabkusag/\">Official source</a></aside></div></div><span data-dl=\"30\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">RVStreitkrAbkUSAG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1972-03-03</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1972, 97</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu dem Abkommen vom 11. September 1970 zwischen der Bundesrepublik&#10;Deutschland und den Vereinigten Staaten von Amerika über die Rentenversicherung&#10;gewisser Arbeitnehmer der Landstreitkräfte der Vereinigten Staaten von Amerika</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rvstreitkrabkusag/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rvstreitkrabkusag/\">Official source</a></aside></div></div><span data-dl=\"8\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000100314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000100314&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"9\">RVStreitkrAbkUSAG</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"10\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"11\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000200314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000200314&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"13\">RVStreitkrAbkUSAG</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"14\">Art 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"15\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"32\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rvstreitkrabkusag/\">Official source</a></aside></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000302308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000302308&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"17\">RVStreitkrAbkUSAG</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"18\">Art 2</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"19\">Die mit der Durchführung des Abkommens vom 11. September 1970 befaßten deutschen Stellen können zur Vorbereitung ihrer im Einzelfall zu treffenden Entscheidung die Stellungnahme des Bundesministeriums für Arbeit und Soziales einholen, wenn Zweifel über die Auslegung und Anwendung des Abkommens bestehen.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"41\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rvstreitkrabkusag/\">Official source</a></aside></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000400314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000400314&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"21\">RVStreitkrAbkUSAG</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"22\">Art 3</span></div></div><div data-dn=\"textdaten:46\" data-da=\"{}\"><div data-dn=\"text:47\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:48\" data-da=\"{}\"><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"23\">Dieses Gesetz gilt auch im Land Berlin, sofern das Land Berlin die Anwendung dieses Gesetzes feststellt.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:50\" data-da=\"{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000500314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150309&quot;,&quot;doknr&quot;:&quot;BJNR200970972BJNE000500314&quot;}</small><div data-dn=\"metadaten:51\" data-da=\"{}\"><div data-dn=\"jurabk:52\" data-da=\"{}\"><span data-dl=\"25\">RVStreitkrAbkUSAG</span></div><div data-dn=\"enbez:53\" data-da=\"{}\"><span data-dl=\"26\">Art 4</span></div></div><div data-dn=\"textdaten:54\" data-da=\"{}\"><div data-dn=\"text:55\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:56\" data-da=\"{}\"><div data-dn=\"P:57\" data-da=\"{}\"><span data-dl=\"27\">(1) Dieses Gesetz tritt am Tag nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:58\" data-da=\"{}\"><span data-dl=\"28\">(2)</span></div></div><span data-dl=\"29\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"59\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/10/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rvstreitkrabkusag/\">Official source</a></aside></div></div><span data-dl=\"30\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "RVStreitkrAbkUSAG",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1972-03-03",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl II",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1972, 97",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Gesetz zu dem Abkommen vom 11. September 1970 zwischen der Bundesrepublik\nDeutschland und den Vereinigten Staaten von Amerika über die Rentenversicherung\ngewisser Arbeitnehmer der Landstreitkräfte der Vereinigten Staaten von Amerika",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 8,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 9,
+      "text": "RVStreitkrAbkUSAG",
+      "sourceParentNode": "jurabk:18",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 10,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:19",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 13,
+      "text": "RVStreitkrAbkUSAG",
+      "sourceParentNode": "jurabk:26",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 14,
+      "text": "Art 1",
+      "sourceParentNode": "enbez:27",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "-",
+      "sourceParentNode": "P:31",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 17,
+      "text": "RVStreitkrAbkUSAG",
+      "sourceParentNode": "jurabk:35",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 18,
+      "text": "Art 2",
+      "sourceParentNode": "enbez:36",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "Die mit der Durchführung des Abkommens vom 11. September 1970 befaßten deutschen Stellen können zur Vorbereitung ihrer im Einzelfall zu treffenden Entscheidung die Stellungnahme des Bundesministeriums für Arbeit und Soziales einholen, wenn Zweifel über die Auslegung und Anwendung des Abkommens bestehen.",
+      "sourceParentNode": "P:40",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 21,
+      "text": "RVStreitkrAbkUSAG",
+      "sourceParentNode": "jurabk:44",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 22,
+      "text": "Art 3",
+      "sourceParentNode": "enbez:45",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "Dieses Gesetz gilt auch im Land Berlin, sofern das Land Berlin die Anwendung dieses Gesetzes feststellt.",
+      "sourceParentNode": "P:49",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 25,
+      "text": "RVStreitkrAbkUSAG",
+      "sourceParentNode": "jurabk:52",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 26,
+      "text": "Art 4",
+      "sourceParentNode": "enbez:53",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "(1) Dieses Gesetz tritt am Tag nach seiner Verkündung in Kraft.",
+      "sourceParentNode": "P:57",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 28,
+      "text": "(2)",
+      "sourceParentNode": "P:58",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 29,
+      "text": " ",
+      "sourceParentNode": "text:55",
+      "sourceParentTag": "text",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 30,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "e78ebd68a5e398b14b6cb6802abc327d31c9a44a7fd4b21ee021cf996e0d4ed0",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Exact officially promulgated law, ordinance, governmental decree/decision or notice wording and factual identifiers only under UrhG section5(1). Editorial/version annotations, all structured figures/tables/formulas, reviewed pre layouts, external files and referenced private standards excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T18:24:54.921870+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T18:24:55.764004+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-rvstreitkrabkusag-20120625150309-e78ebd68a5e3.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "22906d7f433a6e9623851106f76aa849f0500e0cf7c5baea3309da27a95b4200",
+    "rawSourceXmlSha256": "e78ebd68a5e398b14b6cb6802abc327d31c9a44a7fd4b21ee021cf996e0d4ed0",
+    "sourceTreeSha256": "cc4f488f04f0c073185d3ff513d17343fb45c967301e82040ad497350789f307",
+    "retainedLeafSequenceSha256": "06e8659c93bb50c3bbf47ba2f2e1270991265c282bebf3055ab4691272e73aed",
+    "retainedTextSha256": "b2c4285614ff5d10ae12cf8df88459d39e2cea9c2f21c87e2f8615ea038f0555",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch165-private-de-gii-rvstreitkrabkusag-20120625150309-e78ebd68a5e3/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 12
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-rvstreitkrabkusag-20120625150309-e78ebd68a5e3.html",
+    "httpStatus": 200,
+    "entitySha256": "3567d54d2b279a6175c3a4528b804d482f0e85a165b3972a93591744b18d3b24",
+    "originEquivalentSha256": "52b3c8934a488761b2bb0646d0812a4872c7d087d8a54bdb1c7b6c64b6093bb6",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-15T22:33:55.161726+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

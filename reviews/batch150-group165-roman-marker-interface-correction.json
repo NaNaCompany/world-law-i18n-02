@@ -1,0 +1,206 @@
+{
+  "correctedAt": "2026-12-15T23:30:52.435500+00:00",
+  "reason": "Read-only inspection of frozen builder markers predicate shows Roman enbez numbering uses preservedNumericListLabels and its exact-scope hook. Prior private source/body/meaning checks passed; no public generation was attempted and no published files changed.",
+  "oldClassifiedSha256": "eab502b73c5d0558af10c556de1e183af8b81f0294b3c13f8d2e43583273dad8",
+  "newClassifiedSha256": "ca9d92bea4cbfc6f8fa5aa0b9246b37aa9682a738f0554a69f8886a5774cfe77",
+  "oldAssemblySha256": "2e9df56c835b365c7bb5e65bda7950a5f2e1370dbb9f6c2d0bd7a9eb17f75e64",
+  "newAssemblySha256": "313cd0032ee1bcb7c2cb4f6f21e0ad6473f1474038940b2c610a67ffa87117a8",
+  "mappingChanges": 1,
+  "all192TargetArraysUnchanged": true,
+  "sourceAndPublicRepositoryWrites": 0,
+  "fullScopeRevalidationRequired": true,
+  "documents": [
+    {
+      "sourceCaseIndex": 0,
+      "sourceId": "de-gii-festlsockelowizustv-20260506174651-dfd469920996",
+      "mappingBeforeSha256": "0576216b17c990e2c84e1c231e8f48da3be2dd97068c95eb67e6ffb72d2d767d",
+      "mappingAfterSha256": "0576216b17c990e2c84e1c231e8f48da3be2dd97068c95eb67e6ffb72d2d767d",
+      "allEightTargetArraysUnchanged": true,
+      "changed": false
+    },
+    {
+      "sourceCaseIndex": 1,
+      "sourceId": "de-gii-kontrger-tbeglg-20120625150426-6e1f36caa7a0",
+      "mappingBeforeSha256": "a53ecc41309068a017b0281c46ed9ff18db32f5563b91e16bd79f054be7ce7b2",
+      "mappingAfterSha256": "a53ecc41309068a017b0281c46ed9ff18db32f5563b91e16bd79f054be7ce7b2",
+      "allEightTargetArraysUnchanged": true,
+      "changed": false
+    },
+    {
+      "sourceCaseIndex": 2,
+      "sourceId": "de-gii-go-medasv-20261007220008-da35edd7e1d6",
+      "mappingBeforeSha256": "bfdcd1778ae706ca1812e6a78e722f14e91cd4e8de88a4b8d8b90b8585c2205e",
+      "mappingAfterSha256": "bfdcd1778ae706ca1812e6a78e722f14e91cd4e8de88a4b8d8b90b8585c2205e",
+      "allEightTargetArraysUnchanged": true,
+      "changed": false
+    },
+    {
+      "sourceCaseIndex": 3,
+      "sourceId": "de-gii-fischwivorschraufhg-20120625151643-2c85e024dc0f",
+      "mappingBeforeSha256": "55830c2b321eb21a6e58af4d8950efaeb099c641e3ecd91ce3a73ab04c32094b",
+      "mappingAfterSha256": "55830c2b321eb21a6e58af4d8950efaeb099c641e3ecd91ce3a73ab04c32094b",
+      "allEightTargetArraysUnchanged": true,
+      "changed": false
+    },
+    {
+      "sourceCaseIndex": 4,
+      "sourceId": "de-gii-wastrggemgebrermv-20160819215615-db44adab7a27",
+      "mappingBeforeSha256": "596e0fc72c6eba0cd2edb935f605ad46435c906030180a90d19ab86c8d449f53",
+      "mappingAfterSha256": "596e0fc72c6eba0cd2edb935f605ad46435c906030180a90d19ab86c8d449f53",
+      "allEightTargetArraysUnchanged": true,
+      "changed": false
+    },
+    {
+      "sourceCaseIndex": 5,
+      "sourceId": "de-gii-rvstreitkrabkusag-20120625150309-e78ebd68a5e3",
+      "mappingBeforeSha256": "6a9f50234b93bb7775bfef220f469e22d65ac531722a6a430031e6d2ac32cc22",
+      "mappingAfterSha256": "6a9f50234b93bb7775bfef220f469e22d65ac531722a6a430031e6d2ac32cc22",
+      "allEightTargetArraysUnchanged": true,
+      "changed": false
+    },
+    {
+      "sourceCaseIndex": 6,
+      "sourceId": "de-gii-gewo-34cdv-ndv-3-20260506175049-639e211c8169",
+      "mappingBeforeSha256": "21457d250ae02dd56ab6fde52f4537ee4862cf00e7002b0e0c4030dcc384d023",
+      "mappingAfterSha256": "21457d250ae02dd56ab6fde52f4537ee4862cf00e7002b0e0c4030dcc384d023",
+      "allEightTargetArraysUnchanged": true,
+      "changed": false
+    },
+    {
+      "sourceCaseIndex": 7,
+      "sourceId": "de-gii-gastatausv-20260506175057-338856c7d7b8",
+      "mappingBeforeSha256": "74041f2e4c40ff515aa5519354ef1eea42128820a9f74ad205a50006494586b1",
+      "mappingAfterSha256": "74041f2e4c40ff515aa5519354ef1eea42128820a9f74ad205a50006494586b1",
+      "allEightTargetArraysUnchanged": true,
+      "changed": false
+    },
+    {
+      "sourceCaseIndex": 8,
+      "sourceId": "de-gii-rhiersdpazustv-20260506175701-4373aa40e094",
+      "mappingBeforeSha256": "a16415f379e63bf0a5008e2089289e722d7e98c4ad38a5746f340b21e5e478dd",
+      "mappingAfterSha256": "a16415f379e63bf0a5008e2089289e722d7e98c4ad38a5746f340b21e5e478dd",
+      "allEightTargetArraysUnchanged": true,
+      "changed": false
+    },
+    {
+      "sourceCaseIndex": 9,
+      "sourceId": "de-gii-enwg-118asubv-20230705213505-897ad1406445",
+      "mappingBeforeSha256": "c5d4bab4fa9bb2917dc96280e251046888b6e8fd11088499826d83a02fb2dec2",
+      "mappingAfterSha256": "c5d4bab4fa9bb2917dc96280e251046888b6e8fd11088499826d83a02fb2dec2",
+      "allEightTargetArraysUnchanged": true,
+      "changed": false
+    },
+    {
+      "sourceCaseIndex": 10,
+      "sourceId": "de-gii-milseelsg-20120625151135-121b8605ee05",
+      "mappingBeforeSha256": "be05e0a7b5d82b631c96bb56786edec248c2d08cde1242d3dc1f7f9aa86f4f38",
+      "mappingAfterSha256": "be05e0a7b5d82b631c96bb56786edec248c2d08cde1242d3dc1f7f9aa86f4f38",
+      "allEightTargetArraysUnchanged": true,
+      "changed": false
+    },
+    {
+      "sourceCaseIndex": 11,
+      "sourceId": "de-gii-intpat-bkgartii-2v-20120625150535-10aed3dfe7e7",
+      "mappingBeforeSha256": "345ffb56f7f77ca7ce54c6bef00127644a9cb7c0e7e768724b0b13dfb3fbedec",
+      "mappingAfterSha256": "345ffb56f7f77ca7ce54c6bef00127644a9cb7c0e7e768724b0b13dfb3fbedec",
+      "allEightTargetArraysUnchanged": true,
+      "changed": false
+    },
+    {
+      "sourceCaseIndex": 12,
+      "sourceId": "de-gii-telekomernanoergano-20260506174900-67f5da2762bd",
+      "mappingBeforeSha256": "42f009919564f5b714fc4134e5c52ffb70271b9dafaf7a736afe5da05e90449d",
+      "mappingAfterSha256": "79e87e25d79e71bfbc074b8b53167ddfe44389c7ae7c0d9d66eb1e478ca8df9c",
+      "allEightTargetArraysUnchanged": true,
+      "changed": true
+    },
+    {
+      "sourceCaseIndex": 13,
+      "sourceId": "de-gii-ds-bkg-20260506175651-e8ed2ec9afce",
+      "mappingBeforeSha256": "53f5e26aedf86f38e69f7055948f60d05d58e4487a51db6fed2b933691f02492",
+      "mappingAfterSha256": "53f5e26aedf86f38e69f7055948f60d05d58e4487a51db6fed2b933691f02492",
+      "allEightTargetArraysUnchanged": true,
+      "changed": false
+    },
+    {
+      "sourceCaseIndex": 14,
+      "sourceId": "de-gii-bbesganlivnr1u4bek-20200506213009-dce7218758b7",
+      "mappingBeforeSha256": "edd8c8b0979b6ec6d371077acaf13a56c15706aa44ad7fe5693146bc1dd57c46",
+      "mappingAfterSha256": "edd8c8b0979b6ec6d371077acaf13a56c15706aa44ad7fe5693146bc1dd57c46",
+      "allEightTargetArraysUnchanged": true,
+      "changed": false
+    },
+    {
+      "sourceCaseIndex": 15,
+      "sourceId": "de-gii-begdv2-ndv-4-20260506175005-a6156212e874",
+      "mappingBeforeSha256": "8b1c92bd5f3c5588cfde5a6cabda56ca58c929466329349e532f8113cdf07fc9",
+      "mappingAfterSha256": "8b1c92bd5f3c5588cfde5a6cabda56ca58c929466329349e532f8113cdf07fc9",
+      "allEightTargetArraysUnchanged": true,
+      "changed": false
+    },
+    {
+      "sourceCaseIndex": 16,
+      "sourceId": "de-gii-gr-bpauschv-2025-2026-20241231222433-fd20cbb6980e",
+      "mappingBeforeSha256": "4de4cb679aa350dc170c7289a555674e320275debc19c4559c1802d194e785f1",
+      "mappingAfterSha256": "4de4cb679aa350dc170c7289a555674e320275debc19c4559c1802d194e785f1",
+      "allEightTargetArraysUnchanged": true,
+      "changed": false
+    },
+    {
+      "sourceCaseIndex": 17,
+      "sourceId": "de-gii-sgb5-bv-20261201215501-680740d2a95f",
+      "mappingBeforeSha256": "a17fc34dda3068944ebbd88e0816cf3f00a9f2e26d8bab32bfa7fdeff922c228",
+      "mappingAfterSha256": "a17fc34dda3068944ebbd88e0816cf3f00a9f2e26d8bab32bfa7fdeff922c228",
+      "allEightTargetArraysUnchanged": true,
+      "changed": false
+    },
+    {
+      "sourceCaseIndex": 18,
+      "sourceId": "de-gii-begdv3-ndv-4-20260506174750-97c4e790e572",
+      "mappingBeforeSha256": "d80b6632ba2b6ad5f8d6a67430971309cf5771507e2d1e82c0519d897b78ed0f",
+      "mappingAfterSha256": "d80b6632ba2b6ad5f8d6a67430971309cf5771507e2d1e82c0519d897b78ed0f",
+      "allEightTargetArraysUnchanged": true,
+      "changed": false
+    },
+    {
+      "sourceCaseIndex": 19,
+      "sourceId": "de-gii-ksabg2026v-20251231215637-26b41ca35bf6",
+      "mappingBeforeSha256": "ff5e7238e9cd814c05dc169dbffd841404fd5b96fa2fa7254c2fb8cac018bdf9",
+      "mappingAfterSha256": "ff5e7238e9cd814c05dc169dbffd841404fd5b96fa2fa7254c2fb8cac018bdf9",
+      "allEightTargetArraysUnchanged": true,
+      "changed": false
+    },
+    {
+      "sourceCaseIndex": 20,
+      "sourceId": "de-gii-sozsich-ndabkturg-20260506175621-5da53b23d994",
+      "mappingBeforeSha256": "04e777eef063f81a05e9a3ecb47f8e0d1da858a675a991a3d7790ffa89fd0e12",
+      "mappingAfterSha256": "04e777eef063f81a05e9a3ecb47f8e0d1da858a675a991a3d7790ffa89fd0e12",
+      "allEightTargetArraysUnchanged": true,
+      "changed": false
+    },
+    {
+      "sourceCaseIndex": 21,
+      "sourceId": "de-gii-ordenerl-2022-20220926213016-0b1240564a2b",
+      "mappingBeforeSha256": "de8e9e8af53aad3e7c8cb8a707488a9165a463e7f3568c3ee398875ef26ccc7c",
+      "mappingAfterSha256": "de8e9e8af53aad3e7c8cb8a707488a9165a463e7f3568c3ee398875ef26ccc7c",
+      "allEightTargetArraysUnchanged": true,
+      "changed": false
+    },
+    {
+      "sourceCaseIndex": 22,
+      "sourceId": "de-gii-ofdbremaufgv-20120625145858-265b6ec10be5",
+      "mappingBeforeSha256": "0247169387f551e5d4ea61ec1d7f0a84ce5ae3a43ffa0f287ab1d6eb41a8b4ed",
+      "mappingAfterSha256": "0247169387f551e5d4ea61ec1d7f0a84ce5ae3a43ffa0f287ab1d6eb41a8b4ed",
+      "allEightTargetArraysUnchanged": true,
+      "changed": false
+    },
+    {
+      "sourceCaseIndex": 23,
+      "sourceId": "de-gii-ofdsaarbraufgv-20120625151910-1b3c16d72128",
+      "mappingBeforeSha256": "a954a7488311faa9a2f0596a9da6f4daea1b2ee3ad495c1ce106c74afc461fe7",
+      "mappingAfterSha256": "a954a7488311faa9a2f0596a9da6f4daea1b2ee3ad495c1ce106c74afc461fe7",
+      "allEightTargetArraysUnchanged": true,
+      "changed": false
+    }
+  ]
+}

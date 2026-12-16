@@ -1,0 +1,508 @@
+{
+  "document": {
+    "id": "de-gii-gewo-34cdv-ndv-3-20260506175049-639e211c8169",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-02",
+    "documentLanguage": "de",
+    "title": "Dritte Verordnung zur Änderung der\nMakler- und Bauträgerverordnung",
+    "inventoryTitle": "Dritte Verordnung zur Änderung der Makler- und Bauträgerverordnung",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR027200997",
+    "sourceSlug": "gewo_34cdv_ndv_3",
+    "revisionIdentifier": "BJNR027200997_20260506175049_639e211c8169",
+    "sourcePage": "https://www.gesetze-im-internet.de/gewo_34cdv_ndv_3/",
+    "sourceData": "https://www.gesetze-im-internet.de/gewo_34cdv_ndv_3/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "639e211c81698cd35be22473785d8b68d635dd7d99f66005d6bf92cde962eae7",
+    "archiveSha256": "458527937d6ea40790ba0ef3f6a49d01c78f6f5ea1e6396326641487f5159cde",
+    "retrievedAt": "2026-12-13T15:48:52.231388+00:00",
+    "scopeAsOf": "2026-12-13T15:48:52.231388+00:00",
+    "originalExecutionDate": "1997-02-14",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175049",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175049; retrieved 2026-12-13T15:48:52.231388+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "639e211c81698cd35be22473785d8b68d635dd7d99f66005d6bf92cde962eae7",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T15:54:12.732812+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T15:54:13.596672+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gg/art_53a.html",
+          "sha256": "d536d73a2149fa1a05c2d0334374ccef22e512f2364bf97babc6db2490d1412e",
+          "retrievedAt": "2026-12-13T15:54:14.442742+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gg/art_115d.html",
+          "sha256": "58d7c263dc0cd6764c01b467bd12ad013c22a583f6d7014abb5d8a81cd783359",
+          "retrievedAt": "2026-12-13T15:54:15.300449+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/seearbg/__108.html",
+          "sha256": "df715904d2907f0bd0c6cb6ad10774d594dd88968473264cb712a877715ffecd",
+          "retrievedAt": "2026-12-13T15:54:16.158511+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/gewo_34cdv_ndv_3/",
+        "sourceNode": 13,
+        "subtreeSha256": "aeaeba8d8dac8970b43b19b9f0290e456724f433da24922d50c508fb55780380"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/4/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/gewo_34cdv_ndv_3/",
+        "sourceNode": 32,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "f3b05803b735a05840f70d946739a4578483b815608e42599ae7dcde95eae9ad",
+    "characters": 844,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "6124a8f660d880ff34510af6c02f40e1e2811e59864fa9f9f855658010e26a86",
+      "sourceLeafSequenceSha256": "912288ec37780526fcdebee830d823d9b026badd82e13497d82edfddaf584e71",
+      "retainedLeafSequenceSha256": "0d175aea719b8267b10a4b30fecb0a6b5d18d2164ee7cc35f5ee0a79e88de941",
+      "sourceTreeSha256": "551bd224571a56355c7f4b3341f22c3461e3b0a5f7459a11290aba3d3ddf3bc8",
+      "textSha256": "f3b05803b735a05840f70d946739a4578483b815608e42599ae7dcde95eae9ad",
+      "characters": 844,
+      "sourceLeafCount": 29,
+      "retainedLeafCount": 28,
+      "sourceNodeCount": 59,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 6,
+        "metadaten": 6,
+        "jurabk": 6,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 6,
+        "text": 6,
+        "Content": 7,
+        "P": 7,
+        "fussnoten": 2,
+        "enbez": 5,
+        "titel": 2
+      }
+    },
+    "localPath": "world-laws/de-gii-gewo-34cdv-ndv-3-20260506175049-639e211c8169.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-gewo-34cdv-ndv-3-20260506175049-639e211c8169.html",
+    "editionIntent": "new-law",
+    "norms": 6,
+    "projection": {
+      "retainedLeaves": 28,
+      "retainedNodes": 55,
+      "outermostOmissions": 2,
+      "sourceLeaves": 29,
+      "sourceNodes": 59
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "gewo_34cdv_ndv_3",
+      "title": "Dritte Verordnung zur Änderung der\nMakler- und Bauträgerverordnung",
+      "sourceSha256": "639e211c81698cd35be22473785d8b68d635dd7d99f66005d6bf92cde962eae7",
+      "kind": "ordinance",
+      "method": "Reviewed actual official own title, promulgation, statutory/constitutional adoption and government announcement/approval where needed; not an API type enum or a cited-word classifier.",
+      "evidence": [
+        {
+          "sourceSlug": "gewo_34cdv_ndv_3",
+          "sourceSha256": "639e211c81698cd35be22473785d8b68d635dd7d99f66005d6bf92cde962eae7",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Dritte Verordnung zur Änderung der\nMakler- und Bauträgerverordnung",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "1997, 272"
+            }
+          ],
+          "scope": "Own official instrument title/form and actual promulgation citation reviewed; a cited Gesetz/Verordnung/Bekanntmachung does not replace the own leading form. Normative body independently projected."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "1997, 272"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 576,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 486,
+    "retainedStatutoryBodySha256": "8864074d12c41b98b8ba5cf38bdb9e356b2e9b854ed8f7d86f94767eb10b8357",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-gewo-34cdv-ndv-3-20260506175049-639e211c8169.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "d961bdde239c35b666b3f9f9c9413ec2359df8fe",
+  "sourceHtmlSha256": "fca6a8bd01400e3202aa20139d24de3c8234f8699ccb154f4f5aaceb3a9b7a33",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Dritte Verordnung zur Änderung der&#10;Makler- und Bauträgerverordnung</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175049; retrieved 2026-12-13T15:48:52.231388+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/gewo_34cdv_ndv_3/\">Official source</a></dd><dt>Edition</dt><dd>BJNR027200997_20260506175049_639e211c8169</dd><dt>XML build date</dt><dd>20260506175049</dd><dt>Retrieved</dt><dd>2026-12-13T15:48:52.231388+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1997-02-14</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>639e211c81698cd35be22473785d8b68d635dd7d99f66005d6bf92cde962eae7</dd><dt>Retained text SHA-256</dt><dd>f3b05803b735a05840f70d946739a4578483b815608e42599ae7dcde95eae9ad</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">GewO§34cDVÄndV 3</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1997-02-14</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1997, 272</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Dritte Verordnung zur Änderung der&#10;Makler- und Bauträgerverordnung</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/gewo_34cdv_ndv_3/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000100307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000100307&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">GewO§34cDVÄndV 3</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des § 34c Abs. 3 der Gewerbeordnung in der Fassung der Bekanntmachung vom 1. Januar 1987 (BGBl. I S. 425), der durch Artikel 1 Nr. 9 Buchstabe a des Gesetzes vom 23. November 1994 (BGBl. I S. 3475) geändert worden ist, verordnet das Bundesministerium für Wirtschaft:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000200307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000200307&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">GewO§34cDVÄndV 3</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">Art 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"13\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"32\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/gewo_34cdv_ndv_3/\">Official source</a></aside></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000300307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000300307&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"15\">GewO§34cDVÄndV 3</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"16\">Art 2</span></div><div data-dn=\"titel:37\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"17\">Übergangsvorschriften</span></div></div><div data-dn=\"textdaten:38\" data-da=\"{}\"><div data-dn=\"text:39\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:40\" data-da=\"{}\"><div data-dn=\"P:41\" data-da=\"{}\"><span data-dl=\"18\">Gewerbetreibende, die Vermögenswerte des Auftraggebers nach § 3 Abs. 2 oder 3 in der bis zum 31. Mai 1997 geltenden Fassung abzusichern haben, können die Verträge weiterhin nach den bisher geltenden Vorschriften abwickeln.</span></div></div></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000400307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000400307&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"20\">GewO§34cDVÄndV 3</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"21\">Art 3</span></div><div data-dn=\"titel:46\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"22\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:47\" data-da=\"{}\"><div data-dn=\"text:48\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:49\" data-da=\"{}\"><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"23\">Diese Verordnung tritt am 1. Juni 1997 in Kraft.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:51\" data-da=\"{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000500307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000500307&quot;}</small><div data-dn=\"metadaten:52\" data-da=\"{}\"><div data-dn=\"jurabk:53\" data-da=\"{}\"><span data-dl=\"25\">GewO§34cDVÄndV 3</span></div><div data-dn=\"enbez:54\" data-da=\"{}\"><span data-dl=\"26\">Schlußformel</span></div></div><div data-dn=\"textdaten:55\" data-da=\"{}\"><div data-dn=\"text:56\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:57\" data-da=\"{}\"><div data-dn=\"P:58\" data-da=\"{}\"><span data-dl=\"27\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">GewO§34cDVÄndV 3</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1997-02-14</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1997, 272</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Dritte Verordnung zur Änderung der&#10;Makler- und Bauträgerverordnung</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/gewo_34cdv_ndv_3/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000100307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000100307&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">GewO§34cDVÄndV 3</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des § 34c Abs. 3 der Gewerbeordnung in der Fassung der Bekanntmachung vom 1. Januar 1987 (BGBl. I S. 425), der durch Artikel 1 Nr. 9 Buchstabe a des Gesetzes vom 23. November 1994 (BGBl. I S. 3475) geändert worden ist, verordnet das Bundesministerium für Wirtschaft:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000200307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000200307&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">GewO§34cDVÄndV 3</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">Art 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"13\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"32\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/gewo_34cdv_ndv_3/\">Official source</a></aside></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000300307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000300307&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"15\">GewO§34cDVÄndV 3</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"16\">Art 2</span></div><div data-dn=\"titel:37\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"17\">Übergangsvorschriften</span></div></div><div data-dn=\"textdaten:38\" data-da=\"{}\"><div data-dn=\"text:39\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:40\" data-da=\"{}\"><div data-dn=\"P:41\" data-da=\"{}\"><span data-dl=\"18\">Gewerbetreibende, die Vermögenswerte des Auftraggebers nach § 3 Abs. 2 oder 3 in der bis zum 31. Mai 1997 geltenden Fassung abzusichern haben, können die Verträge weiterhin nach den bisher geltenden Vorschriften abwickeln.</span></div></div></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000400307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000400307&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"20\">GewO§34cDVÄndV 3</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"21\">Art 3</span></div><div data-dn=\"titel:46\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"22\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:47\" data-da=\"{}\"><div data-dn=\"text:48\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:49\" data-da=\"{}\"><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"23\">Diese Verordnung tritt am 1. Juni 1997 in Kraft.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:51\" data-da=\"{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000500307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000500307&quot;}</small><div data-dn=\"metadaten:52\" data-da=\"{}\"><div data-dn=\"jurabk:53\" data-da=\"{}\"><span data-dl=\"25\">GewO§34cDVÄndV 3</span></div><div data-dn=\"enbez:54\" data-da=\"{}\"><span data-dl=\"26\">Schlußformel</span></div></div><div data-dn=\"textdaten:55\" data-da=\"{}\"><div data-dn=\"text:56\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:57\" data-da=\"{}\"><div data-dn=\"P:58\" data-da=\"{}\"><span data-dl=\"27\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">GewO§34cDVÄndV 3</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1997-02-14</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1997, 272</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Dritte Verordnung zur Änderung der&#10;Makler- und Bauträgerverordnung</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/gewo_34cdv_ndv_3/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000100307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000100307&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">GewO§34cDVÄndV 3</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des § 34c Abs. 3 der Gewerbeordnung in der Fassung der Bekanntmachung vom 1. Januar 1987 (BGBl. I S. 425), der durch Artikel 1 Nr. 9 Buchstabe a des Gesetzes vom 23. November 1994 (BGBl. I S. 3475) geändert worden ist, verordnet das Bundesministerium für Wirtschaft:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000200307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000200307&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">GewO§34cDVÄndV 3</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">Art 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"13\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"32\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/gewo_34cdv_ndv_3/\">Official source</a></aside></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000300307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000300307&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"15\">GewO§34cDVÄndV 3</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"16\">Art 2</span></div><div data-dn=\"titel:37\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"17\">Übergangsvorschriften</span></div></div><div data-dn=\"textdaten:38\" data-da=\"{}\"><div data-dn=\"text:39\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:40\" data-da=\"{}\"><div data-dn=\"P:41\" data-da=\"{}\"><span data-dl=\"18\">Gewerbetreibende, die Vermögenswerte des Auftraggebers nach § 3 Abs. 2 oder 3 in der bis zum 31. Mai 1997 geltenden Fassung abzusichern haben, können die Verträge weiterhin nach den bisher geltenden Vorschriften abwickeln.</span></div></div></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000400307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000400307&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"20\">GewO§34cDVÄndV 3</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"21\">Art 3</span></div><div data-dn=\"titel:46\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"22\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:47\" data-da=\"{}\"><div data-dn=\"text:48\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:49\" data-da=\"{}\"><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"23\">Diese Verordnung tritt am 1. Juni 1997 in Kraft.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:51\" data-da=\"{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000500307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175049&quot;,&quot;doknr&quot;:&quot;BJNR027200997BJNE000500307&quot;}</small><div data-dn=\"metadaten:52\" data-da=\"{}\"><div data-dn=\"jurabk:53\" data-da=\"{}\"><span data-dl=\"25\">GewO§34cDVÄndV 3</span></div><div data-dn=\"enbez:54\" data-da=\"{}\"><span data-dl=\"26\">Schlußformel</span></div></div><div data-dn=\"textdaten:55\" data-da=\"{}\"><div data-dn=\"text:56\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:57\" data-da=\"{}\"><div data-dn=\"P:58\" data-da=\"{}\"><span data-dl=\"27\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "GewO§34cDVÄndV 3",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1997-02-14",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1997, 272",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Dritte Verordnung zur Änderung der\nMakler- und Bauträgerverordnung",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 7,
+      "text": "GewO§34cDVÄndV 3",
+      "sourceParentNode": "jurabk:18",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 8,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:19",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "Auf Grund des § 34c Abs. 3 der Gewerbeordnung in der Fassung der Bekanntmachung vom 1. Januar 1987 (BGBl. I S. 425), der durch Artikel 1 Nr. 9 Buchstabe a des Gesetzes vom 23. November 1994 (BGBl. I S. 3475) geändert worden ist, verordnet das Bundesministerium für Wirtschaft:",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 11,
+      "text": "GewO§34cDVÄndV 3",
+      "sourceParentNode": "jurabk:26",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 12,
+      "text": "Art 1",
+      "sourceParentNode": "enbez:27",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "-",
+      "sourceParentNode": "P:31",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 15,
+      "text": "GewO§34cDVÄndV 3",
+      "sourceParentNode": "jurabk:35",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 16,
+      "text": "Art 2",
+      "sourceParentNode": "enbez:36",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "Übergangsvorschriften",
+      "sourceParentNode": "titel:37",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "Gewerbetreibende, die Vermögenswerte des Auftraggebers nach § 3 Abs. 2 oder 3 in der bis zum 31. Mai 1997 geltenden Fassung abzusichern haben, können die Verträge weiterhin nach den bisher geltenden Vorschriften abwickeln.",
+      "sourceParentNode": "P:41",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 20,
+      "text": "GewO§34cDVÄndV 3",
+      "sourceParentNode": "jurabk:44",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 21,
+      "text": "Art 3",
+      "sourceParentNode": "enbez:45",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "Inkrafttreten",
+      "sourceParentNode": "titel:46",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "Diese Verordnung tritt am 1. Juni 1997 in Kraft.",
+      "sourceParentNode": "P:50",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 25,
+      "text": "GewO§34cDVÄndV 3",
+      "sourceParentNode": "jurabk:53",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 26,
+      "text": "Schlußformel",
+      "sourceParentNode": "enbez:54",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "Der Bundesrat hat zugestimmt.",
+      "sourceParentNode": "P:58",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 28,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "639e211c81698cd35be22473785d8b68d635dd7d99f66005d6bf92cde962eae7",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T15:54:12.732812+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T15:54:13.596672+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_53a.html",
+        "sha256": "d536d73a2149fa1a05c2d0334374ccef22e512f2364bf97babc6db2490d1412e",
+        "retrievedAt": "2026-12-13T15:54:14.442742+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_115d.html",
+        "sha256": "58d7c263dc0cd6764c01b467bd12ad013c22a583f6d7014abb5d8a81cd783359",
+        "retrievedAt": "2026-12-13T15:54:15.300449+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/seearbg/__108.html",
+        "sha256": "df715904d2907f0bd0c6cb6ad10774d594dd88968473264cb712a877715ffecd",
+        "retrievedAt": "2026-12-13T15:54:16.158511+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-gewo-34cdv-ndv-3-20260506175049-639e211c8169.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "6124a8f660d880ff34510af6c02f40e1e2811e59864fa9f9f855658010e26a86",
+    "rawSourceXmlSha256": "639e211c81698cd35be22473785d8b68d635dd7d99f66005d6bf92cde962eae7",
+    "sourceTreeSha256": "551bd224571a56355c7f4b3341f22c3461e3b0a5f7459a11290aba3d3ddf3bc8",
+    "retainedLeafSequenceSha256": "0d175aea719b8267b10a4b30fecb0a6b5d18d2164ee7cc35f5ee0a79e88de941",
+    "retainedTextSha256": "f3b05803b735a05840f70d946739a4578483b815608e42599ae7dcde95eae9ad",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch165-private-de-gii-gewo-34cdv-ndv-3-20260506175049-639e211c8169/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 13
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-gewo-34cdv-ndv-3-20260506175049-639e211c8169.html",
+    "httpStatus": 200,
+    "entitySha256": "a391f56401ea0397440b03405f793795d18c8ee37b80a4ba1aad87b7fae70e8d",
+    "originEquivalentSha256": "fca6a8bd01400e3202aa20139d24de3c8234f8699ccb154f4f5aaceb3a9b7a33",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-15T22:33:59.219601+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

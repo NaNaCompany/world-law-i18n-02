@@ -1,0 +1,502 @@
+{
+  "document": {
+    "id": "de-gii-gr-bpauschv-2025-2026-20241231222433-fd20cbb6980e",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-02",
+    "documentLanguage": "de",
+    "title": "Verordnung über die Pauschalen für Anlegung, Instandsetzung und Pflege der Gräber, Verlegung und Identifizierung im Sinne des Gräbergesetzes für die Haushaltsjahre 2025 und 2026",
+    "inventoryTitle": "Verordnung über die Pauschalen für Anlegung, Instandsetzung und Pflege der Gräber, Verlegung und Identifizierung im Sinne des Gräbergesetzes für die Haushaltsjahre 2025 und 2026",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR1970A0024",
+    "sourceSlug": "gr_bpauschv_2025_2026",
+    "revisionIdentifier": "BJNR1970A0024_20241231222433_fd20cbb6980e",
+    "sourcePage": "https://www.gesetze-im-internet.de/gr_bpauschv_2025_2026/",
+    "sourceData": "https://www.gesetze-im-internet.de/gr_bpauschv_2025_2026/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "fd20cbb6980e062bdea7bdb0296d1767a32b90926e51b2ab411d7ac804ca06a7",
+    "archiveSha256": "3ffe06947fae703fe596c7c47456a9b2115e37454c9dca64d107ed6c9eeffac0",
+    "retrievedAt": "2026-12-13T15:49:22.758936+00:00",
+    "scopeAsOf": "2026-12-13T15:49:22.758936+00:00",
+    "originalExecutionDate": "2024-12-09",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20241231222433",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20241231222433; retrieved 2026-12-13T15:49:22.758936+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "fd20cbb6980e062bdea7bdb0296d1767a32b90926e51b2ab411d7ac804ca06a7",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T15:54:12.732812+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T15:54:13.596672+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gg/art_53a.html",
+          "sha256": "d536d73a2149fa1a05c2d0334374ccef22e512f2364bf97babc6db2490d1412e",
+          "retrievedAt": "2026-12-13T15:54:14.442742+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gg/art_115d.html",
+          "sha256": "58d7c263dc0cd6764c01b467bd12ad013c22a583f6d7014abb5d8a81cd783359",
+          "retrievedAt": "2026-12-13T15:54:15.300449+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/seearbg/__108.html",
+          "sha256": "df715904d2907f0bd0c6cb6ad10774d594dd88968473264cb712a877715ffecd",
+          "retrievedAt": "2026-12-13T15:54:16.158511+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/gr_bpauschv_2025_2026/",
+        "sourceNode": 12,
+        "subtreeSha256": "b43a2ea6fced62105beaaf4f40e24657e44b8956c89754b5b9606550da6e8709"
+      },
+      {
+        "type": "table",
+        "position": "/dokumente/children/4/children/1/children/0/children/0/children/1/children/0",
+        "scope": "Entire official table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: table omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/gr_bpauschv_2025_2026/",
+        "sourceNode": 37,
+        "subtreeSha256": "d17c3fbb5012542b486af595dc29521787384563359ad64b283825170a7e0456"
+      }
+    ],
+    "textSha256": "951bcadf8c311d7e52051ae9fcc6e126b89b26bd10b5fbd7c9586295d1e427ca",
+    "characters": 1050,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "7aa01f15f2b549af273e4405007d07a50f6ec9488132378517aa232ef55cafa5",
+      "sourceLeafSequenceSha256": "2d0c37e7649424e1ef38ff92e9c4829b4a897e366dbae44119ecf5969361359a",
+      "retainedLeafSequenceSha256": "162d384b78d955a59370c9836d5525c640f37c316c2f1d9e5dfcacf951c6bfbd",
+      "sourceTreeSha256": "d759afe03972b82c24bc5c86993175490421a470994e2e8b29368ce5286a2e64",
+      "textSha256": "951bcadf8c311d7e52051ae9fcc6e126b89b26bd10b5fbd7c9586295d1e427ca",
+      "characters": 1050,
+      "sourceLeafCount": 60,
+      "retainedLeafCount": 26,
+      "sourceNodeCount": 108,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "amtabk": 1,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "kurzue": 1,
+        "langue": 1,
+        "textdaten": 5,
+        "fussnoten": 1,
+        "Content": 5,
+        "P": 7,
+        "BR": 3,
+        "pre": 1,
+        "enbez": 4,
+        "text": 4,
+        "titel": 2,
+        "table": 1,
+        "tgroup": 1,
+        "colspec": 2,
+        "tbody": 1,
+        "row": 16,
+        "entry": 32
+      }
+    },
+    "localPath": "world-laws/de-gii-gr-bpauschv-2025-2026-20241231222433-fd20cbb6980e.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-gr-bpauschv-2025-2026-20241231222433-fd20cbb6980e.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 26,
+      "retainedNodes": 48,
+      "outermostOmissions": 2,
+      "sourceLeaves": 60,
+      "sourceNodes": 108
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "gr_bpauschv_2025_2026",
+      "title": "Verordnung über die Pauschalen für Anlegung, Instandsetzung und Pflege der Gräber, Verlegung und Identifizierung im Sinne des Gräbergesetzes für die Haushaltsjahre 2025 und 2026",
+      "sourceSha256": "fd20cbb6980e062bdea7bdb0296d1767a32b90926e51b2ab411d7ac804ca06a7",
+      "kind": "ordinance",
+      "method": "Reviewed actual official own title, promulgation, statutory/constitutional adoption and government announcement/approval where needed; not an API type enum or a cited-word classifier.",
+      "evidence": [
+        {
+          "sourceSlug": "gr_bpauschv_2025_2026",
+          "sourceSha256": "fd20cbb6980e062bdea7bdb0296d1767a32b90926e51b2ab411d7ac804ca06a7",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Verordnung über die Pauschalen für Anlegung, Instandsetzung und Pflege der Gräber, Verlegung und Identifizierung im Sinne des Gräbergesetzes für die Haushaltsjahre 2025 und 2026",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl. I",
+              "citation": "2024, Nr. 407"
+            }
+          ],
+          "scope": "Own official instrument title/form and actual promulgation citation reviewed; a cited Gesetz/Verordnung/Bekanntmachung does not replace the own leading form. Normative body independently projected."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl. I",
+          "citation": "2024, Nr. 407"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 602,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 512,
+    "retainedStatutoryBodySha256": "dd3f7d9f13bfca796feebc470c25d4179cb294605796eca31ba2402412cc0073",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-gr-bpauschv-2025-2026-20241231222433-fd20cbb6980e.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 6,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "d961bdde239c35b666b3f9f9c9413ec2359df8fe",
+  "sourceHtmlSha256": "157f3e221803624754096f63b68f7436e114443d3cae580f5dc527f6857bcbe8",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung über die Pauschalen für Anlegung, Instandsetzung und Pflege der Gräber, Verlegung und Identifizierung im Sinne des Gräbergesetzes für die Haushaltsjahre 2025 und 2026</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20241231222433; retrieved 2026-12-13T15:49:22.758936+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/gr_bpauschv_2025_2026/\">Official source</a></dd><dt>Edition</dt><dd>BJNR1970A0024_20241231222433_fd20cbb6980e</dd><dt>XML build date</dt><dd>20241231222433</dd><dt>Retrieved</dt><dd>2026-12-13T15:49:22.758936+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2024-12-09</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>fd20cbb6980e062bdea7bdb0296d1767a32b90926e51b2ab411d7ac804ca06a7</dd><dt>Retained text SHA-256</dt><dd>951bcadf8c311d7e52051ae9fcc6e126b89b26bd10b5fbd7c9586295d1e427ca</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">GräbPauschV 2025/2026</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">GräbPauschV 2025/2026</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2024-12-09</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl. I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2024, Nr. 407</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Gräberpauschalenverordnung 2025/2026</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung über die Pauschalen für Anlegung, Instandsetzung und Pflege der Gräber, Verlegung und Identifizierung im Sinne des Gräbergesetzes für die Haushaltsjahre 2025 und 2026</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"12\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/gr_bpauschv_2025_2026/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:19\" data-da=\"{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024BJNE000100000&quot;}</small><div data-dn=\"metadaten:20\" data-da=\"{}\"><div data-dn=\"jurabk:21\" data-da=\"{}\"><span data-dl=\"10\">GräbPauschV 2025/2026</span></div><div data-dn=\"enbez:22\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:23\" data-da=\"{}\"><div data-dn=\"text:24\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:25\" data-da=\"{}\"><div data-dn=\"P:26\" data-da=\"{}\"><span data-dl=\"12\">Auf Grund des § 10 Absatz 4 Satz 2 des Gräbergesetzes in der Fassung der Bekanntmachung vom 16. Januar 2012 (BGBl. I S. 98) verordnet das Bundesministerium für Familie, Senioren, Frauen und Jugend im Einvernehmen mit dem Bundesministerium der Finanzen:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:27\" data-da=\"{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024BJNE000200000&quot;}</small><div data-dn=\"metadaten:28\" data-da=\"{}\"><div data-dn=\"jurabk:29\" data-da=\"{}\"><span data-dl=\"14\">GräbPauschV 2025/2026</span></div><div data-dn=\"enbez:30\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div><div data-dn=\"titel:31\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"16\">Pauschalen</span></div></div><div data-dn=\"textdaten:32\" data-da=\"{}\"><div data-dn=\"text:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:34\" data-da=\"{}\"><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"17\">Die Pauschalen zur Erstattung der Aufwendungen an die Länder nach § 10 Absatz 4 Satz 1 des Gräbergesetzes betragen für die Haushaltsjahre 2025 und 2026 jeweils:</span></div><div data-dn=\"P:36\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"37\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/gr_bpauschv_2025_2026/\">Official source</a></aside></div><div data-dn=\"P:90\" data-da=\"{}\"></div></div></div></div></div><span data-dl=\"50\">&#10;</span><div data-dn=\"norm:91\" data-da=\"{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024BJNE000300000&quot;}</small><div data-dn=\"metadaten:92\" data-da=\"{}\"><div data-dn=\"jurabk:93\" data-da=\"{}\"><span data-dl=\"51\">GräbPauschV 2025/2026</span></div><div data-dn=\"enbez:94\" data-da=\"{}\"><span data-dl=\"52\">§ 2</span></div><div data-dn=\"titel:95\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"53\">Inkrafttreten, Außerkrafttreten</span></div></div><div data-dn=\"textdaten:96\" data-da=\"{}\"><div data-dn=\"text:97\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:98\" data-da=\"{}\"><div data-dn=\"P:99\" data-da=\"{}\"><span data-dl=\"54\">Diese Verordnung tritt am 1. Januar 2025 in Kraft. Gleichzeitig tritt die Gräberpauschalenverordnung 2019/2020 vom 15. Februar 2019 (BGBl. I S. 121) außer Kraft.</span></div></div></div></div></div><span data-dl=\"55\">&#10;</span><div data-dn=\"norm:100\" data-da=\"{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024BJNE000400000&quot;}</small><div data-dn=\"metadaten:101\" data-da=\"{}\"><div data-dn=\"jurabk:102\" data-da=\"{}\"><span data-dl=\"56\">GräbPauschV 2025/2026</span></div><div data-dn=\"enbez:103\" data-da=\"{}\"><span data-dl=\"57\">Schlussformel</span></div></div><div data-dn=\"textdaten:104\" data-da=\"{}\"><div data-dn=\"text:105\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:106\" data-da=\"{}\"><div data-dn=\"P:107\" data-da=\"{}\"><span data-dl=\"58\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"59\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">GräbPauschV 2025/2026</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">GräbPauschV 2025/2026</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2024-12-09</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl. I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2024, Nr. 407</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Gräberpauschalenverordnung 2025/2026</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung über die Pauschalen für Anlegung, Instandsetzung und Pflege der Gräber, Verlegung und Identifizierung im Sinne des Gräbergesetzes für die Haushaltsjahre 2025 und 2026</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"12\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/gr_bpauschv_2025_2026/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:19\" data-da=\"{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024BJNE000100000&quot;}</small><div data-dn=\"metadaten:20\" data-da=\"{}\"><div data-dn=\"jurabk:21\" data-da=\"{}\"><span data-dl=\"10\">GräbPauschV 2025/2026</span></div><div data-dn=\"enbez:22\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:23\" data-da=\"{}\"><div data-dn=\"text:24\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:25\" data-da=\"{}\"><div data-dn=\"P:26\" data-da=\"{}\"><span data-dl=\"12\">Auf Grund des § 10 Absatz 4 Satz 2 des Gräbergesetzes in der Fassung der Bekanntmachung vom 16. Januar 2012 (BGBl. I S. 98) verordnet das Bundesministerium für Familie, Senioren, Frauen und Jugend im Einvernehmen mit dem Bundesministerium der Finanzen:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:27\" data-da=\"{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024BJNE000200000&quot;}</small><div data-dn=\"metadaten:28\" data-da=\"{}\"><div data-dn=\"jurabk:29\" data-da=\"{}\"><span data-dl=\"14\">GräbPauschV 2025/2026</span></div><div data-dn=\"enbez:30\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div><div data-dn=\"titel:31\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"16\">Pauschalen</span></div></div><div data-dn=\"textdaten:32\" data-da=\"{}\"><div data-dn=\"text:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:34\" data-da=\"{}\"><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"17\">Die Pauschalen zur Erstattung der Aufwendungen an die Länder nach § 10 Absatz 4 Satz 1 des Gräbergesetzes betragen für die Haushaltsjahre 2025 und 2026 jeweils:</span></div><div data-dn=\"P:36\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"37\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/gr_bpauschv_2025_2026/\">Official source</a></aside></div><div data-dn=\"P:90\" data-da=\"{}\"></div></div></div></div></div><span data-dl=\"50\">&#10;</span><div data-dn=\"norm:91\" data-da=\"{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024BJNE000300000&quot;}</small><div data-dn=\"metadaten:92\" data-da=\"{}\"><div data-dn=\"jurabk:93\" data-da=\"{}\"><span data-dl=\"51\">GräbPauschV 2025/2026</span></div><div data-dn=\"enbez:94\" data-da=\"{}\"><span data-dl=\"52\">§ 2</span></div><div data-dn=\"titel:95\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"53\">Inkrafttreten, Außerkrafttreten</span></div></div><div data-dn=\"textdaten:96\" data-da=\"{}\"><div data-dn=\"text:97\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:98\" data-da=\"{}\"><div data-dn=\"P:99\" data-da=\"{}\"><span data-dl=\"54\">Diese Verordnung tritt am 1. Januar 2025 in Kraft. Gleichzeitig tritt die Gräberpauschalenverordnung 2019/2020 vom 15. Februar 2019 (BGBl. I S. 121) außer Kraft.</span></div></div></div></div></div><span data-dl=\"55\">&#10;</span><div data-dn=\"norm:100\" data-da=\"{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024BJNE000400000&quot;}</small><div data-dn=\"metadaten:101\" data-da=\"{}\"><div data-dn=\"jurabk:102\" data-da=\"{}\"><span data-dl=\"56\">GräbPauschV 2025/2026</span></div><div data-dn=\"enbez:103\" data-da=\"{}\"><span data-dl=\"57\">Schlussformel</span></div></div><div data-dn=\"textdaten:104\" data-da=\"{}\"><div data-dn=\"text:105\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:106\" data-da=\"{}\"><div data-dn=\"P:107\" data-da=\"{}\"><span data-dl=\"58\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"59\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">GräbPauschV 2025/2026</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">GräbPauschV 2025/2026</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2024-12-09</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl. I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2024, Nr. 407</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Gräberpauschalenverordnung 2025/2026</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung über die Pauschalen für Anlegung, Instandsetzung und Pflege der Gräber, Verlegung und Identifizierung im Sinne des Gräbergesetzes für die Haushaltsjahre 2025 und 2026</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"12\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/gr_bpauschv_2025_2026/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:19\" data-da=\"{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024BJNE000100000&quot;}</small><div data-dn=\"metadaten:20\" data-da=\"{}\"><div data-dn=\"jurabk:21\" data-da=\"{}\"><span data-dl=\"10\">GräbPauschV 2025/2026</span></div><div data-dn=\"enbez:22\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:23\" data-da=\"{}\"><div data-dn=\"text:24\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:25\" data-da=\"{}\"><div data-dn=\"P:26\" data-da=\"{}\"><span data-dl=\"12\">Auf Grund des § 10 Absatz 4 Satz 2 des Gräbergesetzes in der Fassung der Bekanntmachung vom 16. Januar 2012 (BGBl. I S. 98) verordnet das Bundesministerium für Familie, Senioren, Frauen und Jugend im Einvernehmen mit dem Bundesministerium der Finanzen:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:27\" data-da=\"{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024BJNE000200000&quot;}</small><div data-dn=\"metadaten:28\" data-da=\"{}\"><div data-dn=\"jurabk:29\" data-da=\"{}\"><span data-dl=\"14\">GräbPauschV 2025/2026</span></div><div data-dn=\"enbez:30\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div><div data-dn=\"titel:31\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"16\">Pauschalen</span></div></div><div data-dn=\"textdaten:32\" data-da=\"{}\"><div data-dn=\"text:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:34\" data-da=\"{}\"><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"17\">Die Pauschalen zur Erstattung der Aufwendungen an die Länder nach § 10 Absatz 4 Satz 1 des Gräbergesetzes betragen für die Haushaltsjahre 2025 und 2026 jeweils:</span></div><div data-dn=\"P:36\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"37\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/gr_bpauschv_2025_2026/\">Official source</a></aside></div><div data-dn=\"P:90\" data-da=\"{}\"></div></div></div></div></div><span data-dl=\"50\">&#10;</span><div data-dn=\"norm:91\" data-da=\"{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024BJNE000300000&quot;}</small><div data-dn=\"metadaten:92\" data-da=\"{}\"><div data-dn=\"jurabk:93\" data-da=\"{}\"><span data-dl=\"51\">GräbPauschV 2025/2026</span></div><div data-dn=\"enbez:94\" data-da=\"{}\"><span data-dl=\"52\">§ 2</span></div><div data-dn=\"titel:95\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"53\">Inkrafttreten, Außerkrafttreten</span></div></div><div data-dn=\"textdaten:96\" data-da=\"{}\"><div data-dn=\"text:97\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:98\" data-da=\"{}\"><div data-dn=\"P:99\" data-da=\"{}\"><span data-dl=\"54\">Diese Verordnung tritt am 1. Januar 2025 in Kraft. Gleichzeitig tritt die Gräberpauschalenverordnung 2019/2020 vom 15. Februar 2019 (BGBl. I S. 121) außer Kraft.</span></div></div></div></div></div><span data-dl=\"55\">&#10;</span><div data-dn=\"norm:100\" data-da=\"{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20241231222433&quot;,&quot;doknr&quot;:&quot;BJNR1970A0024BJNE000400000&quot;}</small><div data-dn=\"metadaten:101\" data-da=\"{}\"><div data-dn=\"jurabk:102\" data-da=\"{}\"><span data-dl=\"56\">GräbPauschV 2025/2026</span></div><div data-dn=\"enbez:103\" data-da=\"{}\"><span data-dl=\"57\">Schlussformel</span></div></div><div data-dn=\"textdaten:104\" data-da=\"{}\"><div data-dn=\"text:105\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:106\" data-da=\"{}\"><div data-dn=\"P:107\" data-da=\"{}\"><span data-dl=\"58\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"59\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "GräbPauschV 2025/2026",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "GräbPauschV 2025/2026",
+      "sourceParentNode": "amtabk:4",
+      "sourceParentTag": "amtabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "2024-12-09",
+      "sourceParentNode": "ausfertigung-datum:5",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "BGBl. I",
+      "sourceParentNode": "periodikum:7",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "2024, Nr. 407",
+      "sourceParentNode": "zitstelle:8",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 5,
+      "text": "Gräberpauschalenverordnung 2025/2026",
+      "sourceParentNode": "kurzue:9",
+      "sourceParentTag": "kurzue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "Verordnung über die Pauschalen für Anlegung, Instandsetzung und Pflege der Gräber, Verlegung und Identifizierung im Sinne des Gräbergesetzes für die Haushaltsjahre 2025 und 2026",
+      "sourceParentNode": "langue:10",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 10,
+      "text": "GräbPauschV 2025/2026",
+      "sourceParentNode": "jurabk:21",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 11,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:22",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "Auf Grund des § 10 Absatz 4 Satz 2 des Gräbergesetzes in der Fassung der Bekanntmachung vom 16. Januar 2012 (BGBl. I S. 98) verordnet das Bundesministerium für Familie, Senioren, Frauen und Jugend im Einvernehmen mit dem Bundesministerium der Finanzen:",
+      "sourceParentNode": "P:26",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 14,
+      "text": "GräbPauschV 2025/2026",
+      "sourceParentNode": "jurabk:29",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 15,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:30",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "Pauschalen",
+      "sourceParentNode": "titel:31",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "Die Pauschalen zur Erstattung der Aufwendungen an die Länder nach § 10 Absatz 4 Satz 1 des Gräbergesetzes betragen für die Haushaltsjahre 2025 und 2026 jeweils:",
+      "sourceParentNode": "P:35",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 50,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 51,
+      "text": "GräbPauschV 2025/2026",
+      "sourceParentNode": "jurabk:93",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 52,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:94",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 53,
+      "text": "Inkrafttreten, Außerkrafttreten",
+      "sourceParentNode": "titel:95",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 54,
+      "text": "Diese Verordnung tritt am 1. Januar 2025 in Kraft. Gleichzeitig tritt die Gräberpauschalenverordnung 2019/2020 vom 15. Februar 2019 (BGBl. I S. 121) außer Kraft.",
+      "sourceParentNode": "P:99",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 55,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 56,
+      "text": "GräbPauschV 2025/2026",
+      "sourceParentNode": "jurabk:102",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 57,
+      "text": "Schlussformel",
+      "sourceParentNode": "enbez:103",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 58,
+      "text": "Der Bundesrat hat zugestimmt.",
+      "sourceParentNode": "P:107",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 59,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "fd20cbb6980e062bdea7bdb0296d1767a32b90926e51b2ab411d7ac804ca06a7",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T15:54:12.732812+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T15:54:13.596672+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_53a.html",
+        "sha256": "d536d73a2149fa1a05c2d0334374ccef22e512f2364bf97babc6db2490d1412e",
+        "retrievedAt": "2026-12-13T15:54:14.442742+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_115d.html",
+        "sha256": "58d7c263dc0cd6764c01b467bd12ad013c22a583f6d7014abb5d8a81cd783359",
+        "retrievedAt": "2026-12-13T15:54:15.300449+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/seearbg/__108.html",
+        "sha256": "df715904d2907f0bd0c6cb6ad10774d594dd88968473264cb712a877715ffecd",
+        "retrievedAt": "2026-12-13T15:54:16.158511+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-gr-bpauschv-2025-2026-20241231222433-fd20cbb6980e.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "7aa01f15f2b549af273e4405007d07a50f6ec9488132378517aa232ef55cafa5",
+    "rawSourceXmlSha256": "fd20cbb6980e062bdea7bdb0296d1767a32b90926e51b2ab411d7ac804ca06a7",
+    "sourceTreeSha256": "d759afe03972b82c24bc5c86993175490421a470994e2e8b29368ce5286a2e64",
+    "retainedLeafSequenceSha256": "162d384b78d955a59370c9836d5525c640f37c316c2f1d9e5dfcacf951c6bfbd",
+    "retainedTextSha256": "951bcadf8c311d7e52051ae9fcc6e126b89b26bd10b5fbd7c9586295d1e427ca",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch165-private-de-gii-gr-bpauschv-2025-2026-20241231222433-fd20cbb6980e/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 12
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-gr-bpauschv-2025-2026-20241231222433-fd20cbb6980e.html",
+    "httpStatus": 200,
+    "entitySha256": "3e3cc8be28abc4954f54d566be70a18ead40e127ecd3d0d6314538238520110d",
+    "originEquivalentSha256": "157f3e221803624754096f63b68f7436e114443d3cae580f5dc527f6857bcbe8",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-15T22:34:42.591528+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}
