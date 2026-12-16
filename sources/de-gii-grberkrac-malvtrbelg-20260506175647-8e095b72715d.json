@@ -1,0 +1,522 @@
+{
+  "document": {
+    "id": "de-gii-grberkrac-malvtrbelg-20260506175647-8e095b72715d",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-02",
+    "documentLanguage": "de",
+    "title": "Gesetz zu dem Vertrag vom 26. März 1982 zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über die Berichtigung der deutsch-belgischen Grenze im Bereich der regulierten Grenzgewässer Breitenbach und Schwarzbach, Kreise Aachen und Malmedy",
+    "inventoryTitle": "Gesetz zu dem Vertrag vom 26. März 1982 zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über die Berichtigung der deutsch-belgischen Grenze im Bereich der regulierten Grenzgewässer Breitenbach und Schwarzbach, Kreise Aachen und Malmedy",
+    "kind": "act",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR204450988",
+    "sourceSlug": "grberkrac_malvtrbelg",
+    "revisionIdentifier": "BJNR204450988_20260506175647_8e095b72715d",
+    "sourcePage": "https://www.gesetze-im-internet.de/grberkrac_malvtrbelg/",
+    "sourceData": "https://www.gesetze-im-internet.de/grberkrac_malvtrbelg/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "8e095b72715d75185496ede9a7bebf1bb8fcdd7f23effba14e43792d9cd947ba",
+    "archiveSha256": "8ae5a2c5eeb4385f53906717222a554b31a966b826302960d923b76635878d64",
+    "retrievedAt": "2026-12-13T15:49:40.334264+00:00",
+    "scopeAsOf": "2026-12-13T15:49:40.334264+00:00",
+    "originalExecutionDate": "1988-04-28",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175647",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175647; retrieved 2026-12-13T15:49:40.334264+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "8e095b72715d75185496ede9a7bebf1bb8fcdd7f23effba14e43792d9cd947ba",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T15:54:12.732812+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T15:54:13.596672+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gg/art_53a.html",
+          "sha256": "d536d73a2149fa1a05c2d0334374ccef22e512f2364bf97babc6db2490d1412e",
+          "retrievedAt": "2026-12-13T15:54:14.442742+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gg/art_115d.html",
+          "sha256": "58d7c263dc0cd6764c01b467bd12ad013c22a583f6d7014abb5d8a81cd783359",
+          "retrievedAt": "2026-12-13T15:54:15.300449+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/seearbg/__108.html",
+          "sha256": "df715904d2907f0bd0c6cb6ad10774d594dd88968473264cb712a877715ffecd",
+          "retrievedAt": "2026-12-13T15:54:16.158511+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-version-note",
+        "position": "/dokumente/children/0/children/0/children/4",
+        "scope": "Entire official standangabe subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: standangabe omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/grberkrac_malvtrbelg/",
+        "sourceNode": 9,
+        "subtreeSha256": "34f08119272f94cd4fc21e09e2d02e75f1b1913b2a08acff64b722f47f1a5e8e"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/grberkrac_malvtrbelg/",
+        "sourceNode": 16,
+        "subtreeSha256": "eb1b2c2f85bd53826be43fe7213d5b1def5c695489aa4b37298ce572531ec191"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/8/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/grberkrac_malvtrbelg/",
+        "sourceNode": 56,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "da6cf5e804e0d3926296e973c2cad5cb36aa98954d7c238ca5292447ed2e54f4",
+    "characters": 1629,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "cec23710ba726652438f5503301177121210679220b1447d52a6d2dd39438ea8",
+      "sourceLeafSequenceSha256": "ffeb3b98736fe445be24a155d5ed74d63f6e3960726907ab0129915c476687c4",
+      "retainedLeafSequenceSha256": "3886ebc0a474b87a5dd17d5bde9dedb3cbbbdd2649dd7892bfd315ef67ddeb32",
+      "sourceTreeSha256": "25952e6ecc9c22ccbf75ed6eb942ebfe1d4996b9b19e00f86f6f24e4acd5098f",
+      "textSha256": "da6cf5e804e0d3926296e973c2cad5cb36aa98954d7c238ca5292447ed2e54f4",
+      "characters": 1629,
+      "sourceLeafCount": 32,
+      "retainedLeafCount": 28,
+      "sourceNodeCount": 66,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 6,
+        "metadaten": 6,
+        "jurabk": 6,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "standangabe": 1,
+        "standtyp": 1,
+        "standkommentar": 1,
+        "textdaten": 6,
+        "text": 6,
+        "Content": 7,
+        "P": 8,
+        "fussnoten": 2,
+        "BR": 3,
+        "pre": 1,
+        "enbez": 5,
+        "titel": 1
+      }
+    },
+    "localPath": "world-laws/de-gii-grberkrac-malvtrbelg-20260506175647-8e095b72715d.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-grberkrac-malvtrbelg-20260506175647-8e095b72715d.html",
+    "editionIntent": "new-law",
+    "norms": 6,
+    "projection": {
+      "retainedLeaves": 28,
+      "retainedNodes": 55,
+      "outermostOmissions": 3,
+      "sourceLeaves": 32,
+      "sourceNodes": 66
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "grberkrac_malvtrbelg",
+      "title": "Gesetz zu dem Vertrag vom 26. März 1982 zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über die Berichtigung der deutsch-belgischen Grenze im Bereich der regulierten Grenzgewässer Breitenbach und Schwarzbach, Kreise Aachen und Malmedy",
+      "sourceSha256": "8e095b72715d75185496ede9a7bebf1bb8fcdd7f23effba14e43792d9cd947ba",
+      "kind": "act",
+      "method": "Reviewed actual official own title, promulgation, statutory/constitutional adoption and government announcement/approval where needed; not an API type enum or a cited-word classifier.",
+      "evidence": [
+        {
+          "sourceSlug": "grberkrac_malvtrbelg",
+          "sourceSha256": "8e095b72715d75185496ede9a7bebf1bb8fcdd7f23effba14e43792d9cd947ba",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Gesetz zu dem Vertrag vom 26. März 1982 zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über die Berichtigung der deutsch-belgischen Grenze im Bereich der regulierten Grenzgewässer Breitenbach und Schwarzbach, Kreise Aachen und Malmedy",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl II",
+              "citation": "1988, 445"
+            }
+          ],
+          "scope": "Own official instrument title/form and actual promulgation citation reviewed; a cited Gesetz/Verordnung/Bekanntmachung does not replace the own leading form. Normative body independently projected."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl II",
+          "citation": "1988, 445"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1163,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 1006,
+    "retainedStatutoryBodySha256": "f62c043ce2ff7db7638b708abb520a87f14719134d66645a657eb0273ab7df4b",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-grberkrac-malvtrbelg-20260506175647-8e095b72715d.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "d961bdde239c35b666b3f9f9c9413ec2359df8fe",
+  "sourceHtmlSha256": "3e7738db4441204fa80a4c54ea0d8c7ed22eec3e92abed500fee379779c1d23e",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">act</p><h1>Gesetz zu dem Vertrag vom 26. März 1982 zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über die Berichtigung der deutsch-belgischen Grenze im Bereich der regulierten Grenzgewässer Breitenbach und Schwarzbach, Kreise Aachen und Malmedy</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175647; retrieved 2026-12-13T15:49:40.334264+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/grberkrac_malvtrbelg/\">Official source</a></dd><dt>Edition</dt><dd>BJNR204450988_20260506175647_8e095b72715d</dd><dt>XML build date</dt><dd>20260506175647</dd><dt>Retrieved</dt><dd>2026-12-13T15:49:40.334264+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1988-04-28</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>8e095b72715d75185496ede9a7bebf1bb8fcdd7f23effba14e43792d9cd947ba</dd><dt>Retained text SHA-256</dt><dd>da6cf5e804e0d3926296e973c2cad5cb36aa98954d7c238ca5292447ed2e54f4</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">GrBerKrAC/MalVtrBELG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1988-04-28</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1988, 445</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu dem Vertrag vom 26. März 1982 zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über die Berichtigung der deutsch-belgischen Grenze im Bereich der regulierten Grenzgewässer Breitenbach und Schwarzbach, Kreise Aachen und Malmedy</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/grberkrac_malvtrbelg/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><div data-dn=\"text:13\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:14\" data-da=\"{}\"><div data-dn=\"P:15\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"16\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/grberkrac_malvtrbelg/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:23\" data-da=\"{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000100328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000100328&quot;}</small><div data-dn=\"metadaten:24\" data-da=\"{}\"><div data-dn=\"jurabk:25\" data-da=\"{}\"><span data-dl=\"10\">GrBerKrAC/MalVtrBELG</span></div><div data-dn=\"enbez:26\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:27\" data-da=\"{}\"><div data-dn=\"text:28\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:29\" data-da=\"{}\"><div data-dn=\"P:30\" data-da=\"{}\"><span data-dl=\"12\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000200328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000200328&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"14\">GrBerKrAC/MalVtrBELG</span></div><div data-dn=\"enbez:34\" data-da=\"{}\"><span data-dl=\"15\">Art 1</span></div></div><div data-dn=\"textdaten:35\" data-da=\"{}\"><div data-dn=\"text:36\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:37\" data-da=\"{}\"><div data-dn=\"P:38\" data-da=\"{}\"><span data-dl=\"16\">Dem in Brüssel am 26. März 1982 unterzeichneten Vertrag zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über die Berichtigung der deutsch-belgischen Grenze im Bereich der regulierten Grenzgewässer Breitenbach und Schwarzbach, Kreise Aachen und Malmedy, wird zugestimmt. Der Vertrag wird nachstehend veröffentlicht. Die in Artikel 1 Abs. 1 des Vertrags genannten fünf Karten liegen beim Auswärtigen Amt (Politisches Archiv), beim Innenminister des Landes Nordrhein-Westfalen in Düsseldorf, beim Regierungspräsidenten Köln sowie beim Oberkreisdirektor des Kreises Aachen zur Einsicht bereit.</span></div></div></div></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:39\" data-da=\"{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000300328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000300328&quot;}</small><div data-dn=\"metadaten:40\" data-da=\"{}\"><div data-dn=\"jurabk:41\" data-da=\"{}\"><span data-dl=\"18\">GrBerKrAC/MalVtrBELG</span></div><div data-dn=\"enbez:42\" data-da=\"{}\"><span data-dl=\"19\">Art 2</span></div></div><div data-dn=\"textdaten:43\" data-da=\"{}\"><div data-dn=\"text:44\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:45\" data-da=\"{}\"><div data-dn=\"P:46\" data-da=\"{}\"><span data-dl=\"20\">In den Gebietsteilen, die nach den Artikeln 1 und 2 des Vertrags der Bundesrepublik Deutschland zufallen, treten mit dem Zeitpunkt des Inkrafttretens des Vertrags die geltenden Vorschriften des Bundesrechts in Kraft. Gleichzeitig tritt das belgische Recht in diesen Gebietsteilen außer Kraft.</span></div></div></div></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:47\" data-da=\"{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000401116&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000401116&quot;}</small><div data-dn=\"metadaten:48\" data-da=\"{}\"><div data-dn=\"jurabk:49\" data-da=\"{}\"><span data-dl=\"22\">GrBerKrAC/MalVtrBELG</span></div><div data-dn=\"enbez:50\" data-da=\"{}\"><span data-dl=\"23\">(XXXX) Art 3 und 4</span></div><div data-dn=\"titel:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"24\">(weggefallen)</span></div></div><div data-dn=\"textdaten:52\" data-da=\"{}\"><div data-dn=\"text:53\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:54\" data-da=\"{}\"><div data-dn=\"P:55\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"56\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/grberkrac_malvtrbelg/\">Official source</a></aside></div></div><span data-dl=\"25\">&#10;</span><div data-dn=\"norm:57\" data-da=\"{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000600328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000600328&quot;}</small><div data-dn=\"metadaten:58\" data-da=\"{}\"><div data-dn=\"jurabk:59\" data-da=\"{}\"><span data-dl=\"26\">GrBerKrAC/MalVtrBELG</span></div><div data-dn=\"enbez:60\" data-da=\"{}\"><span data-dl=\"27\">Art 5</span></div></div><div data-dn=\"textdaten:61\" data-da=\"{}\"><div data-dn=\"text:62\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:63\" data-da=\"{}\"><div data-dn=\"P:64\" data-da=\"{}\"><span data-dl=\"28\">(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:65\" data-da=\"{}\"><span data-dl=\"29\">(2) Der Tag, an dem der Vertrag nach seinem Artikel 7 Abs. 2 in Kraft tritt, ist im Bundesgesetzblatt bekanntzugeben.</span></div></div><span data-dl=\"30\"> </span></div></div></div><span data-dl=\"31\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">GrBerKrAC/MalVtrBELG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1988-04-28</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1988, 445</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu dem Vertrag vom 26. März 1982 zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über die Berichtigung der deutsch-belgischen Grenze im Bereich der regulierten Grenzgewässer Breitenbach und Schwarzbach, Kreise Aachen und Malmedy</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/grberkrac_malvtrbelg/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><div data-dn=\"text:13\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:14\" data-da=\"{}\"><div data-dn=\"P:15\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"16\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/grberkrac_malvtrbelg/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:23\" data-da=\"{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000100328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000100328&quot;}</small><div data-dn=\"metadaten:24\" data-da=\"{}\"><div data-dn=\"jurabk:25\" data-da=\"{}\"><span data-dl=\"10\">GrBerKrAC/MalVtrBELG</span></div><div data-dn=\"enbez:26\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:27\" data-da=\"{}\"><div data-dn=\"text:28\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:29\" data-da=\"{}\"><div data-dn=\"P:30\" data-da=\"{}\"><span data-dl=\"12\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000200328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000200328&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"14\">GrBerKrAC/MalVtrBELG</span></div><div data-dn=\"enbez:34\" data-da=\"{}\"><span data-dl=\"15\">Art 1</span></div></div><div data-dn=\"textdaten:35\" data-da=\"{}\"><div data-dn=\"text:36\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:37\" data-da=\"{}\"><div data-dn=\"P:38\" data-da=\"{}\"><span data-dl=\"16\">Dem in Brüssel am 26. März 1982 unterzeichneten Vertrag zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über die Berichtigung der deutsch-belgischen Grenze im Bereich der regulierten Grenzgewässer Breitenbach und Schwarzbach, Kreise Aachen und Malmedy, wird zugestimmt. Der Vertrag wird nachstehend veröffentlicht. Die in Artikel 1 Abs. 1 des Vertrags genannten fünf Karten liegen beim Auswärtigen Amt (Politisches Archiv), beim Innenminister des Landes Nordrhein-Westfalen in Düsseldorf, beim Regierungspräsidenten Köln sowie beim Oberkreisdirektor des Kreises Aachen zur Einsicht bereit.</span></div></div></div></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:39\" data-da=\"{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000300328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000300328&quot;}</small><div data-dn=\"metadaten:40\" data-da=\"{}\"><div data-dn=\"jurabk:41\" data-da=\"{}\"><span data-dl=\"18\">GrBerKrAC/MalVtrBELG</span></div><div data-dn=\"enbez:42\" data-da=\"{}\"><span data-dl=\"19\">Art 2</span></div></div><div data-dn=\"textdaten:43\" data-da=\"{}\"><div data-dn=\"text:44\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:45\" data-da=\"{}\"><div data-dn=\"P:46\" data-da=\"{}\"><span data-dl=\"20\">In den Gebietsteilen, die nach den Artikeln 1 und 2 des Vertrags der Bundesrepublik Deutschland zufallen, treten mit dem Zeitpunkt des Inkrafttretens des Vertrags die geltenden Vorschriften des Bundesrechts in Kraft. Gleichzeitig tritt das belgische Recht in diesen Gebietsteilen außer Kraft.</span></div></div></div></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:47\" data-da=\"{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000401116&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000401116&quot;}</small><div data-dn=\"metadaten:48\" data-da=\"{}\"><div data-dn=\"jurabk:49\" data-da=\"{}\"><span data-dl=\"22\">GrBerKrAC/MalVtrBELG</span></div><div data-dn=\"enbez:50\" data-da=\"{}\"><span data-dl=\"23\">(XXXX) Art 3 und 4</span></div><div data-dn=\"titel:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"24\">(weggefallen)</span></div></div><div data-dn=\"textdaten:52\" data-da=\"{}\"><div data-dn=\"text:53\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:54\" data-da=\"{}\"><div data-dn=\"P:55\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"56\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/grberkrac_malvtrbelg/\">Official source</a></aside></div></div><span data-dl=\"25\">&#10;</span><div data-dn=\"norm:57\" data-da=\"{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000600328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000600328&quot;}</small><div data-dn=\"metadaten:58\" data-da=\"{}\"><div data-dn=\"jurabk:59\" data-da=\"{}\"><span data-dl=\"26\">GrBerKrAC/MalVtrBELG</span></div><div data-dn=\"enbez:60\" data-da=\"{}\"><span data-dl=\"27\">Art 5</span></div></div><div data-dn=\"textdaten:61\" data-da=\"{}\"><div data-dn=\"text:62\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:63\" data-da=\"{}\"><div data-dn=\"P:64\" data-da=\"{}\"><span data-dl=\"28\">(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:65\" data-da=\"{}\"><span data-dl=\"29\">(2) Der Tag, an dem der Vertrag nach seinem Artikel 7 Abs. 2 in Kraft tritt, ist im Bundesgesetzblatt bekanntzugeben.</span></div></div><span data-dl=\"30\"> </span></div></div></div><span data-dl=\"31\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">GrBerKrAC/MalVtrBELG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1988-04-28</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1988, 445</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu dem Vertrag vom 26. März 1982 zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über die Berichtigung der deutsch-belgischen Grenze im Bereich der regulierten Grenzgewässer Breitenbach und Schwarzbach, Kreise Aachen und Malmedy</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/grberkrac_malvtrbelg/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><div data-dn=\"text:13\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:14\" data-da=\"{}\"><div data-dn=\"P:15\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"16\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/grberkrac_malvtrbelg/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:23\" data-da=\"{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000100328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000100328&quot;}</small><div data-dn=\"metadaten:24\" data-da=\"{}\"><div data-dn=\"jurabk:25\" data-da=\"{}\"><span data-dl=\"10\">GrBerKrAC/MalVtrBELG</span></div><div data-dn=\"enbez:26\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:27\" data-da=\"{}\"><div data-dn=\"text:28\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:29\" data-da=\"{}\"><div data-dn=\"P:30\" data-da=\"{}\"><span data-dl=\"12\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000200328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000200328&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"14\">GrBerKrAC/MalVtrBELG</span></div><div data-dn=\"enbez:34\" data-da=\"{}\"><span data-dl=\"15\">Art 1</span></div></div><div data-dn=\"textdaten:35\" data-da=\"{}\"><div data-dn=\"text:36\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:37\" data-da=\"{}\"><div data-dn=\"P:38\" data-da=\"{}\"><span data-dl=\"16\">Dem in Brüssel am 26. März 1982 unterzeichneten Vertrag zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über die Berichtigung der deutsch-belgischen Grenze im Bereich der regulierten Grenzgewässer Breitenbach und Schwarzbach, Kreise Aachen und Malmedy, wird zugestimmt. Der Vertrag wird nachstehend veröffentlicht. Die in Artikel 1 Abs. 1 des Vertrags genannten fünf Karten liegen beim Auswärtigen Amt (Politisches Archiv), beim Innenminister des Landes Nordrhein-Westfalen in Düsseldorf, beim Regierungspräsidenten Köln sowie beim Oberkreisdirektor des Kreises Aachen zur Einsicht bereit.</span></div></div></div></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:39\" data-da=\"{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000300328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000300328&quot;}</small><div data-dn=\"metadaten:40\" data-da=\"{}\"><div data-dn=\"jurabk:41\" data-da=\"{}\"><span data-dl=\"18\">GrBerKrAC/MalVtrBELG</span></div><div data-dn=\"enbez:42\" data-da=\"{}\"><span data-dl=\"19\">Art 2</span></div></div><div data-dn=\"textdaten:43\" data-da=\"{}\"><div data-dn=\"text:44\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:45\" data-da=\"{}\"><div data-dn=\"P:46\" data-da=\"{}\"><span data-dl=\"20\">In den Gebietsteilen, die nach den Artikeln 1 und 2 des Vertrags der Bundesrepublik Deutschland zufallen, treten mit dem Zeitpunkt des Inkrafttretens des Vertrags die geltenden Vorschriften des Bundesrechts in Kraft. Gleichzeitig tritt das belgische Recht in diesen Gebietsteilen außer Kraft.</span></div></div></div></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:47\" data-da=\"{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000401116&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000401116&quot;}</small><div data-dn=\"metadaten:48\" data-da=\"{}\"><div data-dn=\"jurabk:49\" data-da=\"{}\"><span data-dl=\"22\">GrBerKrAC/MalVtrBELG</span></div><div data-dn=\"enbez:50\" data-da=\"{}\"><span data-dl=\"23\">(XXXX) Art 3 und 4</span></div><div data-dn=\"titel:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"24\">(weggefallen)</span></div></div><div data-dn=\"textdaten:52\" data-da=\"{}\"><div data-dn=\"text:53\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:54\" data-da=\"{}\"><div data-dn=\"P:55\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"56\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/grberkrac_malvtrbelg/\">Official source</a></aside></div></div><span data-dl=\"25\">&#10;</span><div data-dn=\"norm:57\" data-da=\"{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000600328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175647&quot;,&quot;doknr&quot;:&quot;BJNR204450988BJNE000600328&quot;}</small><div data-dn=\"metadaten:58\" data-da=\"{}\"><div data-dn=\"jurabk:59\" data-da=\"{}\"><span data-dl=\"26\">GrBerKrAC/MalVtrBELG</span></div><div data-dn=\"enbez:60\" data-da=\"{}\"><span data-dl=\"27\">Art 5</span></div></div><div data-dn=\"textdaten:61\" data-da=\"{}\"><div data-dn=\"text:62\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:63\" data-da=\"{}\"><div data-dn=\"P:64\" data-da=\"{}\"><span data-dl=\"28\">(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:65\" data-da=\"{}\"><span data-dl=\"29\">(2) Der Tag, an dem der Vertrag nach seinem Artikel 7 Abs. 2 in Kraft tritt, ist im Bundesgesetzblatt bekanntzugeben.</span></div></div><span data-dl=\"30\"> </span></div></div></div><span data-dl=\"31\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "GrBerKrAC/MalVtrBELG",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1988-04-28",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl II",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1988, 445",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Gesetz zu dem Vertrag vom 26. März 1982 zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über die Berichtigung der deutsch-belgischen Grenze im Bereich der regulierten Grenzgewässer Breitenbach und Schwarzbach, Kreise Aachen und Malmedy",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 10,
+      "text": "GrBerKrAC/MalVtrBELG",
+      "sourceParentNode": "jurabk:25",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 11,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:26",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:",
+      "sourceParentNode": "P:30",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 14,
+      "text": "GrBerKrAC/MalVtrBELG",
+      "sourceParentNode": "jurabk:33",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 15,
+      "text": "Art 1",
+      "sourceParentNode": "enbez:34",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "Dem in Brüssel am 26. März 1982 unterzeichneten Vertrag zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über die Berichtigung der deutsch-belgischen Grenze im Bereich der regulierten Grenzgewässer Breitenbach und Schwarzbach, Kreise Aachen und Malmedy, wird zugestimmt. Der Vertrag wird nachstehend veröffentlicht. Die in Artikel 1 Abs. 1 des Vertrags genannten fünf Karten liegen beim Auswärtigen Amt (Politisches Archiv), beim Innenminister des Landes Nordrhein-Westfalen in Düsseldorf, beim Regierungspräsidenten Köln sowie beim Oberkreisdirektor des Kreises Aachen zur Einsicht bereit.",
+      "sourceParentNode": "P:38",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 18,
+      "text": "GrBerKrAC/MalVtrBELG",
+      "sourceParentNode": "jurabk:41",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 19,
+      "text": "Art 2",
+      "sourceParentNode": "enbez:42",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "In den Gebietsteilen, die nach den Artikeln 1 und 2 des Vertrags der Bundesrepublik Deutschland zufallen, treten mit dem Zeitpunkt des Inkrafttretens des Vertrags die geltenden Vorschriften des Bundesrechts in Kraft. Gleichzeitig tritt das belgische Recht in diesen Gebietsteilen außer Kraft.",
+      "sourceParentNode": "P:46",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 22,
+      "text": "GrBerKrAC/MalVtrBELG",
+      "sourceParentNode": "jurabk:49",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 23,
+      "text": "(XXXX) Art 3 und 4",
+      "sourceParentNode": "enbez:50",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "(weggefallen)",
+      "sourceParentNode": "titel:51",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 26,
+      "text": "GrBerKrAC/MalVtrBELG",
+      "sourceParentNode": "jurabk:59",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 27,
+      "text": "Art 5",
+      "sourceParentNode": "enbez:60",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 28,
+      "text": "(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.",
+      "sourceParentNode": "P:64",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 29,
+      "text": "(2) Der Tag, an dem der Vertrag nach seinem Artikel 7 Abs. 2 in Kraft tritt, ist im Bundesgesetzblatt bekanntzugeben.",
+      "sourceParentNode": "P:65",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 30,
+      "text": " ",
+      "sourceParentNode": "text:62",
+      "sourceParentTag": "text",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 31,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "8e095b72715d75185496ede9a7bebf1bb8fcdd7f23effba14e43792d9cd947ba",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T15:54:12.732812+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T15:54:13.596672+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_53a.html",
+        "sha256": "d536d73a2149fa1a05c2d0334374ccef22e512f2364bf97babc6db2490d1412e",
+        "retrievedAt": "2026-12-13T15:54:14.442742+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_115d.html",
+        "sha256": "58d7c263dc0cd6764c01b467bd12ad013c22a583f6d7014abb5d8a81cd783359",
+        "retrievedAt": "2026-12-13T15:54:15.300449+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/seearbg/__108.html",
+        "sha256": "df715904d2907f0bd0c6cb6ad10774d594dd88968473264cb712a877715ffecd",
+        "retrievedAt": "2026-12-13T15:54:16.158511+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-grberkrac-malvtrbelg-20260506175647-8e095b72715d.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "cec23710ba726652438f5503301177121210679220b1447d52a6d2dd39438ea8",
+    "rawSourceXmlSha256": "8e095b72715d75185496ede9a7bebf1bb8fcdd7f23effba14e43792d9cd947ba",
+    "sourceTreeSha256": "25952e6ecc9c22ccbf75ed6eb942ebfe1d4996b9b19e00f86f6f24e4acd5098f",
+    "retainedLeafSequenceSha256": "3886ebc0a474b87a5dd17d5bde9dedb3cbbbdd2649dd7892bfd315ef67ddeb32",
+    "retainedTextSha256": "da6cf5e804e0d3926296e973c2cad5cb36aa98954d7c238ca5292447ed2e54f4",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch172-private-de-gii-grberkrac-malvtrbelg-20260506175647-8e095b72715d/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 12
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-grberkrac-malvtrbelg-20260506175647-8e095b72715d.html",
+    "httpStatus": 200,
+    "entitySha256": "73162079226ed290b79b97c385f9a5579e30c22e6017a8b06bff04a68ecfd6d1",
+    "originEquivalentSha256": "3e7738db4441204fa80a4c54ea0d8c7ed22eec3e92abed500fee379779c1d23e",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T06:42:28.340139+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

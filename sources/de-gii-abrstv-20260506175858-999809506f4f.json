@@ -1,0 +1,405 @@
+{
+  "document": {
+    "id": "de-gii-abrstv-20260506175858-999809506f4f",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Verordnung über Abrechnungsstellen im Scheckverkehr",
+    "inventoryTitle": "Verordnung über Abrechnungsstellen im Scheckverkehr",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR292600005",
+    "sourceSlug": "abrstv",
+    "revisionIdentifier": "BJNR292600005_20260506175858_999809506f4f",
+    "sourcePage": "https://www.gesetze-im-internet.de/abrstv/",
+    "sourceData": "https://www.gesetze-im-internet.de/abrstv/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "999809506f4f1512566528b7fefd2af9e44dec4a4bd155acd55bccd325fc45bd",
+    "archiveSha256": "3e55bb4cda6d8bb219a680d709235845feab517f153e8fd6a190b3879f1e0b99",
+    "retrievedAt": "2026-12-13T12:18:26.320256+00:00",
+    "scopeAsOf": "2026-12-13T12:18:26.320256+00:00",
+    "originalExecutionDate": "2005-10-05",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175858",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175858; retrieved 2026-12-13T12:18:26.320256+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "999809506f4f1512566528b7fefd2af9e44dec4a4bd155acd55bccd325fc45bd",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/abrstv/",
+        "sourceNode": 15,
+        "subtreeSha256": "8271993ac20a910478d12ec78ca345b5b60a76a61d0acb2efb7871434abcd048"
+      }
+    ],
+    "textSha256": "2fedd7aaeaf6bf3456550062634bda0aba3d1711807b5cd86d8539e2bd0ff706",
+    "characters": 1319,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "5cf1688a3a4a737f61dd7206b6580995a4446b538b5ae9f218071fbd5a1acd05",
+      "sourceLeafSequenceSha256": "a02b0636b9a2e20bddcc3e8cf8429dbd17b8cbf507cd3061fbcd70448a588be3",
+      "retainedLeafSequenceSha256": "30528526b2302eedcc1fcb87c849fd226916f2016c52c15e537d0b7fdc60203b",
+      "sourceTreeSha256": "4219c0f9c11079e8cb7b1ae2c3eed9360014afd5a2f76cc36ae39e060d7ef53d",
+      "textSha256": "2fedd7aaeaf6bf3456550062634bda0aba3d1711807b5cd86d8539e2bd0ff706",
+      "characters": 1319,
+      "sourceLeafCount": 28,
+      "retainedLeafCount": 26,
+      "sourceNodeCount": 55,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "amtabk": 1,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "kurzue": 1,
+        "langue": 1,
+        "textdaten": 5,
+        "text": 5,
+        "Content": 6,
+        "P": 7,
+        "fussnoten": 1,
+        "BR": 3,
+        "pre": 1,
+        "enbez": 4
+      }
+    },
+    "localPath": "world-laws/de-gii-abrstv-20260506175858-999809506f4f.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-abrstv-20260506175858-999809506f4f.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 26,
+      "retainedNodes": 48,
+      "outermostOmissions": 1,
+      "sourceLeaves": 28,
+      "sourceNodes": 55
+    },
+    "sourceLawTypeReview": {
+      "method": "Reviewed statutory/ordinance/official-notice title and official XML body; not an API legal-type enumeration",
+      "title": "Verordnung über Abrechnungsstellen im Scheckverkehr",
+      "sourceSha256": "999809506f4f1512566528b7fefd2af9e44dec4a4bd155acd55bccd325fc45bd"
+    },
+    "retainedStatutoryBodyCharacters": 1150,
+    "officialSourceExcerpt": false,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 1003,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-abrstv-20260506175858-999809506f4f.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 6,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b",
+  "sourceHtmlSha256": "3bfcc8894b559b9c831eabc920ca50b817c35b60358d89645c372fb97171f823",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung über Abrechnungsstellen im Scheckverkehr</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175858; retrieved 2026-12-13T12:18:26.320256+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/abrstv/\">Official source</a></dd><dt>Edition</dt><dd>BJNR292600005_20260506175858_999809506f4f</dd><dt>XML build date</dt><dd>20260506175858</dd><dt>Retrieved</dt><dd>2026-12-13T12:18:26.320256+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2005-10-05</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>999809506f4f1512566528b7fefd2af9e44dec4a4bd155acd55bccd325fc45bd</dd><dt>Retained text SHA-256</dt><dd>2fedd7aaeaf6bf3456550062634bda0aba3d1711807b5cd86d8539e2bd0ff706</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">AbrStV</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">AbrStV</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2005-10-05</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2005, 2926</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Abrechnungsstellenverordnung</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung über Abrechnungsstellen im Scheckverkehr</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><div data-dn=\"text:12\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:13\" data-da=\"{}\"><div data-dn=\"P:14\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"15\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/abrstv/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:22\" data-da=\"{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005BJNE000100000&quot;}</small><div data-dn=\"metadaten:23\" data-da=\"{}\"><div data-dn=\"jurabk:24\" data-da=\"{}\"><span data-dl=\"10\">AbrStV</span></div><div data-dn=\"enbez:25\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:26\" data-da=\"{}\"><div data-dn=\"text:27\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:28\" data-da=\"{}\"><div data-dn=\"P:29\" data-da=\"{}\"><span data-dl=\"12\">Auf Grund des Artikels 31 Abs. 2 des Scheckgesetzes in der im Bundesgesetzblatt Teil III, Gliederungsnummer 4132-1, veröffentlichten bereinigten Fassung in Verbindung mit Artikel 129 Abs. 1 des Grundgesetzes für die Bundesrepublik Deutschland verordnet das Bundesministerium der Justiz:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:30\" data-da=\"{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005BJNE000200000&quot;}</small><div data-dn=\"metadaten:31\" data-da=\"{}\"><div data-dn=\"jurabk:32\" data-da=\"{}\"><span data-dl=\"14\">AbrStV</span></div><div data-dn=\"enbez:33\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div></div><div data-dn=\"textdaten:34\" data-da=\"{}\"><div data-dn=\"text:35\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:36\" data-da=\"{}\"><div data-dn=\"P:37\" data-da=\"{}\"><span data-dl=\"16\">Die Deutsche Bundesbank ist Abrechnungsstelle im Sinne des Artikels 31 Abs. 1 des Scheckgesetzes.</span></div></div></div></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:38\" data-da=\"{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005BJNE000300000&quot;}</small><div data-dn=\"metadaten:39\" data-da=\"{}\"><div data-dn=\"jurabk:40\" data-da=\"{}\"><span data-dl=\"18\">AbrStV</span></div><div data-dn=\"enbez:41\" data-da=\"{}\"><span data-dl=\"19\">§ 2</span></div></div><div data-dn=\"textdaten:42\" data-da=\"{}\"><div data-dn=\"text:43\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:44\" data-da=\"{}\"><div data-dn=\"P:45\" data-da=\"{}\"><span data-dl=\"20\">(1) Schecks können in die Abrechnungsstelle eingeliefert werden, wenn der Einlieferer sowie der Bezogene oder der Dritte, bei dem der Scheck zahlbar gestellt worden ist, am Abrechnungsverkehr der Abrechnungsstelle teilnehmen oder durch einen Teilnehmer vertreten werden.</span></div><div data-dn=\"P:46\" data-da=\"{}\"><span data-dl=\"21\">(2) Die Einlieferung von Schecks im Wege der elektronischen Datenfernübertragung setzt voraus, dass der Abrechnungsstelle nach ihren Vorgaben ein elektronisches Bild des Schecks, das die Urkunde vollständig abbildet, übermittelt wird.</span></div></div><span data-dl=\"22\"> </span></div></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:47\" data-da=\"{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005BJNE000400000&quot;}</small><div data-dn=\"metadaten:48\" data-da=\"{}\"><div data-dn=\"jurabk:49\" data-da=\"{}\"><span data-dl=\"24\">AbrStV</span></div><div data-dn=\"enbez:50\" data-da=\"{}\"><span data-dl=\"25\">§ 3</span></div></div><div data-dn=\"textdaten:51\" data-da=\"{}\"><div data-dn=\"text:52\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:53\" data-da=\"{}\"><div data-dn=\"P:54\" data-da=\"{}\"><span data-dl=\"26\">Diese Verordnung tritt am Tage nach der Verkündung in Kraft. Gleichzeitig tritt die Verordnung über Abrechnungsstellen im Wechsel- und Scheckverkehr in der im Bundesgesetzblatt Teil III, Gliederungsnummer 4132-4, veröffentlichten bereinigten Fassung außer Kraft.</span></div></div></div></div></div><span data-dl=\"27\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">AbrStV</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">AbrStV</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2005-10-05</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2005, 2926</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Abrechnungsstellenverordnung</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung über Abrechnungsstellen im Scheckverkehr</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><div data-dn=\"text:12\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:13\" data-da=\"{}\"><div data-dn=\"P:14\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"15\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/abrstv/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:22\" data-da=\"{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005BJNE000100000&quot;}</small><div data-dn=\"metadaten:23\" data-da=\"{}\"><div data-dn=\"jurabk:24\" data-da=\"{}\"><span data-dl=\"10\">AbrStV</span></div><div data-dn=\"enbez:25\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:26\" data-da=\"{}\"><div data-dn=\"text:27\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:28\" data-da=\"{}\"><div data-dn=\"P:29\" data-da=\"{}\"><span data-dl=\"12\">Auf Grund des Artikels 31 Abs. 2 des Scheckgesetzes in der im Bundesgesetzblatt Teil III, Gliederungsnummer 4132-1, veröffentlichten bereinigten Fassung in Verbindung mit Artikel 129 Abs. 1 des Grundgesetzes für die Bundesrepublik Deutschland verordnet das Bundesministerium der Justiz:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:30\" data-da=\"{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005BJNE000200000&quot;}</small><div data-dn=\"metadaten:31\" data-da=\"{}\"><div data-dn=\"jurabk:32\" data-da=\"{}\"><span data-dl=\"14\">AbrStV</span></div><div data-dn=\"enbez:33\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div></div><div data-dn=\"textdaten:34\" data-da=\"{}\"><div data-dn=\"text:35\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:36\" data-da=\"{}\"><div data-dn=\"P:37\" data-da=\"{}\"><span data-dl=\"16\">Die Deutsche Bundesbank ist Abrechnungsstelle im Sinne des Artikels 31 Abs. 1 des Scheckgesetzes.</span></div></div></div></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:38\" data-da=\"{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005BJNE000300000&quot;}</small><div data-dn=\"metadaten:39\" data-da=\"{}\"><div data-dn=\"jurabk:40\" data-da=\"{}\"><span data-dl=\"18\">AbrStV</span></div><div data-dn=\"enbez:41\" data-da=\"{}\"><span data-dl=\"19\">§ 2</span></div></div><div data-dn=\"textdaten:42\" data-da=\"{}\"><div data-dn=\"text:43\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:44\" data-da=\"{}\"><div data-dn=\"P:45\" data-da=\"{}\"><span data-dl=\"20\">(1) Schecks können in die Abrechnungsstelle eingeliefert werden, wenn der Einlieferer sowie der Bezogene oder der Dritte, bei dem der Scheck zahlbar gestellt worden ist, am Abrechnungsverkehr der Abrechnungsstelle teilnehmen oder durch einen Teilnehmer vertreten werden.</span></div><div data-dn=\"P:46\" data-da=\"{}\"><span data-dl=\"21\">(2) Die Einlieferung von Schecks im Wege der elektronischen Datenfernübertragung setzt voraus, dass der Abrechnungsstelle nach ihren Vorgaben ein elektronisches Bild des Schecks, das die Urkunde vollständig abbildet, übermittelt wird.</span></div></div><span data-dl=\"22\"> </span></div></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:47\" data-da=\"{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005BJNE000400000&quot;}</small><div data-dn=\"metadaten:48\" data-da=\"{}\"><div data-dn=\"jurabk:49\" data-da=\"{}\"><span data-dl=\"24\">AbrStV</span></div><div data-dn=\"enbez:50\" data-da=\"{}\"><span data-dl=\"25\">§ 3</span></div></div><div data-dn=\"textdaten:51\" data-da=\"{}\"><div data-dn=\"text:52\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:53\" data-da=\"{}\"><div data-dn=\"P:54\" data-da=\"{}\"><span data-dl=\"26\">Diese Verordnung tritt am Tage nach der Verkündung in Kraft. Gleichzeitig tritt die Verordnung über Abrechnungsstellen im Wechsel- und Scheckverkehr in der im Bundesgesetzblatt Teil III, Gliederungsnummer 4132-4, veröffentlichten bereinigten Fassung außer Kraft.</span></div></div></div></div></div><span data-dl=\"27\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">AbrStV</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">AbrStV</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2005-10-05</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2005, 2926</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Abrechnungsstellenverordnung</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung über Abrechnungsstellen im Scheckverkehr</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><div data-dn=\"text:12\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:13\" data-da=\"{}\"><div data-dn=\"P:14\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"15\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/abrstv/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:22\" data-da=\"{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005BJNE000100000&quot;}</small><div data-dn=\"metadaten:23\" data-da=\"{}\"><div data-dn=\"jurabk:24\" data-da=\"{}\"><span data-dl=\"10\">AbrStV</span></div><div data-dn=\"enbez:25\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:26\" data-da=\"{}\"><div data-dn=\"text:27\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:28\" data-da=\"{}\"><div data-dn=\"P:29\" data-da=\"{}\"><span data-dl=\"12\">Auf Grund des Artikels 31 Abs. 2 des Scheckgesetzes in der im Bundesgesetzblatt Teil III, Gliederungsnummer 4132-1, veröffentlichten bereinigten Fassung in Verbindung mit Artikel 129 Abs. 1 des Grundgesetzes für die Bundesrepublik Deutschland verordnet das Bundesministerium der Justiz:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:30\" data-da=\"{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005BJNE000200000&quot;}</small><div data-dn=\"metadaten:31\" data-da=\"{}\"><div data-dn=\"jurabk:32\" data-da=\"{}\"><span data-dl=\"14\">AbrStV</span></div><div data-dn=\"enbez:33\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div></div><div data-dn=\"textdaten:34\" data-da=\"{}\"><div data-dn=\"text:35\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:36\" data-da=\"{}\"><div data-dn=\"P:37\" data-da=\"{}\"><span data-dl=\"16\">Die Deutsche Bundesbank ist Abrechnungsstelle im Sinne des Artikels 31 Abs. 1 des Scheckgesetzes.</span></div></div></div></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:38\" data-da=\"{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005BJNE000300000&quot;}</small><div data-dn=\"metadaten:39\" data-da=\"{}\"><div data-dn=\"jurabk:40\" data-da=\"{}\"><span data-dl=\"18\">AbrStV</span></div><div data-dn=\"enbez:41\" data-da=\"{}\"><span data-dl=\"19\">§ 2</span></div></div><div data-dn=\"textdaten:42\" data-da=\"{}\"><div data-dn=\"text:43\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:44\" data-da=\"{}\"><div data-dn=\"P:45\" data-da=\"{}\"><span data-dl=\"20\">(1) Schecks können in die Abrechnungsstelle eingeliefert werden, wenn der Einlieferer sowie der Bezogene oder der Dritte, bei dem der Scheck zahlbar gestellt worden ist, am Abrechnungsverkehr der Abrechnungsstelle teilnehmen oder durch einen Teilnehmer vertreten werden.</span></div><div data-dn=\"P:46\" data-da=\"{}\"><span data-dl=\"21\">(2) Die Einlieferung von Schecks im Wege der elektronischen Datenfernübertragung setzt voraus, dass der Abrechnungsstelle nach ihren Vorgaben ein elektronisches Bild des Schecks, das die Urkunde vollständig abbildet, übermittelt wird.</span></div></div><span data-dl=\"22\"> </span></div></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:47\" data-da=\"{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175858&quot;,&quot;doknr&quot;:&quot;BJNR292600005BJNE000400000&quot;}</small><div data-dn=\"metadaten:48\" data-da=\"{}\"><div data-dn=\"jurabk:49\" data-da=\"{}\"><span data-dl=\"24\">AbrStV</span></div><div data-dn=\"enbez:50\" data-da=\"{}\"><span data-dl=\"25\">§ 3</span></div></div><div data-dn=\"textdaten:51\" data-da=\"{}\"><div data-dn=\"text:52\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:53\" data-da=\"{}\"><div data-dn=\"P:54\" data-da=\"{}\"><span data-dl=\"26\">Diese Verordnung tritt am Tage nach der Verkündung in Kraft. Gleichzeitig tritt die Verordnung über Abrechnungsstellen im Wechsel- und Scheckverkehr in der im Bundesgesetzblatt Teil III, Gliederungsnummer 4132-4, veröffentlichten bereinigten Fassung außer Kraft.</span></div></div></div></div></div><span data-dl=\"27\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "AbrStV",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "AbrStV",
+      "sourceParentNode": "amtabk:4",
+      "sourceParentTag": "amtabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "2005-10-05",
+      "sourceParentNode": "ausfertigung-datum:5",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:7",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "2005, 2926",
+      "sourceParentNode": "zitstelle:8",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 5,
+      "text": "Abrechnungsstellenverordnung",
+      "sourceParentNode": "kurzue:9",
+      "sourceParentTag": "kurzue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "Verordnung über Abrechnungsstellen im Scheckverkehr",
+      "sourceParentNode": "langue:10",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 10,
+      "text": "AbrStV",
+      "sourceParentNode": "jurabk:24",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 11,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:25",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "Auf Grund des Artikels 31 Abs. 2 des Scheckgesetzes in der im Bundesgesetzblatt Teil III, Gliederungsnummer 4132-1, veröffentlichten bereinigten Fassung in Verbindung mit Artikel 129 Abs. 1 des Grundgesetzes für die Bundesrepublik Deutschland verordnet das Bundesministerium der Justiz:",
+      "sourceParentNode": "P:29",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 14,
+      "text": "AbrStV",
+      "sourceParentNode": "jurabk:32",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 15,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:33",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "Die Deutsche Bundesbank ist Abrechnungsstelle im Sinne des Artikels 31 Abs. 1 des Scheckgesetzes.",
+      "sourceParentNode": "P:37",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 18,
+      "text": "AbrStV",
+      "sourceParentNode": "jurabk:40",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 19,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:41",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "(1) Schecks können in die Abrechnungsstelle eingeliefert werden, wenn der Einlieferer sowie der Bezogene oder der Dritte, bei dem der Scheck zahlbar gestellt worden ist, am Abrechnungsverkehr der Abrechnungsstelle teilnehmen oder durch einen Teilnehmer vertreten werden.",
+      "sourceParentNode": "P:45",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "(2) Die Einlieferung von Schecks im Wege der elektronischen Datenfernübertragung setzt voraus, dass der Abrechnungsstelle nach ihren Vorgaben ein elektronisches Bild des Schecks, das die Urkunde vollständig abbildet, übermittelt wird.",
+      "sourceParentNode": "P:46",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": " ",
+      "sourceParentNode": "text:43",
+      "sourceParentTag": "text",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 23,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 24,
+      "text": "AbrStV",
+      "sourceParentNode": "jurabk:49",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 25,
+      "text": "§ 3",
+      "sourceParentNode": "enbez:50",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "Diese Verordnung tritt am Tage nach der Verkündung in Kraft. Gleichzeitig tritt die Verordnung über Abrechnungsstellen im Wechsel- und Scheckverkehr in der im Bundesgesetzblatt Teil III, Gliederungsnummer 4132-4, veröffentlichten bereinigten Fassung außer Kraft.",
+      "sourceParentNode": "P:54",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "999809506f4f1512566528b7fefd2af9e44dec4a4bd155acd55bccd325fc45bd",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-abrstv-20260506175858-999809506f4f.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "5cf1688a3a4a737f61dd7206b6580995a4446b538b5ae9f218071fbd5a1acd05",
+    "rawSourceXmlSha256": "999809506f4f1512566528b7fefd2af9e44dec4a4bd155acd55bccd325fc45bd",
+    "sourceTreeSha256": "4219c0f9c11079e8cb7b1ae2c3eed9360014afd5a2f76cc36ae39e060d7ef53d",
+    "retainedLeafSequenceSha256": "30528526b2302eedcc1fcb87c849fd226916f2016c52c15e537d0b7fdc60203b",
+    "retainedTextSha256": "2fedd7aaeaf6bf3456550062634bda0aba3d1711807b5cd86d8539e2bd0ff706",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch171-private-de-gii-abrstv-20260506175858-999809506f4f/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 11
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-abrstv-20260506175858-999809506f4f.html",
+    "httpStatus": 200,
+    "entitySha256": "52e0c1d55b01c8d100c89fbd7bcc09a21d38ddb256b926bf2c2593b61728844f",
+    "originEquivalentSha256": "3bfcc8894b559b9c831eabc920ca50b817c35b60358d89645c372fb97171f823",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T05:19:33.715878+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

@@ -1,0 +1,395 @@
+{
+  "document": {
+    "id": "de-gii-basl-bkg-20120625151113-ad3454e21f8d",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Gesetz zu dem Basler Übereinkommen vom 22. März 1989 über die Kontrolle\nder grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung",
+    "inventoryTitle": "Gesetz zu dem Basler Übereinkommen vom 22. März 1989 über die Kontrolle der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung",
+    "kind": "act",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR270320994",
+    "sourceSlug": "basl_bkg",
+    "revisionIdentifier": "BJNR270320994_20120625151113_ad3454e21f8d",
+    "sourcePage": "https://www.gesetze-im-internet.de/basl_bkg/",
+    "sourceData": "https://www.gesetze-im-internet.de/basl_bkg/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "ad3454e21f8df605fcbd17570fe5ad36399476a24c4732fcfd431aea5c186e63",
+    "archiveSha256": "6dcaa2cef3e28e22c99bc02236c79165f38b842b6e0341a738a47bb3269814ec",
+    "retrievedAt": "2026-12-13T13:03:46.382864+00:00",
+    "scopeAsOf": "2026-12-13T13:03:46.382864+00:00",
+    "originalExecutionDate": "1994-09-30",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20120625151113",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625151113; retrieved 2026-12-13T13:03:46.382864+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "ad3454e21f8df605fcbd17570fe5ad36399476a24c4732fcfd431aea5c186e63",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/basl_bkg/",
+        "sourceNode": 14,
+        "subtreeSha256": "e4215c9e04a42039cf30348d3d78f534a60bf079b9878c515bf7e847b12b6565"
+      }
+    ],
+    "textSha256": "1b6e91ad1a428748bc7ed2aad977215b5f6068c11debaf50b0888b31eb05ec8d",
+    "characters": 1450,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "1c0ba8a025b16dca8ca974e5453c620ba630735f814f15a7a3cb10cd6f306aee",
+      "sourceLeafSequenceSha256": "1b3559c48904ddb5535e690ec3e1b116cd745f7374b8b67b193193892b1dd434",
+      "retainedLeafSequenceSha256": "0a3c8b00364eb754091bb06f267c2db747fbbd6e9ccf037f756a7991c404dbb5",
+      "sourceTreeSha256": "6f899f87407baa25b617bb2fccb16fb72d4bb4cafceda4b7dd7775fec434c2e8",
+      "textSha256": "1b6e91ad1a428748bc7ed2aad977215b5f6068c11debaf50b0888b31eb05ec8d",
+      "characters": 1450,
+      "sourceLeafCount": 26,
+      "retainedLeafCount": 25,
+      "sourceNodeCount": 50,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "kurzue": 1,
+        "langue": 1,
+        "textdaten": 5,
+        "text": 5,
+        "Content": 6,
+        "P": 7,
+        "fussnoten": 1,
+        "enbez": 4
+      }
+    },
+    "localPath": "world-laws/de-gii-basl-bkg-20120625151113-ad3454e21f8d.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-basl-bkg-20120625151113-ad3454e21f8d.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 25,
+      "retainedNodes": 47,
+      "outermostOmissions": 1,
+      "sourceLeaves": 26,
+      "sourceNodes": 50
+    },
+    "sourceLawTypeReview": {
+      "method": "Reviewed statutory/ordinance/official-notice title and official XML body; not an API legal-type enumeration",
+      "title": "Gesetz zu dem Basler Übereinkommen vom 22. März 1989 über die Kontrolle\nder grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung",
+      "sourceSha256": "ad3454e21f8df605fcbd17570fe5ad36399476a24c4732fcfd431aea5c186e63"
+    },
+    "retainedStatutoryBodyCharacters": 1156,
+    "officialSourceExcerpt": false,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 1009,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "retainedStatutoryBodySha256": "3ba5301a32ea2e1552baa33563dffd5c336d9ffd4280eeed1cf1f7bf939031b0",
+    "html": "world-laws/de-gii-basl-bkg-20120625151113-ad3454e21f8d.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 5,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+  "sourceHtmlSha256": "2a213df75b2e27310ee06c0340f4e1a8bb0adafac08c91f1de9becdd83fc0f71",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">act</p><h1>Gesetz zu dem Basler Übereinkommen vom 22. März 1989 über die Kontrolle&#10;der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20120625151113; retrieved 2026-12-13T13:03:46.382864+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/basl_bkg/\">Official source</a></dd><dt>Edition</dt><dd>BJNR270320994_20120625151113_ad3454e21f8d</dd><dt>XML build date</dt><dd>20120625151113</dd><dt>Retrieved</dt><dd>2026-12-13T13:03:46.382864+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1994-09-30</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>ad3454e21f8df605fcbd17570fe5ad36399476a24c4732fcfd431aea5c186e63</dd><dt>Retained text SHA-256</dt><dd>1b6e91ad1a428748bc7ed2aad977215b5f6068c11debaf50b0888b31eb05ec8d</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BaslÜbkG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1994-09-30</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1994, 2703</span></div></div><div data-dn=\"kurzue:8\" data-da=\"{}\"><span data-dl=\"4\">Zustimmungsgesetz zum Basler Übereinkommen</span></div><div data-dn=\"langue:9\" data-da=\"{}\"><span data-dl=\"5\">Gesetz zu dem Basler Übereinkommen vom 22. März 1989 über die Kontrolle&#10;der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung</span></div></div><div data-dn=\"textdaten:10\" data-da=\"{}\"><div data-dn=\"text:11\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:12\" data-da=\"{}\"><div data-dn=\"P:13\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"14\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/basl_bkg/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994BJNE000100308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994BJNE000100308&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"8\">BaslÜbkG</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"9\">Eingangsformel</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"10\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"11\">&#10;</span><div data-dn=\"norm:25\" data-da=\"{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994BJNE000200308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994BJNE000200308&quot;}</small><div data-dn=\"metadaten:26\" data-da=\"{}\"><div data-dn=\"jurabk:27\" data-da=\"{}\"><span data-dl=\"12\">BaslÜbkG</span></div><div data-dn=\"enbez:28\" data-da=\"{}\"><span data-dl=\"13\">Art 1</span></div></div><div data-dn=\"textdaten:29\" data-da=\"{}\"><div data-dn=\"text:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:31\" data-da=\"{}\"><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"14\">Dem in New York am 23. Oktober 1989 von der Bundesrepublik Deutschland unterzeichneten Basler Übereinkommen vom 22. März 1989 über die Kontrolle der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung wird zugestimmt. Das Übereinkommen wird nachstehend mit einer amtlichen deutschen Übersetzung veröffentlicht.</span></div></div></div></div></div><span data-dl=\"15\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994BJNE000300308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994BJNE000300308&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"16\">BaslÜbkG</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"17\">Art 2</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"18\">Die Bundesregierung wird ermächtigt, Änderungen des Basler Übereinkommens sowie von Anlagen und Protokollen zu dem Basler Übereinkommen, die sich ausschließlich auf wissenschaftliche, technische oder verwaltungsmäßige Angelegenheiten beziehen, durch Rechtsverordnung mit Zustimmung des Bundesrates in Kraft zu setzen. Sie kann hierbei insbesondere die Form und den Inhalt der für eine Verbringung beizubringenden Unterlagen und die in Ausführung des Übereinkommens bestehenden Informationspflichten der Länder regeln.</span></div></div></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994BJNE000400308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994BJNE000400308&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"20\">BaslÜbkG</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"21\">Art 3</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"22\">(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"23\">(2) Der Tag, an dem das Übereinkommen nach seinem Artikel 25 Abs. 2 für die Bundesrepublik Deutschland in Kraft tritt, ist im Bundesgesetzblatt bekanntzugeben.</span></div></div><span data-dl=\"24\"> </span></div></div></div><span data-dl=\"25\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BaslÜbkG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1994-09-30</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1994, 2703</span></div></div><div data-dn=\"kurzue:8\" data-da=\"{}\"><span data-dl=\"4\">Zustimmungsgesetz zum Basler Übereinkommen</span></div><div data-dn=\"langue:9\" data-da=\"{}\"><span data-dl=\"5\">Gesetz zu dem Basler Übereinkommen vom 22. März 1989 über die Kontrolle&#10;der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung</span></div></div><div data-dn=\"textdaten:10\" data-da=\"{}\"><div data-dn=\"text:11\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:12\" data-da=\"{}\"><div data-dn=\"P:13\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"14\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/basl_bkg/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994BJNE000100308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994BJNE000100308&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"8\">BaslÜbkG</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"9\">Eingangsformel</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"10\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"11\">&#10;</span><div data-dn=\"norm:25\" data-da=\"{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994BJNE000200308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994BJNE000200308&quot;}</small><div data-dn=\"metadaten:26\" data-da=\"{}\"><div data-dn=\"jurabk:27\" data-da=\"{}\"><span data-dl=\"12\">BaslÜbkG</span></div><div data-dn=\"enbez:28\" data-da=\"{}\"><span data-dl=\"13\">Art 1</span></div></div><div data-dn=\"textdaten:29\" data-da=\"{}\"><div data-dn=\"text:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:31\" data-da=\"{}\"><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"14\">Dem in New York am 23. Oktober 1989 von der Bundesrepublik Deutschland unterzeichneten Basler Übereinkommen vom 22. März 1989 über die Kontrolle der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung wird zugestimmt. Das Übereinkommen wird nachstehend mit einer amtlichen deutschen Übersetzung veröffentlicht.</span></div></div></div></div></div><span data-dl=\"15\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994BJNE000300308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994BJNE000300308&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"16\">BaslÜbkG</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"17\">Art 2</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"18\">Die Bundesregierung wird ermächtigt, Änderungen des Basler Übereinkommens sowie von Anlagen und Protokollen zu dem Basler Übereinkommen, die sich ausschließlich auf wissenschaftliche, technische oder verwaltungsmäßige Angelegenheiten beziehen, durch Rechtsverordnung mit Zustimmung des Bundesrates in Kraft zu setzen. Sie kann hierbei insbesondere die Form und den Inhalt der für eine Verbringung beizubringenden Unterlagen und die in Ausführung des Übereinkommens bestehenden Informationspflichten der Länder regeln.</span></div></div></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994BJNE000400308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994BJNE000400308&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"20\">BaslÜbkG</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"21\">Art 3</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"22\">(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"23\">(2) Der Tag, an dem das Übereinkommen nach seinem Artikel 25 Abs. 2 für die Bundesrepublik Deutschland in Kraft tritt, ist im Bundesgesetzblatt bekanntzugeben.</span></div></div><span data-dl=\"24\"> </span></div></div></div><span data-dl=\"25\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BaslÜbkG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1994-09-30</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1994, 2703</span></div></div><div data-dn=\"kurzue:8\" data-da=\"{}\"><span data-dl=\"4\">Zustimmungsgesetz zum Basler Übereinkommen</span></div><div data-dn=\"langue:9\" data-da=\"{}\"><span data-dl=\"5\">Gesetz zu dem Basler Übereinkommen vom 22. März 1989 über die Kontrolle&#10;der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung</span></div></div><div data-dn=\"textdaten:10\" data-da=\"{}\"><div data-dn=\"text:11\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:12\" data-da=\"{}\"><div data-dn=\"P:13\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"14\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/basl_bkg/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994BJNE000100308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994BJNE000100308&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"8\">BaslÜbkG</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"9\">Eingangsformel</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"10\">Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"11\">&#10;</span><div data-dn=\"norm:25\" data-da=\"{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994BJNE000200308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994BJNE000200308&quot;}</small><div data-dn=\"metadaten:26\" data-da=\"{}\"><div data-dn=\"jurabk:27\" data-da=\"{}\"><span data-dl=\"12\">BaslÜbkG</span></div><div data-dn=\"enbez:28\" data-da=\"{}\"><span data-dl=\"13\">Art 1</span></div></div><div data-dn=\"textdaten:29\" data-da=\"{}\"><div data-dn=\"text:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:31\" data-da=\"{}\"><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"14\">Dem in New York am 23. Oktober 1989 von der Bundesrepublik Deutschland unterzeichneten Basler Übereinkommen vom 22. März 1989 über die Kontrolle der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung wird zugestimmt. Das Übereinkommen wird nachstehend mit einer amtlichen deutschen Übersetzung veröffentlicht.</span></div></div></div></div></div><span data-dl=\"15\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994BJNE000300308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994BJNE000300308&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"16\">BaslÜbkG</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"17\">Art 2</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"18\">Die Bundesregierung wird ermächtigt, Änderungen des Basler Übereinkommens sowie von Anlagen und Protokollen zu dem Basler Übereinkommen, die sich ausschließlich auf wissenschaftliche, technische oder verwaltungsmäßige Angelegenheiten beziehen, durch Rechtsverordnung mit Zustimmung des Bundesrates in Kraft zu setzen. Sie kann hierbei insbesondere die Form und den Inhalt der für eine Verbringung beizubringenden Unterlagen und die in Ausführung des Übereinkommens bestehenden Informationspflichten der Länder regeln.</span></div></div></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994BJNE000400308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151113&quot;,&quot;doknr&quot;:&quot;BJNR270320994BJNE000400308&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"20\">BaslÜbkG</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"21\">Art 3</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"22\">(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"23\">(2) Der Tag, an dem das Übereinkommen nach seinem Artikel 25 Abs. 2 für die Bundesrepublik Deutschland in Kraft tritt, ist im Bundesgesetzblatt bekanntzugeben.</span></div></div><span data-dl=\"24\"> </span></div></div></div><span data-dl=\"25\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "BaslÜbkG",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1994-09-30",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl II",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1994, 2703",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Zustimmungsgesetz zum Basler Übereinkommen",
+      "sourceParentNode": "kurzue:8",
+      "sourceParentTag": "kurzue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 5,
+      "text": "Gesetz zu dem Basler Übereinkommen vom 22. März 1989 über die Kontrolle\nder grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung",
+      "sourceParentNode": "langue:9",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 7,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 8,
+      "text": "BaslÜbkG",
+      "sourceParentNode": "jurabk:19",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 9,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:20",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:",
+      "sourceParentNode": "P:24",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 12,
+      "text": "BaslÜbkG",
+      "sourceParentNode": "jurabk:27",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 13,
+      "text": "Art 1",
+      "sourceParentNode": "enbez:28",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "Dem in New York am 23. Oktober 1989 von der Bundesrepublik Deutschland unterzeichneten Basler Übereinkommen vom 22. März 1989 über die Kontrolle der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung wird zugestimmt. Das Übereinkommen wird nachstehend mit einer amtlichen deutschen Übersetzung veröffentlicht.",
+      "sourceParentNode": "P:32",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 16,
+      "text": "BaslÜbkG",
+      "sourceParentNode": "jurabk:35",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 17,
+      "text": "Art 2",
+      "sourceParentNode": "enbez:36",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "Die Bundesregierung wird ermächtigt, Änderungen des Basler Übereinkommens sowie von Anlagen und Protokollen zu dem Basler Übereinkommen, die sich ausschließlich auf wissenschaftliche, technische oder verwaltungsmäßige Angelegenheiten beziehen, durch Rechtsverordnung mit Zustimmung des Bundesrates in Kraft zu setzen. Sie kann hierbei insbesondere die Form und den Inhalt der für eine Verbringung beizubringenden Unterlagen und die in Ausführung des Übereinkommens bestehenden Informationspflichten der Länder regeln.",
+      "sourceParentNode": "P:40",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 20,
+      "text": "BaslÜbkG",
+      "sourceParentNode": "jurabk:43",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 21,
+      "text": "Art 3",
+      "sourceParentNode": "enbez:44",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.",
+      "sourceParentNode": "P:48",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "(2) Der Tag, an dem das Übereinkommen nach seinem Artikel 25 Abs. 2 für die Bundesrepublik Deutschland in Kraft tritt, ist im Bundesgesetzblatt bekanntzugeben.",
+      "sourceParentNode": "P:49",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": " ",
+      "sourceParentNode": "text:46",
+      "sourceParentTag": "text",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 25,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "ad3454e21f8df605fcbd17570fe5ad36399476a24c4732fcfd431aea5c186e63",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-basl-bkg-20120625151113-ad3454e21f8d.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "1c0ba8a025b16dca8ca974e5453c620ba630735f814f15a7a3cb10cd6f306aee",
+    "rawSourceXmlSha256": "ad3454e21f8df605fcbd17570fe5ad36399476a24c4732fcfd431aea5c186e63",
+    "sourceTreeSha256": "6f899f87407baa25b617bb2fccb16fb72d4bb4cafceda4b7dd7775fec434c2e8",
+    "retainedLeafSequenceSha256": "0a3c8b00364eb754091bb06f267c2db747fbbd6e9ccf037f756a7991c404dbb5",
+    "retainedTextSha256": "1b6e91ad1a428748bc7ed2aad977215b5f6068c11debaf50b0888b31eb05ec8d",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch172-private-de-gii-basl-bkg-20120625151113-ad3454e21f8d/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 11
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-basl-bkg-20120625151113-ad3454e21f8d.html",
+    "httpStatus": 200,
+    "entitySha256": "711973ab86d2f4474646ed84022a7f64eb6ebd925f22e70ff26ede681d84bd5e",
+    "originEquivalentSha256": "2a213df75b2e27310ee06c0340f4e1a8bb0adafac08c91f1de9becdd83fc0f71",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T06:42:36.891864+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

@@ -1,0 +1,480 @@
+{
+  "document": {
+    "id": "de-gii-wpostvtr1984g-20120625152453-bb19b77bf0d2",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-03",
+    "documentLanguage": "de",
+    "title": "Gesetz zu den Verträgen vom 27. Juli 1984 des Weltpostvereins",
+    "inventoryTitle": "Gesetz zu den Verträgen vom 27. Juli 1984 des Weltpostvereins",
+    "kind": "act",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR202010986",
+    "sourceSlug": "wpostvtr1984g",
+    "revisionIdentifier": "BJNR202010986_20120625152453_bb19b77bf0d2",
+    "sourcePage": "https://www.gesetze-im-internet.de/wpostvtr1984g/",
+    "sourceData": "https://www.gesetze-im-internet.de/wpostvtr1984g/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "bb19b77bf0d25a621c2c0712384918e4f9f72599f39430362d8ecdcbfbf04cb1",
+    "archiveSha256": "143ef0f019799c8b13d7f984b4519484ac900118fb5d23b2c2f80365339317c8",
+    "retrievedAt": "2026-12-13T22:57:15.189079+00:00",
+    "scopeAsOf": "2026-12-13T22:57:15.189079+00:00",
+    "originalExecutionDate": "1986-01-28",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20120625152453",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625152453; retrieved 2026-12-13T22:57:15.189079+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "bb19b77bf0d25a621c2c0712384918e4f9f72599f39430362d8ecdcbfbf04cb1",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only own officially promulgated governmental law,ordinance,decree,decision/notice and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation. Execution,signature,governmental consent,source XML build/retrieval and commencement are distinct facts;present force not certified. Editorial annotations,external files,referenced private standards,figures,tables,formulas and reviewed compound pre layouts excluded at their source positions.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T22:57:43.157342+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T22:57:43.993160+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/wpostvtr1984g/",
+        "sourceNode": 13,
+        "subtreeSha256": "eace6103734e02c24383d8d27ac0291f2564e63cf128f1eccd9772e8374e9439"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/2/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/wpostvtr1984g/",
+        "sourceNode": 24,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/4/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/wpostvtr1984g/",
+        "sourceNode": 34,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/8/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/wpostvtr1984g/",
+        "sourceNode": 52,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "c864e753b771cb2a298a0ed1455e9c3d4fa36698b4cf47f3ca2c8d3ff8fadd9e",
+    "characters": 1306,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "656fdbfd82a965a35d4648e1c7e7cd16f562ef89b424acaef27382f4abfb20eb",
+      "sourceLeafSequenceSha256": "ac24e46f98c33ef133e9316eddfface0dcc086244d460de23d7970228e6fcfdd",
+      "retainedLeafSequenceSha256": "c71be21913b7b476b5ea736cc454a69e1d6ed448485ded038fc987a857d314be",
+      "sourceTreeSha256": "e3fe925abc3c8d12cc5d0f17e8fe0d0abd499b2d77a45d5e6032bc4d50f69272",
+      "textSha256": "c864e753b771cb2a298a0ed1455e9c3d4fa36698b4cf47f3ca2c8d3ff8fadd9e",
+      "characters": 1306,
+      "sourceLeafCount": 27,
+      "retainedLeafCount": 26,
+      "sourceNodeCount": 53,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 5,
+        "text": 5,
+        "Content": 6,
+        "P": 8,
+        "fussnoten": 4,
+        "enbez": 4
+      }
+    },
+    "localPath": "world-laws/de-gii-wpostvtr1984g-20120625152453-bb19b77bf0d2.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-wpostvtr1984g-20120625152453-bb19b77bf0d2.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 26,
+      "retainedNodes": 47,
+      "outermostOmissions": 4,
+      "sourceLeaves": 27,
+      "sourceNodes": 53
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "wpostvtr1984g",
+      "title": "Gesetz zu den Verträgen vom 27. Juli 1984 des Weltpostvereins",
+      "sourceSha256": "bb19b77bf0d25a621c2c0712384918e4f9f72599f39430362d8ecdcbfbf04cb1",
+      "kind": "act",
+      "method": "Actual own official form/promulgation and source-bound operative issuing/dated consent/approval/publication for each exception.",
+      "evidence": [
+        {
+          "sourceSlug": "wpostvtr1984g",
+          "sourceSha256": "bb19b77bf0d25a621c2c0712384918e4f9f72599f39430362d8ecdcbfbf04cb1",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Gesetz zu den Verträgen vom 27. Juli 1984 des Weltpostvereins",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl II",
+              "citation": "1986, 201"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual own promulgation,not a merely cited parent instrument. Body independently projected;missing or policy-excluded bodies differentiated separately."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl II",
+          "citation": "1986, 201"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only own officially promulgated governmental law,ordinance,decree,decision/notice and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation. Execution,signature,governmental consent,source XML build/retrieval and commencement are distinct facts;present force not certified. Editorial annotations,external files,referenced private standards,figures,tables,formulas and reviewed compound pre layouts excluded at their source positions.",
+      "factualHeadingNotice": null,
+      "partialHistoricalSourceNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1129,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 983,
+    "retainedStatutoryBodySha256": "10f2677e342574599ded972a40398ced25b5bde957c5cd79564b7db4ce19cbf3",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-wpostvtr1984g-20120625152453-bb19b77bf0d2.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "43de64a9e4f6c80ffb1b5b23f28e98bb0af055ee",
+  "sourceHtmlSha256": "c1948afe11d038e1bbcf28ffbcd5ea3491547d339b3a4998026ff3eee71adee8",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">act</p><h1>Gesetz zu den Verträgen vom 27. Juli 1984 des Weltpostvereins</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20120625152453; retrieved 2026-12-13T22:57:15.189079+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/wpostvtr1984g/\">Official source</a></dd><dt>Edition</dt><dd>BJNR202010986_20120625152453_bb19b77bf0d2</dd><dt>XML build date</dt><dd>20120625152453</dd><dt>Retrieved</dt><dd>2026-12-13T22:57:15.189079+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1986-01-28</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>bb19b77bf0d25a621c2c0712384918e4f9f72599f39430362d8ecdcbfbf04cb1</dd><dt>Retained text SHA-256</dt><dd>c864e753b771cb2a298a0ed1455e9c3d4fa36698b4cf47f3ca2c8d3ff8fadd9e</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">WPostVtr1984G</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1986-01-28</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1986, 201</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu den Verträgen vom 27. Juli 1984 des Weltpostvereins</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wpostvtr1984g/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986BJNE000100308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986BJNE000100308&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">WPostVtr1984G</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Art 1</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"24\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wpostvtr1984g/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:25\" data-da=\"{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986BJNE000200308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986BJNE000200308&quot;}</small><div data-dn=\"metadaten:26\" data-da=\"{}\"><div data-dn=\"jurabk:27\" data-da=\"{}\"><span data-dl=\"11\">WPostVtr1984G</span></div><div data-dn=\"enbez:28\" data-da=\"{}\"><span data-dl=\"12\">Art 2</span></div></div><div data-dn=\"textdaten:29\" data-da=\"{}\"><div data-dn=\"text:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:31\" data-da=\"{}\"><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"13\">(1) Die Umrechnung des in den Verträgen des Weltpostvereins genannten Franken in Deutsche Mark wird über das in den Verträgen jeweils mitgenannte Sonderziehungsrecht des internationalen Währungsfonds vorgenommen. Der in Sonderziehungsrechten ausgedrückte Wert der Deutschen Mark wird nach der Berechnungsmethode ermittelt, die der internationale Währungsfonds für seine Operationen und Transaktionen anwendet.</span></div><div data-dn=\"P:33\" data-da=\"{}\"><span data-dl=\"14\">(2) Für die in den Verträgen aufgeführten Gebühren, Wertangabebeträge und Ersatzbeträge wird der in Sonderziehungsrechten ausgedrückte Wert der Deutschen Mark auf der Grundlage der Berechnungsmethode nach Absatz 1 zum 1. Januar jeden Jahres jeweils für ein Jahr im voraus als Durchschnittswert festgesetzt. Der Durchschnittswert wird aus den Tageskursen des Sonderziehungsrechts der zwölf Monate berechnet, die am 30. September vor der jeweiligen Festsetzung enden. Der jeweils festgesetzte Durchschnittswert ist im Bundesanzeiger bekanntzugeben.</span></div></div><span data-dl=\"15\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"34\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wpostvtr1984g/\">Official source</a></aside></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:35\" data-da=\"{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986BJNE000300308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986BJNE000300308&quot;}</small><div data-dn=\"metadaten:36\" data-da=\"{}\"><div data-dn=\"jurabk:37\" data-da=\"{}\"><span data-dl=\"17\">WPostVtr1984G</span></div><div data-dn=\"enbez:38\" data-da=\"{}\"><span data-dl=\"18\">Art 3</span></div></div><div data-dn=\"textdaten:39\" data-da=\"{}\"><div data-dn=\"text:40\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:41\" data-da=\"{}\"><div data-dn=\"P:42\" data-da=\"{}\"><span data-dl=\"19\">Dieses Gesetz gilt auch im Land Berlin, sofern das Land Berlin die Anwendung dieses Gesetzes feststellt.</span></div></div></div></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:43\" data-da=\"{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986BJNE000400308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986BJNE000400308&quot;}</small><div data-dn=\"metadaten:44\" data-da=\"{}\"><div data-dn=\"jurabk:45\" data-da=\"{}\"><span data-dl=\"21\">WPostVtr1984G</span></div><div data-dn=\"enbez:46\" data-da=\"{}\"><span data-dl=\"22\">Art 4</span></div></div><div data-dn=\"textdaten:47\" data-da=\"{}\"><div data-dn=\"text:48\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:49\" data-da=\"{}\"><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"23\">(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:51\" data-da=\"{}\"><span data-dl=\"24\">(2)</span></div></div><span data-dl=\"25\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"52\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wpostvtr1984g/\">Official source</a></aside></div></div><span data-dl=\"26\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">WPostVtr1984G</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1986-01-28</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1986, 201</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu den Verträgen vom 27. Juli 1984 des Weltpostvereins</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wpostvtr1984g/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986BJNE000100308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986BJNE000100308&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">WPostVtr1984G</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Art 1</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"24\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wpostvtr1984g/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:25\" data-da=\"{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986BJNE000200308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986BJNE000200308&quot;}</small><div data-dn=\"metadaten:26\" data-da=\"{}\"><div data-dn=\"jurabk:27\" data-da=\"{}\"><span data-dl=\"11\">WPostVtr1984G</span></div><div data-dn=\"enbez:28\" data-da=\"{}\"><span data-dl=\"12\">Art 2</span></div></div><div data-dn=\"textdaten:29\" data-da=\"{}\"><div data-dn=\"text:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:31\" data-da=\"{}\"><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"13\">(1) Die Umrechnung des in den Verträgen des Weltpostvereins genannten Franken in Deutsche Mark wird über das in den Verträgen jeweils mitgenannte Sonderziehungsrecht des internationalen Währungsfonds vorgenommen. Der in Sonderziehungsrechten ausgedrückte Wert der Deutschen Mark wird nach der Berechnungsmethode ermittelt, die der internationale Währungsfonds für seine Operationen und Transaktionen anwendet.</span></div><div data-dn=\"P:33\" data-da=\"{}\"><span data-dl=\"14\">(2) Für die in den Verträgen aufgeführten Gebühren, Wertangabebeträge und Ersatzbeträge wird der in Sonderziehungsrechten ausgedrückte Wert der Deutschen Mark auf der Grundlage der Berechnungsmethode nach Absatz 1 zum 1. Januar jeden Jahres jeweils für ein Jahr im voraus als Durchschnittswert festgesetzt. Der Durchschnittswert wird aus den Tageskursen des Sonderziehungsrechts der zwölf Monate berechnet, die am 30. September vor der jeweiligen Festsetzung enden. Der jeweils festgesetzte Durchschnittswert ist im Bundesanzeiger bekanntzugeben.</span></div></div><span data-dl=\"15\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"34\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wpostvtr1984g/\">Official source</a></aside></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:35\" data-da=\"{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986BJNE000300308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986BJNE000300308&quot;}</small><div data-dn=\"metadaten:36\" data-da=\"{}\"><div data-dn=\"jurabk:37\" data-da=\"{}\"><span data-dl=\"17\">WPostVtr1984G</span></div><div data-dn=\"enbez:38\" data-da=\"{}\"><span data-dl=\"18\">Art 3</span></div></div><div data-dn=\"textdaten:39\" data-da=\"{}\"><div data-dn=\"text:40\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:41\" data-da=\"{}\"><div data-dn=\"P:42\" data-da=\"{}\"><span data-dl=\"19\">Dieses Gesetz gilt auch im Land Berlin, sofern das Land Berlin die Anwendung dieses Gesetzes feststellt.</span></div></div></div></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:43\" data-da=\"{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986BJNE000400308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986BJNE000400308&quot;}</small><div data-dn=\"metadaten:44\" data-da=\"{}\"><div data-dn=\"jurabk:45\" data-da=\"{}\"><span data-dl=\"21\">WPostVtr1984G</span></div><div data-dn=\"enbez:46\" data-da=\"{}\"><span data-dl=\"22\">Art 4</span></div></div><div data-dn=\"textdaten:47\" data-da=\"{}\"><div data-dn=\"text:48\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:49\" data-da=\"{}\"><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"23\">(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:51\" data-da=\"{}\"><span data-dl=\"24\">(2)</span></div></div><span data-dl=\"25\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"52\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wpostvtr1984g/\">Official source</a></aside></div></div><span data-dl=\"26\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">WPostVtr1984G</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1986-01-28</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1986, 201</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu den Verträgen vom 27. Juli 1984 des Weltpostvereins</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wpostvtr1984g/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986BJNE000100308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986BJNE000100308&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">WPostVtr1984G</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Art 1</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"24\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wpostvtr1984g/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:25\" data-da=\"{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986BJNE000200308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986BJNE000200308&quot;}</small><div data-dn=\"metadaten:26\" data-da=\"{}\"><div data-dn=\"jurabk:27\" data-da=\"{}\"><span data-dl=\"11\">WPostVtr1984G</span></div><div data-dn=\"enbez:28\" data-da=\"{}\"><span data-dl=\"12\">Art 2</span></div></div><div data-dn=\"textdaten:29\" data-da=\"{}\"><div data-dn=\"text:30\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:31\" data-da=\"{}\"><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"13\">(1) Die Umrechnung des in den Verträgen des Weltpostvereins genannten Franken in Deutsche Mark wird über das in den Verträgen jeweils mitgenannte Sonderziehungsrecht des internationalen Währungsfonds vorgenommen. Der in Sonderziehungsrechten ausgedrückte Wert der Deutschen Mark wird nach der Berechnungsmethode ermittelt, die der internationale Währungsfonds für seine Operationen und Transaktionen anwendet.</span></div><div data-dn=\"P:33\" data-da=\"{}\"><span data-dl=\"14\">(2) Für die in den Verträgen aufgeführten Gebühren, Wertangabebeträge und Ersatzbeträge wird der in Sonderziehungsrechten ausgedrückte Wert der Deutschen Mark auf der Grundlage der Berechnungsmethode nach Absatz 1 zum 1. Januar jeden Jahres jeweils für ein Jahr im voraus als Durchschnittswert festgesetzt. Der Durchschnittswert wird aus den Tageskursen des Sonderziehungsrechts der zwölf Monate berechnet, die am 30. September vor der jeweiligen Festsetzung enden. Der jeweils festgesetzte Durchschnittswert ist im Bundesanzeiger bekanntzugeben.</span></div></div><span data-dl=\"15\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"34\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wpostvtr1984g/\">Official source</a></aside></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:35\" data-da=\"{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986BJNE000300308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986BJNE000300308&quot;}</small><div data-dn=\"metadaten:36\" data-da=\"{}\"><div data-dn=\"jurabk:37\" data-da=\"{}\"><span data-dl=\"17\">WPostVtr1984G</span></div><div data-dn=\"enbez:38\" data-da=\"{}\"><span data-dl=\"18\">Art 3</span></div></div><div data-dn=\"textdaten:39\" data-da=\"{}\"><div data-dn=\"text:40\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:41\" data-da=\"{}\"><div data-dn=\"P:42\" data-da=\"{}\"><span data-dl=\"19\">Dieses Gesetz gilt auch im Land Berlin, sofern das Land Berlin die Anwendung dieses Gesetzes feststellt.</span></div></div></div></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:43\" data-da=\"{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986BJNE000400308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152453&quot;,&quot;doknr&quot;:&quot;BJNR202010986BJNE000400308&quot;}</small><div data-dn=\"metadaten:44\" data-da=\"{}\"><div data-dn=\"jurabk:45\" data-da=\"{}\"><span data-dl=\"21\">WPostVtr1984G</span></div><div data-dn=\"enbez:46\" data-da=\"{}\"><span data-dl=\"22\">Art 4</span></div></div><div data-dn=\"textdaten:47\" data-da=\"{}\"><div data-dn=\"text:48\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:49\" data-da=\"{}\"><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"23\">(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:51\" data-da=\"{}\"><span data-dl=\"24\">(2)</span></div></div><span data-dl=\"25\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"52\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/wpostvtr1984g/\">Official source</a></aside></div></div><span data-dl=\"26\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "WPostVtr1984G",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1986-01-28",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl II",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1986, 201",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Gesetz zu den Verträgen vom 27. Juli 1984 des Weltpostvereins",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 7,
+      "text": "WPostVtr1984G",
+      "sourceParentNode": "jurabk:18",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 8,
+      "text": "Art 1",
+      "sourceParentNode": "enbez:19",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "-",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 11,
+      "text": "WPostVtr1984G",
+      "sourceParentNode": "jurabk:27",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 12,
+      "text": "Art 2",
+      "sourceParentNode": "enbez:28",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "(1) Die Umrechnung des in den Verträgen des Weltpostvereins genannten Franken in Deutsche Mark wird über das in den Verträgen jeweils mitgenannte Sonderziehungsrecht des internationalen Währungsfonds vorgenommen. Der in Sonderziehungsrechten ausgedrückte Wert der Deutschen Mark wird nach der Berechnungsmethode ermittelt, die der internationale Währungsfonds für seine Operationen und Transaktionen anwendet.",
+      "sourceParentNode": "P:32",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "(2) Für die in den Verträgen aufgeführten Gebühren, Wertangabebeträge und Ersatzbeträge wird der in Sonderziehungsrechten ausgedrückte Wert der Deutschen Mark auf der Grundlage der Berechnungsmethode nach Absatz 1 zum 1. Januar jeden Jahres jeweils für ein Jahr im voraus als Durchschnittswert festgesetzt. Der Durchschnittswert wird aus den Tageskursen des Sonderziehungsrechts der zwölf Monate berechnet, die am 30. September vor der jeweiligen Festsetzung enden. Der jeweils festgesetzte Durchschnittswert ist im Bundesanzeiger bekanntzugeben.",
+      "sourceParentNode": "P:33",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": " ",
+      "sourceParentNode": "text:30",
+      "sourceParentTag": "text",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 16,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 17,
+      "text": "WPostVtr1984G",
+      "sourceParentNode": "jurabk:37",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 18,
+      "text": "Art 3",
+      "sourceParentNode": "enbez:38",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "Dieses Gesetz gilt auch im Land Berlin, sofern das Land Berlin die Anwendung dieses Gesetzes feststellt.",
+      "sourceParentNode": "P:42",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 21,
+      "text": "WPostVtr1984G",
+      "sourceParentNode": "jurabk:45",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 22,
+      "text": "Art 4",
+      "sourceParentNode": "enbez:46",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.",
+      "sourceParentNode": "P:50",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "(2)",
+      "sourceParentNode": "P:51",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": " ",
+      "sourceParentNode": "text:48",
+      "sourceParentTag": "text",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 26,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "bb19b77bf0d25a621c2c0712384918e4f9f72599f39430362d8ecdcbfbf04cb1",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated governmental law,ordinance,decree,decision/notice and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation. Execution,signature,governmental consent,source XML build/retrieval and commencement are distinct facts;present force not certified. Editorial annotations,external files,referenced private standards,figures,tables,formulas and reviewed compound pre layouts excluded at their source positions.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T22:57:43.157342+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T22:57:43.993160+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-wpostvtr1984g-20120625152453-bb19b77bf0d2.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "656fdbfd82a965a35d4648e1c7e7cd16f562ef89b424acaef27382f4abfb20eb",
+    "rawSourceXmlSha256": "bb19b77bf0d25a621c2c0712384918e4f9f72599f39430362d8ecdcbfbf04cb1",
+    "sourceTreeSha256": "e3fe925abc3c8d12cc5d0f17e8fe0d0abd499b2d77a45d5e6032bc4d50f69272",
+    "retainedLeafSequenceSha256": "c71be21913b7b476b5ea736cc454a69e1d6ed448485ded038fc987a857d314be",
+    "retainedTextSha256": "c864e753b771cb2a298a0ed1455e9c3d4fa36698b4cf47f3ca2c8d3ff8fadd9e",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch171-private-de-gii-wpostvtr1984g-20120625152453-bb19b77bf0d2/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 11
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-wpostvtr1984g-20120625152453-bb19b77bf0d2.html",
+    "httpStatus": 200,
+    "entitySha256": "507d269aa6bb350d3ef1704a88d650b46ac83b3bf02584c1052c3d3f1c3374df",
+    "originEquivalentSha256": "c1948afe11d038e1bbcf28ffbcd5ea3491547d339b3a4998026ff3eee71adee8",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T05:18:35.745406+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

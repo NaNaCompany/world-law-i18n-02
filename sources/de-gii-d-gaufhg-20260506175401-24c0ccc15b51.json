@@ -1,0 +1,509 @@
+{
+  "document": {
+    "id": "de-gii-d-gaufhg-20260506175401-24c0ccc15b51",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Gesetz zur Aufhebung des Diskontsatz-Überleitungs-Gesetzes",
+    "inventoryTitle": "Gesetz zur Aufhebung des Diskontsatz-Überleitungs-Gesetzes",
+    "kind": "act",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR122000002",
+    "sourceSlug": "d_gaufhg",
+    "revisionIdentifier": "BJNR122000002_20260506175401_24c0ccc15b51",
+    "sourcePage": "https://www.gesetze-im-internet.de/d_gaufhg/",
+    "sourceData": "https://www.gesetze-im-internet.de/d_gaufhg/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "24c0ccc15b5129d4376dbe99e9b39769c13baba9ae1afc89a8c45e1606781b43",
+    "archiveSha256": "959808f57d0f01cbf9f8f87d53dd2cf81df4290ce3d8a3dffd6f60e15865f7db",
+    "retrievedAt": "2026-12-13T14:25:08.078117+00:00",
+    "scopeAsOf": "2026-12-13T14:25:08.078117+00:00",
+    "originalExecutionDate": "2002-03-26",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175401",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175401; retrieved 2026-12-13T14:25:08.078117+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "24c0ccc15b5129d4376dbe99e9b39769c13baba9ae1afc89a8c45e1606781b43",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1); editorial notes, media, external files and private referenced standards excluded. The non-authentic portal snapshot does not certify present force or authenticity of a promulgated original.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T15:17:48.004780+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T15:17:48.857441+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/einigvtrvbg/BJNR212390990.html",
+          "sha256": "e4d182a76060df855fb456bce2e4c6af12a42ab1bef9f07aca51b17ae4ac8f94",
+          "retrievedAt": "2026-12-13T15:17:50.275675+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/festlsockelprok/----.html",
+          "sha256": "de96cbf02b0529497358dee26c8df7e8e6cdc04bcbea30e970a163198ee4dd63",
+          "retrievedAt": "2026-12-13T15:20:32.832175+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-version-note",
+        "position": "/dokumente/children/0/children/0/children/4",
+        "scope": "Entire official standangabe subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: standangabe omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/d_gaufhg/",
+        "sourceNode": 9,
+        "subtreeSha256": "15f62f50c53eb17376a80b64238a01bc8c742108df886595f7522a8345e3cc75"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/d_gaufhg/",
+        "sourceNode": 16,
+        "subtreeSha256": "e08a1ff500bf066c452d8bd6c6bd739a25684a18047a90c4a36c54522dd2e8c3"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/2/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/d_gaufhg/",
+        "sourceNode": 31,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/4/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/d_gaufhg/",
+        "sourceNode": 58,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "662dc66fb96f251d0f4e4305cf5fde60aa1dacca0b2bab1f381ba3d258c1ea87",
+    "characters": 1262,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "22307c88f9ace950db9339846e689862f6ca42949e27960c9d65064ac861c2c9",
+      "sourceLeafSequenceSha256": "6aa46145796c64492902cdc413c476c735b50b97435702b8978bc55b743c6345",
+      "retainedLeafSequenceSha256": "0d523180a1a8dd1c4464f4b2b620ac66f93843954588de516bd87799d7c225e3",
+      "sourceTreeSha256": "cc54cd4d10b23237e1501ea0137a667886fed4a26467b4057fa650a94db9d7da",
+      "textSha256": "662dc66fb96f251d0f4e4305cf5fde60aa1dacca0b2bab1f381ba3d258c1ea87",
+      "characters": 1262,
+      "sourceLeafCount": 31,
+      "retainedLeafCount": 26,
+      "sourceNodeCount": 59,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 3,
+        "metadaten": 3,
+        "jurabk": 3,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "standangabe": 1,
+        "standtyp": 1,
+        "standkommentar": 1,
+        "textdaten": 3,
+        "text": 3,
+        "Content": 4,
+        "P": 5,
+        "fussnoten": 3,
+        "BR": 3,
+        "pre": 1,
+        "enbez": 2,
+        "titel": 1,
+        "DL": 1,
+        "DT": 5,
+        "DD": 5,
+        "LA": 5
+      }
+    },
+    "localPath": "world-laws/de-gii-d-gaufhg-20260506175401-24c0ccc15b51.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-d-gaufhg-20260506175401-24c0ccc15b51.html",
+    "editionIntent": "new-law",
+    "norms": 3,
+    "projection": {
+      "retainedLeaves": 26,
+      "retainedNodes": 47,
+      "outermostOmissions": 4,
+      "sourceLeaves": 31,
+      "sourceNodes": 59
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "d_gaufhg",
+      "title": "Gesetz zur Aufhebung des Diskontsatz-Überleitungs-Gesetzes",
+      "sourceSha256": "24c0ccc15b5129d4376dbe99e9b39769c13baba9ae1afc89a8c45e1606781b43",
+      "kind": "act",
+      "method": "Actual official title, promulgation and source-bound operative/adopting evidence; not an API type enumeration.",
+      "evidence": [
+        {
+          "sourceSlug": "d_gaufhg",
+          "sourceSha256": "24c0ccc15b5129d4376dbe99e9b39769c13baba9ae1afc89a8c45e1606781b43",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Gesetz zur Aufhebung des Diskontsatz-Überleitungs-Gesetzes",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "2002, 1219, 1220"
+            }
+          ],
+          "scope": "Own official title and promulgation citation, not a legal-form word occurring only in a cited instrument. Normative source body independently projected."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "2002, 1219, 1220"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1); editorial notes, media, external files and private referenced standards excluded. The non-authentic portal snapshot does not certify present force or authenticity of a promulgated original.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1113,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 979,
+    "retainedStatutoryBodySha256": "ea581e18076753a06d43babc6064d4c438707920f8a44af5051c0dd07a2c7896",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-d-gaufhg-20260506175401-24c0ccc15b51.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "faf96211d2b03d11e633f31cb628fa3a5b34d9c7",
+  "sourceHtmlSha256": "76edecbfa00d69fc9ccfe2c8f9e81035749502cda6dc9ab960c982c253f77b83",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">act</p><h1>Gesetz zur Aufhebung des Diskontsatz-Überleitungs-Gesetzes</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175401; retrieved 2026-12-13T14:25:08.078117+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/d_gaufhg/\">Official source</a></dd><dt>Edition</dt><dd>BJNR122000002_20260506175401_24c0ccc15b51</dd><dt>XML build date</dt><dd>20260506175401</dd><dt>Retrieved</dt><dd>2026-12-13T14:25:08.078117+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2002-03-26</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>24c0ccc15b5129d4376dbe99e9b39769c13baba9ae1afc89a8c45e1606781b43</dd><dt>Retained text SHA-256</dt><dd>662dc66fb96f251d0f4e4305cf5fde60aa1dacca0b2bab1f381ba3d258c1ea87</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175401&quot;,&quot;doknr&quot;:&quot;BJNR122000002&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175401&quot;,&quot;doknr&quot;:&quot;BJNR122000002&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175401&quot;,&quot;doknr&quot;:&quot;BJNR122000002&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175401&quot;,&quot;doknr&quot;:&quot;BJNR122000002&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">DÜGAufhG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2002-03-26</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2002, 1219, 1220</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zur Aufhebung des Diskontsatz-Überleitungs-Gesetzes</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/d_gaufhg/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><div data-dn=\"text:13\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:14\" data-da=\"{}\"><div data-dn=\"P:15\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"16\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/d_gaufhg/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:23\" data-da=\"{&quot;builddate&quot;:&quot;20260506175401&quot;,&quot;doknr&quot;:&quot;BJNR122000002BJNE000100305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175401&quot;,&quot;doknr&quot;:&quot;BJNR122000002BJNE000100305&quot;}</small><div data-dn=\"metadaten:24\" data-da=\"{}\"><div data-dn=\"jurabk:25\" data-da=\"{}\"><span data-dl=\"11\">DÜGAufhG</span></div><div data-dn=\"enbez:26\" data-da=\"{}\"><span data-dl=\"12\">§ 1</span></div></div><div data-dn=\"textdaten:27\" data-da=\"{}\"><div data-dn=\"text:28\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:29\" data-da=\"{}\"><div data-dn=\"P:30\" data-da=\"{}\"><span data-dl=\"13\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"31\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/d_gaufhg/\">Official source</a></aside></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:32\" data-da=\"{&quot;builddate&quot;:&quot;20260506175401&quot;,&quot;doknr&quot;:&quot;BJNR122000002BJNE000201118&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175401&quot;,&quot;doknr&quot;:&quot;BJNR122000002BJNE000201118&quot;}</small><div data-dn=\"metadaten:33\" data-da=\"{}\"><div data-dn=\"jurabk:34\" data-da=\"{}\"><span data-dl=\"15\">DÜGAufhG</span></div><div data-dn=\"enbez:35\" data-da=\"{}\"><span data-dl=\"16\">§ 2</span></div><div data-dn=\"titel:36\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"17\">Einführung neuer Zinssätze</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"18\">(1) Es werden ersetzt: </span><div data-dn=\"DL:41\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:42\" data-da=\"{}\"><span data-dl=\"19\">1.</span></div><div data-dn=\"DD:43\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:44\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"20\">der &quot;Diskontsatz der Deutschen Bundesbank&quot; oder der &quot;Diskontsatz der Bank deutscher Länder&quot; jeweils durch den &quot;Basiszinssatz nach § 247 des Bürgerlichen Gesetzbuchs&quot;,</span></div></div><div data-dn=\"DT:45\" data-da=\"{}\"><span data-dl=\"21\">2.</span></div><div data-dn=\"DD:46\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:47\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"22\">der &quot;Basiszinssatz&quot; durch den &quot;Basiszinssatz nach § 247 des Bürgerlichen Gesetzbuchs&quot;,</span></div></div><div data-dn=\"DT:48\" data-da=\"{}\"><span data-dl=\"23\">3.</span></div><div data-dn=\"DD:49\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:50\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"24\">die &quot;Frankfurt Interbank Offered Rate für die Geldbeschaffung von ersten Adressen auf dem deutschen Markt (FIBOR)&quot; durch die &quot;EURO Interbank Offered Rate-Sätze für die Beschaffung von Sechsmonatsgeld von ersten Adressen in den Teilnehmerstaaten der Europäischen Währungsunion&quot;,</span></div></div><div data-dn=\"DT:51\" data-da=\"{}\"><span data-dl=\"25\">4.</span></div><div data-dn=\"DD:52\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:53\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"26\">der &quot;Lombardsatz der Deutschen Bundesbank&quot; durch den &quot;Zinssatz der Spitzenrefinanzierungsfazilität der Europäischen Zentralbank (SFR-Zinssatz)&quot;,</span></div></div><div data-dn=\"DT:54\" data-da=\"{}\"><span data-dl=\"27\">5.</span></div><div data-dn=\"DD:55\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:56\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"28\">der &quot;Zinssatz für Kassenkredite des Bundes&quot; durch den um 1,5 Prozentpunkte erhöhten Basiszinssatz nach § 247 des Bürgerlichen Gesetzbuchs.</span></div></div></div></div><div data-dn=\"P:57\" data-da=\"{}\"><span data-dl=\"29\">(2) Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates in Gesetzen und Rechtsverordnungen des Bundes die Bezeichnung von Bezugsgrößen und Zinssätzen nach Maßgabe des Absatzes 1 anzupassen.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"58\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/d_gaufhg/\">Official source</a></aside></div></div><span data-dl=\"30\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175401&quot;,&quot;doknr&quot;:&quot;BJNR122000002&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175401&quot;,&quot;doknr&quot;:&quot;BJNR122000002&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175401&quot;,&quot;doknr&quot;:&quot;BJNR122000002&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175401&quot;,&quot;doknr&quot;:&quot;BJNR122000002&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">DÜGAufhG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2002-03-26</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2002, 1219, 1220</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zur Aufhebung des Diskontsatz-Überleitungs-Gesetzes</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/d_gaufhg/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><div data-dn=\"text:13\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:14\" data-da=\"{}\"><div data-dn=\"P:15\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"16\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/d_gaufhg/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:23\" data-da=\"{&quot;builddate&quot;:&quot;20260506175401&quot;,&quot;doknr&quot;:&quot;BJNR122000002BJNE000100305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175401&quot;,&quot;doknr&quot;:&quot;BJNR122000002BJNE000100305&quot;}</small><div data-dn=\"metadaten:24\" data-da=\"{}\"><div data-dn=\"jurabk:25\" data-da=\"{}\"><span data-dl=\"11\">DÜGAufhG</span></div><div data-dn=\"enbez:26\" data-da=\"{}\"><span data-dl=\"12\">§ 1</span></div></div><div data-dn=\"textdaten:27\" data-da=\"{}\"><div data-dn=\"text:28\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:29\" data-da=\"{}\"><div data-dn=\"P:30\" data-da=\"{}\"><span data-dl=\"13\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"31\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/d_gaufhg/\">Official source</a></aside></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:32\" data-da=\"{&quot;builddate&quot;:&quot;20260506175401&quot;,&quot;doknr&quot;:&quot;BJNR122000002BJNE000201118&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175401&quot;,&quot;doknr&quot;:&quot;BJNR122000002BJNE000201118&quot;}</small><div data-dn=\"metadaten:33\" data-da=\"{}\"><div data-dn=\"jurabk:34\" data-da=\"{}\"><span data-dl=\"15\">DÜGAufhG</span></div><div data-dn=\"enbez:35\" data-da=\"{}\"><span data-dl=\"16\">§ 2</span></div><div data-dn=\"titel:36\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"17\">Einführung neuer Zinssätze</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"18\">(1) Es werden ersetzt: </span><div data-dn=\"DL:41\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:42\" data-da=\"{}\"><span data-dl=\"19\">1.</span></div><div data-dn=\"DD:43\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:44\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"20\">der &quot;Diskontsatz der Deutschen Bundesbank&quot; oder der &quot;Diskontsatz der Bank deutscher Länder&quot; jeweils durch den &quot;Basiszinssatz nach § 247 des Bürgerlichen Gesetzbuchs&quot;,</span></div></div><div data-dn=\"DT:45\" data-da=\"{}\"><span data-dl=\"21\">2.</span></div><div data-dn=\"DD:46\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:47\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"22\">der &quot;Basiszinssatz&quot; durch den &quot;Basiszinssatz nach § 247 des Bürgerlichen Gesetzbuchs&quot;,</span></div></div><div data-dn=\"DT:48\" data-da=\"{}\"><span data-dl=\"23\">3.</span></div><div data-dn=\"DD:49\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:50\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"24\">die &quot;Frankfurt Interbank Offered Rate für die Geldbeschaffung von ersten Adressen auf dem deutschen Markt (FIBOR)&quot; durch die &quot;EURO Interbank Offered Rate-Sätze für die Beschaffung von Sechsmonatsgeld von ersten Adressen in den Teilnehmerstaaten der Europäischen Währungsunion&quot;,</span></div></div><div data-dn=\"DT:51\" data-da=\"{}\"><span data-dl=\"25\">4.</span></div><div data-dn=\"DD:52\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:53\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"26\">der &quot;Lombardsatz der Deutschen Bundesbank&quot; durch den &quot;Zinssatz der Spitzenrefinanzierungsfazilität der Europäischen Zentralbank (SFR-Zinssatz)&quot;,</span></div></div><div data-dn=\"DT:54\" data-da=\"{}\"><span data-dl=\"27\">5.</span></div><div data-dn=\"DD:55\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:56\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"28\">der &quot;Zinssatz für Kassenkredite des Bundes&quot; durch den um 1,5 Prozentpunkte erhöhten Basiszinssatz nach § 247 des Bürgerlichen Gesetzbuchs.</span></div></div></div></div><div data-dn=\"P:57\" data-da=\"{}\"><span data-dl=\"29\">(2) Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates in Gesetzen und Rechtsverordnungen des Bundes die Bezeichnung von Bezugsgrößen und Zinssätzen nach Maßgabe des Absatzes 1 anzupassen.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"58\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/d_gaufhg/\">Official source</a></aside></div></div><span data-dl=\"30\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175401&quot;,&quot;doknr&quot;:&quot;BJNR122000002&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175401&quot;,&quot;doknr&quot;:&quot;BJNR122000002&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175401&quot;,&quot;doknr&quot;:&quot;BJNR122000002&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175401&quot;,&quot;doknr&quot;:&quot;BJNR122000002&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">DÜGAufhG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2002-03-26</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2002, 1219, 1220</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zur Aufhebung des Diskontsatz-Überleitungs-Gesetzes</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/d_gaufhg/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><div data-dn=\"text:13\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:14\" data-da=\"{}\"><div data-dn=\"P:15\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"16\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/d_gaufhg/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:23\" data-da=\"{&quot;builddate&quot;:&quot;20260506175401&quot;,&quot;doknr&quot;:&quot;BJNR122000002BJNE000100305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175401&quot;,&quot;doknr&quot;:&quot;BJNR122000002BJNE000100305&quot;}</small><div data-dn=\"metadaten:24\" data-da=\"{}\"><div data-dn=\"jurabk:25\" data-da=\"{}\"><span data-dl=\"11\">DÜGAufhG</span></div><div data-dn=\"enbez:26\" data-da=\"{}\"><span data-dl=\"12\">§ 1</span></div></div><div data-dn=\"textdaten:27\" data-da=\"{}\"><div data-dn=\"text:28\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:29\" data-da=\"{}\"><div data-dn=\"P:30\" data-da=\"{}\"><span data-dl=\"13\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"31\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/d_gaufhg/\">Official source</a></aside></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:32\" data-da=\"{&quot;builddate&quot;:&quot;20260506175401&quot;,&quot;doknr&quot;:&quot;BJNR122000002BJNE000201118&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175401&quot;,&quot;doknr&quot;:&quot;BJNR122000002BJNE000201118&quot;}</small><div data-dn=\"metadaten:33\" data-da=\"{}\"><div data-dn=\"jurabk:34\" data-da=\"{}\"><span data-dl=\"15\">DÜGAufhG</span></div><div data-dn=\"enbez:35\" data-da=\"{}\"><span data-dl=\"16\">§ 2</span></div><div data-dn=\"titel:36\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"17\">Einführung neuer Zinssätze</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"18\">(1) Es werden ersetzt: </span><div data-dn=\"DL:41\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:42\" data-da=\"{}\"><span data-dl=\"19\">1.</span></div><div data-dn=\"DD:43\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:44\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"20\">der &quot;Diskontsatz der Deutschen Bundesbank&quot; oder der &quot;Diskontsatz der Bank deutscher Länder&quot; jeweils durch den &quot;Basiszinssatz nach § 247 des Bürgerlichen Gesetzbuchs&quot;,</span></div></div><div data-dn=\"DT:45\" data-da=\"{}\"><span data-dl=\"21\">2.</span></div><div data-dn=\"DD:46\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:47\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"22\">der &quot;Basiszinssatz&quot; durch den &quot;Basiszinssatz nach § 247 des Bürgerlichen Gesetzbuchs&quot;,</span></div></div><div data-dn=\"DT:48\" data-da=\"{}\"><span data-dl=\"23\">3.</span></div><div data-dn=\"DD:49\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:50\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"24\">die &quot;Frankfurt Interbank Offered Rate für die Geldbeschaffung von ersten Adressen auf dem deutschen Markt (FIBOR)&quot; durch die &quot;EURO Interbank Offered Rate-Sätze für die Beschaffung von Sechsmonatsgeld von ersten Adressen in den Teilnehmerstaaten der Europäischen Währungsunion&quot;,</span></div></div><div data-dn=\"DT:51\" data-da=\"{}\"><span data-dl=\"25\">4.</span></div><div data-dn=\"DD:52\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:53\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"26\">der &quot;Lombardsatz der Deutschen Bundesbank&quot; durch den &quot;Zinssatz der Spitzenrefinanzierungsfazilität der Europäischen Zentralbank (SFR-Zinssatz)&quot;,</span></div></div><div data-dn=\"DT:54\" data-da=\"{}\"><span data-dl=\"27\">5.</span></div><div data-dn=\"DD:55\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:56\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"28\">der &quot;Zinssatz für Kassenkredite des Bundes&quot; durch den um 1,5 Prozentpunkte erhöhten Basiszinssatz nach § 247 des Bürgerlichen Gesetzbuchs.</span></div></div></div></div><div data-dn=\"P:57\" data-da=\"{}\"><span data-dl=\"29\">(2) Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates in Gesetzen und Rechtsverordnungen des Bundes die Bezeichnung von Bezugsgrößen und Zinssätzen nach Maßgabe des Absatzes 1 anzupassen.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"58\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/d_gaufhg/\">Official source</a></aside></div></div><span data-dl=\"30\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "DÜGAufhG",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "2002-03-26",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "2002, 1219, 1220",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Gesetz zur Aufhebung des Diskontsatz-Überleitungs-Gesetzes",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 11,
+      "text": "DÜGAufhG",
+      "sourceParentNode": "jurabk:25",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 12,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:26",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "-",
+      "sourceParentNode": "P:30",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 15,
+      "text": "DÜGAufhG",
+      "sourceParentNode": "jurabk:34",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 16,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:35",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "Einführung neuer Zinssätze",
+      "sourceParentNode": "titel:36",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "(1) Es werden ersetzt: ",
+      "sourceParentNode": "P:40",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "1.",
+      "sourceParentNode": "DT:42",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "der \"Diskontsatz der Deutschen Bundesbank\" oder der \"Diskontsatz der Bank deutscher Länder\" jeweils durch den \"Basiszinssatz nach § 247 des Bürgerlichen Gesetzbuchs\",",
+      "sourceParentNode": "LA:44",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "2.",
+      "sourceParentNode": "DT:45",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "der \"Basiszinssatz\" durch den \"Basiszinssatz nach § 247 des Bürgerlichen Gesetzbuchs\",",
+      "sourceParentNode": "LA:47",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "3.",
+      "sourceParentNode": "DT:48",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "die \"Frankfurt Interbank Offered Rate für die Geldbeschaffung von ersten Adressen auf dem deutschen Markt (FIBOR)\" durch die \"EURO Interbank Offered Rate-Sätze für die Beschaffung von Sechsmonatsgeld von ersten Adressen in den Teilnehmerstaaten der Europäischen Währungsunion\",",
+      "sourceParentNode": "LA:50",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "4.",
+      "sourceParentNode": "DT:51",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "der \"Lombardsatz der Deutschen Bundesbank\" durch den \"Zinssatz der Spitzenrefinanzierungsfazilität der Europäischen Zentralbank (SFR-Zinssatz)\",",
+      "sourceParentNode": "LA:53",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "5.",
+      "sourceParentNode": "DT:54",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 28,
+      "text": "der \"Zinssatz für Kassenkredite des Bundes\" durch den um 1,5 Prozentpunkte erhöhten Basiszinssatz nach § 247 des Bürgerlichen Gesetzbuchs.",
+      "sourceParentNode": "LA:56",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 29,
+      "text": "(2) Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates in Gesetzen und Rechtsverordnungen des Bundes die Bezeichnung von Bezugsgrößen und Zinssätzen nach Maßgabe des Absatzes 1 anzupassen.",
+      "sourceParentNode": "P:57",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 30,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "24c0ccc15b5129d4376dbe99e9b39769c13baba9ae1afc89a8c45e1606781b43",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1); editorial notes, media, external files and private referenced standards excluded. The non-authentic portal snapshot does not certify present force or authenticity of a promulgated original.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T15:17:48.004780+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T15:17:48.857441+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/einigvtrvbg/BJNR212390990.html",
+        "sha256": "e4d182a76060df855fb456bce2e4c6af12a42ab1bef9f07aca51b17ae4ac8f94",
+        "retrievedAt": "2026-12-13T15:17:50.275675+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/festlsockelprok/----.html",
+        "sha256": "de96cbf02b0529497358dee26c8df7e8e6cdc04bcbea30e970a163198ee4dd63",
+        "retrievedAt": "2026-12-13T15:20:32.832175+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-d-gaufhg-20260506175401-24c0ccc15b51.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "22307c88f9ace950db9339846e689862f6ca42949e27960c9d65064ac861c2c9",
+    "rawSourceXmlSha256": "24c0ccc15b5129d4376dbe99e9b39769c13baba9ae1afc89a8c45e1606781b43",
+    "sourceTreeSha256": "cc54cd4d10b23237e1501ea0137a667886fed4a26467b4057fa650a94db9d7da",
+    "retainedLeafSequenceSha256": "0d523180a1a8dd1c4464f4b2b620ac66f93843954588de516bd87799d7c225e3",
+    "retainedTextSha256": "662dc66fb96f251d0f4e4305cf5fde60aa1dacca0b2bab1f381ba3d258c1ea87",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch171-private-de-gii-d-gaufhg-20260506175401-24c0ccc15b51/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 17
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-d-gaufhg-20260506175401-24c0ccc15b51.html",
+    "httpStatus": 200,
+    "entitySha256": "0e8aa6a1cad883d811d34fe00ea89a8060eec23530e96847412a9c5e2b406236",
+    "originEquivalentSha256": "76edecbfa00d69fc9ccfe2c8f9e81035749502cda6dc9ab960c982c253f77b83",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T05:18:30.028265+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

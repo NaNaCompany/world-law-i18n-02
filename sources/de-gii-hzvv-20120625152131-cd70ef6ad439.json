@@ -1,0 +1,453 @@
+{
+  "document": {
+    "id": "de-gii-hzvv-20120625152131-cd70ef6ad439",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-02",
+    "documentLanguage": "de",
+    "title": "Verordnung über die Versicherung von Arbeitnehmern in der\nhüttenknappschaftlichen Zusatzversicherung",
+    "inventoryTitle": "Verordnung über die Versicherung von Arbeitnehmern in der hüttenknappschaftlichen Zusatzversicherung",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR015710975",
+    "sourceSlug": "hzvv",
+    "revisionIdentifier": "BJNR015710975_20120625152131_cd70ef6ad439",
+    "sourcePage": "https://www.gesetze-im-internet.de/hzvv/",
+    "sourceData": "https://www.gesetze-im-internet.de/hzvv/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "cd70ef6ad439f7444a2a9a7e1cd9aee5ef80a740be2994ee679b1dccaeee8b10",
+    "archiveSha256": "73681aa93522a1f698c3166bf210cfaf36537d8ac5b9d7a00b8344707904eaee",
+    "retrievedAt": "2026-12-13T16:36:55.830142+00:00",
+    "scopeAsOf": "2026-12-13T16:36:55.830142+00:00",
+    "originalExecutionDate": "1975-06-25",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20120625152131",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625152131; retrieved 2026-12-13T16:36:55.830142+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "cd70ef6ad439f7444a2a9a7e1cd9aee5ef80a740be2994ee679b1dccaeee8b10",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; source execution/build/retrieval facts do not certify present legal force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T16:51:17.679925+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T16:51:18.532935+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/hzvv/",
+        "sourceNode": 13,
+        "subtreeSha256": "33ffc3d4ae34f7968489c1f302636d1bd3882ca9826b8a6270e724ff9528a8ff"
+      }
+    ],
+    "textSha256": "a8627d3f984d8dc496be0e580240d5c9d5a7270445d361c3d401ade925bd3173",
+    "characters": 1305,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "e53a18bf23dca3c4b5b67b9cdf2a98627058585530f2aa41f1c66ae573eb82e1",
+      "sourceLeafSequenceSha256": "e5e4ae1eb8b9f35afb3c08eb84f64559259dd11fa0424d4084ce8ae2b1af613b",
+      "retainedLeafSequenceSha256": "6b5007bf2b7ebf7b347e56ddb204549c5010a5a03a01327d270a6a8c45f88fac",
+      "sourceTreeSha256": "85d2cec7e575f279e9eb925bd6ca4ad54210b569b7a488bfb7cf8a7050278e2a",
+      "textSha256": "a8627d3f984d8dc496be0e580240d5c9d5a7270445d361c3d401ade925bd3173",
+      "characters": 1305,
+      "sourceLeafCount": 27,
+      "retainedLeafCount": 26,
+      "sourceNodeCount": 57,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 6,
+        "metadaten": 6,
+        "jurabk": 6,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 6,
+        "text": 6,
+        "Content": 7,
+        "P": 7,
+        "fussnoten": 1,
+        "enbez": 5,
+        "SP": 1
+      }
+    },
+    "localPath": "world-laws/de-gii-hzvv-20120625152131-cd70ef6ad439.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-hzvv-20120625152131-cd70ef6ad439.html",
+    "editionIntent": "new-law",
+    "norms": 6,
+    "projection": {
+      "retainedLeaves": 26,
+      "retainedNodes": 54,
+      "outermostOmissions": 1,
+      "sourceLeaves": 27,
+      "sourceNodes": 57
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "hzvv",
+      "title": "Verordnung über die Versicherung von Arbeitnehmern in der\nhüttenknappschaftlichen Zusatzversicherung",
+      "sourceSha256": "cd70ef6ad439f7444a2a9a7e1cd9aee5ef80a740be2994ee679b1dccaeee8b10",
+      "kind": "ordinance",
+      "method": "Reviewed own official form/promulgation, operative legal self-identification and actual parliamentary assent/publication where needed. No inference of present legal force.",
+      "evidence": [
+        {
+          "sourceSlug": "hzvv",
+          "sourceSha256": "cd70ef6ad439f7444a2a9a7e1cd9aee5ef80a740be2994ee679b1dccaeee8b10",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Verordnung über die Versicherung von Arbeitnehmern in der\nhüttenknappschaftlichen Zusatzversicherung",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "1975, 1571"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual official publication reviewed. A merely cited instrument does not establish the own legal form. All retained body leaves are independently projected."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "1975, 1571"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; source execution/build/retrieval facts do not certify present legal force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1114,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 967,
+    "retainedStatutoryBodySha256": "52d509685b58d8c21b78876c19295d635edf730a58e10026310c116bc2a31eb3",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-hzvv-20120625152131-cd70ef6ad439.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "a22354d4d4dee206ec5ae4cb7592da95f920f6d3",
+  "sourceHtmlSha256": "094f5d8fe7c1cfb1b57c3745a29973baca2f5b7260a2b3413b5a1e7ea506bc12",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung über die Versicherung von Arbeitnehmern in der&#10;hüttenknappschaftlichen Zusatzversicherung</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20120625152131; retrieved 2026-12-13T16:36:55.830142+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/hzvv/\">Official source</a></dd><dt>Edition</dt><dd>BJNR015710975_20120625152131_cd70ef6ad439</dd><dt>XML build date</dt><dd>20120625152131</dd><dt>Retrieved</dt><dd>2026-12-13T16:36:55.830142+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1975-06-25</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>cd70ef6ad439f7444a2a9a7e1cd9aee5ef80a740be2994ee679b1dccaeee8b10</dd><dt>Retained text SHA-256</dt><dd>a8627d3f984d8dc496be0e580240d5c9d5a7270445d361c3d401ade925bd3173</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">HZvV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1975-06-25</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1975, 1571</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung über die Versicherung von Arbeitnehmern in der&#10;hüttenknappschaftlichen Zusatzversicherung</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/hzvv/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000100326&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000100326&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">HZvV</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des § 1 Abs. 4 Satz 1 des Hüttenknappschaftlichen Zusatzversicherungs-Gesetzes vom 22. Dezember 1971 (Bundesgesetzbl. I S. 2104), zuletzt geändert durch Artikel 2 § 6 des Gesetzes über die Sozialversicherung Behinderter vom 7. Mai 1975 (Bundesgesetzbl. I S. 1061), wird mit Zustimmung des Bundesrates verordnet:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000200326&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000200326&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">HZvV</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">§ 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"13\">Die in der Rentenversicherung der Arbeiter oder der Rentenversicherung der Angestellten versicherten Arbeitnehmer einschließlich der zu ihrer Berufsausbildung Beschäftigten des Werkes Saarbrücken der Firma Klein, Schanzlin &amp; Becker, Aktiengesellschaft, sind in der hüttenknappschaftlichen Zusatzversicherung versichert; dies gilt nicht für Personen, die von der Versicherungspflicht in dieser Versicherung befreit sind.</span></div></div></div></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:32\" data-da=\"{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000300326&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000300326&quot;}</small><div data-dn=\"metadaten:33\" data-da=\"{}\"><div data-dn=\"jurabk:34\" data-da=\"{}\"><span data-dl=\"15\">HZvV</span></div><div data-dn=\"enbez:35\" data-da=\"{}\"><span data-dl=\"16\">§ 2</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"17\">Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) in Verbindung mit § 23 Satz 2 des Hüttenknappschaftlichen Zusatzversicherungs-Gesetzes vom 22. Dezember 1971 (Bundesgesetzbl. I S. 2104) auch im Land Berlin.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000400326&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000400326&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"19\">HZvV</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"20\">§ 3</span></div></div><div data-dn=\"textdaten:44\" data-da=\"{}\"><div data-dn=\"text:45\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:46\" data-da=\"{}\"><div data-dn=\"P:47\" data-da=\"{}\"><span data-dl=\"21\">Diese Verordnung tritt mit Wirkung vom 1. Juli 1972 in Kraft.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:48\" data-da=\"{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000500326&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000500326&quot;}</small><div data-dn=\"metadaten:49\" data-da=\"{}\"><div data-dn=\"jurabk:50\" data-da=\"{}\"><span data-dl=\"23\">HZvV</span></div><div data-dn=\"enbez:51\" data-da=\"{}\"><span data-dl=\"24\">Schlußformel</span></div></div><div data-dn=\"textdaten:52\" data-da=\"{}\"><div data-dn=\"text:53\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:54\" data-da=\"{}\"><div data-dn=\"P:55\" data-da=\"{}\"><span data-dn=\"SP:56\" data-da=\"{}\"><span data-dl=\"25\">Der Bundesminister für Arbeit und Sozialordnung</span></span></div></div></div></div></div><span data-dl=\"26\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">HZvV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1975-06-25</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1975, 1571</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung über die Versicherung von Arbeitnehmern in der&#10;hüttenknappschaftlichen Zusatzversicherung</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/hzvv/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000100326&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000100326&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">HZvV</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des § 1 Abs. 4 Satz 1 des Hüttenknappschaftlichen Zusatzversicherungs-Gesetzes vom 22. Dezember 1971 (Bundesgesetzbl. I S. 2104), zuletzt geändert durch Artikel 2 § 6 des Gesetzes über die Sozialversicherung Behinderter vom 7. Mai 1975 (Bundesgesetzbl. I S. 1061), wird mit Zustimmung des Bundesrates verordnet:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000200326&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000200326&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">HZvV</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">§ 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"13\">Die in der Rentenversicherung der Arbeiter oder der Rentenversicherung der Angestellten versicherten Arbeitnehmer einschließlich der zu ihrer Berufsausbildung Beschäftigten des Werkes Saarbrücken der Firma Klein, Schanzlin &amp; Becker, Aktiengesellschaft, sind in der hüttenknappschaftlichen Zusatzversicherung versichert; dies gilt nicht für Personen, die von der Versicherungspflicht in dieser Versicherung befreit sind.</span></div></div></div></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:32\" data-da=\"{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000300326&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000300326&quot;}</small><div data-dn=\"metadaten:33\" data-da=\"{}\"><div data-dn=\"jurabk:34\" data-da=\"{}\"><span data-dl=\"15\">HZvV</span></div><div data-dn=\"enbez:35\" data-da=\"{}\"><span data-dl=\"16\">§ 2</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"17\">Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) in Verbindung mit § 23 Satz 2 des Hüttenknappschaftlichen Zusatzversicherungs-Gesetzes vom 22. Dezember 1971 (Bundesgesetzbl. I S. 2104) auch im Land Berlin.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000400326&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000400326&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"19\">HZvV</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"20\">§ 3</span></div></div><div data-dn=\"textdaten:44\" data-da=\"{}\"><div data-dn=\"text:45\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:46\" data-da=\"{}\"><div data-dn=\"P:47\" data-da=\"{}\"><span data-dl=\"21\">Diese Verordnung tritt mit Wirkung vom 1. Juli 1972 in Kraft.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:48\" data-da=\"{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000500326&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000500326&quot;}</small><div data-dn=\"metadaten:49\" data-da=\"{}\"><div data-dn=\"jurabk:50\" data-da=\"{}\"><span data-dl=\"23\">HZvV</span></div><div data-dn=\"enbez:51\" data-da=\"{}\"><span data-dl=\"24\">Schlußformel</span></div></div><div data-dn=\"textdaten:52\" data-da=\"{}\"><div data-dn=\"text:53\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:54\" data-da=\"{}\"><div data-dn=\"P:55\" data-da=\"{}\"><span data-dn=\"SP:56\" data-da=\"{}\"><span data-dl=\"25\">Der Bundesminister für Arbeit und Sozialordnung</span></span></div></div></div></div></div><span data-dl=\"26\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">HZvV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1975-06-25</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1975, 1571</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung über die Versicherung von Arbeitnehmern in der&#10;hüttenknappschaftlichen Zusatzversicherung</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/hzvv/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000100326&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000100326&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">HZvV</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des § 1 Abs. 4 Satz 1 des Hüttenknappschaftlichen Zusatzversicherungs-Gesetzes vom 22. Dezember 1971 (Bundesgesetzbl. I S. 2104), zuletzt geändert durch Artikel 2 § 6 des Gesetzes über die Sozialversicherung Behinderter vom 7. Mai 1975 (Bundesgesetzbl. I S. 1061), wird mit Zustimmung des Bundesrates verordnet:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000200326&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000200326&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">HZvV</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">§ 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"13\">Die in der Rentenversicherung der Arbeiter oder der Rentenversicherung der Angestellten versicherten Arbeitnehmer einschließlich der zu ihrer Berufsausbildung Beschäftigten des Werkes Saarbrücken der Firma Klein, Schanzlin &amp; Becker, Aktiengesellschaft, sind in der hüttenknappschaftlichen Zusatzversicherung versichert; dies gilt nicht für Personen, die von der Versicherungspflicht in dieser Versicherung befreit sind.</span></div></div></div></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:32\" data-da=\"{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000300326&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000300326&quot;}</small><div data-dn=\"metadaten:33\" data-da=\"{}\"><div data-dn=\"jurabk:34\" data-da=\"{}\"><span data-dl=\"15\">HZvV</span></div><div data-dn=\"enbez:35\" data-da=\"{}\"><span data-dl=\"16\">§ 2</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"17\">Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) in Verbindung mit § 23 Satz 2 des Hüttenknappschaftlichen Zusatzversicherungs-Gesetzes vom 22. Dezember 1971 (Bundesgesetzbl. I S. 2104) auch im Land Berlin.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000400326&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000400326&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"19\">HZvV</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"20\">§ 3</span></div></div><div data-dn=\"textdaten:44\" data-da=\"{}\"><div data-dn=\"text:45\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:46\" data-da=\"{}\"><div data-dn=\"P:47\" data-da=\"{}\"><span data-dl=\"21\">Diese Verordnung tritt mit Wirkung vom 1. Juli 1972 in Kraft.</span></div></div></div></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:48\" data-da=\"{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000500326&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625152131&quot;,&quot;doknr&quot;:&quot;BJNR015710975BJNE000500326&quot;}</small><div data-dn=\"metadaten:49\" data-da=\"{}\"><div data-dn=\"jurabk:50\" data-da=\"{}\"><span data-dl=\"23\">HZvV</span></div><div data-dn=\"enbez:51\" data-da=\"{}\"><span data-dl=\"24\">Schlußformel</span></div></div><div data-dn=\"textdaten:52\" data-da=\"{}\"><div data-dn=\"text:53\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:54\" data-da=\"{}\"><div data-dn=\"P:55\" data-da=\"{}\"><span data-dn=\"SP:56\" data-da=\"{}\"><span data-dl=\"25\">Der Bundesminister für Arbeit und Sozialordnung</span></span></div></div></div></div></div><span data-dl=\"26\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "HZvV",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1975-06-25",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1975, 1571",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Verordnung über die Versicherung von Arbeitnehmern in der\nhüttenknappschaftlichen Zusatzversicherung",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 7,
+      "text": "HZvV",
+      "sourceParentNode": "jurabk:18",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 8,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:19",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "Auf Grund des § 1 Abs. 4 Satz 1 des Hüttenknappschaftlichen Zusatzversicherungs-Gesetzes vom 22. Dezember 1971 (Bundesgesetzbl. I S. 2104), zuletzt geändert durch Artikel 2 § 6 des Gesetzes über die Sozialversicherung Behinderter vom 7. Mai 1975 (Bundesgesetzbl. I S. 1061), wird mit Zustimmung des Bundesrates verordnet:",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 11,
+      "text": "HZvV",
+      "sourceParentNode": "jurabk:26",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 12,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:27",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "Die in der Rentenversicherung der Arbeiter oder der Rentenversicherung der Angestellten versicherten Arbeitnehmer einschließlich der zu ihrer Berufsausbildung Beschäftigten des Werkes Saarbrücken der Firma Klein, Schanzlin & Becker, Aktiengesellschaft, sind in der hüttenknappschaftlichen Zusatzversicherung versichert; dies gilt nicht für Personen, die von der Versicherungspflicht in dieser Versicherung befreit sind.",
+      "sourceParentNode": "P:31",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 15,
+      "text": "HZvV",
+      "sourceParentNode": "jurabk:34",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 16,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:35",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) in Verbindung mit § 23 Satz 2 des Hüttenknappschaftlichen Zusatzversicherungs-Gesetzes vom 22. Dezember 1971 (Bundesgesetzbl. I S. 2104) auch im Land Berlin.",
+      "sourceParentNode": "P:39",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 19,
+      "text": "HZvV",
+      "sourceParentNode": "jurabk:42",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 20,
+      "text": "§ 3",
+      "sourceParentNode": "enbez:43",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "Diese Verordnung tritt mit Wirkung vom 1. Juli 1972 in Kraft.",
+      "sourceParentNode": "P:47",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 23,
+      "text": "HZvV",
+      "sourceParentNode": "jurabk:50",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 24,
+      "text": "Schlußformel",
+      "sourceParentNode": "enbez:51",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "Der Bundesminister für Arbeit und Sozialordnung",
+      "sourceParentNode": "SP:56",
+      "sourceParentTag": "SP",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "cd70ef6ad439f7444a2a9a7e1cd9aee5ef80a740be2994ee679b1dccaeee8b10",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; source execution/build/retrieval facts do not certify present legal force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T16:51:17.679925+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T16:51:18.532935+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-hzvv-20120625152131-cd70ef6ad439.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "e53a18bf23dca3c4b5b67b9cdf2a98627058585530f2aa41f1c66ae573eb82e1",
+    "rawSourceXmlSha256": "cd70ef6ad439f7444a2a9a7e1cd9aee5ef80a740be2994ee679b1dccaeee8b10",
+    "sourceTreeSha256": "85d2cec7e575f279e9eb925bd6ca4ad54210b569b7a488bfb7cf8a7050278e2a",
+    "retainedLeafSequenceSha256": "6b5007bf2b7ebf7b347e56ddb204549c5010a5a03a01327d270a6a8c45f88fac",
+    "retainedTextSha256": "a8627d3f984d8dc496be0e580240d5c9d5a7270445d361c3d401ade925bd3173",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch171-private-de-gii-hzvv-20120625152131-cd70ef6ad439/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 11
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-hzvv-20120625152131-cd70ef6ad439.html",
+    "httpStatus": 200,
+    "entitySha256": "e70566a3773f0e9162c35ded82a69aa2b26ab237349831b04d0e426f826dc6f6",
+    "originEquivalentSha256": "094f5d8fe7c1cfb1b57c3745a29973baca2f5b7260a2b3413b5a1e7ea506bc12",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T05:18:15.942422+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

@@ -1,0 +1,438 @@
+{
+  "document": {
+    "id": "de-gii-bmfjubano-20130405133117-675351f1e92e",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Anordnung über die Übertragung der Befugnis zu Entscheidungen über\nJubiläumszuwendungen an Beamte im Geschäftsbereich des Bundesministers der\nFinanzen",
+    "inventoryTitle": "Anordnung über die Übertragung der Befugnis zu Entscheidungen über Jubiläumszuwendungen an Beamte im Geschäftsbereich des Bundesministers der Finanzen",
+    "kind": "official-decree",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR520700962",
+    "sourceSlug": "bmfjubano",
+    "revisionIdentifier": "BJNR520700962_20130405133117_675351f1e92e",
+    "sourcePage": "https://www.gesetze-im-internet.de/bmfjubano/",
+    "sourceData": "https://www.gesetze-im-internet.de/bmfjubano/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "675351f1e92eb8390eabdbdb958f601e9b5b0a0cc55d8117b4b28255aa66e737",
+    "archiveSha256": "22c1a70aebf627444d0d6ee343561899bc277e6c384151f001dc616db97b4b22",
+    "retrievedAt": "2026-12-13T13:06:39.300639+00:00",
+    "scopeAsOf": "2026-12-13T13:06:39.300639+00:00",
+    "originalExecutionDate": "1962-10-12",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20130405133117",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20130405133117; retrieved 2026-12-13T13:06:39.300639+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "675351f1e92eb8390eabdbdb958f601e9b5b0a0cc55d8117b4b28255aa66e737",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/bmfjubano/",
+        "sourceNode": 13,
+        "subtreeSha256": "76afad5c0b5ce33994c1e49feb30809013708e78326d7d0fe4e58571bee39b18"
+      }
+    ],
+    "textSha256": "3c35ffd100d6b328bc959a6106e6f7e281e8fe8313d62193dc6edbf67f3d0e25",
+    "characters": 1328,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "02ad8f71b13860e076db74bc5e56f9463e260fbc6b4f09223fb55ce58d95fee0",
+      "sourceLeafSequenceSha256": "a8de2192e4d74b8eaf52e207a91235246f2aed60e0ceffabc416e17010c72e4d",
+      "retainedLeafSequenceSha256": "24c5e330000328279d4129d07fc8c7c61c76d8a3deef738323081f1b17e57b01",
+      "sourceTreeSha256": "64b80dc2708fccc46075ab6826dcb3189eef268a6bb9273b786d742dc369b1ee",
+      "textSha256": "3c35ffd100d6b328bc959a6106e6f7e281e8fe8313d62193dc6edbf67f3d0e25",
+      "characters": 1328,
+      "sourceLeafCount": 28,
+      "retainedLeafCount": 27,
+      "sourceNodeCount": 50,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 4,
+        "metadaten": 4,
+        "jurabk": 4,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 4,
+        "text": 4,
+        "Content": 5,
+        "P": 7,
+        "fussnoten": 1,
+        "enbez": 3,
+        "DL": 1,
+        "DT": 1,
+        "DD": 1,
+        "LA": 4,
+        "SP": 1
+      }
+    },
+    "localPath": "world-laws/de-gii-bmfjubano-20130405133117-675351f1e92e.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bmfjubano-20130405133117-675351f1e92e.html",
+    "editionIntent": "new-law",
+    "norms": 4,
+    "projection": {
+      "retainedLeaves": 27,
+      "retainedNodes": 47,
+      "outermostOmissions": 1,
+      "sourceLeaves": 28,
+      "sourceNodes": 50
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "bmfjubano",
+      "title": "Anordnung über die Übertragung der Befugnis zu Entscheidungen über\nJubiläumszuwendungen an Beamte im Geschäftsbereich des Bundesministers der\nFinanzen",
+      "sourceSha256": "675351f1e92eb8390eabdbdb958f601e9b5b0a0cc55d8117b4b28255aa66e737",
+      "kind": "official-decree",
+      "method": "Individually inspected official title, promulgation citation, operative statutory wording or adopting/parent instrument; not an invented API type enumeration.",
+      "evidence": [
+        {
+          "sourceSlug": "bmfjubano",
+          "sourceSha256": "675351f1e92eb8390eabdbdb958f601e9b5b0a0cc55d8117b4b28255aa66e737",
+          "normIdentifier": "BJNR520700962BJNE000100314",
+          "normLabel": "I.",
+          "exactMarker": "übertrage",
+          "normTextSha256": "7590b77d3a260c8fb05fff4a632fe95f6c47c9bff30bf8a85f85b874a02ffc70"
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BAnz",
+          "citation": "1962, Nr 207"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reuseBasis": "UrhG §5(1) official normative wording. Annexes/bylaw are part of the official statutory instrument; private referenced standards, figures/tables/formulas and editorial additions remain excluded.",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1095,
+    "officialSourceExcerpt": false,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 959,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "retainedStatutoryBodySha256": "5c0db3a3bf1941e17c53f4b19faf6de4fec248de0f770db0ff804935a2c0e41c",
+    "html": "world-laws/de-gii-bmfjubano-20130405133117-675351f1e92e.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+  "sourceHtmlSha256": "8a85b4828d3ea3fdc59732f2f064cd04cf29d115f60546f3d672fc780744ef2f",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">official-decree</p><h1>Anordnung über die Übertragung der Befugnis zu Entscheidungen über&#10;Jubiläumszuwendungen an Beamte im Geschäftsbereich des Bundesministers der&#10;Finanzen</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20130405133117; retrieved 2026-12-13T13:06:39.300639+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/bmfjubano/\">Official source</a></dd><dt>Edition</dt><dd>BJNR520700962_20130405133117_675351f1e92e</dd><dt>XML build date</dt><dd>20130405133117</dd><dt>Retrieved</dt><dd>2026-12-13T13:06:39.300639+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1962-10-12</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>675351f1e92eb8390eabdbdb958f601e9b5b0a0cc55d8117b4b28255aa66e737</dd><dt>Retained text SHA-256</dt><dd>3c35ffd100d6b328bc959a6106e6f7e281e8fe8313d62193dc6edbf67f3d0e25</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BMFJubAnO</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1962-10-12</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BAnz</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1962, Nr 207</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Anordnung über die Übertragung der Befugnis zu Entscheidungen über&#10;Jubiläumszuwendungen an Beamte im Geschäftsbereich des Bundesministers der&#10;Finanzen</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bmfjubano/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962BJNE000100314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962BJNE000100314&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">BMFJubAnO</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">I.</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">(1) Auf Grund des § 8 Abs. 1 der Verordnung über die Gewährung von Jubiläumszuwendungen an Beamte und Richter des Bundes vom 24. Mai 1962 (Bundesgesetzbl. I S. 363) übertrage ich die Ausübung der Befugnis, Jubiläumszuwendungen zu gewähren oder über ihre Versagung zu entscheiden, </span><div data-dn=\"DL:24\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:25\" data-da=\"{}\"></div><div data-dn=\"DD:26\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:27\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"10\">dem Präsidenten des Bundesfinanzhofes für seinen Geschäftsbereich,</span></div><div data-dn=\"LA:28\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"11\">dem Präsidenten der Bundesschuldenverwaltung für seinen Geschäftsbereich,</span></div><div data-dn=\"LA:29\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"12\">den Oberfinanzpräsidenten für ihren Geschäftsbereich,</span></div><div data-dn=\"LA:30\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"13\">dem Präsidenten der Bundesmonopolverwaltung für Branntwein für seinen Geschäftsbereich.</span></div></div><span data-dl=\"14\">    </span></div><span data-dl=\"15\"> </span></div><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"16\">(2) Die dem Oberfinanzpräsidenten der Oberfinanzdirektion Köln übertragene Befugnis gilt zugleich für die Besoldungsstelle der Bundesfinanzverwaltung in Bad Godesberg, für die Zollwertgruppe bei der Oberfinanzdirektion Köln und für das Zollkriminalinstitut in Köln.</span></div><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"17\">(3) Die dem Oberfinanzpräsidenten der Oberfinanzdirektion Frankfurt übertragene Befugnis gilt zugleich für das Beschaffungsamt der Bundeszollverwaltung in Offenbach (Main).</span></div></div><span data-dl=\"18\"> </span></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962BJNE000200314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962BJNE000200314&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"20\">BMFJubAnO</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"21\">II.</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"22\">Diese Anordnung tritt mit Wirkung vom 4. August 1962 in Kraft.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962BJNE000300314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962BJNE000300314&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"24\">BMFJubAnO</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"25\">Schlußformel</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dn=\"SP:49\" data-da=\"{}\"><span data-dl=\"26\">Der Bundesminister der Finanzen</span></span></div></div></div></div></div><span data-dl=\"27\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BMFJubAnO</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1962-10-12</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BAnz</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1962, Nr 207</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Anordnung über die Übertragung der Befugnis zu Entscheidungen über&#10;Jubiläumszuwendungen an Beamte im Geschäftsbereich des Bundesministers der&#10;Finanzen</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bmfjubano/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962BJNE000100314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962BJNE000100314&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">BMFJubAnO</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">I.</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">(1) Auf Grund des § 8 Abs. 1 der Verordnung über die Gewährung von Jubiläumszuwendungen an Beamte und Richter des Bundes vom 24. Mai 1962 (Bundesgesetzbl. I S. 363) übertrage ich die Ausübung der Befugnis, Jubiläumszuwendungen zu gewähren oder über ihre Versagung zu entscheiden, </span><div data-dn=\"DL:24\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:25\" data-da=\"{}\"></div><div data-dn=\"DD:26\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:27\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"10\">dem Präsidenten des Bundesfinanzhofes für seinen Geschäftsbereich,</span></div><div data-dn=\"LA:28\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"11\">dem Präsidenten der Bundesschuldenverwaltung für seinen Geschäftsbereich,</span></div><div data-dn=\"LA:29\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"12\">den Oberfinanzpräsidenten für ihren Geschäftsbereich,</span></div><div data-dn=\"LA:30\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"13\">dem Präsidenten der Bundesmonopolverwaltung für Branntwein für seinen Geschäftsbereich.</span></div></div><span data-dl=\"14\">    </span></div><span data-dl=\"15\"> </span></div><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"16\">(2) Die dem Oberfinanzpräsidenten der Oberfinanzdirektion Köln übertragene Befugnis gilt zugleich für die Besoldungsstelle der Bundesfinanzverwaltung in Bad Godesberg, für die Zollwertgruppe bei der Oberfinanzdirektion Köln und für das Zollkriminalinstitut in Köln.</span></div><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"17\">(3) Die dem Oberfinanzpräsidenten der Oberfinanzdirektion Frankfurt übertragene Befugnis gilt zugleich für das Beschaffungsamt der Bundeszollverwaltung in Offenbach (Main).</span></div></div><span data-dl=\"18\"> </span></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962BJNE000200314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962BJNE000200314&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"20\">BMFJubAnO</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"21\">II.</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"22\">Diese Anordnung tritt mit Wirkung vom 4. August 1962 in Kraft.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962BJNE000300314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962BJNE000300314&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"24\">BMFJubAnO</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"25\">Schlußformel</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dn=\"SP:49\" data-da=\"{}\"><span data-dl=\"26\">Der Bundesminister der Finanzen</span></span></div></div></div></div></div><span data-dl=\"27\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BMFJubAnO</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1962-10-12</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BAnz</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1962, Nr 207</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Anordnung über die Übertragung der Befugnis zu Entscheidungen über&#10;Jubiläumszuwendungen an Beamte im Geschäftsbereich des Bundesministers der&#10;Finanzen</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bmfjubano/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962BJNE000100314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962BJNE000100314&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">BMFJubAnO</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">I.</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">(1) Auf Grund des § 8 Abs. 1 der Verordnung über die Gewährung von Jubiläumszuwendungen an Beamte und Richter des Bundes vom 24. Mai 1962 (Bundesgesetzbl. I S. 363) übertrage ich die Ausübung der Befugnis, Jubiläumszuwendungen zu gewähren oder über ihre Versagung zu entscheiden, </span><div data-dn=\"DL:24\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:25\" data-da=\"{}\"></div><div data-dn=\"DD:26\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:27\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"10\">dem Präsidenten des Bundesfinanzhofes für seinen Geschäftsbereich,</span></div><div data-dn=\"LA:28\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"11\">dem Präsidenten der Bundesschuldenverwaltung für seinen Geschäftsbereich,</span></div><div data-dn=\"LA:29\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"12\">den Oberfinanzpräsidenten für ihren Geschäftsbereich,</span></div><div data-dn=\"LA:30\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"13\">dem Präsidenten der Bundesmonopolverwaltung für Branntwein für seinen Geschäftsbereich.</span></div></div><span data-dl=\"14\">    </span></div><span data-dl=\"15\"> </span></div><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"16\">(2) Die dem Oberfinanzpräsidenten der Oberfinanzdirektion Köln übertragene Befugnis gilt zugleich für die Besoldungsstelle der Bundesfinanzverwaltung in Bad Godesberg, für die Zollwertgruppe bei der Oberfinanzdirektion Köln und für das Zollkriminalinstitut in Köln.</span></div><div data-dn=\"P:32\" data-da=\"{}\"><span data-dl=\"17\">(3) Die dem Oberfinanzpräsidenten der Oberfinanzdirektion Frankfurt übertragene Befugnis gilt zugleich für das Beschaffungsamt der Bundeszollverwaltung in Offenbach (Main).</span></div></div><span data-dl=\"18\"> </span></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962BJNE000200314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962BJNE000200314&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"20\">BMFJubAnO</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"21\">II.</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"22\">Diese Anordnung tritt mit Wirkung vom 4. August 1962 in Kraft.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962BJNE000300314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405133117&quot;,&quot;doknr&quot;:&quot;BJNR520700962BJNE000300314&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"24\">BMFJubAnO</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"25\">Schlußformel</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dn=\"SP:49\" data-da=\"{}\"><span data-dl=\"26\">Der Bundesminister der Finanzen</span></span></div></div></div></div></div><span data-dl=\"27\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "BMFJubAnO",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1962-10-12",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BAnz",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1962, Nr 207",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Anordnung über die Übertragung der Befugnis zu Entscheidungen über\nJubiläumszuwendungen an Beamte im Geschäftsbereich des Bundesministers der\nFinanzen",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 7,
+      "text": "BMFJubAnO",
+      "sourceParentNode": "jurabk:18",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 8,
+      "text": "I.",
+      "sourceParentNode": "enbez:19",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "(1) Auf Grund des § 8 Abs. 1 der Verordnung über die Gewährung von Jubiläumszuwendungen an Beamte und Richter des Bundes vom 24. Mai 1962 (Bundesgesetzbl. I S. 363) übertrage ich die Ausübung der Befugnis, Jubiläumszuwendungen zu gewähren oder über ihre Versagung zu entscheiden, ",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "dem Präsidenten des Bundesfinanzhofes für seinen Geschäftsbereich,",
+      "sourceParentNode": "LA:27",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "dem Präsidenten der Bundesschuldenverwaltung für seinen Geschäftsbereich,",
+      "sourceParentNode": "LA:28",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "den Oberfinanzpräsidenten für ihren Geschäftsbereich,",
+      "sourceParentNode": "LA:29",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "dem Präsidenten der Bundesmonopolverwaltung für Branntwein für seinen Geschäftsbereich.",
+      "sourceParentNode": "LA:30",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "    ",
+      "sourceParentNode": "DL:24",
+      "sourceParentTag": "DL",
+      "sourceInStatutoryContent": true,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 15,
+      "text": " ",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 16,
+      "text": "(2) Die dem Oberfinanzpräsidenten der Oberfinanzdirektion Köln übertragene Befugnis gilt zugleich für die Besoldungsstelle der Bundesfinanzverwaltung in Bad Godesberg, für die Zollwertgruppe bei der Oberfinanzdirektion Köln und für das Zollkriminalinstitut in Köln.",
+      "sourceParentNode": "P:31",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "(3) Die dem Oberfinanzpräsidenten der Oberfinanzdirektion Frankfurt übertragene Befugnis gilt zugleich für das Beschaffungsamt der Bundeszollverwaltung in Offenbach (Main).",
+      "sourceParentNode": "P:32",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": " ",
+      "sourceParentNode": "text:21",
+      "sourceParentTag": "text",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 19,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 20,
+      "text": "BMFJubAnO",
+      "sourceParentNode": "jurabk:35",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 21,
+      "text": "II.",
+      "sourceParentNode": "enbez:36",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "Diese Anordnung tritt mit Wirkung vom 4. August 1962 in Kraft.",
+      "sourceParentNode": "P:40",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 24,
+      "text": "BMFJubAnO",
+      "sourceParentNode": "jurabk:43",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 25,
+      "text": "Schlußformel",
+      "sourceParentNode": "enbez:44",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "Der Bundesminister der Finanzen",
+      "sourceParentNode": "SP:49",
+      "sourceParentTag": "SP",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "675351f1e92eb8390eabdbdb958f601e9b5b0a0cc55d8117b4b28255aa66e737",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-bmfjubano-20130405133117-675351f1e92e.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "02ad8f71b13860e076db74bc5e56f9463e260fbc6b4f09223fb55ce58d95fee0",
+    "rawSourceXmlSha256": "675351f1e92eb8390eabdbdb958f601e9b5b0a0cc55d8117b4b28255aa66e737",
+    "sourceTreeSha256": "64b80dc2708fccc46075ab6826dcb3189eef268a6bb9273b786d742dc369b1ee",
+    "retainedLeafSequenceSha256": "24c5e330000328279d4129d07fc8c7c61c76d8a3deef738323081f1b17e57b01",
+    "retainedTextSha256": "3c35ffd100d6b328bc959a6106e6f7e281e8fe8313d62193dc6edbf67f3d0e25",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch171-private-de-gii-bmfjubano-20130405133117-675351f1e92e/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 13
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-bmfjubano-20130405133117-675351f1e92e.html",
+    "httpStatus": 200,
+    "entitySha256": "ca0dc51f350ff041af3f8363d84bd734ab10bfd1fc3097d9e9e3e8942c81e601",
+    "originEquivalentSha256": "8a85b4828d3ea3fdc59732f2f064cd04cf29d115f60546f3d672fc780744ef2f",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T05:18:02.268040+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

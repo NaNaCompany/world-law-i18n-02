@@ -1,0 +1,657 @@
+{
+  "sourceId": "de-gii-d-gaufhg-20260506175401-24c0ccc15b51",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "faf96211d2b03d11e633f31cb628fa3a5b34d9c7",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "translations": {
+    "ko": [
+      "DÜGAufhG",
+      "2002-03-26",
+      "BGBl I",
+      "2002, 1219, 1220",
+      "할인율 이행법 폐지에 관한 법률",
+      "\n",
+      "DÜGAufhG",
+      "제1조",
+      "-",
+      "\n",
+      "DÜGAufhG",
+      "제2조",
+      "새 금리의 도입",
+      "(1) 다음과 같이 대체한다:",
+      "1.",
+      "“독일연방은행 할인율” 또는 “독일 주 중앙은행 할인율”은 각각 “민법 제247조의 기준금리”로,",
+      "2.",
+      "“기준금리”는 “민법 제247조의 기준금리”로,",
+      "3.",
+      "“독일 시장의 우량 금융기관 자금조달을 위한 프랑크푸르트 은행간 제시금리(FIBOR)”는 “유럽통화동맹 참여국의 우량 금융기관 육개월 자금조달을 위한 유로 은행간 제시금리”로,",
+      "4.",
+      "“독일연방은행 롬바르트금리”는 “유럽중앙은행 한계대출제도 금리(SFR 금리)”로,",
+      "5.",
+      "“연방 단기운영자금 대출금리”는 민법 제247조의 기준금리에 1.5퍼센트포인트를 가산한 금리로 대체한다.",
+      "(2) 연방법무·소비자보호부는 연방참사원의 동의 없이 법규명령으로, 제1항에 따라 연방 법률 및 법규명령의 참조지표와 금리 명칭을 조정할 권한을 부여받는다.",
+      "\n"
+    ],
+    "en": [
+      "DÜGAufhG",
+      "2002-03-26",
+      "BGBl I",
+      "2002, 1219, 1220",
+      "Act repealing the Discount Rate Transition Act",
+      "\n",
+      "DÜGAufhG",
+      "Section 1",
+      "-",
+      "\n",
+      "DÜGAufhG",
+      "Section 2",
+      "Introduction of new interest rates",
+      "(1) The following are replaced:",
+      "1.",
+      "the “discount rate of the German Federal Bank” or the “discount rate of the Bank of the German Länder”, in each case by the “base rate under section 247 of the Civil Code”,",
+      "2.",
+      "the “base rate” by the “base rate under section 247 of the Civil Code”,",
+      "3.",
+      "the “Frankfurt Interbank Offered Rate for funding by prime counterparties on the German market (FIBOR)” by the “EURO Interbank Offered Rates for six-month funding by prime counterparties in the participating states of the European Monetary Union”,",
+      "4.",
+      "the “Lombard rate of the German Federal Bank” by the “interest rate of the marginal lending facility of the European Central Bank (SFR interest rate)”,",
+      "5.",
+      "the “interest rate for federal cash credits” by the base rate under section 247 of the Civil Code increased by 1.5 percentage points.",
+      "(2) The Federal Ministry of Justice and Consumer Protection is authorised to adjust, by statutory instrument without the consent of the Bundesrat, the designations of reference quantities and interest rates in federal Acts and statutory instruments in accordance with paragraph 1.",
+      "\n"
+    ],
+    "ja": [
+      "DÜGAufhG",
+      "2002-03-26",
+      "BGBl I",
+      "2002, 1219, 1220",
+      "公定歩合移行法を廃止する法律",
+      "\n",
+      "DÜGAufhG",
+      "第1条",
+      "-",
+      "\n",
+      "DÜGAufhG",
+      "第2条",
+      "新たな利率の導入",
+      "(1) 次のとおり置き換える。",
+      "1.",
+      "「ドイツ連邦銀行の公定歩合」又は「ドイツ州銀行の公定歩合」を、それぞれ「民法第247条の基準利率」に、",
+      "2.",
+      "「基準利率」を「民法第247条の基準利率」に、",
+      "3.",
+      "「ドイツ市場における優良取引先の資金調達のためのフランクフルト銀行間提示金利（FIBOR）」を「欧州通貨同盟参加国における優良取引先の六か月資金調達のためのユーロ銀行間提示金利」に、",
+      "4.",
+      "「ドイツ連邦銀行のロンバート金利」を「欧州中央銀行の限界貸出ファシリティの金利（SFR金利）」に、",
+      "5.",
+      "「連邦の短期資金借入金利」を、民法第247条の基準利率に1.5パーセントポイントを加算した利率に置き換える。",
+      "(2) 連邦司法・消費者保護省は、連邦参議院の同意を要せず、法規命令によって、第1項に従い、連邦の法律及び法規命令における参照指標及び利率の名称を調整する権限を与えられる。",
+      "\n"
+    ],
+    "zh": [
+      "DÜGAufhG",
+      "2002-03-26",
+      "BGBl I",
+      "2002, 1219, 1220",
+      "废止《贴现率过渡法》的法律",
+      "\n",
+      "DÜGAufhG",
+      "第1条",
+      "-",
+      "\n",
+      "DÜGAufhG",
+      "第2条",
+      "引入新利率",
+      "(1) 作如下替换：",
+      "1.",
+      "“德国联邦银行贴现率”或“德国州银行贴现率”，分别替换为“《民法典》第247条规定的基准利率”，",
+      "2.",
+      "“基准利率”替换为“《民法典》第247条规定的基准利率”，",
+      "3.",
+      "“德国市场优质交易主体筹资的法兰克福银行间报价利率（FIBOR）”替换为“欧洲货币联盟参加国优质交易主体筹措六个月资金的欧元银行间报价利率”，",
+      "4.",
+      "“德国联邦银行伦巴德利率”替换为“欧洲中央银行边际贷款便利利率（SFR利率）”，",
+      "5.",
+      "“联邦现金贷款利率”替换为《民法典》第247条规定的基准利率加1.5个百分点。",
+      "(2) 授权联邦司法和消费者保护部无须联邦参议院同意，以法令按照第1款调整联邦法律和法令中参照指标及利率的名称。",
+      "\n"
+    ],
+    "es": [
+      "DÜGAufhG",
+      "2002-03-26",
+      "BGBl I",
+      "2002, 1219, 1220",
+      "Ley de derogación de la Ley de Transición del Tipo de Descuento",
+      "\n",
+      "DÜGAufhG",
+      "Artículo 1",
+      "-",
+      "\n",
+      "DÜGAufhG",
+      "Artículo 2",
+      "Introducción de nuevos tipos de interés",
+      "(1) Se sustituyen:",
+      "1.",
+      "el «tipo de descuento del Banco Federal Alemán» o el «tipo de descuento del Banco de los Länder Alemanes», en cada caso por el «tipo básico conforme al artículo 247 del Código Civil»,",
+      "2.",
+      "el «tipo básico» por el «tipo básico conforme al artículo 247 del Código Civil»,",
+      "3.",
+      "el «Frankfurt Interbank Offered Rate para la captación de fondos por contrapartes de primera categoría en el mercado alemán (FIBOR)» por los «tipos EURO Interbank Offered Rate para la captación de fondos a seis meses por contrapartes de primera categoría en los Estados participantes en la Unión Monetaria Europea»,",
+      "4.",
+      "el «tipo Lombard del Banco Federal Alemán» por el «tipo de interés de la facilidad marginal de crédito del Banco Central Europeo (tipo SFR)»,",
+      "5.",
+      "el «tipo de interés para créditos de tesorería de la Federación» por el tipo básico conforme al artículo 247 del Código Civil incrementado en 1,5 puntos porcentuales.",
+      "(2) Se autoriza al Ministerio Federal de Justicia y Protección de los Consumidores a adaptar mediante reglamento, sin el consentimiento del Bundesrat, las denominaciones de las magnitudes de referencia y de los tipos de interés en las leyes y reglamentos federales conforme al apartado 1.",
+      "\n"
+    ],
+    "fr": [
+      "DÜGAufhG",
+      "2002-03-26",
+      "BGBl I",
+      "2002, 1219, 1220",
+      "Loi portant abrogation de la loi de transition du taux d’escompte",
+      "\n",
+      "DÜGAufhG",
+      "Article 1",
+      "-",
+      "\n",
+      "DÜGAufhG",
+      "Article 2",
+      "Introduction de nouveaux taux d’intérêt",
+      "(1) Sont remplacés :",
+      "1.",
+      "le « taux d’escompte de la Banque fédérale d’Allemagne » ou le « taux d’escompte de la Banque des Länder allemands », dans chaque cas par le « taux de base prévu à l’article 247 du Code civil »,",
+      "2.",
+      "le « taux de base » par le « taux de base prévu à l’article 247 du Code civil »,",
+      "3.",
+      "le « Frankfurt Interbank Offered Rate pour la collecte de fonds par des contreparties de premier rang sur le marché allemand (FIBOR) » par les « taux EURO Interbank Offered Rate pour la collecte de fonds à six mois par des contreparties de premier rang dans les États participant à l’Union monétaire européenne »,",
+      "4.",
+      "le « taux Lombard de la Banque fédérale d’Allemagne » par le « taux de la facilité de prêt marginal de la Banque centrale européenne (taux SFR) »,",
+      "5.",
+      "le « taux d’intérêt des crédits de trésorerie de la Fédération » par le taux de base prévu à l’article 247 du Code civil majoré de 1,5 point de pourcentage.",
+      "(2) Le ministère fédéral de la Justice et de la Protection des consommateurs est habilité à adapter par règlement, sans l’accord du Bundesrat, les dénominations des grandeurs de référence et des taux d’intérêt dans les lois et règlements fédéraux conformément au paragraphe 1.",
+      "\n"
+    ],
+    "ru": [
+      "DÜGAufhG",
+      "2002-03-26",
+      "BGBl I",
+      "2002, 1219, 1220",
+      "Закон об отмене Закона о переходе от учётной ставки",
+      "\n",
+      "DÜGAufhG",
+      "Параграф 1",
+      "-",
+      "\n",
+      "DÜGAufhG",
+      "Параграф 2",
+      "Введение новых процентных ставок",
+      "(1) Заменяются:",
+      "1.",
+      "«учётная ставка Германского федерального банка» или «учётная ставка Банка немецких земель» — каждая на «базовую ставку согласно параграфу 247 Гражданского уложения»,",
+      "2.",
+      "«базовая ставка» — на «базовую ставку согласно параграфу 247 Гражданского уложения»,",
+      "3.",
+      "«Frankfurt Interbank Offered Rate для привлечения средств первоклассными контрагентами на немецком рынке (FIBOR)» — на «ставки EURO Interbank Offered Rate для привлечения шестимесячных средств первоклассными контрагентами в государствах — участниках Европейского валютного союза»,",
+      "4.",
+      "«ломбардная ставка Германского федерального банка» — на «процентную ставку по механизму предельного кредитования Европейского центрального банка (ставка SFR)»,",
+      "5.",
+      "«процентная ставка по кассовым кредитам Федерации» — на базовую ставку согласно параграфу 247 Гражданского уложения, увеличенную на 1,5 процентного пункта.",
+      "(2) Федеральное министерство юстиции и защиты потребителей уполномочивается посредством нормативного постановления без согласия Бундесрата приводить в соответствие с абзацем 1 наименования ориентиров и процентных ставок в федеральных законах и нормативных постановлениях.",
+      "\n"
+    ],
+    "pt": [
+      "DÜGAufhG",
+      "2002-03-26",
+      "BGBl I",
+      "2002, 1219, 1220",
+      "Lei de revogação da Lei de Transição da Taxa de Desconto",
+      "\n",
+      "DÜGAufhG",
+      "Artigo 1",
+      "-",
+      "\n",
+      "DÜGAufhG",
+      "Artigo 2",
+      "Introdução de novas taxas de juro",
+      "(1) São substituídos:",
+      "1.",
+      "a «taxa de desconto do Banco Federal Alemão» ou a «taxa de desconto do Banco dos Länder Alemães», em cada caso pela «taxa de base nos termos do artigo 247 do Código Civil»,",
+      "2.",
+      "a «taxa de base» pela «taxa de base nos termos do artigo 247 do Código Civil»,",
+      "3.",
+      "a «Frankfurt Interbank Offered Rate para captação de fundos por contrapartes de primeira qualidade no mercado alemão (FIBOR)» pelas «taxas EURO Interbank Offered Rate para captação de fundos a seis meses por contrapartes de primeira qualidade nos Estados participantes na União Monetária Europeia»,",
+      "4.",
+      "a «taxa Lombard do Banco Federal Alemão» pela «taxa de juro da facilidade permanente de cedência de liquidez do Banco Central Europeu (taxa SFR)»,",
+      "5.",
+      "a «taxa de juro dos créditos de tesouraria da Federação» pela taxa de base nos termos do artigo 247 do Código Civil acrescida de 1,5 pontos percentuais.",
+      "(2) O Ministério Federal da Justiça e da Proteção dos Consumidores é autorizado a adaptar por regulamento, sem o consentimento do Bundesrat, as designações das grandezas de referência e das taxas de juro nas leis e regulamentos federais, nos termos do n.º 1.",
+      "\n"
+    ]
+  },
+  "editionNoticeTranslations": {
+    "ko": "독일 공식 포털의 비인증 통합문 스냅샷을 번역했습니다. 원 작성일 2002-03-26, XML 빌드 20260506175401, 수집 2026-12-13T14:25:08.078117+00:00은 서로 다른 정보이며 시행일이 아닙니다. 현재 법적 효력과 완전성을 인증하지 않습니다. 원문의 편집 주석 생략 고지는 해당 위치에 유지합니다.",
+    "en": "Translation of a non-authentic consolidated snapshot from the official German portal. Original execution 2002-03-26, XML build 20260506175401 and retrieval 2026-12-13T14:25:08.078117+00:00 are distinct facts, not commencement dates. Current legal force and completeness are not certified. The source editorial-note omissions remain at their original positions.",
+    "ja": "ドイツ公式ポータルの真正性を認証しない統合文スナップショットの翻訳です。原作成日2002-03-26、XMLビルド20260506175401、取得2026-12-13T14:25:08.078117+00:00は別の情報であり、施行日ではありません。現在の法的効力や完全性を保証しません。原文の編集注記省略告知は元の位置に保持しています。",
+    "zh": "本译文依据德国官方门户的非认证合并文本快照。原签署日期2002-03-26、XML构建时间20260506175401及获取时间2026-12-13T14:25:08.078117+00:00是不同信息，均不等同于施行日期。不认证当前法律效力或完整性，原文编辑注释的省略说明保留在原位置。",
+    "es": "Traducción de una instantánea consolidada no auténtica del portal oficial alemán. La fecha de formalización original 2002-03-26, la compilación XML 20260506175401 y la obtención 2026-12-13T14:25:08.078117+00:00 son datos distintos, no fechas de entrada en vigor. No se certifican vigencia actual ni integridad. Los avisos de omisión de notas editoriales se conservan en sus posiciones originales.",
+    "fr": "Traduction d’un instantané consolidé non authentique du portail officiel allemand. La date d’établissement initiale 2002-03-26, la construction XML 20260506175401 et la collecte 2026-12-13T14:25:08.078117+00:00 sont des données distinctes, non des dates d’entrée en vigueur. La validité actuelle et l’exhaustivité ne sont pas certifiées. Les avis d’omission de notes éditoriales restent à leur emplacement d’origine.",
+    "ru": "Перевод неаутентичного консолидированного снимка официального германского портала. Дата первоначального оформления 2002-03-26, сборка XML 20260506175401 и получение 2026-12-13T14:25:08.078117+00:00 являются разными сведениями, а не датами вступления в силу. Нынешняя юридическая сила и полнота не удостоверяются. Уведомления об исключённых редакционных примечаниях сохранены на исходных местах.",
+    "pt": "Tradução de uma versão consolidada não autêntica do portal oficial alemão. A data de formalização original 2002-03-26, a compilação XML 20260506175401 e a recolha 2026-12-13T14:25:08.078117+00:00 são dados distintos, não datas de entrada em vigor. Não se certificam a vigência atual nem a integridade. Os avisos de omissão de notas editoriais mantêm-se nas posições originais."
+  },
+  "omissionTranslations": {
+    "ko": {
+      "titlePrefix": "원문 생략",
+      "types": {
+        "fussnoten": "편집 주석",
+        "kommentar": "편집 주석",
+        "preformatted table": "ASCII 표·상자형 다중 셀 서식",
+        "standangabe": "판본 상태 정보"
+      },
+      "body": "이 위치에 명시된 원문 부분 전체와 그 안의 텍스트를 생략했습니다. 범위 밖의 인접 원문은 유지했습니다. 이 안내는 법령 본문이 아닙니다.",
+      "officialSourceLabel": "공식 원문"
+    },
+    "en": {
+      "titlePrefix": "Source omission",
+      "types": {
+        "fussnoten": "Editorial notes",
+        "kommentar": "Editorial notes",
+        "preformatted table": "ASCII table or boxed multi-cell form",
+        "standangabe": "Version-status information"
+      },
+      "body": "The entire source portion identified here, including its text, is omitted. Adjacent source wording outside that portion is retained. This notice is not statutory text.",
+      "officialSourceLabel": "Official original"
+    },
+    "ja": {
+      "titlePrefix": "原文の省略",
+      "types": {
+        "fussnoten": "編集注記",
+        "kommentar": "編集注記",
+        "preformatted table": "ASCII表・枠付き複数セル様式",
+        "standangabe": "版の状態情報"
+      },
+      "body": "この位置で示された原文部分全体と、その中の文章を省略しています。範囲外の隣接する原文は保持しています。この告知は法令本文ではありません。",
+      "officialSourceLabel": "公式原文"
+    },
+    "zh": {
+      "titlePrefix": "原文省略",
+      "types": {
+        "fussnoten": "编辑注释",
+        "kommentar": "编辑注释",
+        "preformatted table": "ASCII表格或带框多单元格表单",
+        "standangabe": "版本状态信息"
+      },
+      "body": "已省略此处标明的整段原文及其内部文本；该范围外相邻的原文予以保留。本说明并非法令正文。",
+      "officialSourceLabel": "官方原文"
+    },
+    "es": {
+      "titlePrefix": "Omisión del original",
+      "types": {
+        "fussnoten": "Notas editoriales",
+        "kommentar": "Notas editoriales",
+        "preformatted table": "Tabla ASCII o formulario multicelda enmarcado",
+        "standangabe": "Información sobre el estado de la versión"
+      },
+      "body": "Se omite íntegramente la parte original identificada aquí, incluido su texto. Se conserva el texto original adyacente fuera de ese ámbito. Este aviso no forma parte del texto normativo.",
+      "officialSourceLabel": "Original oficial"
+    },
+    "fr": {
+      "titlePrefix": "Omission de l’original",
+      "types": {
+        "fussnoten": "Notes éditoriales",
+        "kommentar": "Notes éditoriales",
+        "preformatted table": "Tableau ASCII ou formulaire encadré à plusieurs cellules",
+        "standangabe": "Informations sur l’état de la version"
+      },
+      "body": "La partie originale indiquée ici est omise dans son intégralité, y compris son texte. Le texte original adjacent hors de cette partie est conservé. Cet avis ne fait pas partie du texte législatif.",
+      "officialSourceLabel": "Original officiel"
+    },
+    "ru": {
+      "titlePrefix": "Исключено из оригинала",
+      "types": {
+        "fussnoten": "Редакционные примечания",
+        "kommentar": "Редакционные примечания",
+        "preformatted table": "ASCII-таблица или рамочная многоячеечная форма",
+        "standangabe": "Сведения о состоянии редакции"
+      },
+      "body": "Указанная здесь часть оригинала опущена полностью, включая её текст. Прилегающий текст оригинала за пределами этой части сохранён. Это уведомление не является нормативным текстом.",
+      "officialSourceLabel": "Официальный оригинал"
+    },
+    "pt": {
+      "titlePrefix": "Omissão do original",
+      "types": {
+        "fussnoten": "Notas editoriais",
+        "kommentar": "Notas editoriais",
+        "preformatted table": "Tabela ASCII ou formulário em caixa com várias células",
+        "standangabe": "Informação sobre o estado da versão"
+      },
+      "body": "A parte original aqui identificada é omitida na íntegra, incluindo o seu texto. O texto original adjacente fora dessa parte é conservado. Este aviso não faz parte do texto normativo.",
+      "officialSourceLabel": "Original oficial"
+    }
+  },
+  "expectedNumericReferences": [
+    [],
+    [
+      2002,
+      3,
+      26
+    ],
+    [],
+    [
+      2002,
+      1219,
+      1220
+    ],
+    [],
+    [],
+    [],
+    [
+      1
+    ],
+    [],
+    [],
+    [],
+    [
+      2
+    ],
+    [],
+    [
+      1
+    ],
+    [
+      1
+    ],
+    [
+      247
+    ],
+    [
+      2
+    ],
+    [
+      247
+    ],
+    [
+      3
+    ],
+    [],
+    [
+      4
+    ],
+    [],
+    [
+      5
+    ],
+    [
+      1,
+      5,
+      247
+    ],
+    [
+      2,
+      1
+    ],
+    []
+  ],
+  "sourceStructuralMarkers": {
+    "13": "-"
+  },
+  "sourceQuantityChecks": [],
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 26,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 8,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 8,
+      "en": 8,
+      "ja": 8,
+      "zh": 8,
+      "es": 8,
+      "fr": 8,
+      "ru": 8,
+      "pt": 8
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "preservedAlreadyTargetLanguageFragmentCounts": {
+      "ko": 0,
+      "en": 0,
+      "ja": 0,
+      "zh": 0,
+      "es": 0,
+      "fr": 0,
+      "ru": 0,
+      "pt": 0
+    },
+    "sourceStructuralMarkersNotLexicalTranslation": 1,
+    "preservedNumericListLabelsNotLexicalTranslation": 5,
+    "preservedStandaloneNumericAmountFragmentsNotLexicalTranslation": 0,
+    "preservedOfficialAbbreviationFragmentsNotLexicalTranslation": 0,
+    "translatedStructuralLabelsNotLexicalTranslation": 3,
+    "actualPrivateDraftVerificationAt": "2026-12-16T06:33:50.021203+00:00",
+    "actualFinalTextDraftWrittenAt": "2026-12-16T06:21:07.697134+00:00",
+    "actualIndividualSourceDraftVerifiedAt": "2026-12-16T06:22:16.599240+00:00",
+    "preservedExactSourceClassificationCodeCount": 0,
+    "preservedOfficialDesignationLiteralFragmentsNotNewWording": 0,
+    "reviewScope": "Complete actual retained text of24 independently recaptured immutable published German instruments in exactly eight non-German language families. Source structure, original numbering, omission boundaries, official source/reuse attribution and historical version/date distinctions are immutable. This generating-model review is machine-unreviewed, not human legal review or a current-force certificate. No omitted tables, fee schedules, forms, authority lists, treaty text, private contracts, prisoner or personnel data are reconstructed. Source punctuation and exact Roman/Arabic list labels are preserved and excluded from translated-word counts. Exact coin issue quantities, biomass thermal-input threshold, percentage-point addition, historical agency identities and relative entry clauses retain their source scopes. Source-bound collective clauses preserve original node sequence and per-leaf numeric references; their translated collective grammar has been reviewed. All individual source-specific reviews below were executed before assembly.\n\nEconomicOfficeINCORPORATEDINTOExportOffice;formerEconomicOfficeDISSOLVED,formerTASKS+USEDMOVABLEFederaladministrativeassetsASWHOLE+rights/dutiescreatedFORANDAGAINSTGermanytransferExportOffice,notreverse/allland/unrelatedproperty. ExportOfficegetsEXACTGermanassignedBAFAname;EconomyENERGYministryMAYreplaceTHREEoldlegalnamesinlaws/regulationsbyordinanceNOTrequiringBundesratCONSENT. Fivequotedlegalnameoccurrencesperlanguage24/29retainedwithACTUALtranslatedglosses,notuntranslatedwholeprose/newcopiedwords. Noentryclauseinvented. Finance1962anniversarygrantORREFUSALdecisionpowerexerciseunder8(1)/24May1962I363→fourlistedCourt/DebtAdministration/RegionalFinance/SpiritsMonopolyPRESIDENTSeachOWNportfolio;notautomaticcash/currentbonusamounts. COLOGNEalsoBadGodesbergpayroll+customsvaluation+Colognecustomscriminalinstitute;FRANKFURTalsoOffenbach(Main)FederalCustomsPROCUREMENT,notreversed. With-effect4August1962distinctfromenablingMay24;RomanI/IIretained,actualprivatepersonnelrecords/currentinstitutionpowersnotinvented.\n\nFIFTEENTHexceptionwrittenordinalnotfifth;deletedparas1AND2labelsONLYretained/noreconstruction. Active3onlyNORTHATLANTICTREATYestablishedINTERNATIONALMILITARYHEADQUARTERSvehiclesREGULARBASEwithinORDINANCEscope.29(1)derogationGENERALANDSAFETYinspectionsMAYALSO16(1)Bundeswehr-recognisedMOTORVEHICLEexpertsORinspectors/22Dec1971I2086/Art12(80)14Sep1994I2325. AnnexVIII3.2.1derogationSAFETYonlymayalsoSUITABLEBUNDESWEHRworkshops,notcivilianall/generalinspectionextension. Authority6(1)/27(3),HEARINGcompetentSUPREMELandauthoritiesnotCONSENT;nextdaypromulgation. Nocurrentvehicleinspectionadvice/readinesscert/militarydataorunprovidedstandardsreconstructed.\n\nCIFORseatBONNconsent;AGREEMENTpartyGermanGOVERNMENTandCENTERnotforeigngovernment. Jakarta21April2026signature;authorityHostStateAct5/30Nov2019I1929. Art1(2)herebybringsagreementintoforceANDgrantsPart2Chapters2AND3privileges/immunities/exemptions/facilitiesONLYAGREEMENTextent;Art2(1)ordinanceentryCONDITIONALonagreement30(1)actualentry,notautomaticsignature/promulgation;2(2)CESSATIONsameDAYagreementceases;2(3)BOTHdatesMUSTannounceFederalLawGazette. BundesratCONSENThistoricalstatementnotLLMofficialcertification. Noactualcommencementdateinvented/agreementannexreconstructed/generalimmunity/privateCIFORresearchdataorpublicationslicensed.\n\nSaarbrueckenWORKSonly,KleinSchanzlinBeckerAGfactualnameonly;workersORsalariedpensioninsuredINCLUDINGvocationaltraining;EXEMPTcompulsorysupplementpersonsEXCLUDEDnotvoluntarycoverban. Authority1(4)sentence1/22Dec1971I2104/amendingArticle2section6/7May1975I1061/BundesratCONSENT;Berlin14/4Jan1952I1+23sentence2;with-effect1July1972/historicalLabourSOCIALORDER. BankingSUPERVISORYOfficehistoricalnotBaFin;HEARINGBundesbank+CONSENTFinanceMINISTERnotinverted;delegatedORDINANCES28sentence1vsenabling28sentence2Act25June1990II518/TREATY18May1990MONETARYECONOMICSOCIALUNIONnotUnificationTreaty31Aug. Berlin14UNDATEDact+Article36ACT;GDRincludingEASTBerlin3sentence1+AnnexIArticle8section5TREATYnotAct. Nextdaypromulgation,noinventedcurrentauthorityorbenefitcertificate/privatebankrecords/contracts/treatyannexes.\n\nProtocol3June1971/Luxembourginterprets27September1968civilCOMMERCIALjurisdiction/enforcementConventionbyCOURT:referenceforPRELIMINARYRULINGmustIDENTIFYprovisionandQUESTION;facts/disputestateCONCISEONLYSOFARNECESSARYforquestionassessment,notallprivatecasefiles. Protocol4competentbodyFEDERALOFFICEOFJUSTICEnotMinistry/Courtitself;BerlinONLYIFLANDDETERMINESapplication;Actnextday(originalseinegrammarunmodifiedinsource),Protocol8forGermanyMUSTannounceunknownactualdate. Civilstatus8September1976MULTILINGUALEXTRACTSConventionGermanyACCESSIONnotnewMunich/Viennacityinvented;originalamtlichgrammarunmodified,officialGermantranslationphrasebelongsoriginalConventionnotLLM. InteriorBUILDINGCOMMUNITYauthorisedFORMinformationregulationsandissuesGENERALadministrativerules,inCONSULTATIONJusticeCONSUMERPROTECTIONplusBundesratCONSENTeach;Convention13SENTENCE2notparagraph2/oldmarriage12. Noactualpersonalregisters/extracts/forms/casejudgmentsorunprovidedconventioncontentcopied,sourceversionnotcurrentjurisdiction/eligibilitycertificate.\n\nOldBundesbankORBankdeutscherLaenderDISCOUNTratesANDoldBASE→BGB247BASERATE. FIBOR→EUROinterbankofferedSIXMONTHprimecounterpartyfundingEMUstates,notothermaturity/currentfixing. LOMBARD→ECB MARGINALLENDINGfacilitySFRnotdeposit. FEDERALCASHCREDIT→BGB247BASEPLUS1.5PERCENTAGEPOINTSnot1.5percentmultiplication/deduction. JusticeCONSUMERPROTECTIONministryAUTHORISEDordinanceWITHOUTBundesratCONSENTtoadjustreference/rateNAMESinFEDERALlaws/ordinancesACCORDINGparagraph1,notfreelysetrates/amendstatecontracts. §1dashand1-5markerspreserved,noreconstructedmissingrepealbody/entryclause,notcurrentinterest-rateadvice/privatefinancialfeeds.\n\nUPU1984TREATYFRANCnotassumedFrench/Swiss/gold/currentEUR:conversionTODEUTSCHEMARKVIAIMFSDR;DMVALUEEXPRESSEDINSDRusingIMFoperationsmethod,notinversequote/actualrateinvented. Specifiedfees/declaredvalues/compensation:AVERAGEfixed1JANUARYeachyearONEYEARINADVANCEfromSDRDAILYratesTWELVEMONTHSENDING30SEPTEMBERBEFOREfixing;BUNDESANZEIGERmandatoryannouncement. BerlinONLYIFLANDDETERMINESapplication;nextday;Art1dashandArt4(2)numericmarkerONLY,norestoredtreaty/entryannouncement. TaipeiAGREEMENTactualPARTIESGermanINSTITUTEinTaipeiandTAIPEIREPRESENTATIONinGermany,notgovernments/interstateTreaty/sovereigntyrecognitionclaim;Berlin19December2011/Taipei28December2011signatureandcorrespondingPROTOCOLconsent,published. FiscalCode2(1)ANDDTA-relatedrulesapplyCORRESPONDINGLYtoBOTHAgreementANDProtocol. FINANCEministryannouncesENTRY29(1)sentence2inFederalLawGazettePARTI(notusualII);paragraph2alsoappliesCORRESPONDINGLYCESSATIONArticle30(not30days/currentexpiry). Noactualtaxdata/mailrecords/underlyingIMFpricingfeed/privateformsorunprovidedagreementsreconstructed.\n\nFIFTHtrafficexceptionnot15thvehiclelicensingcase;shorttitleprintedArabic5butlongtitlewrittenFifthretained. Authority6(1)no3AND6(3);III9231-1;6Apr1980I413;insert70(1)no3/15Mar1974I721;amend22no3/26Nov1986I2089;HEARINGSUPREMELandnotconsent. Operative21(1a)/16Nov1970I1565+1971I38/last6(115)27Dec1993I2378. ONLYMOTORVEHICLESREGISTEREDunderSTATIONINGFORCESprocedure,notallforeign/militaryvehicles;childBEFOREcompletionTWELFTHyearANDheightSTRICT<150cmnot<=;restraintsTESTEDANDAPPROVEDunderHOMECOUNTRYnationalrulesforCHILDPROTECTIONnotGermanapprovalsubstituted. MAYuse/nextdayentry,noactualcurrentchildsafetyadvice/specificproducts/certification/privateworks.\n\nUAEeconomyTRADEministryDECLARATION;GermanTRADEMARKSinUAEequalDOMESTICstatutoryprotection;GermanNATIONALSappliedUAEneedNOTproveGermanHOMEregistrationFORthem. ReciprocalUAEAPPLICANTSmarksGERMANYequalDOMESTICstatutoryprotection;UAEapplicantsneedNOTproveALREADYregisteredUAEFORthem. Neitherautomaticregistrationnorallsubstantive/proceduralrequirementswaived;notallcitizens/anythirdcountry. Authority35(1)+35(3)sentence2/2Jan1968I1,29;operative35(1)/35(3)separate;XXXXmarkerpreservednottranslatedwords;noactualprivatebrandimages/logos/applications/contractsorcurrentlegaladvice.\n\nSTATUTORYTEXTdescriptionONLY/noartwork/logo/coinimagecopied. TWOdistinctnotices:2011BAVARIA2EURO/30MILLIONTOTALmintage/issueFROM3Feb2012/Neuschwansteinview/incuseunchangedoriginalGermanMOTTO+actualnativegloss/12starsEDGEZONE/year2012/countryD/mintADFGJRIGHTofmonumentinCORE;2014LOWERSAXONY2EUROissueFROM7Feb2014/30MILLIONFORCIRCULATION/motto+nativegloss+stylisedFederalEagledescription/valuefaceandtechnicalparameters/INNERCOREStMichaelHildesheim/year2014/countryD/mintADFGJ/artistINITIALS(notinventedletters)/OUTERRING12stars. BothErichOttMUNICHdesignFACTattributionnotpermissiontocopyprivateartwork. SourceBAYERN/NIEDERSACHSENactualphysicalstateinscriptionsoriginalkeptwithnativegloss,nounchangedwholeproseleaf. CoinageAct2/4/5/16Dec1999I2402preserved;notmarketprice/currentavailability/allcoinsproofsets/currentlegal-tendercertificate.\n\nArmeniaDTAincomeANDcapitalavoidDOUBLEtax/preventTAXEVASION;YEREVAN29June2016Agreementconsent(notseparateProtocolconsentadded). FinanceMINISTRYAUTHORISEDordinancewithBUNDESRATCONSENTtoLATERdetermineONLYtwoAgreementmatters:COLLECTIONadministrativeASSISTANCEapplicationTIMEvia31(2)cAGREEMENT;WHOLLYGovernmentARMENIAownedFINANCIALinstitutions11(3)viaProtocol6UNDERSTANDING. NotallArmenianbanks/partlyowned/German-owned/inventedcurrentdateorapprovedinstitutionlist. ActnextdayvsAgreement31(2)entryMUSTannounce/noactualdateinvented. Sourcec/1./2.listmarkerspreserved. Noactualtaxrecords/bankdata/privateagreementsreconstructed.\n\n2025NOTICESTATEAIDEXEMPTIONNOTIFICATIONSCommission651/2014EXPIREEND20May2025onlyINSOFARASsolidBIOMASSfuelELECTRICITYfacilitiesTOTALTHERMALFUELINPUT>=7.5MW;NOTalltaxexemptionsrepealed/notgas/not20MW/notoutputpower/notend19May/notstart20May. Scope9(1)numbers1AND3with2number7;authority9(9)sentence2/24Mar1999I378+2000I147/lastArt13Act22Dec2023/2023I412. EUrecital651/2014,107/108/2023/1315andprintedOJdatespagespreserved. Noticeasof15.4.2025notgeneralcommencement/todayforcecertificate. Colon/XXXXnonlexical. Noprivatepowerplantrecords/state-aidfiles/industrialtechnicalmaterialcopied.\n\nEducationRESEARCHministryEMPLOYEESmedicalassistanceBEIHILFE(notcommercialStateaid),FederalADMINISTRATIONOffice(notInsuranceOffice),objectionsagainstadministrativeactsORclaimrejectionONLYwhereOfficehadOWNoriginalcompetence.126(3)sentence2distinct127(3)litigationrepresentationMINISTRYonlyWHEREobjectioncompetenceunderthisOrder;notallFederallawsuits/employees. NEWapplyWITH-EFFECT1NOV2010;OLD20July2000I1251orderceasesPROSPECTIVELYEND30OCT2010asPRINTEDnot31October/nogaprepair/nobackdatingoldcessation. FourRomanheadingmarkerspreservednonlexical. Noactualpatient/medicalpersonnelfilesorcurrentbenefit/agencycertificate.\n\nVoluntaryORGANISATIONSparticipationEC761/2001/19March2001;FOURspecifiedGermanrulesAPPLYCORRESPONDINGLYtoIMPLEMENTnewECregulation,notcompulsoryscheme/unmodifiedautomaticapplication. OldEEC1836/93/29June1993INDUSTRIALcompaniesrulesREPLACEDBYnewEC761/2001provisions,nottheotherwayround/nocurrent2026validitycertificate.1995ActamendedArt4/19Dec1998;3Feb1998extension;18Dec1995approvalprocedureamended14Aug1998;18Dec1995feeslastamended5May1998;list1-4andXXXXremainnonlexical. Fragment14lead-in+fourLAitems+23operativetailkept,notindependentunconnectedheadings. Noentrydateinvented/privateauditreports/companyenvironmentdata/standardsorcertificatescopied.\n\nForstErlenholzOlszynaMOTORWAYconnectionANDbridgeBUILDandREBUILD;WARSAW20MARCH1995AgreementANDsameDAYProtocolCONSENT/publication. Agreement9(1)POLISHgoodsSERVICESVATlaw+NOGERMANturnovertax.9(2)sentence1goodsIMPORTchargesEXCEPTCUSTOMSdutiesnotexempt;carveoutDOESNOTapplyIMPORTSFORPUBLICCONSTRUCTIONADMINISTRATIONS. TAXArt9WITH-EFFECT21MARCH1995not20MarchsignatureorActnextday/Agreementactualentry. ActnextDAYpromulgation;AGREEMENT15(2)ANDPROTOCOLentryMUSTannounceFederalLawGazette,actualdateNOTinvented. NOTotherPolishbridge10/maintenancecasesorCzechVATrules. Noactualprivateengineeringplans/contracts/importrecordsorunprovidedProtocolreconstructed.\n\nHISTORICAL1955NOTICEestablishedFEDERALHIGHERauthorityforeignRESTITUTIONANDRESTORATIONclaims:RECEIVE+PROCESS+DECIDEapplicationsPartTEN1(2);AnnexPartTENsection1+Paris23Oct1954OccupationTerminationProtocolSCHEDULEIV/1955II405;NOTallwarcompensationorautomaticclaimawards. JUSTICEMINISTERportfolio,seatBONN;ANNEXgovernsfiling/processingANDsatisfactionofDECISIONSbasedonthoseclaims. ChancellorANDForeignMinisterseparatesignatureleavesretainednotinventednewpersons. Noactualcurrentofficeexistence/currentclaimdeadline/individualentitlementsasserted/privatepropertyfilesorunprovidedTreatyAnnexreconstructed.\n\nFamilySeniorsWomenYouthMINISTERdelegatesBVAADMINISTRATIONnotCivilianServiceOfficerecipient;ONLYTRAVEL/MOVING/SEPARATIONALLOWANCEandCivilianServiceOfficeCIVILSERVANTSwhereBVAmadechallengedactORrefusedactORclaim. Authority172+Framework126(3)no2sentence2/separate31Mar1999I675/I654preserved. ALLobjectionsLODGEDSINCE1APR2003notactissuancedate;OrderENTRY1JUL2003separate. Litigation174(3)ONLYwhereobjectiondecisioncompetence;SPECIALCASESministerRESERVESOWNrepresentation(notobjectionpower/allcasestransferred). FourRomanmarkersretained. Noactualcivilservantpersonal/financial/travelrecordsorcurrentagencycertification.\n\nGermanBUNDESBANKisclearinghouse31(1),notsoleclearinghouse/BaFin/commercialbank. DepositorAND(draweeORthirdpartywherepayable)participateORarerepresentedBYPARTICIPANT;notonepartyonly/notbothparticipateANDrepresented. ElectronicremoteDATAlodgingREQUIRESCOMPLETEinstrumentIMAGEtransmissionTOclearinghouseaccordingITSspecifications,notpartialimage/noimageoroptionalrequirement. Authority31(2)/III4132-1AND129(1)BasicLaw;NEXTDAYpromulgationandSIMULTANEOUSoldBILLOFEXCHANGEANDCHEQUEregIII4132-4cessation. Noactualcheques/signatures/accounts/customerfinancialdataorremote-instructionscopied.\n\nAltenheimEschauRHINEroadbridgeDIJON5June1996TREATYconsent/noProtocolprinted. GermanVATANDexciseapplication9(1)transactionsANDgoodsmovementsONLY:CONSTRUCTIONSITEuntilACCEPTANCEdeemedFRENCHterritory/nondomesticnontaxterritorytoTHATextent;BRIDGEfromACCEPTANCEforTENYEARSSAMEfiction. Notgeneralsovereigntytransfer/permanentterritoryrule/nottaxlawactuallyFrenchclassification/notfromsignature/trafficopening/promulgation,acceptancedateunprovided. Actnextday;Treatyentry14(2)MUSTannounceactualdateunknown. Noactualprivateengineeringplans/contractdataorunprovidedTreatyrebuilt."
+  },
+  "generatedAt": "2026-12-16T06:34:31.718305+00:00",
+  "preservedNumericListLabels": {
+    "19": "1.",
+    "21": "2.",
+    "23": "3.",
+    "25": "4.",
+    "27": "5."
+  },
+  "sourcePhysicalQuantityChecks": [],
+  "literalSourceReferenceChecks": [],
+  "assignedDesignationTranslationChecks": {
+    "ko": [],
+    "en": [],
+    "ja": [],
+    "zh": [],
+    "es": [],
+    "fr": [],
+    "ru": [],
+    "pt": []
+  },
+  "preservedTerritorialProperNameChecks": {
+    "ko": [],
+    "en": [],
+    "ja": [],
+    "zh": [],
+    "es": [],
+    "fr": [],
+    "ru": [],
+    "pt": []
+  },
+  "sourceAssignedOfficialTitleLiteralAndGlossChecks": {
+    "ko": [],
+    "en": [],
+    "ja": [],
+    "zh": [],
+    "es": [],
+    "fr": [],
+    "ru": [],
+    "pt": []
+  },
+  "sourceStructuralLabelTranslations": {
+    "12": {
+      "sourceText": "§ 1",
+      "sourceParentTag": "enbez",
+      "targets": {
+        "ko": "제1조",
+        "en": "Section 1",
+        "ja": "第1条",
+        "zh": "第1条",
+        "es": "Artículo 1",
+        "fr": "Article 1",
+        "ru": "Параграф 1",
+        "pt": "Artigo 1"
+      }
+    },
+    "16": {
+      "sourceText": "§ 2",
+      "sourceParentTag": "enbez",
+      "targets": {
+        "ko": "제2조",
+        "en": "Section 2",
+        "ja": "第2条",
+        "zh": "第2条",
+        "es": "Artículo 2",
+        "fr": "Article 2",
+        "ru": "Параграф 2",
+        "pt": "Artigo 2"
+      }
+    },
+    "17": {
+      "sourceText": "Einführung neuer Zinssätze",
+      "sourceParentTag": "titel",
+      "targets": {
+        "ko": "새 금리의 도입",
+        "en": "Introduction of new interest rates",
+        "ja": "新たな利率の導入",
+        "zh": "引入新利率",
+        "es": "Introducción de nuevos tipos de interés",
+        "fr": "Introduction de nouveaux taux d’intérêt",
+        "ru": "Введение новых процентных ставок",
+        "pt": "Introdução de novas taxas de juro"
+      }
+    }
+  },
+  "actualSourceFactBindings": {
+    "sourceCaseIndex": 7,
+    "retainedSourceOnlyNotUnderlyingMediaOrDocuments": true,
+    "exactHistoricalJurisdictionsAndAuthorityRetained": true,
+    "sourceScopeReview": "Complete actual retained text of24 independently recaptured immutable published German instruments in exactly eight non-German language families. Source structure, original numbering, omission boundaries, official source/reuse attribution and historical version/date distinctions are immutable. This generating-model review is machine-unreviewed, not human legal review or a current-force certificate. No omitted tables, fee schedules, forms, authority lists, treaty text, private contracts, prisoner or personnel data are reconstructed. Source punctuation and exact Roman/Arabic list labels are preserved and excluded from translated-word counts. Exact coin issue quantities, biomass thermal-input threshold, percentage-point addition, historical agency identities and relative entry clauses retain their source scopes. Source-bound collective clauses preserve original node sequence and per-leaf numeric references; their translated collective grammar has been reviewed. All individual source-specific reviews below were executed before assembly.\n\nEconomicOfficeINCORPORATEDINTOExportOffice;formerEconomicOfficeDISSOLVED,formerTASKS+USEDMOVABLEFederaladministrativeassetsASWHOLE+rights/dutiescreatedFORANDAGAINSTGermanytransferExportOffice,notreverse/allland/unrelatedproperty. ExportOfficegetsEXACTGermanassignedBAFAname;EconomyENERGYministryMAYreplaceTHREEoldlegalnamesinlaws/regulationsbyordinanceNOTrequiringBundesratCONSENT. Fivequotedlegalnameoccurrencesperlanguage24/29retainedwithACTUALtranslatedglosses,notuntranslatedwholeprose/newcopiedwords. Noentryclauseinvented. Finance1962anniversarygrantORREFUSALdecisionpowerexerciseunder8(1)/24May1962I363→fourlistedCourt/DebtAdministration/RegionalFinance/SpiritsMonopolyPRESIDENTSeachOWNportfolio;notautomaticcash/currentbonusamounts. COLOGNEalsoBadGodesbergpayroll+customsvaluation+Colognecustomscriminalinstitute;FRANKFURTalsoOffenbach(Main)FederalCustomsPROCUREMENT,notreversed. With-effect4August1962distinctfromenablingMay24;RomanI/IIretained,actualprivatepersonnelrecords/currentinstitutionpowersnotinvented.\n\nFIFTEENTHexceptionwrittenordinalnotfifth;deletedparas1AND2labelsONLYretained/noreconstruction. Active3onlyNORTHATLANTICTREATYestablishedINTERNATIONALMILITARYHEADQUARTERSvehiclesREGULARBASEwithinORDINANCEscope.29(1)derogationGENERALANDSAFETYinspectionsMAYALSO16(1)Bundeswehr-recognisedMOTORVEHICLEexpertsORinspectors/22Dec1971I2086/Art12(80)14Sep1994I2325. AnnexVIII3.2.1derogationSAFETYonlymayalsoSUITABLEBUNDESWEHRworkshops,notcivilianall/generalinspectionextension. Authority6(1)/27(3),HEARINGcompetentSUPREMELandauthoritiesnotCONSENT;nextdaypromulgation. Nocurrentvehicleinspectionadvice/readinesscert/militarydataorunprovidedstandardsreconstructed.\n\nCIFORseatBONNconsent;AGREEMENTpartyGermanGOVERNMENTandCENTERnotforeigngovernment. Jakarta21April2026signature;authorityHostStateAct5/30Nov2019I1929. Art1(2)herebybringsagreementintoforceANDgrantsPart2Chapters2AND3privileges/immunities/exemptions/facilitiesONLYAGREEMENTextent;Art2(1)ordinanceentryCONDITIONALonagreement30(1)actualentry,notautomaticsignature/promulgation;2(2)CESSATIONsameDAYagreementceases;2(3)BOTHdatesMUSTannounceFederalLawGazette. BundesratCONSENThistoricalstatementnotLLMofficialcertification. Noactualcommencementdateinvented/agreementannexreconstructed/generalimmunity/privateCIFORresearchdataorpublicationslicensed.\n\nSaarbrueckenWORKSonly,KleinSchanzlinBeckerAGfactualnameonly;workersORsalariedpensioninsuredINCLUDINGvocationaltraining;EXEMPTcompulsorysupplementpersonsEXCLUDEDnotvoluntarycoverban. Authority1(4)sentence1/22Dec1971I2104/amendingArticle2section6/7May1975I1061/BundesratCONSENT;Berlin14/4Jan1952I1+23sentence2;with-effect1July1972/historicalLabourSOCIALORDER. BankingSUPERVISORYOfficehistoricalnotBaFin;HEARINGBundesbank+CONSENTFinanceMINISTERnotinverted;delegatedORDINANCES28sentence1vsenabling28sentence2Act25June1990II518/TREATY18May1990MONETARYECONOMICSOCIALUNIONnotUnificationTreaty31Aug. Berlin14UNDATEDact+Article36ACT;GDRincludingEASTBerlin3sentence1+AnnexIArticle8section5TREATYnotAct. Nextdaypromulgation,noinventedcurrentauthorityorbenefitcertificate/privatebankrecords/contracts/treatyannexes.\n\nProtocol3June1971/Luxembourginterprets27September1968civilCOMMERCIALjurisdiction/enforcementConventionbyCOURT:referenceforPRELIMINARYRULINGmustIDENTIFYprovisionandQUESTION;facts/disputestateCONCISEONLYSOFARNECESSARYforquestionassessment,notallprivatecasefiles. Protocol4competentbodyFEDERALOFFICEOFJUSTICEnotMinistry/Courtitself;BerlinONLYIFLANDDETERMINESapplication;Actnextday(originalseinegrammarunmodifiedinsource),Protocol8forGermanyMUSTannounceunknownactualdate. Civilstatus8September1976MULTILINGUALEXTRACTSConventionGermanyACCESSIONnotnewMunich/Viennacityinvented;originalamtlichgrammarunmodified,officialGermantranslationphrasebelongsoriginalConventionnotLLM. InteriorBUILDINGCOMMUNITYauthorisedFORMinformationregulationsandissuesGENERALadministrativerules,inCONSULTATIONJusticeCONSUMERPROTECTIONplusBundesratCONSENTeach;Convention13SENTENCE2notparagraph2/oldmarriage12. Noactualpersonalregisters/extracts/forms/casejudgmentsorunprovidedconventioncontentcopied,sourceversionnotcurrentjurisdiction/eligibilitycertificate.\n\nOldBundesbankORBankdeutscherLaenderDISCOUNTratesANDoldBASE→BGB247BASERATE. FIBOR→EUROinterbankofferedSIXMONTHprimecounterpartyfundingEMUstates,notothermaturity/currentfixing. LOMBARD→ECB MARGINALLENDINGfacilitySFRnotdeposit. FEDERALCASHCREDIT→BGB247BASEPLUS1.5PERCENTAGEPOINTSnot1.5percentmultiplication/deduction. JusticeCONSUMERPROTECTIONministryAUTHORISEDordinanceWITHOUTBundesratCONSENTtoadjustreference/rateNAMESinFEDERALlaws/ordinancesACCORDINGparagraph1,notfreelysetrates/amendstatecontracts. §1dashand1-5markerspreserved,noreconstructedmissingrepealbody/entryclause,notcurrentinterest-rateadvice/privatefinancialfeeds.\n\nUPU1984TREATYFRANCnotassumedFrench/Swiss/gold/currentEUR:conversionTODEUTSCHEMARKVIAIMFSDR;DMVALUEEXPRESSEDINSDRusingIMFoperationsmethod,notinversequote/actualrateinvented. Specifiedfees/declaredvalues/compensation:AVERAGEfixed1JANUARYeachyearONEYEARINADVANCEfromSDRDAILYratesTWELVEMONTHSENDING30SEPTEMBERBEFOREfixing;BUNDESANZEIGERmandatoryannouncement. BerlinONLYIFLANDDETERMINESapplication;nextday;Art1dashandArt4(2)numericmarkerONLY,norestoredtreaty/entryannouncement. TaipeiAGREEMENTactualPARTIESGermanINSTITUTEinTaipeiandTAIPEIREPRESENTATIONinGermany,notgovernments/interstateTreaty/sovereigntyrecognitionclaim;Berlin19December2011/Taipei28December2011signatureandcorrespondingPROTOCOLconsent,published. FiscalCode2(1)ANDDTA-relatedrulesapplyCORRESPONDINGLYtoBOTHAgreementANDProtocol. FINANCEministryannouncesENTRY29(1)sentence2inFederalLawGazettePARTI(notusualII);paragraph2alsoappliesCORRESPONDINGLYCESSATIONArticle30(not30days/currentexpiry). Noactualtaxdata/mailrecords/underlyingIMFpricingfeed/privateformsorunprovidedagreementsreconstructed.\n\nFIFTHtrafficexceptionnot15thvehiclelicensingcase;shorttitleprintedArabic5butlongtitlewrittenFifthretained. Authority6(1)no3AND6(3);III9231-1;6Apr1980I413;insert70(1)no3/15Mar1974I721;amend22no3/26Nov1986I2089;HEARINGSUPREMELandnotconsent. Operative21(1a)/16Nov1970I1565+1971I38/last6(115)27Dec1993I2378. ONLYMOTORVEHICLESREGISTEREDunderSTATIONINGFORCESprocedure,notallforeign/militaryvehicles;childBEFOREcompletionTWELFTHyearANDheightSTRICT<150cmnot<=;restraintsTESTEDANDAPPROVEDunderHOMECOUNTRYnationalrulesforCHILDPROTECTIONnotGermanapprovalsubstituted. MAYuse/nextdayentry,noactualcurrentchildsafetyadvice/specificproducts/certification/privateworks.\n\nUAEeconomyTRADEministryDECLARATION;GermanTRADEMARKSinUAEequalDOMESTICstatutoryprotection;GermanNATIONALSappliedUAEneedNOTproveGermanHOMEregistrationFORthem. ReciprocalUAEAPPLICANTSmarksGERMANYequalDOMESTICstatutoryprotection;UAEapplicantsneedNOTproveALREADYregisteredUAEFORthem. Neitherautomaticregistrationnorallsubstantive/proceduralrequirementswaived;notallcitizens/anythirdcountry. Authority35(1)+35(3)sentence2/2Jan1968I1,29;operative35(1)/35(3)separate;XXXXmarkerpreservednottranslatedwords;noactualprivatebrandimages/logos/applications/contractsorcurrentlegaladvice.\n\nSTATUTORYTEXTdescriptionONLY/noartwork/logo/coinimagecopied. TWOdistinctnotices:2011BAVARIA2EURO/30MILLIONTOTALmintage/issueFROM3Feb2012/Neuschwansteinview/incuseunchangedoriginalGermanMOTTO+actualnativegloss/12starsEDGEZONE/year2012/countryD/mintADFGJRIGHTofmonumentinCORE;2014LOWERSAXONY2EUROissueFROM7Feb2014/30MILLIONFORCIRCULATION/motto+nativegloss+stylisedFederalEagledescription/valuefaceandtechnicalparameters/INNERCOREStMichaelHildesheim/year2014/countryD/mintADFGJ/artistINITIALS(notinventedletters)/OUTERRING12stars. BothErichOttMUNICHdesignFACTattributionnotpermissiontocopyprivateartwork. SourceBAYERN/NIEDERSACHSENactualphysicalstateinscriptionsoriginalkeptwithnativegloss,nounchangedwholeproseleaf. CoinageAct2/4/5/16Dec1999I2402preserved;notmarketprice/currentavailability/allcoinsproofsets/currentlegal-tendercertificate.\n\nArmeniaDTAincomeANDcapitalavoidDOUBLEtax/preventTAXEVASION;YEREVAN29June2016Agreementconsent(notseparateProtocolconsentadded). FinanceMINISTRYAUTHORISEDordinancewithBUNDESRATCONSENTtoLATERdetermineONLYtwoAgreementmatters:COLLECTIONadministrativeASSISTANCEapplicationTIMEvia31(2)cAGREEMENT;WHOLLYGovernmentARMENIAownedFINANCIALinstitutions11(3)viaProtocol6UNDERSTANDING. NotallArmenianbanks/partlyowned/German-owned/inventedcurrentdateorapprovedinstitutionlist. ActnextdayvsAgreement31(2)entryMUSTannounce/noactualdateinvented. Sourcec/1./2.listmarkerspreserved. Noactualtaxrecords/bankdata/privateagreementsreconstructed.\n\n2025NOTICESTATEAIDEXEMPTIONNOTIFICATIONSCommission651/2014EXPIREEND20May2025onlyINSOFARASsolidBIOMASSfuelELECTRICITYfacilitiesTOTALTHERMALFUELINPUT>=7.5MW;NOTalltaxexemptionsrepealed/notgas/not20MW/notoutputpower/notend19May/notstart20May. Scope9(1)numbers1AND3with2number7;authority9(9)sentence2/24Mar1999I378+2000I147/lastArt13Act22Dec2023/2023I412. EUrecital651/2014,107/108/2023/1315andprintedOJdatespagespreserved. Noticeasof15.4.2025notgeneralcommencement/todayforcecertificate. Colon/XXXXnonlexical. Noprivatepowerplantrecords/state-aidfiles/industrialtechnicalmaterialcopied.\n\nEducationRESEARCHministryEMPLOYEESmedicalassistanceBEIHILFE(notcommercialStateaid),FederalADMINISTRATIONOffice(notInsuranceOffice),objectionsagainstadministrativeactsORclaimrejectionONLYwhereOfficehadOWNoriginalcompetence.126(3)sentence2distinct127(3)litigationrepresentationMINISTRYonlyWHEREobjectioncompetenceunderthisOrder;notallFederallawsuits/employees. NEWapplyWITH-EFFECT1NOV2010;OLD20July2000I1251orderceasesPROSPECTIVELYEND30OCT2010asPRINTEDnot31October/nogaprepair/nobackdatingoldcessation. FourRomanheadingmarkerspreservednonlexical. Noactualpatient/medicalpersonnelfilesorcurrentbenefit/agencycertificate.\n\nVoluntaryORGANISATIONSparticipationEC761/2001/19March2001;FOURspecifiedGermanrulesAPPLYCORRESPONDINGLYtoIMPLEMENTnewECregulation,notcompulsoryscheme/unmodifiedautomaticapplication. OldEEC1836/93/29June1993INDUSTRIALcompaniesrulesREPLACEDBYnewEC761/2001provisions,nottheotherwayround/nocurrent2026validitycertificate.1995ActamendedArt4/19Dec1998;3Feb1998extension;18Dec1995approvalprocedureamended14Aug1998;18Dec1995feeslastamended5May1998;list1-4andXXXXremainnonlexical. Fragment14lead-in+fourLAitems+23operativetailkept,notindependentunconnectedheadings. Noentrydateinvented/privateauditreports/companyenvironmentdata/standardsorcertificatescopied.\n\nForstErlenholzOlszynaMOTORWAYconnectionANDbridgeBUILDandREBUILD;WARSAW20MARCH1995AgreementANDsameDAYProtocolCONSENT/publication. Agreement9(1)POLISHgoodsSERVICESVATlaw+NOGERMANturnovertax.9(2)sentence1goodsIMPORTchargesEXCEPTCUSTOMSdutiesnotexempt;carveoutDOESNOTapplyIMPORTSFORPUBLICCONSTRUCTIONADMINISTRATIONS. TAXArt9WITH-EFFECT21MARCH1995not20MarchsignatureorActnextday/Agreementactualentry. ActnextDAYpromulgation;AGREEMENT15(2)ANDPROTOCOLentryMUSTannounceFederalLawGazette,actualdateNOTinvented. NOTotherPolishbridge10/maintenancecasesorCzechVATrules. Noactualprivateengineeringplans/contracts/importrecordsorunprovidedProtocolreconstructed.\n\nHISTORICAL1955NOTICEestablishedFEDERALHIGHERauthorityforeignRESTITUTIONANDRESTORATIONclaims:RECEIVE+PROCESS+DECIDEapplicationsPartTEN1(2);AnnexPartTENsection1+Paris23Oct1954OccupationTerminationProtocolSCHEDULEIV/1955II405;NOTallwarcompensationorautomaticclaimawards. JUSTICEMINISTERportfolio,seatBONN;ANNEXgovernsfiling/processingANDsatisfactionofDECISIONSbasedonthoseclaims. ChancellorANDForeignMinisterseparatesignatureleavesretainednotinventednewpersons. Noactualcurrentofficeexistence/currentclaimdeadline/individualentitlementsasserted/privatepropertyfilesorunprovidedTreatyAnnexreconstructed.\n\nFamilySeniorsWomenYouthMINISTERdelegatesBVAADMINISTRATIONnotCivilianServiceOfficerecipient;ONLYTRAVEL/MOVING/SEPARATIONALLOWANCEandCivilianServiceOfficeCIVILSERVANTSwhereBVAmadechallengedactORrefusedactORclaim. Authority172+Framework126(3)no2sentence2/separate31Mar1999I675/I654preserved. ALLobjectionsLODGEDSINCE1APR2003notactissuancedate;OrderENTRY1JUL2003separate. Litigation174(3)ONLYwhereobjectiondecisioncompetence;SPECIALCASESministerRESERVESOWNrepresentation(notobjectionpower/allcasestransferred). FourRomanmarkersretained. Noactualcivilservantpersonal/financial/travelrecordsorcurrentagencycertification.\n\nGermanBUNDESBANKisclearinghouse31(1),notsoleclearinghouse/BaFin/commercialbank. DepositorAND(draweeORthirdpartywherepayable)participateORarerepresentedBYPARTICIPANT;notonepartyonly/notbothparticipateANDrepresented. ElectronicremoteDATAlodgingREQUIRESCOMPLETEinstrumentIMAGEtransmissionTOclearinghouseaccordingITSspecifications,notpartialimage/noimageoroptionalrequirement. Authority31(2)/III4132-1AND129(1)BasicLaw;NEXTDAYpromulgationandSIMULTANEOUSoldBILLOFEXCHANGEANDCHEQUEregIII4132-4cessation. Noactualcheques/signatures/accounts/customerfinancialdataorremote-instructionscopied.\n\nAltenheimEschauRHINEroadbridgeDIJON5June1996TREATYconsent/noProtocolprinted. GermanVATANDexciseapplication9(1)transactionsANDgoodsmovementsONLY:CONSTRUCTIONSITEuntilACCEPTANCEdeemedFRENCHterritory/nondomesticnontaxterritorytoTHATextent;BRIDGEfromACCEPTANCEforTENYEARSSAMEfiction. Notgeneralsovereigntytransfer/permanentterritoryrule/nottaxlawactuallyFrenchclassification/notfromsignature/trafficopening/promulgation,acceptancedateunprovided. Actnextday;Treatyentry14(2)MUSTannounceactualdateunknown. Noactualprivateengineeringplans/contractdataorunprovidedTreatyrebuilt.",
+    "standaloneNumericAmountFragments": {},
+    "numericAmountFragmentsAreNotListNumbering": true,
+    "sourceClassificationCodeFragments": {},
+    "actualFinalTextDraftWrittenAt": "2026-12-16T06:21:07.697134+00:00",
+    "actualIndividualSourceDraftVerifiedAt": "2026-12-16T06:22:16.599240+00:00",
+    "alreadyTargetLanguageSourceFragments": {
+      "ko": [],
+      "en": [],
+      "ja": [],
+      "zh": [],
+      "es": [],
+      "fr": [],
+      "ru": [],
+      "pt": []
+    },
+    "alreadyTargetLanguageFragmentsNotClaimedAsNewlyTranslatedWording": true,
+    "sourceOfficialDesignationFragments": {},
+    "officialDesignationsNotNewTranslatedWordingOrUnderlyingMediaLicence": true,
+    "standaloneOfficialAbbreviationFragments": {},
+    "officialAbbreviationsAreNotTranslatedWordsOrNumbering": true,
+    "originalDesignationSubstringsWithActualNativeGlossChecks": {
+      "ko": [],
+      "en": [],
+      "ja": [],
+      "zh": [],
+      "es": [],
+      "fr": [],
+      "ru": [],
+      "pt": []
+    },
+    "literalOriginalSubstringsNotCountedAsNewTranslatedWords": true,
+    "exactSourceSpecificScalarQuantityReview": {
+      "ko": [
+        {
+          "amount": "1.5",
+          "unit": "percentage-points-added-to-base-rate",
+          "operation": "addition-not-percent-multiplication"
+        }
+      ],
+      "en": [
+        {
+          "amount": "1.5",
+          "unit": "percentage-points-added-to-base-rate",
+          "operation": "addition-not-percent-multiplication"
+        }
+      ],
+      "ja": [
+        {
+          "amount": "1.5",
+          "unit": "percentage-points-added-to-base-rate",
+          "operation": "addition-not-percent-multiplication"
+        }
+      ],
+      "zh": [
+        {
+          "amount": "1.5",
+          "unit": "percentage-points-added-to-base-rate",
+          "operation": "addition-not-percent-multiplication"
+        }
+      ],
+      "es": [
+        {
+          "amount": "1.5",
+          "unit": "percentage-points-added-to-base-rate",
+          "operation": "addition-not-percent-multiplication"
+        }
+      ],
+      "fr": [
+        {
+          "amount": "1.5",
+          "unit": "percentage-points-added-to-base-rate",
+          "operation": "addition-not-percent-multiplication"
+        }
+      ],
+      "ru": [
+        {
+          "amount": "1.5",
+          "unit": "percentage-points-added-to-base-rate",
+          "operation": "addition-not-percent-multiplication"
+        }
+      ],
+      "pt": [
+        {
+          "amount": "1.5",
+          "unit": "percentage-points-added-to-base-rate",
+          "operation": "addition-not-percent-multiplication"
+        }
+      ]
+    },
+    "exactSourceBoundCollectiveInlineClause": {
+      "sourceLeafIds": [
+        18,
+        20,
+        22,
+        24,
+        26,
+        28
+      ],
+      "sourceParentNodeSequence": [
+        "P:40",
+        "LA:44",
+        "LA:47",
+        "LA:50",
+        "LA:53",
+        "LA:56"
+      ],
+      "sourceParentTagSequence": [
+        "P",
+        "LA",
+        "LA",
+        "LA",
+        "LA",
+        "LA"
+      ],
+      "sourceJoinedTextSha256": "b90af2e9479bca5c71b73bca236dc1a5edb59aa5b903980896a0af6add57f79f",
+      "joinedTargetClauseSha256": {
+        "ko": "b52c8eb6a2b55f5a120d25127e9396a5b772d8b1d9e7851f69f5d4958778b6ca",
+        "en": "95a47448308eeebb1f348be82741dd863979a6cb68e284f7a31086923a78b4d1",
+        "ja": "ecfe69fd1ef31db42f7f6d881b59c94c74e9456a5968284707e0e5f256c15a35",
+        "zh": "0c3692f47b31aa23c9ebe527156d2d59804124ca592a092dbb0c8bf207365c02",
+        "es": "ac68d7567073119e2dd0bb66a6f568e79e2fd26363938d3fa738e37da059ba39",
+        "fr": "bad01f24e92692e5d2cf2cee88babbfed8d711584f0402d4d20daf49f27b1dec",
+        "ru": "14c7d155e780d88c7ca81936b63e5d7fb1f3b93205b55523df962bc8763541cf",
+        "pt": "807d8b745f2f77e181967d98e45028e15ef4b02e449d83ab9c26ee328d1abef9"
+      },
+      "perLeafNumericReferencesAndSourceMarkupUnchanged": true,
+      "noGeneralInlineOrSourceCopyException": true
+    }
+  }
+}

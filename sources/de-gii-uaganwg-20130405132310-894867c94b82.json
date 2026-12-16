@@ -1,0 +1,402 @@
+{
+  "document": {
+    "id": "de-gii-uaganwg-20130405132310-894867c94b82",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-03",
+    "documentLanguage": "de",
+    "title": "Gesetz zur Anwendung des Umweltauditgesetzes und seiner Rechtsverordnungen auf die Verordnung (EG) Nr. 761/2001 des Europäischen Parlaments und des Rates vom 19. März 2001 über die freiwillige Beteiligung von Organisationen an einem Gemeinschaftssystem für das Umweltmanagement und die Umweltbetriebsprüfung",
+    "inventoryTitle": "Gesetz zur Anwendung des Umweltauditgesetzes und seiner Rechtsverordnungen auf die Verordnung (EG) Nr. 761/2001 des Europäischen Parlaments und des Rates vom 19. März 2001 über die freiwillige Beteiligung von Organisationen an einem Gemeinschaftssystem für das Umweltmanagement und die Umweltbetriebsprüfung",
+    "kind": "act",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR233600001",
+    "sourceSlug": "uaganwg",
+    "revisionIdentifier": "BJNR233600001_20130405132310_894867c94b82",
+    "sourcePage": "https://www.gesetze-im-internet.de/uaganwg/",
+    "sourceData": "https://www.gesetze-im-internet.de/uaganwg/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "894867c94b8279d30c6b464c3d89970597813e1e0972ea6d2334e73d8a353d01",
+    "archiveSha256": "31d98dd0dd490d663e3cd9bff88be447669360cb0bde0757af256126766c3230",
+    "retrievedAt": "2026-12-13T21:10:00.879008+00:00",
+    "scopeAsOf": "2026-12-13T21:10:00.879008+00:00",
+    "originalExecutionDate": "2001-09-09",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20130405132310",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20130405132310; retrieved 2026-12-13T21:10:00.879008+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "894867c94b8279d30c6b464c3d89970597813e1e0972ea6d2334e73d8a353d01",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only own officially promulgated law,ordinance,governmental decree/decision/notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation; source execution/build/retrieval facts do not certify commencement or present force. Editorial annotations,external files,referenced private standards,figures,tables,formulas and individually reviewed compound pre layouts excluded with source-position notices.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T21:12:24.154604+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T21:12:25.004494+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/uaganwg/",
+        "sourceNode": 13,
+        "subtreeSha256": "f896db2d439bec4e42fd8b82f4be38923cdbae07bf903251e923f69b79d211a1"
+      }
+    ],
+    "textSha256": "6eeafac7fff408335660b1e1e6254db8ae23f13cde16ba0d52af591b2b74f2f8",
+    "characters": 1526,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "8ba28b462ea873075911096c41806b2e3c81b1339e763754247271ca5d6a8fd8",
+      "sourceLeafSequenceSha256": "78205736584296c83ad244d8e332e8c77c9cb3eccbe24a0e0feeb26d21e1b44a",
+      "retainedLeafSequenceSha256": "b1489e044482e9b45fff461f37a8e2c460a02d318bc316305ad6b510f6b285b9",
+      "sourceTreeSha256": "0e2b4a416013e3f225569b6129818b02494c6773bb29b5d4e6812a86cb12f040",
+      "textSha256": "6eeafac7fff408335660b1e1e6254db8ae23f13cde16ba0d52af591b2b74f2f8",
+      "characters": 1526,
+      "sourceLeafCount": 25,
+      "retainedLeafCount": 19,
+      "sourceNodeCount": 44,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 2,
+        "metadaten": 2,
+        "jurabk": 2,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 2,
+        "text": 2,
+        "Content": 3,
+        "P": 3,
+        "fussnoten": 1,
+        "BR": 6,
+        "pre": 1,
+        "enbez": 1,
+        "DL": 1,
+        "DT": 4,
+        "DD": 4,
+        "LA": 4
+      }
+    },
+    "localPath": "world-laws/de-gii-uaganwg-20130405132310-894867c94b82.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-uaganwg-20130405132310-894867c94b82.html",
+    "editionIntent": "new-law",
+    "norms": 2,
+    "projection": {
+      "retainedLeaves": 19,
+      "retainedNodes": 34,
+      "outermostOmissions": 1,
+      "sourceLeaves": 25,
+      "sourceNodes": 44
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "uaganwg",
+      "title": "Gesetz zur Anwendung des Umweltauditgesetzes und seiner Rechtsverordnungen auf die Verordnung (EG) Nr. 761/2001 des Europäischen Parlaments und des Rates vom 19. März 2001 über die freiwillige Beteiligung von Organisationen an einem Gemeinschaftssystem für das Umweltmanagement und die Umweltbetriebsprüfung",
+      "sourceSha256": "894867c94b8279d30c6b464c3d89970597813e1e0972ea6d2334e73d8a353d01",
+      "kind": "act",
+      "method": "Actual own official form/promulgation and source-bound operative issuing/adoption/application evidence for every exception.",
+      "evidence": [
+        {
+          "sourceSlug": "uaganwg",
+          "sourceSha256": "894867c94b8279d30c6b464c3d89970597813e1e0972ea6d2334e73d8a353d01",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Gesetz zur Anwendung des Umweltauditgesetzes und seiner Rechtsverordnungen auf die Verordnung (EG) Nr. 761/2001 des Europäischen Parlaments und des Rates vom 19. März 2001 über die freiwillige Beteiligung von Organisationen an einem Gemeinschaftssystem für das Umweltmanagement und die Umweltbetriebsprüfung",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "2001, 2331, 2336"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual own promulgation,not a merely cited parent. Supplied bodies independently projected and missing bodies separately labelled."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "2001, 2331, 2336"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only own officially promulgated law,ordinance,governmental decree/decision/notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation; source execution/build/retrieval facts do not certify commencement or present force. Editorial annotations,external files,referenced private standards,figures,tables,formulas and individually reviewed compound pre layouts excluded with source-position notices.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1165,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 996,
+    "retainedStatutoryBodySha256": "66cb1f8f16ac93f2feaa9243662d619c90ab8cab04967b7caca67d2ec57be895",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-uaganwg-20130405132310-894867c94b82.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "bc3f064ad3476eba29597fd7449e49112af6f532",
+  "sourceHtmlSha256": "58fb5542ef319bffd60c269839e0b17c82265c0c9128a16567633abeafadc050",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">act</p><h1>Gesetz zur Anwendung des Umweltauditgesetzes und seiner Rechtsverordnungen auf die Verordnung (EG) Nr. 761/2001 des Europäischen Parlaments und des Rates vom 19. März 2001 über die freiwillige Beteiligung von Organisationen an einem Gemeinschaftssystem für das Umweltmanagement und die Umweltbetriebsprüfung</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20130405132310; retrieved 2026-12-13T21:10:00.879008+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/uaganwg/\">Official source</a></dd><dt>Edition</dt><dd>BJNR233600001_20130405132310_894867c94b82</dd><dt>XML build date</dt><dd>20130405132310</dd><dt>Retrieved</dt><dd>2026-12-13T21:10:00.879008+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2001-09-09</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>894867c94b8279d30c6b464c3d89970597813e1e0972ea6d2334e73d8a353d01</dd><dt>Retained text SHA-256</dt><dd>6eeafac7fff408335660b1e1e6254db8ae23f13cde16ba0d52af591b2b74f2f8</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20130405132310&quot;,&quot;doknr&quot;:&quot;BJNR233600001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405132310&quot;,&quot;doknr&quot;:&quot;BJNR233600001&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20130405132310&quot;,&quot;doknr&quot;:&quot;BJNR233600001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405132310&quot;,&quot;doknr&quot;:&quot;BJNR233600001&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">UAGAnwG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2001-09-09</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2001, 2331, 2336</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zur Anwendung des Umweltauditgesetzes und seiner Rechtsverordnungen auf die Verordnung (EG) Nr. 761/2001 des Europäischen Parlaments und des Rates vom 19. März 2001 über die freiwillige Beteiligung von Organisationen an einem Gemeinschaftssystem für das Umweltmanagement und die Umweltbetriebsprüfung</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/uaganwg/\">Official source</a></aside></div></div><span data-dl=\"11\">&#10;</span><div data-dn=\"norm:23\" data-da=\"{&quot;builddate&quot;:&quot;20130405132310&quot;,&quot;doknr&quot;:&quot;BJNR233600001BJNE000100305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405132310&quot;,&quot;doknr&quot;:&quot;BJNR233600001BJNE000100305&quot;}</small><div data-dn=\"metadaten:24\" data-da=\"{}\"><div data-dn=\"jurabk:25\" data-da=\"{}\"><span data-dl=\"12\">UAGAnwG</span></div><div data-dn=\"enbez:26\" data-da=\"{}\"><span data-dl=\"13\">(XXXX)</span></div></div><div data-dn=\"textdaten:27\" data-da=\"{}\"><div data-dn=\"text:28\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:29\" data-da=\"{}\"><div data-dn=\"P:30\" data-da=\"{}\"><span data-dl=\"14\">Zur Durchführung der Verordnung (EG) Nr. 761/2001 des Europäischen Parlaments und des Rates vom 19. März 2001 über die freiwillige Beteiligung von Organisationen an einem Gemeinschaftssystem für das Umweltmanagement und die Umweltbetriebsprüfung (ABl. EG Nr. L 114 S. 1) finden die Vorschriften </span><div data-dn=\"DL:31\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:32\" data-da=\"{}\"><span data-dl=\"15\">1.</span></div><div data-dn=\"DD:33\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:34\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"16\">des Umweltauditgesetzes vom 7. Dezember 1995 (BGBl. I S. 1591), geändert durch Artikel 4 des Gesetzes vom 19. Dezember 1998 (BGBl. I S. 3836),</span></div></div><div data-dn=\"DT:35\" data-da=\"{}\"><span data-dl=\"17\">2.</span></div><div data-dn=\"DD:36\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:37\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"18\">der UAG-Erweiterungsverordnung vom 3. Februar 1998 (BGBl. I S. 338),</span></div></div><div data-dn=\"DT:38\" data-da=\"{}\"><span data-dl=\"19\">3.</span></div><div data-dn=\"DD:39\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:40\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"20\">der UAG-Zulassungsverfahrensverordnung vom 18. Dezember 1995 (BGBl. I S. 1841), geändert durch die Verordnung vom 14. August 1998 (BGBl. I S. 2200), und</span></div></div><div data-dn=\"DT:41\" data-da=\"{}\"><span data-dl=\"21\">4.</span></div><div data-dn=\"DD:42\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:43\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"22\">der UAG-Gebührenverordnung vom 18. Dezember 1995 (BGBl. I S. 2014), zuletzt geändert durch die Verordnung vom 5. Mai 1998 (BGBl. I S. 857),</span></div></div></div><span data-dl=\"23\">mit der Maßgabe entsprechend Anwendung, dass an die Stelle der Vorschriften der Verordnung (EWG) Nr. 1836/93 des Rates vom 29. Juni 1993 über die freiwillige Beteiligung gewerblicher Unternehmen an einem Gemeinschaftssystem für das Umweltmanagement und die Umweltbetriebsprüfung (ABl. EG Nr. L 168 S. 1) die Vorschriften der Verordnung (EG) Nr. 761/2001 treten.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20130405132310&quot;,&quot;doknr&quot;:&quot;BJNR233600001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405132310&quot;,&quot;doknr&quot;:&quot;BJNR233600001&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20130405132310&quot;,&quot;doknr&quot;:&quot;BJNR233600001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405132310&quot;,&quot;doknr&quot;:&quot;BJNR233600001&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">UAGAnwG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2001-09-09</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2001, 2331, 2336</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zur Anwendung des Umweltauditgesetzes und seiner Rechtsverordnungen auf die Verordnung (EG) Nr. 761/2001 des Europäischen Parlaments und des Rates vom 19. März 2001 über die freiwillige Beteiligung von Organisationen an einem Gemeinschaftssystem für das Umweltmanagement und die Umweltbetriebsprüfung</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/uaganwg/\">Official source</a></aside></div></div><span data-dl=\"11\">&#10;</span><div data-dn=\"norm:23\" data-da=\"{&quot;builddate&quot;:&quot;20130405132310&quot;,&quot;doknr&quot;:&quot;BJNR233600001BJNE000100305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405132310&quot;,&quot;doknr&quot;:&quot;BJNR233600001BJNE000100305&quot;}</small><div data-dn=\"metadaten:24\" data-da=\"{}\"><div data-dn=\"jurabk:25\" data-da=\"{}\"><span data-dl=\"12\">UAGAnwG</span></div><div data-dn=\"enbez:26\" data-da=\"{}\"><span data-dl=\"13\">(XXXX)</span></div></div><div data-dn=\"textdaten:27\" data-da=\"{}\"><div data-dn=\"text:28\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:29\" data-da=\"{}\"><div data-dn=\"P:30\" data-da=\"{}\"><span data-dl=\"14\">Zur Durchführung der Verordnung (EG) Nr. 761/2001 des Europäischen Parlaments und des Rates vom 19. März 2001 über die freiwillige Beteiligung von Organisationen an einem Gemeinschaftssystem für das Umweltmanagement und die Umweltbetriebsprüfung (ABl. EG Nr. L 114 S. 1) finden die Vorschriften </span><div data-dn=\"DL:31\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:32\" data-da=\"{}\"><span data-dl=\"15\">1.</span></div><div data-dn=\"DD:33\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:34\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"16\">des Umweltauditgesetzes vom 7. Dezember 1995 (BGBl. I S. 1591), geändert durch Artikel 4 des Gesetzes vom 19. Dezember 1998 (BGBl. I S. 3836),</span></div></div><div data-dn=\"DT:35\" data-da=\"{}\"><span data-dl=\"17\">2.</span></div><div data-dn=\"DD:36\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:37\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"18\">der UAG-Erweiterungsverordnung vom 3. Februar 1998 (BGBl. I S. 338),</span></div></div><div data-dn=\"DT:38\" data-da=\"{}\"><span data-dl=\"19\">3.</span></div><div data-dn=\"DD:39\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:40\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"20\">der UAG-Zulassungsverfahrensverordnung vom 18. Dezember 1995 (BGBl. I S. 1841), geändert durch die Verordnung vom 14. August 1998 (BGBl. I S. 2200), und</span></div></div><div data-dn=\"DT:41\" data-da=\"{}\"><span data-dl=\"21\">4.</span></div><div data-dn=\"DD:42\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:43\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"22\">der UAG-Gebührenverordnung vom 18. Dezember 1995 (BGBl. I S. 2014), zuletzt geändert durch die Verordnung vom 5. Mai 1998 (BGBl. I S. 857),</span></div></div></div><span data-dl=\"23\">mit der Maßgabe entsprechend Anwendung, dass an die Stelle der Vorschriften der Verordnung (EWG) Nr. 1836/93 des Rates vom 29. Juni 1993 über die freiwillige Beteiligung gewerblicher Unternehmen an einem Gemeinschaftssystem für das Umweltmanagement und die Umweltbetriebsprüfung (ABl. EG Nr. L 168 S. 1) die Vorschriften der Verordnung (EG) Nr. 761/2001 treten.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20130405132310&quot;,&quot;doknr&quot;:&quot;BJNR233600001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405132310&quot;,&quot;doknr&quot;:&quot;BJNR233600001&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20130405132310&quot;,&quot;doknr&quot;:&quot;BJNR233600001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405132310&quot;,&quot;doknr&quot;:&quot;BJNR233600001&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">UAGAnwG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2001-09-09</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2001, 2331, 2336</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zur Anwendung des Umweltauditgesetzes und seiner Rechtsverordnungen auf die Verordnung (EG) Nr. 761/2001 des Europäischen Parlaments und des Rates vom 19. März 2001 über die freiwillige Beteiligung von Organisationen an einem Gemeinschaftssystem für das Umweltmanagement und die Umweltbetriebsprüfung</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/uaganwg/\">Official source</a></aside></div></div><span data-dl=\"11\">&#10;</span><div data-dn=\"norm:23\" data-da=\"{&quot;builddate&quot;:&quot;20130405132310&quot;,&quot;doknr&quot;:&quot;BJNR233600001BJNE000100305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20130405132310&quot;,&quot;doknr&quot;:&quot;BJNR233600001BJNE000100305&quot;}</small><div data-dn=\"metadaten:24\" data-da=\"{}\"><div data-dn=\"jurabk:25\" data-da=\"{}\"><span data-dl=\"12\">UAGAnwG</span></div><div data-dn=\"enbez:26\" data-da=\"{}\"><span data-dl=\"13\">(XXXX)</span></div></div><div data-dn=\"textdaten:27\" data-da=\"{}\"><div data-dn=\"text:28\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:29\" data-da=\"{}\"><div data-dn=\"P:30\" data-da=\"{}\"><span data-dl=\"14\">Zur Durchführung der Verordnung (EG) Nr. 761/2001 des Europäischen Parlaments und des Rates vom 19. März 2001 über die freiwillige Beteiligung von Organisationen an einem Gemeinschaftssystem für das Umweltmanagement und die Umweltbetriebsprüfung (ABl. EG Nr. L 114 S. 1) finden die Vorschriften </span><div data-dn=\"DL:31\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:32\" data-da=\"{}\"><span data-dl=\"15\">1.</span></div><div data-dn=\"DD:33\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:34\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"16\">des Umweltauditgesetzes vom 7. Dezember 1995 (BGBl. I S. 1591), geändert durch Artikel 4 des Gesetzes vom 19. Dezember 1998 (BGBl. I S. 3836),</span></div></div><div data-dn=\"DT:35\" data-da=\"{}\"><span data-dl=\"17\">2.</span></div><div data-dn=\"DD:36\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:37\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"18\">der UAG-Erweiterungsverordnung vom 3. Februar 1998 (BGBl. I S. 338),</span></div></div><div data-dn=\"DT:38\" data-da=\"{}\"><span data-dl=\"19\">3.</span></div><div data-dn=\"DD:39\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:40\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"20\">der UAG-Zulassungsverfahrensverordnung vom 18. Dezember 1995 (BGBl. I S. 1841), geändert durch die Verordnung vom 14. August 1998 (BGBl. I S. 2200), und</span></div></div><div data-dn=\"DT:41\" data-da=\"{}\"><span data-dl=\"21\">4.</span></div><div data-dn=\"DD:42\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:43\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"22\">der UAG-Gebührenverordnung vom 18. Dezember 1995 (BGBl. I S. 2014), zuletzt geändert durch die Verordnung vom 5. Mai 1998 (BGBl. I S. 857),</span></div></div></div><span data-dl=\"23\">mit der Maßgabe entsprechend Anwendung, dass an die Stelle der Vorschriften der Verordnung (EWG) Nr. 1836/93 des Rates vom 29. Juni 1993 über die freiwillige Beteiligung gewerblicher Unternehmen an einem Gemeinschaftssystem für das Umweltmanagement und die Umweltbetriebsprüfung (ABl. EG Nr. L 168 S. 1) die Vorschriften der Verordnung (EG) Nr. 761/2001 treten.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "UAGAnwG",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "2001-09-09",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "2001, 2331, 2336",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Gesetz zur Anwendung des Umweltauditgesetzes und seiner Rechtsverordnungen auf die Verordnung (EG) Nr. 761/2001 des Europäischen Parlaments und des Rates vom 19. März 2001 über die freiwillige Beteiligung von Organisationen an einem Gemeinschaftssystem für das Umweltmanagement und die Umweltbetriebsprüfung",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 12,
+      "text": "UAGAnwG",
+      "sourceParentNode": "jurabk:25",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 13,
+      "text": "(XXXX)",
+      "sourceParentNode": "enbez:26",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "Zur Durchführung der Verordnung (EG) Nr. 761/2001 des Europäischen Parlaments und des Rates vom 19. März 2001 über die freiwillige Beteiligung von Organisationen an einem Gemeinschaftssystem für das Umweltmanagement und die Umweltbetriebsprüfung (ABl. EG Nr. L 114 S. 1) finden die Vorschriften ",
+      "sourceParentNode": "P:30",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "1.",
+      "sourceParentNode": "DT:32",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "des Umweltauditgesetzes vom 7. Dezember 1995 (BGBl. I S. 1591), geändert durch Artikel 4 des Gesetzes vom 19. Dezember 1998 (BGBl. I S. 3836),",
+      "sourceParentNode": "LA:34",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "2.",
+      "sourceParentNode": "DT:35",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "der UAG-Erweiterungsverordnung vom 3. Februar 1998 (BGBl. I S. 338),",
+      "sourceParentNode": "LA:37",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "3.",
+      "sourceParentNode": "DT:38",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "der UAG-Zulassungsverfahrensverordnung vom 18. Dezember 1995 (BGBl. I S. 1841), geändert durch die Verordnung vom 14. August 1998 (BGBl. I S. 2200), und",
+      "sourceParentNode": "LA:40",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "4.",
+      "sourceParentNode": "DT:41",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "der UAG-Gebührenverordnung vom 18. Dezember 1995 (BGBl. I S. 2014), zuletzt geändert durch die Verordnung vom 5. Mai 1998 (BGBl. I S. 857),",
+      "sourceParentNode": "LA:43",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "mit der Maßgabe entsprechend Anwendung, dass an die Stelle der Vorschriften der Verordnung (EWG) Nr. 1836/93 des Rates vom 29. Juni 1993 über die freiwillige Beteiligung gewerblicher Unternehmen an einem Gemeinschaftssystem für das Umweltmanagement und die Umweltbetriebsprüfung (ABl. EG Nr. L 168 S. 1) die Vorschriften der Verordnung (EG) Nr. 761/2001 treten.",
+      "sourceParentNode": "P:30",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "894867c94b8279d30c6b464c3d89970597813e1e0972ea6d2334e73d8a353d01",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated law,ordinance,governmental decree/decision/notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation; source execution/build/retrieval facts do not certify commencement or present force. Editorial annotations,external files,referenced private standards,figures,tables,formulas and individually reviewed compound pre layouts excluded with source-position notices.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T21:12:24.154604+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T21:12:25.004494+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-uaganwg-20130405132310-894867c94b82.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "8ba28b462ea873075911096c41806b2e3c81b1339e763754247271ca5d6a8fd8",
+    "rawSourceXmlSha256": "894867c94b8279d30c6b464c3d89970597813e1e0972ea6d2334e73d8a353d01",
+    "sourceTreeSha256": "0e2b4a416013e3f225569b6129818b02494c6773bb29b5d4e6812a86cb12f040",
+    "retainedLeafSequenceSha256": "b1489e044482e9b45fff461f37a8e2c460a02d318bc316305ad6b510f6b285b9",
+    "retainedTextSha256": "6eeafac7fff408335660b1e1e6254db8ae23f13cde16ba0d52af591b2b74f2f8",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch171-private-de-gii-uaganwg-20130405132310-894867c94b82/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 12
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-uaganwg-20130405132310-894867c94b82.html",
+    "httpStatus": 200,
+    "entitySha256": "fb7ccc95870acea4af6113050e31f2388e55685c1a109f49ff19898e269aea18",
+    "originEquivalentSha256": "58fb5542ef319bffd60c269839e0b17c82265c0c9128a16567633abeafadc050",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T05:19:13.888953+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

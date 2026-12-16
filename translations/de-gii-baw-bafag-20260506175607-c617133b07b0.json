@@ -1,0 +1,914 @@
+{
+  "sourceId": "de-gii-baw-bafag-20260506175607-c617133b07b0",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "translations": {
+    "ko": [
+      "BAW/BAFAG",
+      "2000-12-21",
+      "BGBl I",
+      "2000, 1956, 1957",
+      "연방경제청과 연방수출청의 통합에 관한 법률",
+      "\n",
+      "BAW/BAFAG",
+      "제1조",
+      "편입",
+      "(1) 연방경제·에너지부 소관에서 연방경제청을 연방수출청에 편입한다.",
+      "(2) 이에 따라 연방경제청은 해산한다. 종전에 연방경제청이 수행하던 업무는 연방수출청으로 이전한다.",
+      "\n",
+      "BAW/BAFAG",
+      "제2조",
+      "권리 및 의무의 이전",
+      "연방경제청이 사용하던 독일연방공화국의 동산 행정재산 전부를 연방수출청에 이전한다. 연방경제청이 독일연방공화국에 대하여 권리와 의무의 효력을 발생시키며 설정한 권리 및 의무는 연방수출청으로 이전한다.",
+      "\n",
+      "BAW/BAFAG",
+      "제3조",
+      "연방수출청의 명칭",
+      "연방수출청에 “Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)”〔연방경제·수출통제청〕라는 명칭을 부여한다.",
+      "\n",
+      "BAW/BAFAG",
+      "제4조",
+      "명칭의 조정",
+      "연방경제·에너지부는 연방참사원의 동의를 필요로 하지 않는 법규명령으로, 법률 및 법규명령에서 “Bundesamt für gewerbliche Wirtschaft”〔연방상업경제청〕, “Bundesamt für Wirtschaft”〔연방경제청〕 및 “Bundesausfuhramt”〔연방수출청〕라는 명칭을 “Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)”〔연방경제·수출통제청〕라는 명칭으로 대체할 권한을 부여받는다.",
+      "\n"
+    ],
+    "en": [
+      "BAW/BAFAG",
+      "2000-12-21",
+      "BGBl I",
+      "2000, 1956, 1957",
+      "Act merging the Federal Office for Economic Affairs with the Federal Export Office",
+      "\n",
+      "BAW/BAFAG",
+      "Section 1",
+      "Incorporation",
+      "(1) Within the portfolio of the Federal Ministry for Economic Affairs and Energy, the Federal Office for Economic Affairs is incorporated into the Federal Export Office.",
+      "(2) The Federal Office for Economic Affairs is thereby dissolved. The tasks previously performed by it pass to the Federal Export Office.",
+      "\n",
+      "BAW/BAFAG",
+      "Section 2",
+      "Transfer of rights and obligations",
+      "The movable administrative assets of the Federal Republic of Germany used by the Federal Office for Economic Affairs are transferred as a whole to the Federal Export Office. Rights and obligations established by the Federal Office for Economic Affairs with effect for and against the Federal Republic of Germany pass to the Federal Export Office.",
+      "\n",
+      "BAW/BAFAG",
+      "Section 3",
+      "Designation of the Federal Export Office",
+      "The Federal Export Office is given the designation “Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)”〔Federal Office for Economic Affairs and Export Control〕.",
+      "\n",
+      "BAW/BAFAG",
+      "Section 4",
+      "Adjustment of designations",
+      "The Federal Ministry for Economic Affairs and Energy is authorised, by statutory instrument not requiring the consent of the Bundesrat, to replace in Acts and statutory instruments the designations “Bundesamt für gewerbliche Wirtschaft”〔Federal Office for Commercial Economic Affairs〕, “Bundesamt für Wirtschaft”〔Federal Office for Economic Affairs〕 and “Bundesausfuhramt”〔Federal Export Office〕 with the designation “Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)”〔Federal Office for Economic Affairs and Export Control〕.",
+      "\n"
+    ],
+    "ja": [
+      "BAW/BAFAG",
+      "2000-12-21",
+      "BGBl I",
+      "2000, 1956, 1957",
+      "連邦経済庁と連邦輸出庁の統合に関する法律",
+      "\n",
+      "BAW/BAFAG",
+      "第1条",
+      "編入",
+      "(1) 連邦経済・エネルギー省の所管において、連邦経済庁を連邦輸出庁に編入する。",
+      "(2) これにより連邦経済庁は解散する。従来連邦経済庁が遂行していた任務は連邦輸出庁に移転する。",
+      "\n",
+      "BAW/BAFAG",
+      "第2条",
+      "権利及び義務の移転",
+      "連邦経済庁が使用していたドイツ連邦共和国の動産行政財産を、一体として連邦輸出庁に移転する。連邦経済庁がドイツ連邦共和国に権利義務の効力を生じさせるものとして設定した権利及び義務は、連邦輸出庁に移転する。",
+      "\n",
+      "BAW/BAFAG",
+      "第3条",
+      "連邦輸出庁の名称",
+      "連邦輸出庁に「Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)」〔連邦経済輸出管理庁〕の名称を与える。",
+      "\n",
+      "BAW/BAFAG",
+      "第4条",
+      "名称の調整",
+      "連邦経済・エネルギー省は、連邦参議院の同意を要しない法規命令により、法律及び法規命令中の「Bundesamt für gewerbliche Wirtschaft」〔連邦商業経済庁〕、「Bundesamt für Wirtschaft」〔連邦経済庁〕及び「Bundesausfuhramt」〔連邦輸出庁〕の名称を、「Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)」〔連邦経済輸出管理庁〕の名称に置き換える権限を与えられる。",
+      "\n"
+    ],
+    "zh": [
+      "BAW/BAFAG",
+      "2000-12-21",
+      "BGBl I",
+      "2000, 1956, 1957",
+      "关于合并联邦经济局与联邦出口局的法律",
+      "\n",
+      "BAW/BAFAG",
+      "第1条",
+      "并入",
+      "(1) 在联邦经济和能源部的业务范围内，将联邦经济局并入联邦出口局。",
+      "(2) 联邦经济局由此解散。原由联邦经济局履行的任务转移至联邦出口局。",
+      "\n",
+      "BAW/BAFAG",
+      "第2条",
+      "权利和义务的转移",
+      "联邦经济局使用的德意志联邦共和国的行政动产整体转移至联邦出口局。联邦经济局设立的、对德意志联邦共和国发生权利义务效力的权利和义务，转移至联邦出口局。",
+      "\n",
+      "BAW/BAFAG",
+      "第3条",
+      "联邦出口局的名称",
+      "联邦出口局获定名为“Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)”〔联邦经济和出口管制局〕。",
+      "\n",
+      "BAW/BAFAG",
+      "第4条",
+      "名称的调整",
+      "授权联邦经济和能源部通过无须联邦参议院同意的法令，在法律及法令中将“Bundesamt für gewerbliche Wirtschaft”〔联邦商业经济局〕、“Bundesamt für Wirtschaft”〔联邦经济局〕及“Bundesausfuhramt”〔联邦出口局〕等名称替换为“Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)”〔联邦经济和出口管制局〕。",
+      "\n"
+    ],
+    "es": [
+      "BAW/BAFAG",
+      "2000-12-21",
+      "BGBl I",
+      "2000, 1956, 1957",
+      "Ley de fusión de la Oficina Federal de Economía con la Oficina Federal de Exportación",
+      "\n",
+      "BAW/BAFAG",
+      "Artículo 1",
+      "Integración",
+      "(1) En el ámbito del Ministerio Federal de Economía y Energía, la Oficina Federal de Economía se integra en la Oficina Federal de Exportación.",
+      "(2) La Oficina Federal de Economía queda así disuelta. Las funciones que desempeñaba hasta ahora pasan a la Oficina Federal de Exportación.",
+      "\n",
+      "BAW/BAFAG",
+      "Artículo 2",
+      "Transmisión de derechos y obligaciones",
+      "Los bienes muebles administrativos de la República Federal de Alemania utilizados por la Oficina Federal de Economía se transfieren en su conjunto a la Oficina Federal de Exportación. Los derechos y obligaciones constituidos por la Oficina Federal de Economía con efectos a favor y en contra de la República Federal de Alemania pasan a la Oficina Federal de Exportación.",
+      "\n",
+      "BAW/BAFAG",
+      "Artículo 3",
+      "Denominación de la Oficina Federal de Exportación",
+      "La Oficina Federal de Exportación recibe la denominación «Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)»〔Oficina Federal de Economía y Control de Exportaciones〕.",
+      "\n",
+      "BAW/BAFAG",
+      "Artículo 4",
+      "Adaptación de denominaciones",
+      "Se autoriza al Ministerio Federal de Economía y Energía a sustituir, mediante reglamento que no requiere la aprobación del Bundesrat, en leyes y reglamentos las denominaciones «Bundesamt für gewerbliche Wirtschaft»〔Oficina Federal de Economía Comercial〕, «Bundesamt für Wirtschaft»〔Oficina Federal de Economía〕 y «Bundesausfuhramt»〔Oficina Federal de Exportación〕 por «Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)»〔Oficina Federal de Economía y Control de Exportaciones〕.",
+      "\n"
+    ],
+    "fr": [
+      "BAW/BAFAG",
+      "2000-12-21",
+      "BGBl I",
+      "2000, 1956, 1957",
+      "Loi portant fusion de l’Office fédéral de l’économie avec l’Office fédéral des exportations",
+      "\n",
+      "BAW/BAFAG",
+      "Article 1",
+      "Intégration",
+      "(1) Dans le domaine du ministère fédéral de l’Économie et de l’Énergie, l’Office fédéral de l’économie est intégré à l’Office fédéral des exportations.",
+      "(2) L’Office fédéral de l’économie est ainsi dissous. Les missions exercées jusqu’alors par cet office sont transférées à l’Office fédéral des exportations.",
+      "\n",
+      "BAW/BAFAG",
+      "Article 2",
+      "Transfert des droits et obligations",
+      "Les biens mobiliers administratifs de la République fédérale d’Allemagne utilisés par l’Office fédéral de l’économie sont transférés dans leur ensemble à l’Office fédéral des exportations. Les droits et obligations constitués par l’Office fédéral de l’économie avec effet pour et contre la République fédérale d’Allemagne sont transférés à l’Office fédéral des exportations.",
+      "\n",
+      "BAW/BAFAG",
+      "Article 3",
+      "Dénomination de l’Office fédéral des exportations",
+      "L’Office fédéral des exportations reçoit la dénomination « Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA) »〔Office fédéral de l’économie et du contrôle des exportations〕.",
+      "\n",
+      "BAW/BAFAG",
+      "Article 4",
+      "Adaptation des dénominations",
+      "Le ministère fédéral de l’Économie et de l’Énergie est habilité, par règlement ne nécessitant pas l’accord du Bundesrat, à remplacer dans les lois et règlements les dénominations « Bundesamt für gewerbliche Wirtschaft »〔Office fédéral de l’économie commerciale〕, « Bundesamt für Wirtschaft »〔Office fédéral de l’économie〕 et « Bundesausfuhramt »〔Office fédéral des exportations〕 par « Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA) »〔Office fédéral de l’économie et du contrôle des exportations〕.",
+      "\n"
+    ],
+    "ru": [
+      "BAW/BAFAG",
+      "2000-12-21",
+      "BGBl I",
+      "2000, 1956, 1957",
+      "Закон об объединении Федерального ведомства экономики с Федеральным экспортным ведомством",
+      "\n",
+      "BAW/BAFAG",
+      "Параграф 1",
+      "Включение",
+      "(1) В сфере Федерального министерства экономики и энергетики Федеральное ведомство экономики включается в Федеральное экспортное ведомство.",
+      "(2) Федеральное ведомство экономики тем самым упраздняется. Ранее выполнявшиеся им задачи переходят Федеральному экспортному ведомству.",
+      "\n",
+      "BAW/BAFAG",
+      "Параграф 2",
+      "Переход прав и обязанностей",
+      "Использовавшееся Федеральным ведомством экономики движимое административное имущество Федеративной Республики Германия передаётся в целом Федеральному экспортному ведомству. Права и обязанности, установленные Федеральным ведомством экономики с действием в пользу и против Федеративной Республики Германия, переходят Федеральному экспортному ведомству.",
+      "\n",
+      "BAW/BAFAG",
+      "Параграф 3",
+      "Наименование Федерального экспортного ведомства",
+      "Федеральное экспортное ведомство получает наименование «Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)»〔Федеральное ведомство экономики и экспортного контроля〕.",
+      "\n",
+      "BAW/BAFAG",
+      "Параграф 4",
+      "Изменение наименований",
+      "Федеральное министерство экономики и энергетики уполномочивается посредством нормативного постановления, не требующего согласия Бундесрата, заменять в законах и нормативных постановлениях наименования «Bundesamt für gewerbliche Wirtschaft»〔Федеральное ведомство промышленной экономики〕, «Bundesamt für Wirtschaft»〔Федеральное ведомство экономики〕 и «Bundesausfuhramt»〔Федеральное экспортное ведомство〕 на «Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)»〔Федеральное ведомство экономики и экспортного контроля〕.",
+      "\n"
+    ],
+    "pt": [
+      "BAW/BAFAG",
+      "2000-12-21",
+      "BGBl I",
+      "2000, 1956, 1957",
+      "Lei de fusão do Serviço Federal de Economia com o Serviço Federal de Exportação",
+      "\n",
+      "BAW/BAFAG",
+      "Artigo 1",
+      "Integração",
+      "(1) No âmbito do Ministério Federal da Economia e da Energia, o Serviço Federal de Economia é integrado no Serviço Federal de Exportação.",
+      "(2) O Serviço Federal de Economia é assim extinto. As funções anteriormente exercidas por ele passam para o Serviço Federal de Exportação.",
+      "\n",
+      "BAW/BAFAG",
+      "Artigo 2",
+      "Transmissão de direitos e obrigações",
+      "Os bens móveis administrativos da República Federal da Alemanha utilizados pelo Serviço Federal de Economia são transferidos no seu conjunto para o Serviço Federal de Exportação. Os direitos e obrigações constituídos pelo Serviço Federal de Economia com efeitos a favor e contra a República Federal da Alemanha passam para o Serviço Federal de Exportação.",
+      "\n",
+      "BAW/BAFAG",
+      "Artigo 3",
+      "Denominação do Serviço Federal de Exportação",
+      "O Serviço Federal de Exportação recebe a denominação «Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)»〔Serviço Federal de Economia e Controlo das Exportações〕.",
+      "\n",
+      "BAW/BAFAG",
+      "Artigo 4",
+      "Adaptação de denominações",
+      "O Ministério Federal da Economia e da Energia é autorizado, por regulamento que não carece da aprovação do Bundesrat, a substituir nas leis e regulamentos as denominações «Bundesamt für gewerbliche Wirtschaft»〔Serviço Federal de Economia Comercial〕, «Bundesamt für Wirtschaft»〔Serviço Federal de Economia〕 e «Bundesausfuhramt»〔Serviço Federal de Exportação〕 por «Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)»〔Serviço Federal de Economia e Controlo das Exportações〕.",
+      "\n"
+    ]
+  },
+  "editionNoticeTranslations": {
+    "ko": "독일 공식 포털의 비인증 통합문 스냅샷을 번역했습니다. 원 작성일 2000-12-21, XML 빌드 20260506175607, 수집 2026-12-13T13:03:56.018710+00:00은 서로 다른 정보이며 시행일이 아닙니다. 현재 법적 효력과 완전성을 인증하지 않습니다. 원문의 편집 주석 생략 고지는 해당 위치에 유지합니다.",
+    "en": "Translation of a non-authentic consolidated snapshot from the official German portal. Original execution 2000-12-21, XML build 20260506175607 and retrieval 2026-12-13T13:03:56.018710+00:00 are distinct facts, not commencement dates. Current legal force and completeness are not certified. The source editorial-note omissions remain at their original positions.",
+    "ja": "ドイツ公式ポータルの真正性を認証しない統合文スナップショットの翻訳です。原作成日2000-12-21、XMLビルド20260506175607、取得2026-12-13T13:03:56.018710+00:00は別の情報であり、施行日ではありません。現在の法的効力や完全性を保証しません。原文の編集注記省略告知は元の位置に保持しています。",
+    "zh": "本译文依据德国官方门户的非认证合并文本快照。原签署日期2000-12-21、XML构建时间20260506175607及获取时间2026-12-13T13:03:56.018710+00:00是不同信息，均不等同于施行日期。不认证当前法律效力或完整性，原文编辑注释的省略说明保留在原位置。",
+    "es": "Traducción de una instantánea consolidada no auténtica del portal oficial alemán. La fecha de formalización original 2000-12-21, la compilación XML 20260506175607 y la obtención 2026-12-13T13:03:56.018710+00:00 son datos distintos, no fechas de entrada en vigor. No se certifican vigencia actual ni integridad. Los avisos de omisión de notas editoriales se conservan en sus posiciones originales.",
+    "fr": "Traduction d’un instantané consolidé non authentique du portail officiel allemand. La date d’établissement initiale 2000-12-21, la construction XML 20260506175607 et la collecte 2026-12-13T13:03:56.018710+00:00 sont des données distinctes, non des dates d’entrée en vigueur. La validité actuelle et l’exhaustivité ne sont pas certifiées. Les avis d’omission de notes éditoriales restent à leur emplacement d’origine.",
+    "ru": "Перевод неаутентичного консолидированного снимка официального германского портала. Дата первоначального оформления 2000-12-21, сборка XML 20260506175607 и получение 2026-12-13T13:03:56.018710+00:00 являются разными сведениями, а не датами вступления в силу. Нынешняя юридическая сила и полнота не удостоверяются. Уведомления об исключённых редакционных примечаниях сохранены на исходных местах.",
+    "pt": "Tradução de uma versão consolidada não autêntica do portal oficial alemão. A data de formalização original 2000-12-21, a compilação XML 20260506175607 e a recolha 2026-12-13T13:03:56.018710+00:00 são dados distintos, não datas de entrada em vigor. Não se certificam a vigência atual nem a integridade. Os avisos de omissão de notas editoriais mantêm-se nas posições originais."
+  },
+  "omissionTranslations": {
+    "ko": {
+      "titlePrefix": "원문 생략",
+      "types": {
+        "fussnoten": "편집 주석",
+        "kommentar": "편집 주석",
+        "preformatted table": "ASCII 표·상자형 다중 셀 서식",
+        "standangabe": "판본 상태 정보"
+      },
+      "body": "이 위치에 명시된 원문 부분 전체와 그 안의 텍스트를 생략했습니다. 범위 밖의 인접 원문은 유지했습니다. 이 안내는 법령 본문이 아닙니다.",
+      "officialSourceLabel": "공식 원문"
+    },
+    "en": {
+      "titlePrefix": "Source omission",
+      "types": {
+        "fussnoten": "Editorial notes",
+        "kommentar": "Editorial notes",
+        "preformatted table": "ASCII table or boxed multi-cell form",
+        "standangabe": "Version-status information"
+      },
+      "body": "The entire source portion identified here, including its text, is omitted. Adjacent source wording outside that portion is retained. This notice is not statutory text.",
+      "officialSourceLabel": "Official original"
+    },
+    "ja": {
+      "titlePrefix": "原文の省略",
+      "types": {
+        "fussnoten": "編集注記",
+        "kommentar": "編集注記",
+        "preformatted table": "ASCII表・枠付き複数セル様式",
+        "standangabe": "版の状態情報"
+      },
+      "body": "この位置で示された原文部分全体と、その中の文章を省略しています。範囲外の隣接する原文は保持しています。この告知は法令本文ではありません。",
+      "officialSourceLabel": "公式原文"
+    },
+    "zh": {
+      "titlePrefix": "原文省略",
+      "types": {
+        "fussnoten": "编辑注释",
+        "kommentar": "编辑注释",
+        "preformatted table": "ASCII表格或带框多单元格表单",
+        "standangabe": "版本状态信息"
+      },
+      "body": "已省略此处标明的整段原文及其内部文本；该范围外相邻的原文予以保留。本说明并非法令正文。",
+      "officialSourceLabel": "官方原文"
+    },
+    "es": {
+      "titlePrefix": "Omisión del original",
+      "types": {
+        "fussnoten": "Notas editoriales",
+        "kommentar": "Notas editoriales",
+        "preformatted table": "Tabla ASCII o formulario multicelda enmarcado",
+        "standangabe": "Información sobre el estado de la versión"
+      },
+      "body": "Se omite íntegramente la parte original identificada aquí, incluido su texto. Se conserva el texto original adyacente fuera de ese ámbito. Este aviso no forma parte del texto normativo.",
+      "officialSourceLabel": "Original oficial"
+    },
+    "fr": {
+      "titlePrefix": "Omission de l’original",
+      "types": {
+        "fussnoten": "Notes éditoriales",
+        "kommentar": "Notes éditoriales",
+        "preformatted table": "Tableau ASCII ou formulaire encadré à plusieurs cellules",
+        "standangabe": "Informations sur l’état de la version"
+      },
+      "body": "La partie originale indiquée ici est omise dans son intégralité, y compris son texte. Le texte original adjacent hors de cette partie est conservé. Cet avis ne fait pas partie du texte législatif.",
+      "officialSourceLabel": "Original officiel"
+    },
+    "ru": {
+      "titlePrefix": "Исключено из оригинала",
+      "types": {
+        "fussnoten": "Редакционные примечания",
+        "kommentar": "Редакционные примечания",
+        "preformatted table": "ASCII-таблица или рамочная многоячеечная форма",
+        "standangabe": "Сведения о состоянии редакции"
+      },
+      "body": "Указанная здесь часть оригинала опущена полностью, включая её текст. Прилегающий текст оригинала за пределами этой части сохранён. Это уведомление не является нормативным текстом.",
+      "officialSourceLabel": "Официальный оригинал"
+    },
+    "pt": {
+      "titlePrefix": "Omissão do original",
+      "types": {
+        "fussnoten": "Notas editoriais",
+        "kommentar": "Notas editoriais",
+        "preformatted table": "Tabela ASCII ou formulário em caixa com várias células",
+        "standangabe": "Informação sobre o estado da versão"
+      },
+      "body": "A parte original aqui identificada é omitida na íntegra, incluindo o seu texto. O texto original adjacente fora dessa parte é conservado. Este aviso não faz parte do texto normativo.",
+      "officialSourceLabel": "Original oficial"
+    }
+  },
+  "expectedNumericReferences": [
+    [],
+    [
+      2000,
+      12,
+      21
+    ],
+    [],
+    [
+      2000,
+      1956,
+      1957
+    ],
+    [],
+    [],
+    [],
+    [
+      1
+    ],
+    [],
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [],
+    [],
+    [
+      2
+    ],
+    [],
+    [],
+    [],
+    [],
+    [
+      3
+    ],
+    [],
+    [],
+    [],
+    [],
+    [
+      4
+    ],
+    [],
+    [],
+    []
+  ],
+  "sourceStructuralMarkers": {},
+  "sourceQuantityChecks": [],
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 27,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 6,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 6,
+      "en": 6,
+      "ja": 6,
+      "zh": 6,
+      "es": 6,
+      "fr": 6,
+      "ru": 6,
+      "pt": 6
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "preservedAlreadyTargetLanguageFragmentCounts": {
+      "ko": 0,
+      "en": 0,
+      "ja": 0,
+      "zh": 0,
+      "es": 0,
+      "fr": 0,
+      "ru": 0,
+      "pt": 0
+    },
+    "sourceStructuralMarkersNotLexicalTranslation": 0,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "preservedStandaloneNumericAmountFragmentsNotLexicalTranslation": 0,
+    "preservedOfficialAbbreviationFragmentsNotLexicalTranslation": 0,
+    "translatedStructuralLabelsNotLexicalTranslation": 8,
+    "actualPrivateDraftVerificationAt": "2026-12-16T06:33:50.021203+00:00",
+    "actualFinalTextDraftWrittenAt": "2026-12-16T05:24:12.286398+00:00",
+    "actualIndividualSourceDraftVerifiedAt": "2026-12-16T05:26:49.652159+00:00",
+    "preservedExactSourceClassificationCodeCount": 0,
+    "preservedOfficialDesignationLiteralFragmentsNotNewWording": 0,
+    "reviewScope": "Complete actual retained text of24 independently recaptured immutable published German instruments in exactly eight non-German language families. Source structure, original numbering, omission boundaries, official source/reuse attribution and historical version/date distinctions are immutable. This generating-model review is machine-unreviewed, not human legal review or a current-force certificate. No omitted tables, fee schedules, forms, authority lists, treaty text, private contracts, prisoner or personnel data are reconstructed. Source punctuation and exact Roman/Arabic list labels are preserved and excluded from translated-word counts. Exact coin issue quantities, biomass thermal-input threshold, percentage-point addition, historical agency identities and relative entry clauses retain their source scopes. Source-bound collective clauses preserve original node sequence and per-leaf numeric references; their translated collective grammar has been reviewed. All individual source-specific reviews below were executed before assembly.\n\nEconomicOfficeINCORPORATEDINTOExportOffice;formerEconomicOfficeDISSOLVED,formerTASKS+USEDMOVABLEFederaladministrativeassetsASWHOLE+rights/dutiescreatedFORANDAGAINSTGermanytransferExportOffice,notreverse/allland/unrelatedproperty. ExportOfficegetsEXACTGermanassignedBAFAname;EconomyENERGYministryMAYreplaceTHREEoldlegalnamesinlaws/regulationsbyordinanceNOTrequiringBundesratCONSENT. Fivequotedlegalnameoccurrencesperlanguage24/29retainedwithACTUALtranslatedglosses,notuntranslatedwholeprose/newcopiedwords. Noentryclauseinvented. Finance1962anniversarygrantORREFUSALdecisionpowerexerciseunder8(1)/24May1962I363→fourlistedCourt/DebtAdministration/RegionalFinance/SpiritsMonopolyPRESIDENTSeachOWNportfolio;notautomaticcash/currentbonusamounts. COLOGNEalsoBadGodesbergpayroll+customsvaluation+Colognecustomscriminalinstitute;FRANKFURTalsoOffenbach(Main)FederalCustomsPROCUREMENT,notreversed. With-effect4August1962distinctfromenablingMay24;RomanI/IIretained,actualprivatepersonnelrecords/currentinstitutionpowersnotinvented.\n\nFIFTEENTHexceptionwrittenordinalnotfifth;deletedparas1AND2labelsONLYretained/noreconstruction. Active3onlyNORTHATLANTICTREATYestablishedINTERNATIONALMILITARYHEADQUARTERSvehiclesREGULARBASEwithinORDINANCEscope.29(1)derogationGENERALANDSAFETYinspectionsMAYALSO16(1)Bundeswehr-recognisedMOTORVEHICLEexpertsORinspectors/22Dec1971I2086/Art12(80)14Sep1994I2325. AnnexVIII3.2.1derogationSAFETYonlymayalsoSUITABLEBUNDESWEHRworkshops,notcivilianall/generalinspectionextension. Authority6(1)/27(3),HEARINGcompetentSUPREMELandauthoritiesnotCONSENT;nextdaypromulgation. Nocurrentvehicleinspectionadvice/readinesscert/militarydataorunprovidedstandardsreconstructed.\n\nCIFORseatBONNconsent;AGREEMENTpartyGermanGOVERNMENTandCENTERnotforeigngovernment. Jakarta21April2026signature;authorityHostStateAct5/30Nov2019I1929. Art1(2)herebybringsagreementintoforceANDgrantsPart2Chapters2AND3privileges/immunities/exemptions/facilitiesONLYAGREEMENTextent;Art2(1)ordinanceentryCONDITIONALonagreement30(1)actualentry,notautomaticsignature/promulgation;2(2)CESSATIONsameDAYagreementceases;2(3)BOTHdatesMUSTannounceFederalLawGazette. BundesratCONSENThistoricalstatementnotLLMofficialcertification. Noactualcommencementdateinvented/agreementannexreconstructed/generalimmunity/privateCIFORresearchdataorpublicationslicensed.\n\nSaarbrueckenWORKSonly,KleinSchanzlinBeckerAGfactualnameonly;workersORsalariedpensioninsuredINCLUDINGvocationaltraining;EXEMPTcompulsorysupplementpersonsEXCLUDEDnotvoluntarycoverban. Authority1(4)sentence1/22Dec1971I2104/amendingArticle2section6/7May1975I1061/BundesratCONSENT;Berlin14/4Jan1952I1+23sentence2;with-effect1July1972/historicalLabourSOCIALORDER. BankingSUPERVISORYOfficehistoricalnotBaFin;HEARINGBundesbank+CONSENTFinanceMINISTERnotinverted;delegatedORDINANCES28sentence1vsenabling28sentence2Act25June1990II518/TREATY18May1990MONETARYECONOMICSOCIALUNIONnotUnificationTreaty31Aug. Berlin14UNDATEDact+Article36ACT;GDRincludingEASTBerlin3sentence1+AnnexIArticle8section5TREATYnotAct. Nextdaypromulgation,noinventedcurrentauthorityorbenefitcertificate/privatebankrecords/contracts/treatyannexes.\n\nProtocol3June1971/Luxembourginterprets27September1968civilCOMMERCIALjurisdiction/enforcementConventionbyCOURT:referenceforPRELIMINARYRULINGmustIDENTIFYprovisionandQUESTION;facts/disputestateCONCISEONLYSOFARNECESSARYforquestionassessment,notallprivatecasefiles. Protocol4competentbodyFEDERALOFFICEOFJUSTICEnotMinistry/Courtitself;BerlinONLYIFLANDDETERMINESapplication;Actnextday(originalseinegrammarunmodifiedinsource),Protocol8forGermanyMUSTannounceunknownactualdate. Civilstatus8September1976MULTILINGUALEXTRACTSConventionGermanyACCESSIONnotnewMunich/Viennacityinvented;originalamtlichgrammarunmodified,officialGermantranslationphrasebelongsoriginalConventionnotLLM. InteriorBUILDINGCOMMUNITYauthorisedFORMinformationregulationsandissuesGENERALadministrativerules,inCONSULTATIONJusticeCONSUMERPROTECTIONplusBundesratCONSENTeach;Convention13SENTENCE2notparagraph2/oldmarriage12. Noactualpersonalregisters/extracts/forms/casejudgmentsorunprovidedconventioncontentcopied,sourceversionnotcurrentjurisdiction/eligibilitycertificate.\n\nOldBundesbankORBankdeutscherLaenderDISCOUNTratesANDoldBASE→BGB247BASERATE. FIBOR→EUROinterbankofferedSIXMONTHprimecounterpartyfundingEMUstates,notothermaturity/currentfixing. LOMBARD→ECB MARGINALLENDINGfacilitySFRnotdeposit. FEDERALCASHCREDIT→BGB247BASEPLUS1.5PERCENTAGEPOINTSnot1.5percentmultiplication/deduction. JusticeCONSUMERPROTECTIONministryAUTHORISEDordinanceWITHOUTBundesratCONSENTtoadjustreference/rateNAMESinFEDERALlaws/ordinancesACCORDINGparagraph1,notfreelysetrates/amendstatecontracts. §1dashand1-5markerspreserved,noreconstructedmissingrepealbody/entryclause,notcurrentinterest-rateadvice/privatefinancialfeeds.\n\nUPU1984TREATYFRANCnotassumedFrench/Swiss/gold/currentEUR:conversionTODEUTSCHEMARKVIAIMFSDR;DMVALUEEXPRESSEDINSDRusingIMFoperationsmethod,notinversequote/actualrateinvented. Specifiedfees/declaredvalues/compensation:AVERAGEfixed1JANUARYeachyearONEYEARINADVANCEfromSDRDAILYratesTWELVEMONTHSENDING30SEPTEMBERBEFOREfixing;BUNDESANZEIGERmandatoryannouncement. BerlinONLYIFLANDDETERMINESapplication;nextday;Art1dashandArt4(2)numericmarkerONLY,norestoredtreaty/entryannouncement. TaipeiAGREEMENTactualPARTIESGermanINSTITUTEinTaipeiandTAIPEIREPRESENTATIONinGermany,notgovernments/interstateTreaty/sovereigntyrecognitionclaim;Berlin19December2011/Taipei28December2011signatureandcorrespondingPROTOCOLconsent,published. FiscalCode2(1)ANDDTA-relatedrulesapplyCORRESPONDINGLYtoBOTHAgreementANDProtocol. FINANCEministryannouncesENTRY29(1)sentence2inFederalLawGazettePARTI(notusualII);paragraph2alsoappliesCORRESPONDINGLYCESSATIONArticle30(not30days/currentexpiry). Noactualtaxdata/mailrecords/underlyingIMFpricingfeed/privateformsorunprovidedagreementsreconstructed.\n\nFIFTHtrafficexceptionnot15thvehiclelicensingcase;shorttitleprintedArabic5butlongtitlewrittenFifthretained. Authority6(1)no3AND6(3);III9231-1;6Apr1980I413;insert70(1)no3/15Mar1974I721;amend22no3/26Nov1986I2089;HEARINGSUPREMELandnotconsent. Operative21(1a)/16Nov1970I1565+1971I38/last6(115)27Dec1993I2378. ONLYMOTORVEHICLESREGISTEREDunderSTATIONINGFORCESprocedure,notallforeign/militaryvehicles;childBEFOREcompletionTWELFTHyearANDheightSTRICT<150cmnot<=;restraintsTESTEDANDAPPROVEDunderHOMECOUNTRYnationalrulesforCHILDPROTECTIONnotGermanapprovalsubstituted. MAYuse/nextdayentry,noactualcurrentchildsafetyadvice/specificproducts/certification/privateworks.\n\nUAEeconomyTRADEministryDECLARATION;GermanTRADEMARKSinUAEequalDOMESTICstatutoryprotection;GermanNATIONALSappliedUAEneedNOTproveGermanHOMEregistrationFORthem. ReciprocalUAEAPPLICANTSmarksGERMANYequalDOMESTICstatutoryprotection;UAEapplicantsneedNOTproveALREADYregisteredUAEFORthem. Neitherautomaticregistrationnorallsubstantive/proceduralrequirementswaived;notallcitizens/anythirdcountry. Authority35(1)+35(3)sentence2/2Jan1968I1,29;operative35(1)/35(3)separate;XXXXmarkerpreservednottranslatedwords;noactualprivatebrandimages/logos/applications/contractsorcurrentlegaladvice.\n\nSTATUTORYTEXTdescriptionONLY/noartwork/logo/coinimagecopied. TWOdistinctnotices:2011BAVARIA2EURO/30MILLIONTOTALmintage/issueFROM3Feb2012/Neuschwansteinview/incuseunchangedoriginalGermanMOTTO+actualnativegloss/12starsEDGEZONE/year2012/countryD/mintADFGJRIGHTofmonumentinCORE;2014LOWERSAXONY2EUROissueFROM7Feb2014/30MILLIONFORCIRCULATION/motto+nativegloss+stylisedFederalEagledescription/valuefaceandtechnicalparameters/INNERCOREStMichaelHildesheim/year2014/countryD/mintADFGJ/artistINITIALS(notinventedletters)/OUTERRING12stars. BothErichOttMUNICHdesignFACTattributionnotpermissiontocopyprivateartwork. SourceBAYERN/NIEDERSACHSENactualphysicalstateinscriptionsoriginalkeptwithnativegloss,nounchangedwholeproseleaf. CoinageAct2/4/5/16Dec1999I2402preserved;notmarketprice/currentavailability/allcoinsproofsets/currentlegal-tendercertificate.\n\nArmeniaDTAincomeANDcapitalavoidDOUBLEtax/preventTAXEVASION;YEREVAN29June2016Agreementconsent(notseparateProtocolconsentadded). FinanceMINISTRYAUTHORISEDordinancewithBUNDESRATCONSENTtoLATERdetermineONLYtwoAgreementmatters:COLLECTIONadministrativeASSISTANCEapplicationTIMEvia31(2)cAGREEMENT;WHOLLYGovernmentARMENIAownedFINANCIALinstitutions11(3)viaProtocol6UNDERSTANDING. NotallArmenianbanks/partlyowned/German-owned/inventedcurrentdateorapprovedinstitutionlist. ActnextdayvsAgreement31(2)entryMUSTannounce/noactualdateinvented. Sourcec/1./2.listmarkerspreserved. Noactualtaxrecords/bankdata/privateagreementsreconstructed.\n\n2025NOTICESTATEAIDEXEMPTIONNOTIFICATIONSCommission651/2014EXPIREEND20May2025onlyINSOFARASsolidBIOMASSfuelELECTRICITYfacilitiesTOTALTHERMALFUELINPUT>=7.5MW;NOTalltaxexemptionsrepealed/notgas/not20MW/notoutputpower/notend19May/notstart20May. Scope9(1)numbers1AND3with2number7;authority9(9)sentence2/24Mar1999I378+2000I147/lastArt13Act22Dec2023/2023I412. EUrecital651/2014,107/108/2023/1315andprintedOJdatespagespreserved. Noticeasof15.4.2025notgeneralcommencement/todayforcecertificate. Colon/XXXXnonlexical. Noprivatepowerplantrecords/state-aidfiles/industrialtechnicalmaterialcopied.\n\nEducationRESEARCHministryEMPLOYEESmedicalassistanceBEIHILFE(notcommercialStateaid),FederalADMINISTRATIONOffice(notInsuranceOffice),objectionsagainstadministrativeactsORclaimrejectionONLYwhereOfficehadOWNoriginalcompetence.126(3)sentence2distinct127(3)litigationrepresentationMINISTRYonlyWHEREobjectioncompetenceunderthisOrder;notallFederallawsuits/employees. NEWapplyWITH-EFFECT1NOV2010;OLD20July2000I1251orderceasesPROSPECTIVELYEND30OCT2010asPRINTEDnot31October/nogaprepair/nobackdatingoldcessation. FourRomanheadingmarkerspreservednonlexical. Noactualpatient/medicalpersonnelfilesorcurrentbenefit/agencycertificate.\n\nVoluntaryORGANISATIONSparticipationEC761/2001/19March2001;FOURspecifiedGermanrulesAPPLYCORRESPONDINGLYtoIMPLEMENTnewECregulation,notcompulsoryscheme/unmodifiedautomaticapplication. OldEEC1836/93/29June1993INDUSTRIALcompaniesrulesREPLACEDBYnewEC761/2001provisions,nottheotherwayround/nocurrent2026validitycertificate.1995ActamendedArt4/19Dec1998;3Feb1998extension;18Dec1995approvalprocedureamended14Aug1998;18Dec1995feeslastamended5May1998;list1-4andXXXXremainnonlexical. Fragment14lead-in+fourLAitems+23operativetailkept,notindependentunconnectedheadings. Noentrydateinvented/privateauditreports/companyenvironmentdata/standardsorcertificatescopied.\n\nForstErlenholzOlszynaMOTORWAYconnectionANDbridgeBUILDandREBUILD;WARSAW20MARCH1995AgreementANDsameDAYProtocolCONSENT/publication. Agreement9(1)POLISHgoodsSERVICESVATlaw+NOGERMANturnovertax.9(2)sentence1goodsIMPORTchargesEXCEPTCUSTOMSdutiesnotexempt;carveoutDOESNOTapplyIMPORTSFORPUBLICCONSTRUCTIONADMINISTRATIONS. TAXArt9WITH-EFFECT21MARCH1995not20MarchsignatureorActnextday/Agreementactualentry. ActnextDAYpromulgation;AGREEMENT15(2)ANDPROTOCOLentryMUSTannounceFederalLawGazette,actualdateNOTinvented. NOTotherPolishbridge10/maintenancecasesorCzechVATrules. Noactualprivateengineeringplans/contracts/importrecordsorunprovidedProtocolreconstructed.\n\nHISTORICAL1955NOTICEestablishedFEDERALHIGHERauthorityforeignRESTITUTIONANDRESTORATIONclaims:RECEIVE+PROCESS+DECIDEapplicationsPartTEN1(2);AnnexPartTENsection1+Paris23Oct1954OccupationTerminationProtocolSCHEDULEIV/1955II405;NOTallwarcompensationorautomaticclaimawards. JUSTICEMINISTERportfolio,seatBONN;ANNEXgovernsfiling/processingANDsatisfactionofDECISIONSbasedonthoseclaims. ChancellorANDForeignMinisterseparatesignatureleavesretainednotinventednewpersons. Noactualcurrentofficeexistence/currentclaimdeadline/individualentitlementsasserted/privatepropertyfilesorunprovidedTreatyAnnexreconstructed.\n\nFamilySeniorsWomenYouthMINISTERdelegatesBVAADMINISTRATIONnotCivilianServiceOfficerecipient;ONLYTRAVEL/MOVING/SEPARATIONALLOWANCEandCivilianServiceOfficeCIVILSERVANTSwhereBVAmadechallengedactORrefusedactORclaim. Authority172+Framework126(3)no2sentence2/separate31Mar1999I675/I654preserved. ALLobjectionsLODGEDSINCE1APR2003notactissuancedate;OrderENTRY1JUL2003separate. Litigation174(3)ONLYwhereobjectiondecisioncompetence;SPECIALCASESministerRESERVESOWNrepresentation(notobjectionpower/allcasestransferred). FourRomanmarkersretained. Noactualcivilservantpersonal/financial/travelrecordsorcurrentagencycertification.\n\nGermanBUNDESBANKisclearinghouse31(1),notsoleclearinghouse/BaFin/commercialbank. DepositorAND(draweeORthirdpartywherepayable)participateORarerepresentedBYPARTICIPANT;notonepartyonly/notbothparticipateANDrepresented. ElectronicremoteDATAlodgingREQUIRESCOMPLETEinstrumentIMAGEtransmissionTOclearinghouseaccordingITSspecifications,notpartialimage/noimageoroptionalrequirement. Authority31(2)/III4132-1AND129(1)BasicLaw;NEXTDAYpromulgationandSIMULTANEOUSoldBILLOFEXCHANGEANDCHEQUEregIII4132-4cessation. Noactualcheques/signatures/accounts/customerfinancialdataorremote-instructionscopied.\n\nAltenheimEschauRHINEroadbridgeDIJON5June1996TREATYconsent/noProtocolprinted. GermanVATANDexciseapplication9(1)transactionsANDgoodsmovementsONLY:CONSTRUCTIONSITEuntilACCEPTANCEdeemedFRENCHterritory/nondomesticnontaxterritorytoTHATextent;BRIDGEfromACCEPTANCEforTENYEARSSAMEfiction. Notgeneralsovereigntytransfer/permanentterritoryrule/nottaxlawactuallyFrenchclassification/notfromsignature/trafficopening/promulgation,acceptancedateunprovided. Actnextday;Treatyentry14(2)MUSTannounceactualdateunknown. Noactualprivateengineeringplans/contractdataorunprovidedTreatyrebuilt."
+  },
+  "generatedAt": "2026-12-16T06:34:31.646964+00:00",
+  "preservedNumericListLabels": {},
+  "sourcePhysicalQuantityChecks": [],
+  "literalSourceReferenceChecks": [],
+  "assignedDesignationTranslationChecks": {
+    "ko": [],
+    "en": [],
+    "ja": [],
+    "zh": [],
+    "es": [],
+    "fr": [],
+    "ru": [],
+    "pt": []
+  },
+  "preservedTerritorialProperNameChecks": {
+    "ko": [],
+    "en": [],
+    "ja": [],
+    "zh": [],
+    "es": [],
+    "fr": [],
+    "ru": [],
+    "pt": []
+  },
+  "sourceAssignedOfficialTitleLiteralAndGlossChecks": {
+    "ko": [],
+    "en": [],
+    "ja": [],
+    "zh": [],
+    "es": [],
+    "fr": [],
+    "ru": [],
+    "pt": []
+  },
+  "sourceStructuralLabelTranslations": {
+    "11": {
+      "sourceText": "§ 1",
+      "sourceParentTag": "enbez",
+      "targets": {
+        "ko": "제1조",
+        "en": "Section 1",
+        "ja": "第1条",
+        "zh": "第1条",
+        "es": "Artículo 1",
+        "fr": "Article 1",
+        "ru": "Параграф 1",
+        "pt": "Artigo 1"
+      }
+    },
+    "12": {
+      "sourceText": "Eingliederung",
+      "sourceParentTag": "titel",
+      "targets": {
+        "ko": "편입",
+        "en": "Incorporation",
+        "ja": "編入",
+        "zh": "并入",
+        "es": "Integración",
+        "fr": "Intégration",
+        "ru": "Включение",
+        "pt": "Integração"
+      }
+    },
+    "17": {
+      "sourceText": "§ 2",
+      "sourceParentTag": "enbez",
+      "targets": {
+        "ko": "제2조",
+        "en": "Section 2",
+        "ja": "第2条",
+        "zh": "第2条",
+        "es": "Artículo 2",
+        "fr": "Article 2",
+        "ru": "Параграф 2",
+        "pt": "Artigo 2"
+      }
+    },
+    "18": {
+      "sourceText": "Übergang von Rechten und Pflichten",
+      "sourceParentTag": "titel",
+      "targets": {
+        "ko": "권리 및 의무의 이전",
+        "en": "Transfer of rights and obligations",
+        "ja": "権利及び義務の移転",
+        "zh": "权利和义务的转移",
+        "es": "Transmisión de derechos y obligaciones",
+        "fr": "Transfert des droits et obligations",
+        "ru": "Переход прав и обязанностей",
+        "pt": "Transmissão de direitos e obrigações"
+      }
+    },
+    "22": {
+      "sourceText": "§ 3",
+      "sourceParentTag": "enbez",
+      "targets": {
+        "ko": "제3조",
+        "en": "Section 3",
+        "ja": "第3条",
+        "zh": "第3条",
+        "es": "Artículo 3",
+        "fr": "Article 3",
+        "ru": "Параграф 3",
+        "pt": "Artigo 3"
+      }
+    },
+    "23": {
+      "sourceText": "Bezeichnung des Bundesausfuhramtes",
+      "sourceParentTag": "titel",
+      "targets": {
+        "ko": "연방수출청의 명칭",
+        "en": "Designation of the Federal Export Office",
+        "ja": "連邦輸出庁の名称",
+        "zh": "联邦出口局的名称",
+        "es": "Denominación de la Oficina Federal de Exportación",
+        "fr": "Dénomination de l’Office fédéral des exportations",
+        "ru": "Наименование Федерального экспортного ведомства",
+        "pt": "Denominação do Serviço Federal de Exportação"
+      }
+    },
+    "27": {
+      "sourceText": "§ 4",
+      "sourceParentTag": "enbez",
+      "targets": {
+        "ko": "제4조",
+        "en": "Section 4",
+        "ja": "第4条",
+        "zh": "第4条",
+        "es": "Artículo 4",
+        "fr": "Article 4",
+        "ru": "Параграф 4",
+        "pt": "Artigo 4"
+      }
+    },
+    "28": {
+      "sourceText": "Anpassung von Bezeichnungen",
+      "sourceParentTag": "titel",
+      "targets": {
+        "ko": "명칭의 조정",
+        "en": "Adjustment of designations",
+        "ja": "名称の調整",
+        "zh": "名称的调整",
+        "es": "Adaptación de denominaciones",
+        "fr": "Adaptation des dénominations",
+        "ru": "Изменение наименований",
+        "pt": "Adaptação de denominações"
+      }
+    }
+  },
+  "actualSourceFactBindings": {
+    "sourceCaseIndex": 0,
+    "retainedSourceOnlyNotUnderlyingMediaOrDocuments": true,
+    "exactHistoricalJurisdictionsAndAuthorityRetained": true,
+    "sourceScopeReview": "Complete actual retained text of24 independently recaptured immutable published German instruments in exactly eight non-German language families. Source structure, original numbering, omission boundaries, official source/reuse attribution and historical version/date distinctions are immutable. This generating-model review is machine-unreviewed, not human legal review or a current-force certificate. No omitted tables, fee schedules, forms, authority lists, treaty text, private contracts, prisoner or personnel data are reconstructed. Source punctuation and exact Roman/Arabic list labels are preserved and excluded from translated-word counts. Exact coin issue quantities, biomass thermal-input threshold, percentage-point addition, historical agency identities and relative entry clauses retain their source scopes. Source-bound collective clauses preserve original node sequence and per-leaf numeric references; their translated collective grammar has been reviewed. All individual source-specific reviews below were executed before assembly.\n\nEconomicOfficeINCORPORATEDINTOExportOffice;formerEconomicOfficeDISSOLVED,formerTASKS+USEDMOVABLEFederaladministrativeassetsASWHOLE+rights/dutiescreatedFORANDAGAINSTGermanytransferExportOffice,notreverse/allland/unrelatedproperty. ExportOfficegetsEXACTGermanassignedBAFAname;EconomyENERGYministryMAYreplaceTHREEoldlegalnamesinlaws/regulationsbyordinanceNOTrequiringBundesratCONSENT. Fivequotedlegalnameoccurrencesperlanguage24/29retainedwithACTUALtranslatedglosses,notuntranslatedwholeprose/newcopiedwords. Noentryclauseinvented. Finance1962anniversarygrantORREFUSALdecisionpowerexerciseunder8(1)/24May1962I363→fourlistedCourt/DebtAdministration/RegionalFinance/SpiritsMonopolyPRESIDENTSeachOWNportfolio;notautomaticcash/currentbonusamounts. COLOGNEalsoBadGodesbergpayroll+customsvaluation+Colognecustomscriminalinstitute;FRANKFURTalsoOffenbach(Main)FederalCustomsPROCUREMENT,notreversed. With-effect4August1962distinctfromenablingMay24;RomanI/IIretained,actualprivatepersonnelrecords/currentinstitutionpowersnotinvented.\n\nFIFTEENTHexceptionwrittenordinalnotfifth;deletedparas1AND2labelsONLYretained/noreconstruction. Active3onlyNORTHATLANTICTREATYestablishedINTERNATIONALMILITARYHEADQUARTERSvehiclesREGULARBASEwithinORDINANCEscope.29(1)derogationGENERALANDSAFETYinspectionsMAYALSO16(1)Bundeswehr-recognisedMOTORVEHICLEexpertsORinspectors/22Dec1971I2086/Art12(80)14Sep1994I2325. AnnexVIII3.2.1derogationSAFETYonlymayalsoSUITABLEBUNDESWEHRworkshops,notcivilianall/generalinspectionextension. Authority6(1)/27(3),HEARINGcompetentSUPREMELandauthoritiesnotCONSENT;nextdaypromulgation. Nocurrentvehicleinspectionadvice/readinesscert/militarydataorunprovidedstandardsreconstructed.\n\nCIFORseatBONNconsent;AGREEMENTpartyGermanGOVERNMENTandCENTERnotforeigngovernment. Jakarta21April2026signature;authorityHostStateAct5/30Nov2019I1929. Art1(2)herebybringsagreementintoforceANDgrantsPart2Chapters2AND3privileges/immunities/exemptions/facilitiesONLYAGREEMENTextent;Art2(1)ordinanceentryCONDITIONALonagreement30(1)actualentry,notautomaticsignature/promulgation;2(2)CESSATIONsameDAYagreementceases;2(3)BOTHdatesMUSTannounceFederalLawGazette. BundesratCONSENThistoricalstatementnotLLMofficialcertification. Noactualcommencementdateinvented/agreementannexreconstructed/generalimmunity/privateCIFORresearchdataorpublicationslicensed.\n\nSaarbrueckenWORKSonly,KleinSchanzlinBeckerAGfactualnameonly;workersORsalariedpensioninsuredINCLUDINGvocationaltraining;EXEMPTcompulsorysupplementpersonsEXCLUDEDnotvoluntarycoverban. Authority1(4)sentence1/22Dec1971I2104/amendingArticle2section6/7May1975I1061/BundesratCONSENT;Berlin14/4Jan1952I1+23sentence2;with-effect1July1972/historicalLabourSOCIALORDER. BankingSUPERVISORYOfficehistoricalnotBaFin;HEARINGBundesbank+CONSENTFinanceMINISTERnotinverted;delegatedORDINANCES28sentence1vsenabling28sentence2Act25June1990II518/TREATY18May1990MONETARYECONOMICSOCIALUNIONnotUnificationTreaty31Aug. Berlin14UNDATEDact+Article36ACT;GDRincludingEASTBerlin3sentence1+AnnexIArticle8section5TREATYnotAct. Nextdaypromulgation,noinventedcurrentauthorityorbenefitcertificate/privatebankrecords/contracts/treatyannexes.\n\nProtocol3June1971/Luxembourginterprets27September1968civilCOMMERCIALjurisdiction/enforcementConventionbyCOURT:referenceforPRELIMINARYRULINGmustIDENTIFYprovisionandQUESTION;facts/disputestateCONCISEONLYSOFARNECESSARYforquestionassessment,notallprivatecasefiles. Protocol4competentbodyFEDERALOFFICEOFJUSTICEnotMinistry/Courtitself;BerlinONLYIFLANDDETERMINESapplication;Actnextday(originalseinegrammarunmodifiedinsource),Protocol8forGermanyMUSTannounceunknownactualdate. Civilstatus8September1976MULTILINGUALEXTRACTSConventionGermanyACCESSIONnotnewMunich/Viennacityinvented;originalamtlichgrammarunmodified,officialGermantranslationphrasebelongsoriginalConventionnotLLM. InteriorBUILDINGCOMMUNITYauthorisedFORMinformationregulationsandissuesGENERALadministrativerules,inCONSULTATIONJusticeCONSUMERPROTECTIONplusBundesratCONSENTeach;Convention13SENTENCE2notparagraph2/oldmarriage12. Noactualpersonalregisters/extracts/forms/casejudgmentsorunprovidedconventioncontentcopied,sourceversionnotcurrentjurisdiction/eligibilitycertificate.\n\nOldBundesbankORBankdeutscherLaenderDISCOUNTratesANDoldBASE→BGB247BASERATE. FIBOR→EUROinterbankofferedSIXMONTHprimecounterpartyfundingEMUstates,notothermaturity/currentfixing. LOMBARD→ECB MARGINALLENDINGfacilitySFRnotdeposit. FEDERALCASHCREDIT→BGB247BASEPLUS1.5PERCENTAGEPOINTSnot1.5percentmultiplication/deduction. JusticeCONSUMERPROTECTIONministryAUTHORISEDordinanceWITHOUTBundesratCONSENTtoadjustreference/rateNAMESinFEDERALlaws/ordinancesACCORDINGparagraph1,notfreelysetrates/amendstatecontracts. §1dashand1-5markerspreserved,noreconstructedmissingrepealbody/entryclause,notcurrentinterest-rateadvice/privatefinancialfeeds.\n\nUPU1984TREATYFRANCnotassumedFrench/Swiss/gold/currentEUR:conversionTODEUTSCHEMARKVIAIMFSDR;DMVALUEEXPRESSEDINSDRusingIMFoperationsmethod,notinversequote/actualrateinvented. Specifiedfees/declaredvalues/compensation:AVERAGEfixed1JANUARYeachyearONEYEARINADVANCEfromSDRDAILYratesTWELVEMONTHSENDING30SEPTEMBERBEFOREfixing;BUNDESANZEIGERmandatoryannouncement. BerlinONLYIFLANDDETERMINESapplication;nextday;Art1dashandArt4(2)numericmarkerONLY,norestoredtreaty/entryannouncement. TaipeiAGREEMENTactualPARTIESGermanINSTITUTEinTaipeiandTAIPEIREPRESENTATIONinGermany,notgovernments/interstateTreaty/sovereigntyrecognitionclaim;Berlin19December2011/Taipei28December2011signatureandcorrespondingPROTOCOLconsent,published. FiscalCode2(1)ANDDTA-relatedrulesapplyCORRESPONDINGLYtoBOTHAgreementANDProtocol. FINANCEministryannouncesENTRY29(1)sentence2inFederalLawGazettePARTI(notusualII);paragraph2alsoappliesCORRESPONDINGLYCESSATIONArticle30(not30days/currentexpiry). Noactualtaxdata/mailrecords/underlyingIMFpricingfeed/privateformsorunprovidedagreementsreconstructed.\n\nFIFTHtrafficexceptionnot15thvehiclelicensingcase;shorttitleprintedArabic5butlongtitlewrittenFifthretained. Authority6(1)no3AND6(3);III9231-1;6Apr1980I413;insert70(1)no3/15Mar1974I721;amend22no3/26Nov1986I2089;HEARINGSUPREMELandnotconsent. Operative21(1a)/16Nov1970I1565+1971I38/last6(115)27Dec1993I2378. ONLYMOTORVEHICLESREGISTEREDunderSTATIONINGFORCESprocedure,notallforeign/militaryvehicles;childBEFOREcompletionTWELFTHyearANDheightSTRICT<150cmnot<=;restraintsTESTEDANDAPPROVEDunderHOMECOUNTRYnationalrulesforCHILDPROTECTIONnotGermanapprovalsubstituted. MAYuse/nextdayentry,noactualcurrentchildsafetyadvice/specificproducts/certification/privateworks.\n\nUAEeconomyTRADEministryDECLARATION;GermanTRADEMARKSinUAEequalDOMESTICstatutoryprotection;GermanNATIONALSappliedUAEneedNOTproveGermanHOMEregistrationFORthem. ReciprocalUAEAPPLICANTSmarksGERMANYequalDOMESTICstatutoryprotection;UAEapplicantsneedNOTproveALREADYregisteredUAEFORthem. Neitherautomaticregistrationnorallsubstantive/proceduralrequirementswaived;notallcitizens/anythirdcountry. Authority35(1)+35(3)sentence2/2Jan1968I1,29;operative35(1)/35(3)separate;XXXXmarkerpreservednottranslatedwords;noactualprivatebrandimages/logos/applications/contractsorcurrentlegaladvice.\n\nSTATUTORYTEXTdescriptionONLY/noartwork/logo/coinimagecopied. TWOdistinctnotices:2011BAVARIA2EURO/30MILLIONTOTALmintage/issueFROM3Feb2012/Neuschwansteinview/incuseunchangedoriginalGermanMOTTO+actualnativegloss/12starsEDGEZONE/year2012/countryD/mintADFGJRIGHTofmonumentinCORE;2014LOWERSAXONY2EUROissueFROM7Feb2014/30MILLIONFORCIRCULATION/motto+nativegloss+stylisedFederalEagledescription/valuefaceandtechnicalparameters/INNERCOREStMichaelHildesheim/year2014/countryD/mintADFGJ/artistINITIALS(notinventedletters)/OUTERRING12stars. BothErichOttMUNICHdesignFACTattributionnotpermissiontocopyprivateartwork. SourceBAYERN/NIEDERSACHSENactualphysicalstateinscriptionsoriginalkeptwithnativegloss,nounchangedwholeproseleaf. CoinageAct2/4/5/16Dec1999I2402preserved;notmarketprice/currentavailability/allcoinsproofsets/currentlegal-tendercertificate.\n\nArmeniaDTAincomeANDcapitalavoidDOUBLEtax/preventTAXEVASION;YEREVAN29June2016Agreementconsent(notseparateProtocolconsentadded). FinanceMINISTRYAUTHORISEDordinancewithBUNDESRATCONSENTtoLATERdetermineONLYtwoAgreementmatters:COLLECTIONadministrativeASSISTANCEapplicationTIMEvia31(2)cAGREEMENT;WHOLLYGovernmentARMENIAownedFINANCIALinstitutions11(3)viaProtocol6UNDERSTANDING. NotallArmenianbanks/partlyowned/German-owned/inventedcurrentdateorapprovedinstitutionlist. ActnextdayvsAgreement31(2)entryMUSTannounce/noactualdateinvented. Sourcec/1./2.listmarkerspreserved. Noactualtaxrecords/bankdata/privateagreementsreconstructed.\n\n2025NOTICESTATEAIDEXEMPTIONNOTIFICATIONSCommission651/2014EXPIREEND20May2025onlyINSOFARASsolidBIOMASSfuelELECTRICITYfacilitiesTOTALTHERMALFUELINPUT>=7.5MW;NOTalltaxexemptionsrepealed/notgas/not20MW/notoutputpower/notend19May/notstart20May. Scope9(1)numbers1AND3with2number7;authority9(9)sentence2/24Mar1999I378+2000I147/lastArt13Act22Dec2023/2023I412. EUrecital651/2014,107/108/2023/1315andprintedOJdatespagespreserved. Noticeasof15.4.2025notgeneralcommencement/todayforcecertificate. Colon/XXXXnonlexical. Noprivatepowerplantrecords/state-aidfiles/industrialtechnicalmaterialcopied.\n\nEducationRESEARCHministryEMPLOYEESmedicalassistanceBEIHILFE(notcommercialStateaid),FederalADMINISTRATIONOffice(notInsuranceOffice),objectionsagainstadministrativeactsORclaimrejectionONLYwhereOfficehadOWNoriginalcompetence.126(3)sentence2distinct127(3)litigationrepresentationMINISTRYonlyWHEREobjectioncompetenceunderthisOrder;notallFederallawsuits/employees. NEWapplyWITH-EFFECT1NOV2010;OLD20July2000I1251orderceasesPROSPECTIVELYEND30OCT2010asPRINTEDnot31October/nogaprepair/nobackdatingoldcessation. FourRomanheadingmarkerspreservednonlexical. Noactualpatient/medicalpersonnelfilesorcurrentbenefit/agencycertificate.\n\nVoluntaryORGANISATIONSparticipationEC761/2001/19March2001;FOURspecifiedGermanrulesAPPLYCORRESPONDINGLYtoIMPLEMENTnewECregulation,notcompulsoryscheme/unmodifiedautomaticapplication. OldEEC1836/93/29June1993INDUSTRIALcompaniesrulesREPLACEDBYnewEC761/2001provisions,nottheotherwayround/nocurrent2026validitycertificate.1995ActamendedArt4/19Dec1998;3Feb1998extension;18Dec1995approvalprocedureamended14Aug1998;18Dec1995feeslastamended5May1998;list1-4andXXXXremainnonlexical. Fragment14lead-in+fourLAitems+23operativetailkept,notindependentunconnectedheadings. Noentrydateinvented/privateauditreports/companyenvironmentdata/standardsorcertificatescopied.\n\nForstErlenholzOlszynaMOTORWAYconnectionANDbridgeBUILDandREBUILD;WARSAW20MARCH1995AgreementANDsameDAYProtocolCONSENT/publication. Agreement9(1)POLISHgoodsSERVICESVATlaw+NOGERMANturnovertax.9(2)sentence1goodsIMPORTchargesEXCEPTCUSTOMSdutiesnotexempt;carveoutDOESNOTapplyIMPORTSFORPUBLICCONSTRUCTIONADMINISTRATIONS. TAXArt9WITH-EFFECT21MARCH1995not20MarchsignatureorActnextday/Agreementactualentry. ActnextDAYpromulgation;AGREEMENT15(2)ANDPROTOCOLentryMUSTannounceFederalLawGazette,actualdateNOTinvented. NOTotherPolishbridge10/maintenancecasesorCzechVATrules. Noactualprivateengineeringplans/contracts/importrecordsorunprovidedProtocolreconstructed.\n\nHISTORICAL1955NOTICEestablishedFEDERALHIGHERauthorityforeignRESTITUTIONANDRESTORATIONclaims:RECEIVE+PROCESS+DECIDEapplicationsPartTEN1(2);AnnexPartTENsection1+Paris23Oct1954OccupationTerminationProtocolSCHEDULEIV/1955II405;NOTallwarcompensationorautomaticclaimawards. JUSTICEMINISTERportfolio,seatBONN;ANNEXgovernsfiling/processingANDsatisfactionofDECISIONSbasedonthoseclaims. ChancellorANDForeignMinisterseparatesignatureleavesretainednotinventednewpersons. Noactualcurrentofficeexistence/currentclaimdeadline/individualentitlementsasserted/privatepropertyfilesorunprovidedTreatyAnnexreconstructed.\n\nFamilySeniorsWomenYouthMINISTERdelegatesBVAADMINISTRATIONnotCivilianServiceOfficerecipient;ONLYTRAVEL/MOVING/SEPARATIONALLOWANCEandCivilianServiceOfficeCIVILSERVANTSwhereBVAmadechallengedactORrefusedactORclaim. Authority172+Framework126(3)no2sentence2/separate31Mar1999I675/I654preserved. ALLobjectionsLODGEDSINCE1APR2003notactissuancedate;OrderENTRY1JUL2003separate. Litigation174(3)ONLYwhereobjectiondecisioncompetence;SPECIALCASESministerRESERVESOWNrepresentation(notobjectionpower/allcasestransferred). FourRomanmarkersretained. Noactualcivilservantpersonal/financial/travelrecordsorcurrentagencycertification.\n\nGermanBUNDESBANKisclearinghouse31(1),notsoleclearinghouse/BaFin/commercialbank. DepositorAND(draweeORthirdpartywherepayable)participateORarerepresentedBYPARTICIPANT;notonepartyonly/notbothparticipateANDrepresented. ElectronicremoteDATAlodgingREQUIRESCOMPLETEinstrumentIMAGEtransmissionTOclearinghouseaccordingITSspecifications,notpartialimage/noimageoroptionalrequirement. Authority31(2)/III4132-1AND129(1)BasicLaw;NEXTDAYpromulgationandSIMULTANEOUSoldBILLOFEXCHANGEANDCHEQUEregIII4132-4cessation. Noactualcheques/signatures/accounts/customerfinancialdataorremote-instructionscopied.\n\nAltenheimEschauRHINEroadbridgeDIJON5June1996TREATYconsent/noProtocolprinted. GermanVATANDexciseapplication9(1)transactionsANDgoodsmovementsONLY:CONSTRUCTIONSITEuntilACCEPTANCEdeemedFRENCHterritory/nondomesticnontaxterritorytoTHATextent;BRIDGEfromACCEPTANCEforTENYEARSSAMEfiction. Notgeneralsovereigntytransfer/permanentterritoryrule/nottaxlawactuallyFrenchclassification/notfromsignature/trafficopening/promulgation,acceptancedateunprovided. Actnextday;Treatyentry14(2)MUSTannounceactualdateunknown. Noactualprivateengineeringplans/contractdataorunprovidedTreatyrebuilt.",
+    "standaloneNumericAmountFragments": {},
+    "numericAmountFragmentsAreNotListNumbering": true,
+    "sourceClassificationCodeFragments": {},
+    "actualFinalTextDraftWrittenAt": "2026-12-16T05:24:12.286398+00:00",
+    "actualIndividualSourceDraftVerifiedAt": "2026-12-16T05:26:49.652159+00:00",
+    "alreadyTargetLanguageSourceFragments": {
+      "ko": [],
+      "en": [],
+      "ja": [],
+      "zh": [],
+      "es": [],
+      "fr": [],
+      "ru": [],
+      "pt": []
+    },
+    "alreadyTargetLanguageFragmentsNotClaimedAsNewlyTranslatedWording": true,
+    "sourceOfficialDesignationFragments": {},
+    "officialDesignationsNotNewTranslatedWordingOrUnderlyingMediaLicence": true,
+    "standaloneOfficialAbbreviationFragments": {},
+    "officialAbbreviationsAreNotTranslatedWordsOrNumbering": true,
+    "originalDesignationSubstringsWithActualNativeGlossChecks": {
+      "ko": [
+        {
+          "sourceLeafId": 24,
+          "originalDesignation": "Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)",
+          "actualNativeGloss": "연방경제·수출통제청",
+          "sourceParentNode": "P:49",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesamt für gewerbliche Wirtschaft",
+          "actualNativeGloss": "연방상업경제청",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesamt für Wirtschaft",
+          "actualNativeGloss": "연방경제청",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesausfuhramt",
+          "actualNativeGloss": "연방수출청",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)",
+          "actualNativeGloss": "연방경제·수출통제청",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        }
+      ],
+      "en": [
+        {
+          "sourceLeafId": 24,
+          "originalDesignation": "Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)",
+          "actualNativeGloss": "Federal Office for Economic Affairs and Export Control",
+          "sourceParentNode": "P:49",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesamt für gewerbliche Wirtschaft",
+          "actualNativeGloss": "Federal Office for Commercial Economic Affairs",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesamt für Wirtschaft",
+          "actualNativeGloss": "Federal Office for Economic Affairs",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesausfuhramt",
+          "actualNativeGloss": "Federal Export Office",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)",
+          "actualNativeGloss": "Federal Office for Economic Affairs and Export Control",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        }
+      ],
+      "ja": [
+        {
+          "sourceLeafId": 24,
+          "originalDesignation": "Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)",
+          "actualNativeGloss": "連邦経済輸出管理庁",
+          "sourceParentNode": "P:49",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesamt für gewerbliche Wirtschaft",
+          "actualNativeGloss": "連邦商業経済庁",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesamt für Wirtschaft",
+          "actualNativeGloss": "連邦経済庁",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesausfuhramt",
+          "actualNativeGloss": "連邦輸出庁",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)",
+          "actualNativeGloss": "連邦経済輸出管理庁",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        }
+      ],
+      "zh": [
+        {
+          "sourceLeafId": 24,
+          "originalDesignation": "Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)",
+          "actualNativeGloss": "联邦经济和出口管制局",
+          "sourceParentNode": "P:49",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesamt für gewerbliche Wirtschaft",
+          "actualNativeGloss": "联邦商业经济局",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesamt für Wirtschaft",
+          "actualNativeGloss": "联邦经济局",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesausfuhramt",
+          "actualNativeGloss": "联邦出口局",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)",
+          "actualNativeGloss": "联邦经济和出口管制局",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        }
+      ],
+      "es": [
+        {
+          "sourceLeafId": 24,
+          "originalDesignation": "Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)",
+          "actualNativeGloss": "Oficina Federal de Economía y Control de Exportaciones",
+          "sourceParentNode": "P:49",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesamt für gewerbliche Wirtschaft",
+          "actualNativeGloss": "Oficina Federal de Economía Comercial",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesamt für Wirtschaft",
+          "actualNativeGloss": "Oficina Federal de Economía",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesausfuhramt",
+          "actualNativeGloss": "Oficina Federal de Exportación",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)",
+          "actualNativeGloss": "Oficina Federal de Economía y Control de Exportaciones",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        }
+      ],
+      "fr": [
+        {
+          "sourceLeafId": 24,
+          "originalDesignation": "Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)",
+          "actualNativeGloss": "Office fédéral de l’économie et du contrôle des exportations",
+          "sourceParentNode": "P:49",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesamt für gewerbliche Wirtschaft",
+          "actualNativeGloss": "Office fédéral de l’économie commerciale",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesamt für Wirtschaft",
+          "actualNativeGloss": "Office fédéral de l’économie",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesausfuhramt",
+          "actualNativeGloss": "Office fédéral des exportations",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)",
+          "actualNativeGloss": "Office fédéral de l’économie et du contrôle des exportations",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        }
+      ],
+      "ru": [
+        {
+          "sourceLeafId": 24,
+          "originalDesignation": "Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)",
+          "actualNativeGloss": "Федеральное ведомство экономики и экспортного контроля",
+          "sourceParentNode": "P:49",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesamt für gewerbliche Wirtschaft",
+          "actualNativeGloss": "Федеральное ведомство промышленной экономики",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesamt für Wirtschaft",
+          "actualNativeGloss": "Федеральное ведомство экономики",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesausfuhramt",
+          "actualNativeGloss": "Федеральное экспортное ведомство",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)",
+          "actualNativeGloss": "Федеральное ведомство экономики и экспортного контроля",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        }
+      ],
+      "pt": [
+        {
+          "sourceLeafId": 24,
+          "originalDesignation": "Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)",
+          "actualNativeGloss": "Serviço Federal de Economia e Controlo das Exportações",
+          "sourceParentNode": "P:49",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesamt für gewerbliche Wirtschaft",
+          "actualNativeGloss": "Serviço Federal de Economia Comercial",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesamt für Wirtschaft",
+          "actualNativeGloss": "Serviço Federal de Economia",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesausfuhramt",
+          "actualNativeGloss": "Serviço Federal de Exportação",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        },
+        {
+          "sourceLeafId": 29,
+          "originalDesignation": "Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)",
+          "actualNativeGloss": "Serviço Federal de Economia e Controlo das Exportações",
+          "sourceParentNode": "P:58",
+          "sourceParentTag": "P"
+        }
+      ]
+    },
+    "literalOriginalSubstringsNotCountedAsNewTranslatedWords": true,
+    "exactSourceSpecificScalarQuantityReview": {
+      "ko": [],
+      "en": [],
+      "ja": [],
+      "zh": [],
+      "es": [],
+      "fr": [],
+      "ru": [],
+      "pt": []
+    }
+  }
+}

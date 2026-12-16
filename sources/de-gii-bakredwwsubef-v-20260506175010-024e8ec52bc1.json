@@ -1,0 +1,385 @@
+{
+  "document": {
+    "id": "de-gii-bakredwwsubef-v-20260506175010-024e8ec52bc1",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Verordnung zur Übertragung der Befugnis zum Erlaß von Rechtsverordnungen\nauf das Bundesaufsichtsamt für das Kreditwesen nach dem Gesetz zu dem Vertrag\nvom 18. Mai 1990 über die Schaffung einer Währungs-, Wirtschafts- und\nSozialunion zwischen der Bundesrepublik Deutschland und der Deutschen\nDemokratischen Republik",
+    "inventoryTitle": "Verordnung zur Übertragung der Befugnis zum Erlaß von Rechtsverordnungen auf das Bundesaufsichtsamt für das Kreditwesen nach dem Gesetz zu dem Vertrag vom 18. Mai 1990 über die Schaffung einer Währungs-, Wirtschafts- und Sozialunion zwischen der Bundesrepublik Deutschland und der Deutschen Demokratischen Republik",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR019950990",
+    "sourceSlug": "bakredwwsubef_v",
+    "revisionIdentifier": "BJNR019950990_20260506175010_024e8ec52bc1",
+    "sourcePage": "https://www.gesetze-im-internet.de/bakredwwsubef_v/",
+    "sourceData": "https://www.gesetze-im-internet.de/bakredwwsubef_v/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "024e8ec52bc1a3f18f242ac69e517fa94b9b01bc7ee9c046ab0a4951a2ea83de",
+    "archiveSha256": "218ac6406bcb3084f8431149c05d8082a23a1d927eb96a0cea9b9991742bdb8f",
+    "retrievedAt": "2026-12-13T12:20:51.773884+00:00",
+    "scopeAsOf": "2026-12-13T12:20:51.773884+00:00",
+    "originalExecutionDate": "1990-09-04",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175010",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175010; retrieved 2026-12-13T12:20:51.773884+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "024e8ec52bc1a3f18f242ac69e517fa94b9b01bc7ee9c046ab0a4951a2ea83de",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/bakredwwsubef_v/",
+        "sourceNode": 13,
+        "subtreeSha256": "994d96c22d0549e44e7bd9b401433dfccf842177e59b83c947c521219f4d5430"
+      }
+    ],
+    "textSha256": "be884ada57b023c841abfffc8b7cd0bb74ad15735925b8a8991aa1722f10092b",
+    "characters": 1600,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "ec0b2990294f47c595ffc9563791cf039085c29e38a651a029aeeb17005a4953",
+      "sourceLeafSequenceSha256": "da6c5de2d38a956ff2b0c3552757cc3f86eb5430c7b42c6db8f299fb7b37d5a9",
+      "retainedLeafSequenceSha256": "0f85cfaeebbebe846b483a32fd9b6a8a7deda840f192bf4212008cdd728d170f",
+      "sourceTreeSha256": "b72a9d05f20048dd621a2da6af55e872287d6c0220aff45260fef75a4a096883",
+      "textSha256": "be884ada57b023c841abfffc8b7cd0bb74ad15735925b8a8991aa1722f10092b",
+      "characters": 1600,
+      "sourceLeafCount": 25,
+      "retainedLeafCount": 24,
+      "sourceNodeCount": 49,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 5,
+        "text": 5,
+        "Content": 6,
+        "P": 7,
+        "fussnoten": 1,
+        "enbez": 4
+      }
+    },
+    "localPath": "world-laws/de-gii-bakredwwsubef-v-20260506175010-024e8ec52bc1.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bakredwwsubef-v-20260506175010-024e8ec52bc1.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 24,
+      "retainedNodes": 46,
+      "outermostOmissions": 1,
+      "sourceLeaves": 25,
+      "sourceNodes": 49
+    },
+    "sourceLawTypeReview": {
+      "method": "Reviewed statutory/ordinance/official-notice title and official XML body; not an API legal-type enumeration",
+      "title": "Verordnung zur Übertragung der Befugnis zum Erlaß von Rechtsverordnungen\nauf das Bundesaufsichtsamt für das Kreditwesen nach dem Gesetz zu dem Vertrag\nvom 18. Mai 1990 über die Schaffung einer Währungs-, Wirtschafts- und\nSozialunion zwischen der Bundesrepublik Deutschland und der Deutschen\nDemokratischen Republik",
+      "sourceSha256": "024e8ec52bc1a3f18f242ac69e517fa94b9b01bc7ee9c046ab0a4951a2ea83de"
+    },
+    "retainedStatutoryBodyCharacters": 1157,
+    "officialSourceExcerpt": false,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 991,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-bakredwwsubef-v-20260506175010-024e8ec52bc1.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b",
+  "sourceHtmlSha256": "a6538487920c05042542be173b46d51f460a49e0a8278437d31ec82bab21cd25",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung zur Übertragung der Befugnis zum Erlaß von Rechtsverordnungen&#10;auf das Bundesaufsichtsamt für das Kreditwesen nach dem Gesetz zu dem Vertrag&#10;vom 18. Mai 1990 über die Schaffung einer Währungs-, Wirtschafts- und&#10;Sozialunion zwischen der Bundesrepublik Deutschland und der Deutschen&#10;Demokratischen Republik</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175010; retrieved 2026-12-13T12:20:51.773884+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/bakredwwsubef_v/\">Official source</a></dd><dt>Edition</dt><dd>BJNR019950990_20260506175010_024e8ec52bc1</dd><dt>XML build date</dt><dd>20260506175010</dd><dt>Retrieved</dt><dd>2026-12-13T12:20:51.773884+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1990-09-04</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>024e8ec52bc1a3f18f242ac69e517fa94b9b01bc7ee9c046ab0a4951a2ea83de</dd><dt>Retained text SHA-256</dt><dd>be884ada57b023c841abfffc8b7cd0bb74ad15735925b8a8991aa1722f10092b</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BAKredWWSUBefÜV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1990-09-04</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1990, 1995</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Übertragung der Befugnis zum Erlaß von Rechtsverordnungen&#10;auf das Bundesaufsichtsamt für das Kreditwesen nach dem Gesetz zu dem Vertrag&#10;vom 18. Mai 1990 über die Schaffung einer Währungs-, Wirtschafts- und&#10;Sozialunion zwischen der Bundesrepublik Deutschland und der Deutschen&#10;Demokratischen Republik</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bakredwwsubef_v/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990BJNE000100308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990BJNE000100308&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">BAKredWWSUBefÜV</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des Artikels 28 Satz 2 des Gesetzes vom 25. Juni 1990 zu dem Vertrag vom 18. Mai 1990 über die Schaffung einer Währungs-, Wirtschafts- und Sozialunion zwischen der Bundesrepublik Deutschland und der Deutschen Demokratischen Republik (BGBl. II S. 518) verordnet der Bundesminister der Finanzen:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990BJNE000200308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990BJNE000200308&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">BAKredWWSUBefÜV</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">§ 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"13\">Dem Bundesaufsichtsamt für das Kreditwesen wird die Befugnis übertragen, nach Anhörung der Deutschen Bundesbank mit Zustimmung des Bundesministers der Finanzen Rechtsverordnungen nach Maßgabe des Artikels 28 Satz 1 des Gesetzes zu dem Vertrag vom 18. Mai 1990 über die Schaffung einer Währungs-, Wirtschafts- und Sozialunion zwischen der Bundesrepublik Deutschland und der Deutschen Demokratischen Republik zu erlassen.</span></div></div></div></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:32\" data-da=\"{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990BJNE000300308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990BJNE000300308&quot;}</small><div data-dn=\"metadaten:33\" data-da=\"{}\"><div data-dn=\"jurabk:34\" data-da=\"{}\"><span data-dl=\"15\">BAKredWWSUBefÜV</span></div><div data-dn=\"enbez:35\" data-da=\"{}\"><span data-dl=\"16\">§ 2</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"17\">(1) Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung mit Artikel 36 des in der Eingangsformel genannten Gesetzes auch im Land Berlin.</span></div><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"18\">(2) Diese Verordnung gilt ferner nach Artikel 3 Satz 1 in Verbindung mit Anlage I Artikel 8 § 5 des in der Eingangsformel genannten Vertrages in der Deutschen Demokratischen Republik einschließlich Berlin (Ost).</span></div></div><span data-dl=\"19\"> </span></div></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990BJNE000400308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990BJNE000400308&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"21\">BAKredWWSUBefÜV</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"22\">§ 3</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"23\">Diese Verordnung tritt am Tage nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BAKredWWSUBefÜV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1990-09-04</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1990, 1995</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Übertragung der Befugnis zum Erlaß von Rechtsverordnungen&#10;auf das Bundesaufsichtsamt für das Kreditwesen nach dem Gesetz zu dem Vertrag&#10;vom 18. Mai 1990 über die Schaffung einer Währungs-, Wirtschafts- und&#10;Sozialunion zwischen der Bundesrepublik Deutschland und der Deutschen&#10;Demokratischen Republik</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bakredwwsubef_v/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990BJNE000100308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990BJNE000100308&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">BAKredWWSUBefÜV</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des Artikels 28 Satz 2 des Gesetzes vom 25. Juni 1990 zu dem Vertrag vom 18. Mai 1990 über die Schaffung einer Währungs-, Wirtschafts- und Sozialunion zwischen der Bundesrepublik Deutschland und der Deutschen Demokratischen Republik (BGBl. II S. 518) verordnet der Bundesminister der Finanzen:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990BJNE000200308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990BJNE000200308&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">BAKredWWSUBefÜV</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">§ 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"13\">Dem Bundesaufsichtsamt für das Kreditwesen wird die Befugnis übertragen, nach Anhörung der Deutschen Bundesbank mit Zustimmung des Bundesministers der Finanzen Rechtsverordnungen nach Maßgabe des Artikels 28 Satz 1 des Gesetzes zu dem Vertrag vom 18. Mai 1990 über die Schaffung einer Währungs-, Wirtschafts- und Sozialunion zwischen der Bundesrepublik Deutschland und der Deutschen Demokratischen Republik zu erlassen.</span></div></div></div></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:32\" data-da=\"{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990BJNE000300308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990BJNE000300308&quot;}</small><div data-dn=\"metadaten:33\" data-da=\"{}\"><div data-dn=\"jurabk:34\" data-da=\"{}\"><span data-dl=\"15\">BAKredWWSUBefÜV</span></div><div data-dn=\"enbez:35\" data-da=\"{}\"><span data-dl=\"16\">§ 2</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"17\">(1) Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung mit Artikel 36 des in der Eingangsformel genannten Gesetzes auch im Land Berlin.</span></div><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"18\">(2) Diese Verordnung gilt ferner nach Artikel 3 Satz 1 in Verbindung mit Anlage I Artikel 8 § 5 des in der Eingangsformel genannten Vertrages in der Deutschen Demokratischen Republik einschließlich Berlin (Ost).</span></div></div><span data-dl=\"19\"> </span></div></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990BJNE000400308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990BJNE000400308&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"21\">BAKredWWSUBefÜV</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"22\">§ 3</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"23\">Diese Verordnung tritt am Tage nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BAKredWWSUBefÜV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1990-09-04</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1990, 1995</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Übertragung der Befugnis zum Erlaß von Rechtsverordnungen&#10;auf das Bundesaufsichtsamt für das Kreditwesen nach dem Gesetz zu dem Vertrag&#10;vom 18. Mai 1990 über die Schaffung einer Währungs-, Wirtschafts- und&#10;Sozialunion zwischen der Bundesrepublik Deutschland und der Deutschen&#10;Demokratischen Republik</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bakredwwsubef_v/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990BJNE000100308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990BJNE000100308&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">BAKredWWSUBefÜV</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des Artikels 28 Satz 2 des Gesetzes vom 25. Juni 1990 zu dem Vertrag vom 18. Mai 1990 über die Schaffung einer Währungs-, Wirtschafts- und Sozialunion zwischen der Bundesrepublik Deutschland und der Deutschen Demokratischen Republik (BGBl. II S. 518) verordnet der Bundesminister der Finanzen:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990BJNE000200308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990BJNE000200308&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">BAKredWWSUBefÜV</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">§ 1</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"13\">Dem Bundesaufsichtsamt für das Kreditwesen wird die Befugnis übertragen, nach Anhörung der Deutschen Bundesbank mit Zustimmung des Bundesministers der Finanzen Rechtsverordnungen nach Maßgabe des Artikels 28 Satz 1 des Gesetzes zu dem Vertrag vom 18. Mai 1990 über die Schaffung einer Währungs-, Wirtschafts- und Sozialunion zwischen der Bundesrepublik Deutschland und der Deutschen Demokratischen Republik zu erlassen.</span></div></div></div></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:32\" data-da=\"{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990BJNE000300308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990BJNE000300308&quot;}</small><div data-dn=\"metadaten:33\" data-da=\"{}\"><div data-dn=\"jurabk:34\" data-da=\"{}\"><span data-dl=\"15\">BAKredWWSUBefÜV</span></div><div data-dn=\"enbez:35\" data-da=\"{}\"><span data-dl=\"16\">§ 2</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"17\">(1) Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung mit Artikel 36 des in der Eingangsformel genannten Gesetzes auch im Land Berlin.</span></div><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"18\">(2) Diese Verordnung gilt ferner nach Artikel 3 Satz 1 in Verbindung mit Anlage I Artikel 8 § 5 des in der Eingangsformel genannten Vertrages in der Deutschen Demokratischen Republik einschließlich Berlin (Ost).</span></div></div><span data-dl=\"19\"> </span></div></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990BJNE000400308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175010&quot;,&quot;doknr&quot;:&quot;BJNR019950990BJNE000400308&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"21\">BAKredWWSUBefÜV</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"22\">§ 3</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"23\">Diese Verordnung tritt am Tage nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "BAKredWWSUBefÜV",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1990-09-04",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1990, 1995",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Verordnung zur Übertragung der Befugnis zum Erlaß von Rechtsverordnungen\nauf das Bundesaufsichtsamt für das Kreditwesen nach dem Gesetz zu dem Vertrag\nvom 18. Mai 1990 über die Schaffung einer Währungs-, Wirtschafts- und\nSozialunion zwischen der Bundesrepublik Deutschland und der Deutschen\nDemokratischen Republik",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 7,
+      "text": "BAKredWWSUBefÜV",
+      "sourceParentNode": "jurabk:18",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 8,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:19",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "Auf Grund des Artikels 28 Satz 2 des Gesetzes vom 25. Juni 1990 zu dem Vertrag vom 18. Mai 1990 über die Schaffung einer Währungs-, Wirtschafts- und Sozialunion zwischen der Bundesrepublik Deutschland und der Deutschen Demokratischen Republik (BGBl. II S. 518) verordnet der Bundesminister der Finanzen:",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 11,
+      "text": "BAKredWWSUBefÜV",
+      "sourceParentNode": "jurabk:26",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 12,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:27",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "Dem Bundesaufsichtsamt für das Kreditwesen wird die Befugnis übertragen, nach Anhörung der Deutschen Bundesbank mit Zustimmung des Bundesministers der Finanzen Rechtsverordnungen nach Maßgabe des Artikels 28 Satz 1 des Gesetzes zu dem Vertrag vom 18. Mai 1990 über die Schaffung einer Währungs-, Wirtschafts- und Sozialunion zwischen der Bundesrepublik Deutschland und der Deutschen Demokratischen Republik zu erlassen.",
+      "sourceParentNode": "P:31",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 15,
+      "text": "BAKredWWSUBefÜV",
+      "sourceParentNode": "jurabk:34",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 16,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:35",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "(1) Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung mit Artikel 36 des in der Eingangsformel genannten Gesetzes auch im Land Berlin.",
+      "sourceParentNode": "P:39",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "(2) Diese Verordnung gilt ferner nach Artikel 3 Satz 1 in Verbindung mit Anlage I Artikel 8 § 5 des in der Eingangsformel genannten Vertrages in der Deutschen Demokratischen Republik einschließlich Berlin (Ost).",
+      "sourceParentNode": "P:40",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": " ",
+      "sourceParentNode": "text:37",
+      "sourceParentTag": "text",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 20,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 21,
+      "text": "BAKredWWSUBefÜV",
+      "sourceParentNode": "jurabk:43",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 22,
+      "text": "§ 3",
+      "sourceParentNode": "enbez:44",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "Diese Verordnung tritt am Tage nach der Verkündung in Kraft.",
+      "sourceParentNode": "P:48",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "024e8ec52bc1a3f18f242ac69e517fa94b9b01bc7ee9c046ab0a4951a2ea83de",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-bakredwwsubef-v-20260506175010-024e8ec52bc1.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "ec0b2990294f47c595ffc9563791cf039085c29e38a651a029aeeb17005a4953",
+    "rawSourceXmlSha256": "024e8ec52bc1a3f18f242ac69e517fa94b9b01bc7ee9c046ab0a4951a2ea83de",
+    "sourceTreeSha256": "b72a9d05f20048dd621a2da6af55e872287d6c0220aff45260fef75a4a096883",
+    "retainedLeafSequenceSha256": "0f85cfaeebbebe846b483a32fd9b6a8a7deda840f192bf4212008cdd728d170f",
+    "retainedTextSha256": "be884ada57b023c841abfffc8b7cd0bb74ad15735925b8a8991aa1722f10092b",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch171-private-de-gii-bakredwwsubef-v-20260506175010-024e8ec52bc1/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 10
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-bakredwwsubef-v-20260506175010-024e8ec52bc1.html",
+    "httpStatus": 200,
+    "entitySha256": "bb44f83965fcf8a8b9775712a6bdc6f3a61d0b52b16de5a4c6829f5e7b8e84d8",
+    "originEquivalentSha256": "a6538487920c05042542be173b46d51f460a49e0a8278437d31ec82bab21cd25",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T05:18:44.838812+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

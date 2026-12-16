@@ -1,0 +1,406 @@
+{
+  "document": {
+    "id": "de-gii-nootsstvtrg-20260506175447-9653460b8455",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-02",
+    "documentLanguage": "de",
+    "title": "Gesetz zum Vertrag über die Errichtung, den Betrieb und die Weiterentwicklung des Nationalen Once-Only-Technical-Systems (NOOTS) – Vertrag zur Ausführung von Artikel 91c Absatz 1, Absatz 2 GG – NOOTS-Staatsvertrag",
+    "inventoryTitle": "Gesetz zum Vertrag über die Errichtung, den Betrieb und die Weiterentwicklung des Nationalen Once-Only-Technical-Systems (NOOTS) – Vertrag zur Ausführung von Artikel 91c Absatz 1, Absatz 2 GG – NOOTS-Staatsvertrag",
+    "kind": "act",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR1450A0025",
+    "sourceSlug": "nootsstvtrg",
+    "revisionIdentifier": "BJNR1450A0025_20260506175447_9653460b8455",
+    "sourcePage": "https://www.gesetze-im-internet.de/nootsstvtrg/",
+    "sourceData": "https://www.gesetze-im-internet.de/nootsstvtrg/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "9653460b8455c1a5bac77591ecb8a217c15a52d11a6f05dbb80e590d923a61de",
+    "archiveSha256": "77d5c0dcc426aed8bf1c228c4ff949ae47da9f60c4065c835b86ba90f2f9ec37",
+    "retrievedAt": "2026-12-13T17:46:35.885619+00:00",
+    "scopeAsOf": "2026-12-13T17:46:35.885619+00:00",
+    "originalExecutionDate": "2025-12-12",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175447",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175447; retrieved 2026-12-13T17:46:35.885619+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "9653460b8455c1a5bac77591ecb8a217c15a52d11a6f05dbb80e590d923a61de",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only exact officially promulgated normative wording, official governmental decree/decision/notice text and factual identifiers under UrhG section5(1). Source editorial/version annotations, figures/tables/formulas/external files and merely referenced private standards are excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present legal force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T17:46:56.782629+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T17:46:57.615622+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/nootsstvtrg/",
+        "sourceNode": 10,
+        "subtreeSha256": "5f94c1eafd3db8e1d0dfa92d4ee1a89838cb76411e1253f20d093f336bb0c35a"
+      }
+    ],
+    "textSha256": "bda753897dc9c990eb796b9a18790314b9385f043438a398657e03de3a658b2b",
+    "characters": 1489,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "9f230864b6f1ce751990111ec6cc3952feebb7989c391c857f49e47092c8870f",
+      "sourceLeafSequenceSha256": "c74775319c8f09dcbd6c4740ccbbeb08972d9699f7a910743e0f088c09935b2f",
+      "retainedLeafSequenceSha256": "192f7e34cbee6dc76e8db6d587c5516d215792b61f84960ed78f84ae07d66ab8",
+      "sourceTreeSha256": "8a8e5ee9b80692c2bd70faa8289b1879891d065d2f80367a39d0220db7a7c04d",
+      "textSha256": "bda753897dc9c990eb796b9a18790314b9385f043438a398657e03de3a658b2b",
+      "characters": 1489,
+      "sourceLeafCount": 24,
+      "retainedLeafCount": 20,
+      "sourceNodeCount": 45,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 4,
+        "metadaten": 4,
+        "jurabk": 4,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 4,
+        "fussnoten": 1,
+        "Content": 4,
+        "P": 6,
+        "BR": 5,
+        "pre": 1,
+        "enbez": 3,
+        "text": 3
+      }
+    },
+    "localPath": "world-laws/de-gii-nootsstvtrg-20260506175447-9653460b8455.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-nootsstvtrg-20260506175447-9653460b8455.html",
+    "editionIntent": "new-law",
+    "norms": 4,
+    "projection": {
+      "retainedLeaves": 20,
+      "retainedNodes": 36,
+      "outermostOmissions": 1,
+      "sourceLeaves": 24,
+      "sourceNodes": 45
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "nootsstvtrg",
+      "title": "Gesetz zum Vertrag über die Errichtung, den Betrieb und die Weiterentwicklung des Nationalen Once-Only-Technical-Systems (NOOTS) – Vertrag zur Ausführung von Artikel 91c Absatz 1, Absatz 2 GG – NOOTS-Staatsvertrag",
+      "sourceSha256": "9653460b8455c1a5bac77591ecb8a217c15a52d11a6f05dbb80e590d923a61de",
+      "kind": "act",
+      "method": "Own official form/promulgation and actual operative issuing/assent/publication evidence where required, with factual-only source headings separately delimited.",
+      "evidence": [
+        {
+          "sourceSlug": "nootsstvtrg",
+          "sourceSha256": "9653460b8455c1a5bac77591ecb8a217c15a52d11a6f05dbb80e590d923a61de",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Gesetz zum Vertrag über die Errichtung, den Betrieb und die Weiterentwicklung des Nationalen Once-Only-Technical-Systems (NOOTS) – Vertrag zur Ausführung von Artikel 91c Absatz 1, Absatz 2 GG – NOOTS-Staatsvertrag",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "2025, Nr. 325"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual official promulgation reviewed. Cited instruments do not substitute for its own form; exact retained wording independently projected and source-empty records explicitly labelled."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "2025, Nr. 325"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only exact officially promulgated normative wording, official governmental decree/decision/notice text and factual identifiers under UrhG section5(1). Source editorial/version annotations, figures/tables/formulas/external files and merely referenced private standards are excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present legal force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1175,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 1023,
+    "retainedStatutoryBodySha256": "6395bfbbdf5360f3339c658ac48cae9413fe0862d5febd5f4d3537adb458a7dd",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-nootsstvtrg-20260506175447-9653460b8455.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "bf725a810ee9653674461b31edce763728c63e5c",
+  "sourceHtmlSha256": "c13c0f87cf3f99353f38534d99e01116577ce4a26ab6135351744f9b0dfdc143",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">act</p><h1>Gesetz zum Vertrag über die Errichtung, den Betrieb und die Weiterentwicklung des Nationalen Once-Only-Technical-Systems (NOOTS) – Vertrag zur Ausführung von Artikel 91c Absatz 1, Absatz 2 GG – NOOTS-Staatsvertrag</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175447; retrieved 2026-12-13T17:46:35.885619+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/nootsstvtrg/\">Official source</a></dd><dt>Edition</dt><dd>BJNR1450A0025_20260506175447_9653460b8455</dd><dt>XML build date</dt><dd>20260506175447</dd><dt>Retrieved</dt><dd>2026-12-13T17:46:35.885619+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2025-12-12</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>9653460b8455c1a5bac77591ecb8a217c15a52d11a6f05dbb80e590d923a61de</dd><dt>Retained text SHA-256</dt><dd>bda753897dc9c990eb796b9a18790314b9385f043438a398657e03de3a658b2b</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">NOOTSStVtrG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2025-12-12</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2025, Nr. 325</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zum Vertrag über die Errichtung, den Betrieb und die Weiterentwicklung des Nationalen Once-Only-Technical-Systems (NOOTS) – Vertrag zur Ausführung von Artikel 91c Absatz 1, Absatz 2 GG – NOOTS-Staatsvertrag</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/nootsstvtrg/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:19\" data-da=\"{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025BJNE000100000&quot;}</small><div data-dn=\"metadaten:20\" data-da=\"{}\"><div data-dn=\"jurabk:21\" data-da=\"{}\"><span data-dl=\"10\">NOOTSStVtrG</span></div><div data-dn=\"enbez:22\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:23\" data-da=\"{}\"><div data-dn=\"text:24\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:25\" data-da=\"{}\"><div data-dn=\"P:26\" data-da=\"{}\"><span data-dl=\"12\">Der Bundestag hat das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:27\" data-da=\"{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025BJNE000200000&quot;}</small><div data-dn=\"metadaten:28\" data-da=\"{}\"><div data-dn=\"jurabk:29\" data-da=\"{}\"><span data-dl=\"14\">NOOTSStVtrG</span></div><div data-dn=\"enbez:30\" data-da=\"{}\"><span data-dl=\"15\">Art 1</span></div></div><div data-dn=\"textdaten:31\" data-da=\"{}\"><div data-dn=\"text:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:33\" data-da=\"{}\"><div data-dn=\"P:34\" data-da=\"{}\"><span data-dl=\"16\">(1) Dem „Vertrag über die Errichtung, den Betrieb und die Weiterentwicklung des Nationalen Once-Only-Technical-Systems (NOOTS) – Vertrag zur Ausführung von Artikel 91c Absatz 1, Absatz 2 GG – NOOTS-Staatsvertrag“ (NOOTS-Staatsvertrag) zwischen der Bundesrepublik Deutschland, dem Land Baden-Württemberg, dem Freistaat Bayern, dem Land Berlin, dem Land Brandenburg, der Freien Hansestadt Bremen, der Freien und Hansestadt Hamburg, dem Land Hessen, dem Land Mecklenburg-Vorpommern, dem Land Niedersachsen, dem Land Nordrhein-Westfalen, dem Land Rheinland-Pfalz, dem Saarland, dem Freistaat Sachsen, dem Land Sachsen-Anhalt, dem Land Schleswig-Holstein und dem Freistaat Thüringen wird zugestimmt.</span></div><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"17\">(2) Der NOOTS-Staatsvertrag wird nachstehend veröffentlicht.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:36\" data-da=\"{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025BJNE000300000&quot;}</small><div data-dn=\"metadaten:37\" data-da=\"{}\"><div data-dn=\"jurabk:38\" data-da=\"{}\"><span data-dl=\"19\">NOOTSStVtrG</span></div><div data-dn=\"enbez:39\" data-da=\"{}\"><span data-dl=\"20\">Art 2</span></div></div><div data-dn=\"textdaten:40\" data-da=\"{}\"><div data-dn=\"text:41\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:42\" data-da=\"{}\"><div data-dn=\"P:43\" data-da=\"{}\"><span data-dl=\"21\">(1) Dieses Gesetz tritt am Tag nach der Verkündung in Kraft.</span></div><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"22\">(2) Das Bundesministerium für Digitales und Staatsmodernisierung gibt den Tag, an dem die Vorschriften des NOOTS-Staatsvertrags nach seinem § 10 Absatz 1 Satz 2 in Kraft treten, im Bundesgesetzblatt bekannt. Gleiches gilt für den Fall, dass der NOOTS-Staatsvertrag nach seinem § 10 Absatz 2 gegenstandslos wird.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">NOOTSStVtrG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2025-12-12</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2025, Nr. 325</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zum Vertrag über die Errichtung, den Betrieb und die Weiterentwicklung des Nationalen Once-Only-Technical-Systems (NOOTS) – Vertrag zur Ausführung von Artikel 91c Absatz 1, Absatz 2 GG – NOOTS-Staatsvertrag</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/nootsstvtrg/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:19\" data-da=\"{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025BJNE000100000&quot;}</small><div data-dn=\"metadaten:20\" data-da=\"{}\"><div data-dn=\"jurabk:21\" data-da=\"{}\"><span data-dl=\"10\">NOOTSStVtrG</span></div><div data-dn=\"enbez:22\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:23\" data-da=\"{}\"><div data-dn=\"text:24\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:25\" data-da=\"{}\"><div data-dn=\"P:26\" data-da=\"{}\"><span data-dl=\"12\">Der Bundestag hat das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:27\" data-da=\"{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025BJNE000200000&quot;}</small><div data-dn=\"metadaten:28\" data-da=\"{}\"><div data-dn=\"jurabk:29\" data-da=\"{}\"><span data-dl=\"14\">NOOTSStVtrG</span></div><div data-dn=\"enbez:30\" data-da=\"{}\"><span data-dl=\"15\">Art 1</span></div></div><div data-dn=\"textdaten:31\" data-da=\"{}\"><div data-dn=\"text:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:33\" data-da=\"{}\"><div data-dn=\"P:34\" data-da=\"{}\"><span data-dl=\"16\">(1) Dem „Vertrag über die Errichtung, den Betrieb und die Weiterentwicklung des Nationalen Once-Only-Technical-Systems (NOOTS) – Vertrag zur Ausführung von Artikel 91c Absatz 1, Absatz 2 GG – NOOTS-Staatsvertrag“ (NOOTS-Staatsvertrag) zwischen der Bundesrepublik Deutschland, dem Land Baden-Württemberg, dem Freistaat Bayern, dem Land Berlin, dem Land Brandenburg, der Freien Hansestadt Bremen, der Freien und Hansestadt Hamburg, dem Land Hessen, dem Land Mecklenburg-Vorpommern, dem Land Niedersachsen, dem Land Nordrhein-Westfalen, dem Land Rheinland-Pfalz, dem Saarland, dem Freistaat Sachsen, dem Land Sachsen-Anhalt, dem Land Schleswig-Holstein und dem Freistaat Thüringen wird zugestimmt.</span></div><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"17\">(2) Der NOOTS-Staatsvertrag wird nachstehend veröffentlicht.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:36\" data-da=\"{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025BJNE000300000&quot;}</small><div data-dn=\"metadaten:37\" data-da=\"{}\"><div data-dn=\"jurabk:38\" data-da=\"{}\"><span data-dl=\"19\">NOOTSStVtrG</span></div><div data-dn=\"enbez:39\" data-da=\"{}\"><span data-dl=\"20\">Art 2</span></div></div><div data-dn=\"textdaten:40\" data-da=\"{}\"><div data-dn=\"text:41\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:42\" data-da=\"{}\"><div data-dn=\"P:43\" data-da=\"{}\"><span data-dl=\"21\">(1) Dieses Gesetz tritt am Tag nach der Verkündung in Kraft.</span></div><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"22\">(2) Das Bundesministerium für Digitales und Staatsmodernisierung gibt den Tag, an dem die Vorschriften des NOOTS-Staatsvertrags nach seinem § 10 Absatz 1 Satz 2 in Kraft treten, im Bundesgesetzblatt bekannt. Gleiches gilt für den Fall, dass der NOOTS-Staatsvertrag nach seinem § 10 Absatz 2 gegenstandslos wird.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">NOOTSStVtrG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2025-12-12</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2025, Nr. 325</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zum Vertrag über die Errichtung, den Betrieb und die Weiterentwicklung des Nationalen Once-Only-Technical-Systems (NOOTS) – Vertrag zur Ausführung von Artikel 91c Absatz 1, Absatz 2 GG – NOOTS-Staatsvertrag</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/nootsstvtrg/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:19\" data-da=\"{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025BJNE000100000&quot;}</small><div data-dn=\"metadaten:20\" data-da=\"{}\"><div data-dn=\"jurabk:21\" data-da=\"{}\"><span data-dl=\"10\">NOOTSStVtrG</span></div><div data-dn=\"enbez:22\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:23\" data-da=\"{}\"><div data-dn=\"text:24\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:25\" data-da=\"{}\"><div data-dn=\"P:26\" data-da=\"{}\"><span data-dl=\"12\">Der Bundestag hat das folgende Gesetz beschlossen:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:27\" data-da=\"{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025BJNE000200000&quot;}</small><div data-dn=\"metadaten:28\" data-da=\"{}\"><div data-dn=\"jurabk:29\" data-da=\"{}\"><span data-dl=\"14\">NOOTSStVtrG</span></div><div data-dn=\"enbez:30\" data-da=\"{}\"><span data-dl=\"15\">Art 1</span></div></div><div data-dn=\"textdaten:31\" data-da=\"{}\"><div data-dn=\"text:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:33\" data-da=\"{}\"><div data-dn=\"P:34\" data-da=\"{}\"><span data-dl=\"16\">(1) Dem „Vertrag über die Errichtung, den Betrieb und die Weiterentwicklung des Nationalen Once-Only-Technical-Systems (NOOTS) – Vertrag zur Ausführung von Artikel 91c Absatz 1, Absatz 2 GG – NOOTS-Staatsvertrag“ (NOOTS-Staatsvertrag) zwischen der Bundesrepublik Deutschland, dem Land Baden-Württemberg, dem Freistaat Bayern, dem Land Berlin, dem Land Brandenburg, der Freien Hansestadt Bremen, der Freien und Hansestadt Hamburg, dem Land Hessen, dem Land Mecklenburg-Vorpommern, dem Land Niedersachsen, dem Land Nordrhein-Westfalen, dem Land Rheinland-Pfalz, dem Saarland, dem Freistaat Sachsen, dem Land Sachsen-Anhalt, dem Land Schleswig-Holstein und dem Freistaat Thüringen wird zugestimmt.</span></div><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"17\">(2) Der NOOTS-Staatsvertrag wird nachstehend veröffentlicht.</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:36\" data-da=\"{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175447&quot;,&quot;doknr&quot;:&quot;BJNR1450A0025BJNE000300000&quot;}</small><div data-dn=\"metadaten:37\" data-da=\"{}\"><div data-dn=\"jurabk:38\" data-da=\"{}\"><span data-dl=\"19\">NOOTSStVtrG</span></div><div data-dn=\"enbez:39\" data-da=\"{}\"><span data-dl=\"20\">Art 2</span></div></div><div data-dn=\"textdaten:40\" data-da=\"{}\"><div data-dn=\"text:41\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:42\" data-da=\"{}\"><div data-dn=\"P:43\" data-da=\"{}\"><span data-dl=\"21\">(1) Dieses Gesetz tritt am Tag nach der Verkündung in Kraft.</span></div><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"22\">(2) Das Bundesministerium für Digitales und Staatsmodernisierung gibt den Tag, an dem die Vorschriften des NOOTS-Staatsvertrags nach seinem § 10 Absatz 1 Satz 2 in Kraft treten, im Bundesgesetzblatt bekannt. Gleiches gilt für den Fall, dass der NOOTS-Staatsvertrag nach seinem § 10 Absatz 2 gegenstandslos wird.</span></div></div></div></div></div><span data-dl=\"23\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "NOOTSStVtrG",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "2025-12-12",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "2025, Nr. 325",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Gesetz zum Vertrag über die Errichtung, den Betrieb und die Weiterentwicklung des Nationalen Once-Only-Technical-Systems (NOOTS) – Vertrag zur Ausführung von Artikel 91c Absatz 1, Absatz 2 GG – NOOTS-Staatsvertrag",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 10,
+      "text": "NOOTSStVtrG",
+      "sourceParentNode": "jurabk:21",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 11,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:22",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "Der Bundestag hat das folgende Gesetz beschlossen:",
+      "sourceParentNode": "P:26",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 14,
+      "text": "NOOTSStVtrG",
+      "sourceParentNode": "jurabk:29",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 15,
+      "text": "Art 1",
+      "sourceParentNode": "enbez:30",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "(1) Dem „Vertrag über die Errichtung, den Betrieb und die Weiterentwicklung des Nationalen Once-Only-Technical-Systems (NOOTS) – Vertrag zur Ausführung von Artikel 91c Absatz 1, Absatz 2 GG – NOOTS-Staatsvertrag“ (NOOTS-Staatsvertrag) zwischen der Bundesrepublik Deutschland, dem Land Baden-Württemberg, dem Freistaat Bayern, dem Land Berlin, dem Land Brandenburg, der Freien Hansestadt Bremen, der Freien und Hansestadt Hamburg, dem Land Hessen, dem Land Mecklenburg-Vorpommern, dem Land Niedersachsen, dem Land Nordrhein-Westfalen, dem Land Rheinland-Pfalz, dem Saarland, dem Freistaat Sachsen, dem Land Sachsen-Anhalt, dem Land Schleswig-Holstein und dem Freistaat Thüringen wird zugestimmt.",
+      "sourceParentNode": "P:34",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "(2) Der NOOTS-Staatsvertrag wird nachstehend veröffentlicht.",
+      "sourceParentNode": "P:35",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 19,
+      "text": "NOOTSStVtrG",
+      "sourceParentNode": "jurabk:38",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 20,
+      "text": "Art 2",
+      "sourceParentNode": "enbez:39",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "(1) Dieses Gesetz tritt am Tag nach der Verkündung in Kraft.",
+      "sourceParentNode": "P:43",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "(2) Das Bundesministerium für Digitales und Staatsmodernisierung gibt den Tag, an dem die Vorschriften des NOOTS-Staatsvertrags nach seinem § 10 Absatz 1 Satz 2 in Kraft treten, im Bundesgesetzblatt bekannt. Gleiches gilt für den Fall, dass der NOOTS-Staatsvertrag nach seinem § 10 Absatz 2 gegenstandslos wird.",
+      "sourceParentNode": "P:44",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "9653460b8455c1a5bac77591ecb8a217c15a52d11a6f05dbb80e590d923a61de",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only exact officially promulgated normative wording, official governmental decree/decision/notice text and factual identifiers under UrhG section5(1). Source editorial/version annotations, figures/tables/formulas/external files and merely referenced private standards are excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present legal force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T17:46:56.782629+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T17:46:57.615622+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-nootsstvtrg-20260506175447-9653460b8455.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "9f230864b6f1ce751990111ec6cc3952feebb7989c391c857f49e47092c8870f",
+    "rawSourceXmlSha256": "9653460b8455c1a5bac77591ecb8a217c15a52d11a6f05dbb80e590d923a61de",
+    "sourceTreeSha256": "8a8e5ee9b80692c2bd70faa8289b1879891d065d2f80367a39d0220db7a7c04d",
+    "retainedLeafSequenceSha256": "192f7e34cbee6dc76e8db6d587c5516d215792b61f84960ed78f84ae07d66ab8",
+    "retainedTextSha256": "bda753897dc9c990eb796b9a18790314b9385f043438a398657e03de3a658b2b",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch172-private-de-gii-nootsstvtrg-20260506175447-9653460b8455/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 9
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-nootsstvtrg-20260506175447-9653460b8455.html",
+    "httpStatus": 200,
+    "entitySha256": "d75f7a2ec365f979c2a7c25d862dad73a8dddfde933d935004ac9828a147eb7f",
+    "originEquivalentSha256": "c13c0f87cf3f99353f38534d99e01116577ce4a26ab6135351744f9b0dfdc143",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T06:43:21.763267+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

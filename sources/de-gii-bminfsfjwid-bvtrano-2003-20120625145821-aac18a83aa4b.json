@@ -1,0 +1,505 @@
+{
+  "document": {
+    "id": "de-gii-bminfsfjwid-bvtrano-2003-20120625145821-aac18a83aa4b",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Allgemeine Anordnung zur Übertragung von Zuständigkeiten für den Erlass\nvon Widerspruchsbescheiden und die Vertretung des Dienstherrn bei Klagen aus\ndem Beamtenverhältnis im Geschäftsbereich des Bundesministeriums für Familie,\nSenioren, Frauen und Jugend",
+    "inventoryTitle": "Allgemeine Anordnung zur Übertragung von Zuständigkeiten für den Erlass von Widerspruchsbescheiden und die Vertretung des Dienstherrn bei Klagen aus dem Beamtenverhältnis im Geschäftsbereich des Bundesministeriums für Familie, Senioren, Frauen und Jugend",
+    "kind": "official-decree",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR100700003",
+    "sourceSlug": "bminfsfjwid_bvtrano_2003",
+    "revisionIdentifier": "BJNR100700003_20120625145821_aac18a83aa4b",
+    "sourcePage": "https://www.gesetze-im-internet.de/bminfsfjwid_bvtrano_2003/",
+    "sourceData": "https://www.gesetze-im-internet.de/bminfsfjwid_bvtrano_2003/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "aac18a83aa4b5c66eda818411bb66cfb7a389e1450dff9b6e879ed979b9c6280",
+    "archiveSha256": "9673e8267964f74e9cc38dba67b8fde8b890c13862dad27daed54c6bc2e5a218",
+    "retrievedAt": "2026-12-13T13:46:30.395925+00:00",
+    "scopeAsOf": "2026-12-13T13:46:30.395925+00:00",
+    "originalExecutionDate": "2003-06-18",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20120625145821",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625145821; retrieved 2026-12-13T13:46:30.395925+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "aac18a83aa4b5c66eda818411bb66cfb7a389e1450dff9b6e879ed979b9c6280",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gg/art_40.html",
+          "sha256": "1338063a7a75ce4fd8487c84e927ab0c4c2ace7ce7a595eb3df371cf7f1c2afd",
+          "retrievedAt": "2026-12-13T13:53:08.463842+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gg/art_52.html",
+          "sha256": "60730ae4768676c8978acc64c198469aecac62d823c3e85c6bcf54265844c972",
+          "retrievedAt": "2026-12-13T13:53:09.305328+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/bverfgg/__1.html",
+          "sha256": "56cbecd5e926acd93a033a70a2e1e391326da4e7395164a4e910e995b5560e0e",
+          "retrievedAt": "2026-12-13T13:53:10.159789+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/btgo_2025/",
+          "sha256": "9f7539aae0664ef886d5135dfae2c45b70a9b215b2384941f20bb82005a3757e",
+          "retrievedAt": "2026-12-13T13:53:11.031384+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T13:53:11.890388+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T13:53:12.747040+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/bminfsfjwid_bvtrano_2003/",
+        "sourceNode": 13,
+        "subtreeSha256": "ff0c4034dce9cc5aa6528556bb25e6d21f634e3955277267d8c1c7bdcebfe001"
+      }
+    ],
+    "textSha256": "e6509e6ae7de9da8b00bdd833e61bc11f2f189a58eafd7dc3353ca4e8ee505c2",
+    "characters": 1699,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "3d39c6046836f6bd418fc03904f16ad9a1da9f75976d6e24e7bf16d245a0c307",
+      "sourceLeafSequenceSha256": "57c6e2c2b251a6d408b56a797329fa8d0686df64b6774dcc9b97eab7ddfdc8d5",
+      "retainedLeafSequenceSha256": "6e4738a5b73c5f5dfb2cb5ea48ba34c9a79516fb1236f8403f9ed063593ffe47",
+      "sourceTreeSha256": "646af35802fbdec87405b3a3c03f979858f286b33cc3df5912521661f744a5f5",
+      "textSha256": "e6509e6ae7de9da8b00bdd833e61bc11f2f189a58eafd7dc3353ca4e8ee505c2",
+      "characters": 1699,
+      "sourceLeafCount": 30,
+      "retainedLeafCount": 28,
+      "sourceNodeCount": 62,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 6,
+        "metadaten": 6,
+        "jurabk": 6,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 6,
+        "text": 6,
+        "Content": 7,
+        "P": 7,
+        "fussnoten": 1,
+        "BR": 3,
+        "pre": 1,
+        "enbez": 5,
+        "titel": 2
+      }
+    },
+    "localPath": "world-laws/de-gii-bminfsfjwid-bvtrano-2003-20120625145821-aac18a83aa4b.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bminfsfjwid-bvtrano-2003-20120625145821-aac18a83aa4b.html",
+    "editionIntent": "new-law",
+    "norms": 6,
+    "projection": {
+      "retainedLeaves": 28,
+      "retainedNodes": 55,
+      "outermostOmissions": 1,
+      "sourceLeaves": 30,
+      "sourceNodes": 62
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "bminfsfjwid_bvtrano_2003",
+      "title": "Allgemeine Anordnung zur Übertragung von Zuständigkeiten für den Erlass\nvon Widerspruchsbescheiden und die Vertretung des Dienstherrn bei Klagen aus\ndem Beamtenverhältnis im Geschäftsbereich des Bundesministeriums für Familie,\nSenioren, Frauen und Jugend",
+      "sourceSha256": "aac18a83aa4b5c66eda818411bb66cfb7a389e1450dff9b6e879ed979b9c6280",
+      "kind": "official-decree",
+      "method": "Reviewed actual instrument title, official promulgation citation, operative/adopting wording and constitutional/statutory authority where needed; not an API legal-type enumeration. Bibliographic-only exceptions cannot be promoted to normative full text.",
+      "evidence": [
+        {
+          "sourceSlug": "bminfsfjwid_bvtrano_2003",
+          "sourceSha256": "aac18a83aa4b5c66eda818411bb66cfb7a389e1450dff9b6e879ed979b9c6280",
+          "normIdentifier": "BJNR100700003BJNE000100000",
+          "normLabel": "I.",
+          "exactMarker": "Bekannt",
+          "normTextSha256": "6f9bc7d4de0eb18e380283bc638e51e7039f6c7f49a8969aa82623d4ee5a62ea"
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "2003, 1007"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1164,
+    "officialSourceExcerpt": false,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 1000,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "retainedStatutoryBodySha256": "5daf286e244cdab3f3156fc29f6ff741e25b92b7775caa49c2a6376f96d259aa",
+    "html": "world-laws/de-gii-bminfsfjwid-bvtrano-2003-20120625145821-aac18a83aa4b.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "b9974edccd706e093effda0f9c98e960c4ee6b4e",
+  "sourceHtmlSha256": "cfc816de6fbbcbe8da77c46f4d632a8082c97ca8866eb24aacc722c7109e26cf",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">official-decree</p><h1>Allgemeine Anordnung zur Übertragung von Zuständigkeiten für den Erlass&#10;von Widerspruchsbescheiden und die Vertretung des Dienstherrn bei Klagen aus&#10;dem Beamtenverhältnis im Geschäftsbereich des Bundesministeriums für Familie,&#10;Senioren, Frauen und Jugend</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20120625145821; retrieved 2026-12-13T13:46:30.395925+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/bminfsfjwid_bvtrano_2003/\">Official source</a></dd><dt>Edition</dt><dd>BJNR100700003_20120625145821_aac18a83aa4b</dd><dt>XML build date</dt><dd>20120625145821</dd><dt>Retrieved</dt><dd>2026-12-13T13:46:30.395925+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2003-06-18</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>aac18a83aa4b5c66eda818411bb66cfb7a389e1450dff9b6e879ed979b9c6280</dd><dt>Retained text SHA-256</dt><dd>e6509e6ae7de9da8b00bdd833e61bc11f2f189a58eafd7dc3353ca4e8ee505c2</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BMinFSFJWid/BVtrAnO 2003</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2003-06-18</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2003, 1007</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Allgemeine Anordnung zur Übertragung von Zuständigkeiten für den Erlass&#10;von Widerspruchsbescheiden und die Vertretung des Dienstherrn bei Klagen aus&#10;dem Beamtenverhältnis im Geschäftsbereich des Bundesministeriums für Familie,&#10;Senioren, Frauen und Jugend</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bminfsfjwid_bvtrano_2003/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:20\" data-da=\"{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000100000&quot;}</small><div data-dn=\"metadaten:21\" data-da=\"{}\"><div data-dn=\"jurabk:22\" data-da=\"{}\"><span data-dl=\"8\">BMinFSFJWid/BVtrAnO 2003</span></div><div data-dn=\"enbez:23\" data-da=\"{}\"><span data-dl=\"9\">I.</span></div><div data-dn=\"titel:24\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"10\">Erlass von Widerspruchsbescheiden</span></div></div><div data-dn=\"textdaten:25\" data-da=\"{}\"><div data-dn=\"text:26\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:27\" data-da=\"{}\"><div data-dn=\"P:28\" data-da=\"{}\"><span data-dl=\"11\">Auf Grund des § 172 des Bundesbeamtengesetzes in der Fassung der Bekanntmachung vom 31. März 1999 (BGBl. I S. 675) in Verbindung mit § 126 Abs. 3 Nr. 2 Satz 2 des Beamtenrechtsrahmengesetzes in der Fassung der Bekanntmachung vom 31. März 1999 (BGBl. I S. 654) übertrage ich die Befugnis, Widerspruchsbescheide in Reisekosten-, Umzugskosten- und Trennungsgeldangelegenheiten zu erlassen, dem Bundesverwaltungsamt, soweit es den mit dem Widerspruch angefochtenen Verwaltungsakt erlassen oder den Erlass eines Verwaltungsaktes oder einen Anspruch abgelehnt hat und Beamtinnen und Beamte aus dem Bundesamt für  Zivildienst betroffen sind.</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:29\" data-da=\"{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000200000&quot;}</small><div data-dn=\"metadaten:30\" data-da=\"{}\"><div data-dn=\"jurabk:31\" data-da=\"{}\"><span data-dl=\"13\">BMinFSFJWid/BVtrAnO 2003</span></div><div data-dn=\"enbez:32\" data-da=\"{}\"><span data-dl=\"14\">II.</span></div></div><div data-dn=\"textdaten:33\" data-da=\"{}\"><div data-dn=\"text:34\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:35\" data-da=\"{}\"><div data-dn=\"P:36\" data-da=\"{}\"><span data-dl=\"15\">Die Anordnung findet Anwendung auf alle Widersprüche, die seit dem 1. April 2003 eingelegt worden sind.</span></div></div></div></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:37\" data-da=\"{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000300000&quot;}</small><div data-dn=\"metadaten:38\" data-da=\"{}\"><div data-dn=\"jurabk:39\" data-da=\"{}\"><span data-dl=\"17\">BMinFSFJWid/BVtrAnO 2003</span></div><div data-dn=\"enbez:40\" data-da=\"{}\"><span data-dl=\"18\">III.</span></div><div data-dn=\"titel:41\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"19\">Vertretung bei Klagen aus dem Beamtenverhältnis</span></div></div><div data-dn=\"textdaten:42\" data-da=\"{}\"><div data-dn=\"text:43\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:44\" data-da=\"{}\"><div data-dn=\"P:45\" data-da=\"{}\"><span data-dl=\"20\">Auf Grund des § 174 Abs. 3 des Bundesbeamtengesetzes übertrage ich die Vertretung des Dienstherrn bei Klagen aus dem Beamtenverhältnis dem Bundesverwaltungsamt, soweit es nach dieser Anordnung für den Erlass von Widerspruchsbescheiden zuständig ist. Für besondere Fälle behalte ich mir die Vertretung des Dienstherrn vor.</span></div></div></div></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:46\" data-da=\"{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000400000&quot;}</small><div data-dn=\"metadaten:47\" data-da=\"{}\"><div data-dn=\"jurabk:48\" data-da=\"{}\"><span data-dl=\"22\">BMinFSFJWid/BVtrAnO 2003</span></div><div data-dn=\"enbez:49\" data-da=\"{}\"><span data-dl=\"23\">IV.</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"24\">Die Anordnung tritt am 1. Juli 2003 in Kraft.</span></div></div></div></div></div><span data-dl=\"25\">&#10;</span><div data-dn=\"norm:54\" data-da=\"{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000500000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000500000&quot;}</small><div data-dn=\"metadaten:55\" data-da=\"{}\"><div data-dn=\"jurabk:56\" data-da=\"{}\"><span data-dl=\"26\">BMinFSFJWid/BVtrAnO 2003</span></div><div data-dn=\"enbez:57\" data-da=\"{}\"><span data-dl=\"27\">Schlussformel</span></div></div><div data-dn=\"textdaten:58\" data-da=\"{}\"><div data-dn=\"text:59\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:60\" data-da=\"{}\"><div data-dn=\"P:61\" data-da=\"{}\"><span data-dl=\"28\">Die Bundesministerin für Familie, Senioren, Frauen und Jugend</span></div></div></div></div></div><span data-dl=\"29\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BMinFSFJWid/BVtrAnO 2003</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2003-06-18</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2003, 1007</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Allgemeine Anordnung zur Übertragung von Zuständigkeiten für den Erlass&#10;von Widerspruchsbescheiden und die Vertretung des Dienstherrn bei Klagen aus&#10;dem Beamtenverhältnis im Geschäftsbereich des Bundesministeriums für Familie,&#10;Senioren, Frauen und Jugend</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bminfsfjwid_bvtrano_2003/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:20\" data-da=\"{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000100000&quot;}</small><div data-dn=\"metadaten:21\" data-da=\"{}\"><div data-dn=\"jurabk:22\" data-da=\"{}\"><span data-dl=\"8\">BMinFSFJWid/BVtrAnO 2003</span></div><div data-dn=\"enbez:23\" data-da=\"{}\"><span data-dl=\"9\">I.</span></div><div data-dn=\"titel:24\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"10\">Erlass von Widerspruchsbescheiden</span></div></div><div data-dn=\"textdaten:25\" data-da=\"{}\"><div data-dn=\"text:26\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:27\" data-da=\"{}\"><div data-dn=\"P:28\" data-da=\"{}\"><span data-dl=\"11\">Auf Grund des § 172 des Bundesbeamtengesetzes in der Fassung der Bekanntmachung vom 31. März 1999 (BGBl. I S. 675) in Verbindung mit § 126 Abs. 3 Nr. 2 Satz 2 des Beamtenrechtsrahmengesetzes in der Fassung der Bekanntmachung vom 31. März 1999 (BGBl. I S. 654) übertrage ich die Befugnis, Widerspruchsbescheide in Reisekosten-, Umzugskosten- und Trennungsgeldangelegenheiten zu erlassen, dem Bundesverwaltungsamt, soweit es den mit dem Widerspruch angefochtenen Verwaltungsakt erlassen oder den Erlass eines Verwaltungsaktes oder einen Anspruch abgelehnt hat und Beamtinnen und Beamte aus dem Bundesamt für  Zivildienst betroffen sind.</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:29\" data-da=\"{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000200000&quot;}</small><div data-dn=\"metadaten:30\" data-da=\"{}\"><div data-dn=\"jurabk:31\" data-da=\"{}\"><span data-dl=\"13\">BMinFSFJWid/BVtrAnO 2003</span></div><div data-dn=\"enbez:32\" data-da=\"{}\"><span data-dl=\"14\">II.</span></div></div><div data-dn=\"textdaten:33\" data-da=\"{}\"><div data-dn=\"text:34\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:35\" data-da=\"{}\"><div data-dn=\"P:36\" data-da=\"{}\"><span data-dl=\"15\">Die Anordnung findet Anwendung auf alle Widersprüche, die seit dem 1. April 2003 eingelegt worden sind.</span></div></div></div></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:37\" data-da=\"{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000300000&quot;}</small><div data-dn=\"metadaten:38\" data-da=\"{}\"><div data-dn=\"jurabk:39\" data-da=\"{}\"><span data-dl=\"17\">BMinFSFJWid/BVtrAnO 2003</span></div><div data-dn=\"enbez:40\" data-da=\"{}\"><span data-dl=\"18\">III.</span></div><div data-dn=\"titel:41\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"19\">Vertretung bei Klagen aus dem Beamtenverhältnis</span></div></div><div data-dn=\"textdaten:42\" data-da=\"{}\"><div data-dn=\"text:43\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:44\" data-da=\"{}\"><div data-dn=\"P:45\" data-da=\"{}\"><span data-dl=\"20\">Auf Grund des § 174 Abs. 3 des Bundesbeamtengesetzes übertrage ich die Vertretung des Dienstherrn bei Klagen aus dem Beamtenverhältnis dem Bundesverwaltungsamt, soweit es nach dieser Anordnung für den Erlass von Widerspruchsbescheiden zuständig ist. Für besondere Fälle behalte ich mir die Vertretung des Dienstherrn vor.</span></div></div></div></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:46\" data-da=\"{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000400000&quot;}</small><div data-dn=\"metadaten:47\" data-da=\"{}\"><div data-dn=\"jurabk:48\" data-da=\"{}\"><span data-dl=\"22\">BMinFSFJWid/BVtrAnO 2003</span></div><div data-dn=\"enbez:49\" data-da=\"{}\"><span data-dl=\"23\">IV.</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"24\">Die Anordnung tritt am 1. Juli 2003 in Kraft.</span></div></div></div></div></div><span data-dl=\"25\">&#10;</span><div data-dn=\"norm:54\" data-da=\"{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000500000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000500000&quot;}</small><div data-dn=\"metadaten:55\" data-da=\"{}\"><div data-dn=\"jurabk:56\" data-da=\"{}\"><span data-dl=\"26\">BMinFSFJWid/BVtrAnO 2003</span></div><div data-dn=\"enbez:57\" data-da=\"{}\"><span data-dl=\"27\">Schlussformel</span></div></div><div data-dn=\"textdaten:58\" data-da=\"{}\"><div data-dn=\"text:59\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:60\" data-da=\"{}\"><div data-dn=\"P:61\" data-da=\"{}\"><span data-dl=\"28\">Die Bundesministerin für Familie, Senioren, Frauen und Jugend</span></div></div></div></div></div><span data-dl=\"29\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BMinFSFJWid/BVtrAnO 2003</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2003-06-18</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2003, 1007</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Allgemeine Anordnung zur Übertragung von Zuständigkeiten für den Erlass&#10;von Widerspruchsbescheiden und die Vertretung des Dienstherrn bei Klagen aus&#10;dem Beamtenverhältnis im Geschäftsbereich des Bundesministeriums für Familie,&#10;Senioren, Frauen und Jugend</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bminfsfjwid_bvtrano_2003/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:20\" data-da=\"{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000100000&quot;}</small><div data-dn=\"metadaten:21\" data-da=\"{}\"><div data-dn=\"jurabk:22\" data-da=\"{}\"><span data-dl=\"8\">BMinFSFJWid/BVtrAnO 2003</span></div><div data-dn=\"enbez:23\" data-da=\"{}\"><span data-dl=\"9\">I.</span></div><div data-dn=\"titel:24\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"10\">Erlass von Widerspruchsbescheiden</span></div></div><div data-dn=\"textdaten:25\" data-da=\"{}\"><div data-dn=\"text:26\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:27\" data-da=\"{}\"><div data-dn=\"P:28\" data-da=\"{}\"><span data-dl=\"11\">Auf Grund des § 172 des Bundesbeamtengesetzes in der Fassung der Bekanntmachung vom 31. März 1999 (BGBl. I S. 675) in Verbindung mit § 126 Abs. 3 Nr. 2 Satz 2 des Beamtenrechtsrahmengesetzes in der Fassung der Bekanntmachung vom 31. März 1999 (BGBl. I S. 654) übertrage ich die Befugnis, Widerspruchsbescheide in Reisekosten-, Umzugskosten- und Trennungsgeldangelegenheiten zu erlassen, dem Bundesverwaltungsamt, soweit es den mit dem Widerspruch angefochtenen Verwaltungsakt erlassen oder den Erlass eines Verwaltungsaktes oder einen Anspruch abgelehnt hat und Beamtinnen und Beamte aus dem Bundesamt für  Zivildienst betroffen sind.</span></div></div></div></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:29\" data-da=\"{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000200000&quot;}</small><div data-dn=\"metadaten:30\" data-da=\"{}\"><div data-dn=\"jurabk:31\" data-da=\"{}\"><span data-dl=\"13\">BMinFSFJWid/BVtrAnO 2003</span></div><div data-dn=\"enbez:32\" data-da=\"{}\"><span data-dl=\"14\">II.</span></div></div><div data-dn=\"textdaten:33\" data-da=\"{}\"><div data-dn=\"text:34\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:35\" data-da=\"{}\"><div data-dn=\"P:36\" data-da=\"{}\"><span data-dl=\"15\">Die Anordnung findet Anwendung auf alle Widersprüche, die seit dem 1. April 2003 eingelegt worden sind.</span></div></div></div></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:37\" data-da=\"{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000300000&quot;}</small><div data-dn=\"metadaten:38\" data-da=\"{}\"><div data-dn=\"jurabk:39\" data-da=\"{}\"><span data-dl=\"17\">BMinFSFJWid/BVtrAnO 2003</span></div><div data-dn=\"enbez:40\" data-da=\"{}\"><span data-dl=\"18\">III.</span></div><div data-dn=\"titel:41\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"19\">Vertretung bei Klagen aus dem Beamtenverhältnis</span></div></div><div data-dn=\"textdaten:42\" data-da=\"{}\"><div data-dn=\"text:43\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:44\" data-da=\"{}\"><div data-dn=\"P:45\" data-da=\"{}\"><span data-dl=\"20\">Auf Grund des § 174 Abs. 3 des Bundesbeamtengesetzes übertrage ich die Vertretung des Dienstherrn bei Klagen aus dem Beamtenverhältnis dem Bundesverwaltungsamt, soweit es nach dieser Anordnung für den Erlass von Widerspruchsbescheiden zuständig ist. Für besondere Fälle behalte ich mir die Vertretung des Dienstherrn vor.</span></div></div></div></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:46\" data-da=\"{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000400000&quot;}</small><div data-dn=\"metadaten:47\" data-da=\"{}\"><div data-dn=\"jurabk:48\" data-da=\"{}\"><span data-dl=\"22\">BMinFSFJWid/BVtrAnO 2003</span></div><div data-dn=\"enbez:49\" data-da=\"{}\"><span data-dl=\"23\">IV.</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"24\">Die Anordnung tritt am 1. Juli 2003 in Kraft.</span></div></div></div></div></div><span data-dl=\"25\">&#10;</span><div data-dn=\"norm:54\" data-da=\"{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000500000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625145821&quot;,&quot;doknr&quot;:&quot;BJNR100700003BJNE000500000&quot;}</small><div data-dn=\"metadaten:55\" data-da=\"{}\"><div data-dn=\"jurabk:56\" data-da=\"{}\"><span data-dl=\"26\">BMinFSFJWid/BVtrAnO 2003</span></div><div data-dn=\"enbez:57\" data-da=\"{}\"><span data-dl=\"27\">Schlussformel</span></div></div><div data-dn=\"textdaten:58\" data-da=\"{}\"><div data-dn=\"text:59\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:60\" data-da=\"{}\"><div data-dn=\"P:61\" data-da=\"{}\"><span data-dl=\"28\">Die Bundesministerin für Familie, Senioren, Frauen und Jugend</span></div></div></div></div></div><span data-dl=\"29\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "BMinFSFJWid/BVtrAnO 2003",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "2003-06-18",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "2003, 1007",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Allgemeine Anordnung zur Übertragung von Zuständigkeiten für den Erlass\nvon Widerspruchsbescheiden und die Vertretung des Dienstherrn bei Klagen aus\ndem Beamtenverhältnis im Geschäftsbereich des Bundesministeriums für Familie,\nSenioren, Frauen und Jugend",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 7,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 8,
+      "text": "BMinFSFJWid/BVtrAnO 2003",
+      "sourceParentNode": "jurabk:22",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 9,
+      "text": "I.",
+      "sourceParentNode": "enbez:23",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "Erlass von Widerspruchsbescheiden",
+      "sourceParentNode": "titel:24",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "Auf Grund des § 172 des Bundesbeamtengesetzes in der Fassung der Bekanntmachung vom 31. März 1999 (BGBl. I S. 675) in Verbindung mit § 126 Abs. 3 Nr. 2 Satz 2 des Beamtenrechtsrahmengesetzes in der Fassung der Bekanntmachung vom 31. März 1999 (BGBl. I S. 654) übertrage ich die Befugnis, Widerspruchsbescheide in Reisekosten-, Umzugskosten- und Trennungsgeldangelegenheiten zu erlassen, dem Bundesverwaltungsamt, soweit es den mit dem Widerspruch angefochtenen Verwaltungsakt erlassen oder den Erlass eines Verwaltungsaktes oder einen Anspruch abgelehnt hat und Beamtinnen und Beamte aus dem Bundesamt für  Zivildienst betroffen sind.",
+      "sourceParentNode": "P:28",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 13,
+      "text": "BMinFSFJWid/BVtrAnO 2003",
+      "sourceParentNode": "jurabk:31",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 14,
+      "text": "II.",
+      "sourceParentNode": "enbez:32",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "Die Anordnung findet Anwendung auf alle Widersprüche, die seit dem 1. April 2003 eingelegt worden sind.",
+      "sourceParentNode": "P:36",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 17,
+      "text": "BMinFSFJWid/BVtrAnO 2003",
+      "sourceParentNode": "jurabk:39",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 18,
+      "text": "III.",
+      "sourceParentNode": "enbez:40",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "Vertretung bei Klagen aus dem Beamtenverhältnis",
+      "sourceParentNode": "titel:41",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "Auf Grund des § 174 Abs. 3 des Bundesbeamtengesetzes übertrage ich die Vertretung des Dienstherrn bei Klagen aus dem Beamtenverhältnis dem Bundesverwaltungsamt, soweit es nach dieser Anordnung für den Erlass von Widerspruchsbescheiden zuständig ist. Für besondere Fälle behalte ich mir die Vertretung des Dienstherrn vor.",
+      "sourceParentNode": "P:45",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 22,
+      "text": "BMinFSFJWid/BVtrAnO 2003",
+      "sourceParentNode": "jurabk:48",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 23,
+      "text": "IV.",
+      "sourceParentNode": "enbez:49",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "Die Anordnung tritt am 1. Juli 2003 in Kraft.",
+      "sourceParentNode": "P:53",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 26,
+      "text": "BMinFSFJWid/BVtrAnO 2003",
+      "sourceParentNode": "jurabk:56",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 27,
+      "text": "Schlussformel",
+      "sourceParentNode": "enbez:57",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 28,
+      "text": "Die Bundesministerin für Familie, Senioren, Frauen und Jugend",
+      "sourceParentNode": "P:61",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 29,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "aac18a83aa4b5c66eda818411bb66cfb7a389e1450dff9b6e879ed979b9c6280",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_40.html",
+        "sha256": "1338063a7a75ce4fd8487c84e927ab0c4c2ace7ce7a595eb3df371cf7f1c2afd",
+        "retrievedAt": "2026-12-13T13:53:08.463842+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_52.html",
+        "sha256": "60730ae4768676c8978acc64c198469aecac62d823c3e85c6bcf54265844c972",
+        "retrievedAt": "2026-12-13T13:53:09.305328+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/bverfgg/__1.html",
+        "sha256": "56cbecd5e926acd93a033a70a2e1e391326da4e7395164a4e910e995b5560e0e",
+        "retrievedAt": "2026-12-13T13:53:10.159789+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/btgo_2025/",
+        "sha256": "9f7539aae0664ef886d5135dfae2c45b70a9b215b2384941f20bb82005a3757e",
+        "retrievedAt": "2026-12-13T13:53:11.031384+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T13:53:11.890388+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T13:53:12.747040+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-bminfsfjwid-bvtrano-2003-20120625145821-aac18a83aa4b.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "3d39c6046836f6bd418fc03904f16ad9a1da9f75976d6e24e7bf16d245a0c307",
+    "rawSourceXmlSha256": "aac18a83aa4b5c66eda818411bb66cfb7a389e1450dff9b6e879ed979b9c6280",
+    "sourceTreeSha256": "646af35802fbdec87405b3a3c03f979858f286b33cc3df5912521661f744a5f5",
+    "retainedLeafSequenceSha256": "6e4738a5b73c5f5dfb2cb5ea48ba34c9a79516fb1236f8403f9ed063593ffe47",
+    "retainedTextSha256": "e6509e6ae7de9da8b00bdd833e61bc11f2f189a58eafd7dc3353ca4e8ee505c2",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch171-private-de-gii-bminfsfjwid-bvtrano-2003-20120625145821-aac18a83aa4b/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 13
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-bminfsfjwid-bvtrano-2003-20120625145821-aac18a83aa4b.html",
+    "httpStatus": 200,
+    "entitySha256": "676dd0600eb218134d6621a7ec8723010fe899882d22bc5add00dadd1e2efd87",
+    "originEquivalentSha256": "cfc816de6fbbcbe8da77c46f4d632a8082c97ca8866eb24aacc722c7109e26cf",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T05:19:25.765603+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

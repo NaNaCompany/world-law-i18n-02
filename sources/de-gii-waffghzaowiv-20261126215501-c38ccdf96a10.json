@@ -1,0 +1,486 @@
+{
+  "document": {
+    "id": "de-gii-waffghzaowiv-20261126215501-c38ccdf96a10",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-03",
+    "documentLanguage": "de",
+    "title": "Verordnung über die Zuständigkeit der Hauptzollämter zur Verfolgung und Ahndung bestimmter Ordnungswidrigkeiten nach dem Waffengesetz und dem Sprengstoffgesetz",
+    "inventoryTitle": "Verordnung über die Zuständigkeit der Hauptzollämter zur Verfolgung und Ahndung bestimmter Ordnungswidrigkeiten nach dem Waffengesetz und dem Sprengstoffgesetz",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR016160976",
+    "sourceSlug": "waffghzaowiv",
+    "revisionIdentifier": "BJNR016160976_20261126215501_c38ccdf96a10",
+    "sourcePage": "https://www.gesetze-im-internet.de/waffghzaowiv/",
+    "sourceData": "https://www.gesetze-im-internet.de/waffghzaowiv/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "c38ccdf96a104806d965aeffc244b6daf807c92f1d10466168bd69d63d406620",
+    "archiveSha256": "e564f902fc511686c79ac1ee7c858d07f74fde3908d05ed595751def68c07d96",
+    "retrievedAt": "2026-12-13T22:56:23.092341+00:00",
+    "scopeAsOf": "2026-12-13T22:56:23.092341+00:00",
+    "originalExecutionDate": "1976-06-01",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20261126215501",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20261126215501; retrieved 2026-12-13T22:56:23.092341+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "c38ccdf96a104806d965aeffc244b6daf807c92f1d10466168bd69d63d406620",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only own officially promulgated governmental law,ordinance,decree,decision/notice and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation. Execution,signature,governmental consent,source XML build/retrieval and commencement are distinct facts;present force not certified. Editorial annotations,external files,referenced private standards,figures,tables,formulas and reviewed compound pre layouts excluded at their source positions.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T22:57:43.157342+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T22:57:43.993160+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-version-note",
+        "position": "/dokumente/children/0/children/0/children/4",
+        "scope": "Entire official standangabe subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: standangabe omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/waffghzaowiv/",
+        "sourceNode": 9,
+        "subtreeSha256": "d6183f8eb4ac62d7bb4dcb3bb68a28d1eb77c19e6c2b893d4f65944203355104"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/waffghzaowiv/",
+        "sourceNode": 13,
+        "subtreeSha256": "ccda007a41ed091486a49b32688f05d83c01c5d92c4eefabbd57a83cb76033a9"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/4/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/waffghzaowiv/",
+        "sourceNode": 36,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/6/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/waffghzaowiv/",
+        "sourceNode": 45,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "faf61d0838a7b5e883176f81840847490276467cce1d1ce1a6c389416732adb2",
+    "characters": 1494,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "f77eae6e5a467640398b28b0eb91f1c499be64e4315beb0363505dbb5afc18aa",
+      "sourceLeafSequenceSha256": "c4e84d6767e55ac1257d5216831c5ddacf2d65b054985912984113022f1b2560",
+      "retainedLeafSequenceSha256": "d7625377bedef341be52648bf18d4667f2f52515408632443f552627f11ba2e7",
+      "sourceTreeSha256": "312f80665c6e619fb8b3ad9e7dbfd8b24045e93ba3923845c78d760c206fd7b3",
+      "textSha256": "faf61d0838a7b5e883176f81840847490276467cce1d1ce1a6c389416732adb2",
+      "characters": 1494,
+      "sourceLeafCount": 30,
+      "retainedLeafCount": 26,
+      "sourceNodeCount": 63,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 6,
+        "metadaten": 6,
+        "jurabk": 6,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "standangabe": 1,
+        "standtyp": 1,
+        "standkommentar": 1,
+        "textdaten": 6,
+        "fussnoten": 3,
+        "Content": 6,
+        "P": 6,
+        "BR": 3,
+        "pre": 1,
+        "enbez": 5,
+        "text": 5,
+        "SP": 1
+      }
+    },
+    "localPath": "world-laws/de-gii-waffghzaowiv-20261126215501-c38ccdf96a10.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-waffghzaowiv-20261126215501-c38ccdf96a10.html",
+    "editionIntent": "new-law",
+    "norms": 6,
+    "projection": {
+      "retainedLeaves": 26,
+      "retainedNodes": 51,
+      "outermostOmissions": 4,
+      "sourceLeaves": 30,
+      "sourceNodes": 63
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "waffghzaowiv",
+      "title": "Verordnung über die Zuständigkeit der Hauptzollämter zur Verfolgung und Ahndung bestimmter Ordnungswidrigkeiten nach dem Waffengesetz und dem Sprengstoffgesetz",
+      "sourceSha256": "c38ccdf96a104806d965aeffc244b6daf807c92f1d10466168bd69d63d406620",
+      "kind": "ordinance",
+      "method": "Actual own official form/promulgation and source-bound operative issuing/dated consent/approval/publication for each exception.",
+      "evidence": [
+        {
+          "sourceSlug": "waffghzaowiv",
+          "sourceSha256": "c38ccdf96a104806d965aeffc244b6daf807c92f1d10466168bd69d63d406620",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Verordnung über die Zuständigkeit der Hauptzollämter zur Verfolgung und Ahndung bestimmter Ordnungswidrigkeiten nach dem Waffengesetz und dem Sprengstoffgesetz",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "1976, 1616"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual own promulgation,not a merely cited parent instrument. Body independently projected;missing or policy-excluded bodies differentiated separately."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "1976, 1616"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only own officially promulgated governmental law,ordinance,decree,decision/notice and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation. Execution,signature,governmental consent,source XML build/retrieval and commencement are distinct facts;present force not certified. Editorial annotations,external files,referenced private standards,figures,tables,formulas and reviewed compound pre layouts excluded at their source positions.",
+      "factualHeadingNotice": null,
+      "partialHistoricalSourceNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1196,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 1020,
+    "retainedStatutoryBodySha256": "801cc9c0483cdf6f79aa8e9fea83235911915a11b82a59b82bbdce970154945a",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-waffghzaowiv-20261126215501-c38ccdf96a10.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "43de64a9e4f6c80ffb1b5b23f28e98bb0af055ee",
+  "sourceHtmlSha256": "a5e465aaf6ed2116e4c557ecabb0820fde99b60090c18e7714716442380e4ad2",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung über die Zuständigkeit der Hauptzollämter zur Verfolgung und Ahndung bestimmter Ordnungswidrigkeiten nach dem Waffengesetz und dem Sprengstoffgesetz</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20261126215501; retrieved 2026-12-13T22:56:23.092341+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/waffghzaowiv/\">Official source</a></dd><dt>Edition</dt><dd>BJNR016160976_20261126215501_c38ccdf96a10</dd><dt>XML build date</dt><dd>20261126215501</dd><dt>Retrieved</dt><dd>2026-12-13T22:56:23.092341+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1976-06-01</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>c38ccdf96a104806d965aeffc244b6daf807c92f1d10466168bd69d63d406620</dd><dt>Retained text SHA-256</dt><dd>faf61d0838a7b5e883176f81840847490276467cce1d1ce1a6c389416732adb2</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">WaffGHZAOWiV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1976-06-01</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1976, 1616</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung über die Zuständigkeit der Hauptzollämter zur Verfolgung und Ahndung bestimmter Ordnungswidrigkeiten nach dem Waffengesetz und dem Sprengstoffgesetz</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/waffghzaowiv/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/waffghzaowiv/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:20\" data-da=\"{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000100304&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000100304&quot;}</small><div data-dn=\"metadaten:21\" data-da=\"{}\"><div data-dn=\"jurabk:22\" data-da=\"{}\"><span data-dl=\"10\">WaffGHZAOWiV</span></div><div data-dn=\"enbez:23\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:24\" data-da=\"{}\"><div data-dn=\"text:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:26\" data-da=\"{}\"><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"12\">Auf Grund des § 36 Abs. 3 des Gesetzes über Ordnungswidrigkeiten in der Fassung der Bekanntmachung vom 2. Januar 1975 (Bundesgesetzbl. I S. 80, 520), geändert durch das Gesetz zur Änderung des Gerichtskostengesetzes, des Gesetzes über Kosten der Gerichtsvollzieher, der Bundesgebührenordnung für Rechtsanwälte und anderer Vorschriften vom 20. August 1975 (Bundesgesetzbl. I S. 2189), wird verordnet:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:28\" data-da=\"{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000201377&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000201377&quot;}</small><div data-dn=\"metadaten:29\" data-da=\"{}\"><div data-dn=\"jurabk:30\" data-da=\"{}\"><span data-dl=\"14\">WaffGHZAOWiV</span></div><div data-dn=\"enbez:31\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div></div><div data-dn=\"textdaten:32\" data-da=\"{}\"><div data-dn=\"text:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:34\" data-da=\"{}\"><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"16\">Die Zuständigkeit zur Verfolgung und Ahndung von Ordnungswidrigkeiten nach § 53 Abs. 1 Nr. 15 des Waffengesetzes und nach § 41 Abs. 1 Nr. 5 des Sprengstoffgesetzes vom 13. September 1976 (BGBl. I S. 2737) wird auf die Hauptzollämter übertragen, soweit § 33 Abs. 1 des Waffengesetzes und § 15 Abs. 3 des Sprengstoffgesetzes durch Behörden der Zollverwaltung ausgeführt werden.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"36\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/waffghzaowiv/\">Official source</a></aside></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:37\" data-da=\"{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000300304&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000300304&quot;}</small><div data-dn=\"metadaten:38\" data-da=\"{}\"><div data-dn=\"jurabk:39\" data-da=\"{}\"><span data-dl=\"18\">WaffGHZAOWiV</span></div><div data-dn=\"enbez:40\" data-da=\"{}\"><span data-dl=\"19\">§ 2</span></div></div><div data-dn=\"textdaten:41\" data-da=\"{}\"><div data-dn=\"text:42\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:43\" data-da=\"{}\"><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"20\">Diese Verordnung gilt, soweit die Zuständigkeit zur Verfolgung und Ahndung von Ordnungswidrigkeiten nach § 41 Abs. 1 Nr. 5 des Sprengstoffgesetzes übertragen wird, nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzblatt I S. 1) in Verbindung mit § 134 Satz 2 des Gesetzes über Ordnungswidrigkeiten auch im Land Berlin.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"45\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/waffghzaowiv/\">Official source</a></aside></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:46\" data-da=\"{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000400304&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000400304&quot;}</small><div data-dn=\"metadaten:47\" data-da=\"{}\"><div data-dn=\"jurabk:48\" data-da=\"{}\"><span data-dl=\"22\">WaffGHZAOWiV</span></div><div data-dn=\"enbez:49\" data-da=\"{}\"><span data-dl=\"23\">§ 3</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"24\">Diese Verordnung tritt am 1. Juli 1976 in Kraft.</span></div></div></div></div></div><span data-dl=\"25\">&#10;</span><div data-dn=\"norm:54\" data-da=\"{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000500304&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000500304&quot;}</small><div data-dn=\"metadaten:55\" data-da=\"{}\"><div data-dn=\"jurabk:56\" data-da=\"{}\"><span data-dl=\"26\">WaffGHZAOWiV</span></div><div data-dn=\"enbez:57\" data-da=\"{}\"><span data-dl=\"27\">Schlußformel</span></div></div><div data-dn=\"textdaten:58\" data-da=\"{}\"><div data-dn=\"text:59\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:60\" data-da=\"{}\"><div data-dn=\"P:61\" data-da=\"{}\"><span data-dn=\"SP:62\" data-da=\"{}\"><span data-dl=\"28\">Der Bundesminister der Finanzen</span></span></div></div></div></div></div><span data-dl=\"29\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">WaffGHZAOWiV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1976-06-01</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1976, 1616</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung über die Zuständigkeit der Hauptzollämter zur Verfolgung und Ahndung bestimmter Ordnungswidrigkeiten nach dem Waffengesetz und dem Sprengstoffgesetz</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/waffghzaowiv/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/waffghzaowiv/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:20\" data-da=\"{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000100304&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000100304&quot;}</small><div data-dn=\"metadaten:21\" data-da=\"{}\"><div data-dn=\"jurabk:22\" data-da=\"{}\"><span data-dl=\"10\">WaffGHZAOWiV</span></div><div data-dn=\"enbez:23\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:24\" data-da=\"{}\"><div data-dn=\"text:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:26\" data-da=\"{}\"><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"12\">Auf Grund des § 36 Abs. 3 des Gesetzes über Ordnungswidrigkeiten in der Fassung der Bekanntmachung vom 2. Januar 1975 (Bundesgesetzbl. I S. 80, 520), geändert durch das Gesetz zur Änderung des Gerichtskostengesetzes, des Gesetzes über Kosten der Gerichtsvollzieher, der Bundesgebührenordnung für Rechtsanwälte und anderer Vorschriften vom 20. August 1975 (Bundesgesetzbl. I S. 2189), wird verordnet:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:28\" data-da=\"{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000201377&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000201377&quot;}</small><div data-dn=\"metadaten:29\" data-da=\"{}\"><div data-dn=\"jurabk:30\" data-da=\"{}\"><span data-dl=\"14\">WaffGHZAOWiV</span></div><div data-dn=\"enbez:31\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div></div><div data-dn=\"textdaten:32\" data-da=\"{}\"><div data-dn=\"text:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:34\" data-da=\"{}\"><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"16\">Die Zuständigkeit zur Verfolgung und Ahndung von Ordnungswidrigkeiten nach § 53 Abs. 1 Nr. 15 des Waffengesetzes und nach § 41 Abs. 1 Nr. 5 des Sprengstoffgesetzes vom 13. September 1976 (BGBl. I S. 2737) wird auf die Hauptzollämter übertragen, soweit § 33 Abs. 1 des Waffengesetzes und § 15 Abs. 3 des Sprengstoffgesetzes durch Behörden der Zollverwaltung ausgeführt werden.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"36\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/waffghzaowiv/\">Official source</a></aside></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:37\" data-da=\"{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000300304&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000300304&quot;}</small><div data-dn=\"metadaten:38\" data-da=\"{}\"><div data-dn=\"jurabk:39\" data-da=\"{}\"><span data-dl=\"18\">WaffGHZAOWiV</span></div><div data-dn=\"enbez:40\" data-da=\"{}\"><span data-dl=\"19\">§ 2</span></div></div><div data-dn=\"textdaten:41\" data-da=\"{}\"><div data-dn=\"text:42\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:43\" data-da=\"{}\"><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"20\">Diese Verordnung gilt, soweit die Zuständigkeit zur Verfolgung und Ahndung von Ordnungswidrigkeiten nach § 41 Abs. 1 Nr. 5 des Sprengstoffgesetzes übertragen wird, nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzblatt I S. 1) in Verbindung mit § 134 Satz 2 des Gesetzes über Ordnungswidrigkeiten auch im Land Berlin.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"45\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/waffghzaowiv/\">Official source</a></aside></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:46\" data-da=\"{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000400304&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000400304&quot;}</small><div data-dn=\"metadaten:47\" data-da=\"{}\"><div data-dn=\"jurabk:48\" data-da=\"{}\"><span data-dl=\"22\">WaffGHZAOWiV</span></div><div data-dn=\"enbez:49\" data-da=\"{}\"><span data-dl=\"23\">§ 3</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"24\">Diese Verordnung tritt am 1. Juli 1976 in Kraft.</span></div></div></div></div></div><span data-dl=\"25\">&#10;</span><div data-dn=\"norm:54\" data-da=\"{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000500304&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000500304&quot;}</small><div data-dn=\"metadaten:55\" data-da=\"{}\"><div data-dn=\"jurabk:56\" data-da=\"{}\"><span data-dl=\"26\">WaffGHZAOWiV</span></div><div data-dn=\"enbez:57\" data-da=\"{}\"><span data-dl=\"27\">Schlußformel</span></div></div><div data-dn=\"textdaten:58\" data-da=\"{}\"><div data-dn=\"text:59\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:60\" data-da=\"{}\"><div data-dn=\"P:61\" data-da=\"{}\"><span data-dn=\"SP:62\" data-da=\"{}\"><span data-dl=\"28\">Der Bundesminister der Finanzen</span></span></div></div></div></div></div><span data-dl=\"29\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">WaffGHZAOWiV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1976-06-01</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1976, 1616</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung über die Zuständigkeit der Hauptzollämter zur Verfolgung und Ahndung bestimmter Ordnungswidrigkeiten nach dem Waffengesetz und dem Sprengstoffgesetz</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/waffghzaowiv/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/waffghzaowiv/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:20\" data-da=\"{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000100304&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000100304&quot;}</small><div data-dn=\"metadaten:21\" data-da=\"{}\"><div data-dn=\"jurabk:22\" data-da=\"{}\"><span data-dl=\"10\">WaffGHZAOWiV</span></div><div data-dn=\"enbez:23\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:24\" data-da=\"{}\"><div data-dn=\"text:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:26\" data-da=\"{}\"><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"12\">Auf Grund des § 36 Abs. 3 des Gesetzes über Ordnungswidrigkeiten in der Fassung der Bekanntmachung vom 2. Januar 1975 (Bundesgesetzbl. I S. 80, 520), geändert durch das Gesetz zur Änderung des Gerichtskostengesetzes, des Gesetzes über Kosten der Gerichtsvollzieher, der Bundesgebührenordnung für Rechtsanwälte und anderer Vorschriften vom 20. August 1975 (Bundesgesetzbl. I S. 2189), wird verordnet:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:28\" data-da=\"{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000201377&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000201377&quot;}</small><div data-dn=\"metadaten:29\" data-da=\"{}\"><div data-dn=\"jurabk:30\" data-da=\"{}\"><span data-dl=\"14\">WaffGHZAOWiV</span></div><div data-dn=\"enbez:31\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div></div><div data-dn=\"textdaten:32\" data-da=\"{}\"><div data-dn=\"text:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:34\" data-da=\"{}\"><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"16\">Die Zuständigkeit zur Verfolgung und Ahndung von Ordnungswidrigkeiten nach § 53 Abs. 1 Nr. 15 des Waffengesetzes und nach § 41 Abs. 1 Nr. 5 des Sprengstoffgesetzes vom 13. September 1976 (BGBl. I S. 2737) wird auf die Hauptzollämter übertragen, soweit § 33 Abs. 1 des Waffengesetzes und § 15 Abs. 3 des Sprengstoffgesetzes durch Behörden der Zollverwaltung ausgeführt werden.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"36\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/waffghzaowiv/\">Official source</a></aside></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:37\" data-da=\"{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000300304&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000300304&quot;}</small><div data-dn=\"metadaten:38\" data-da=\"{}\"><div data-dn=\"jurabk:39\" data-da=\"{}\"><span data-dl=\"18\">WaffGHZAOWiV</span></div><div data-dn=\"enbez:40\" data-da=\"{}\"><span data-dl=\"19\">§ 2</span></div></div><div data-dn=\"textdaten:41\" data-da=\"{}\"><div data-dn=\"text:42\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:43\" data-da=\"{}\"><div data-dn=\"P:44\" data-da=\"{}\"><span data-dl=\"20\">Diese Verordnung gilt, soweit die Zuständigkeit zur Verfolgung und Ahndung von Ordnungswidrigkeiten nach § 41 Abs. 1 Nr. 5 des Sprengstoffgesetzes übertragen wird, nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzblatt I S. 1) in Verbindung mit § 134 Satz 2 des Gesetzes über Ordnungswidrigkeiten auch im Land Berlin.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"45\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/waffghzaowiv/\">Official source</a></aside></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:46\" data-da=\"{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000400304&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000400304&quot;}</small><div data-dn=\"metadaten:47\" data-da=\"{}\"><div data-dn=\"jurabk:48\" data-da=\"{}\"><span data-dl=\"22\">WaffGHZAOWiV</span></div><div data-dn=\"enbez:49\" data-da=\"{}\"><span data-dl=\"23\">§ 3</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"24\">Diese Verordnung tritt am 1. Juli 1976 in Kraft.</span></div></div></div></div></div><span data-dl=\"25\">&#10;</span><div data-dn=\"norm:54\" data-da=\"{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000500304&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20261126215501&quot;,&quot;doknr&quot;:&quot;BJNR016160976BJNE000500304&quot;}</small><div data-dn=\"metadaten:55\" data-da=\"{}\"><div data-dn=\"jurabk:56\" data-da=\"{}\"><span data-dl=\"26\">WaffGHZAOWiV</span></div><div data-dn=\"enbez:57\" data-da=\"{}\"><span data-dl=\"27\">Schlußformel</span></div></div><div data-dn=\"textdaten:58\" data-da=\"{}\"><div data-dn=\"text:59\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:60\" data-da=\"{}\"><div data-dn=\"P:61\" data-da=\"{}\"><span data-dn=\"SP:62\" data-da=\"{}\"><span data-dl=\"28\">Der Bundesminister der Finanzen</span></span></div></div></div></div></div><span data-dl=\"29\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "WaffGHZAOWiV",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1976-06-01",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1976, 1616",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Verordnung über die Zuständigkeit der Hauptzollämter zur Verfolgung und Ahndung bestimmter Ordnungswidrigkeiten nach dem Waffengesetz und dem Sprengstoffgesetz",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 10,
+      "text": "WaffGHZAOWiV",
+      "sourceParentNode": "jurabk:22",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 11,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:23",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "Auf Grund des § 36 Abs. 3 des Gesetzes über Ordnungswidrigkeiten in der Fassung der Bekanntmachung vom 2. Januar 1975 (Bundesgesetzbl. I S. 80, 520), geändert durch das Gesetz zur Änderung des Gerichtskostengesetzes, des Gesetzes über Kosten der Gerichtsvollzieher, der Bundesgebührenordnung für Rechtsanwälte und anderer Vorschriften vom 20. August 1975 (Bundesgesetzbl. I S. 2189), wird verordnet:",
+      "sourceParentNode": "P:27",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 14,
+      "text": "WaffGHZAOWiV",
+      "sourceParentNode": "jurabk:30",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 15,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:31",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "Die Zuständigkeit zur Verfolgung und Ahndung von Ordnungswidrigkeiten nach § 53 Abs. 1 Nr. 15 des Waffengesetzes und nach § 41 Abs. 1 Nr. 5 des Sprengstoffgesetzes vom 13. September 1976 (BGBl. I S. 2737) wird auf die Hauptzollämter übertragen, soweit § 33 Abs. 1 des Waffengesetzes und § 15 Abs. 3 des Sprengstoffgesetzes durch Behörden der Zollverwaltung ausgeführt werden.",
+      "sourceParentNode": "P:35",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 18,
+      "text": "WaffGHZAOWiV",
+      "sourceParentNode": "jurabk:39",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 19,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:40",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "Diese Verordnung gilt, soweit die Zuständigkeit zur Verfolgung und Ahndung von Ordnungswidrigkeiten nach § 41 Abs. 1 Nr. 5 des Sprengstoffgesetzes übertragen wird, nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzblatt I S. 1) in Verbindung mit § 134 Satz 2 des Gesetzes über Ordnungswidrigkeiten auch im Land Berlin.",
+      "sourceParentNode": "P:44",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 22,
+      "text": "WaffGHZAOWiV",
+      "sourceParentNode": "jurabk:48",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 23,
+      "text": "§ 3",
+      "sourceParentNode": "enbez:49",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "Diese Verordnung tritt am 1. Juli 1976 in Kraft.",
+      "sourceParentNode": "P:53",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 26,
+      "text": "WaffGHZAOWiV",
+      "sourceParentNode": "jurabk:56",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 27,
+      "text": "Schlußformel",
+      "sourceParentNode": "enbez:57",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 28,
+      "text": "Der Bundesminister der Finanzen",
+      "sourceParentNode": "SP:62",
+      "sourceParentTag": "SP",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 29,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "c38ccdf96a104806d965aeffc244b6daf807c92f1d10466168bd69d63d406620",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated governmental law,ordinance,decree,decision/notice and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation. Execution,signature,governmental consent,source XML build/retrieval and commencement are distinct facts;present force not certified. Editorial annotations,external files,referenced private standards,figures,tables,formulas and reviewed compound pre layouts excluded at their source positions.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T22:57:43.157342+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T22:57:43.993160+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-waffghzaowiv-20261126215501-c38ccdf96a10.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "f77eae6e5a467640398b28b0eb91f1c499be64e4315beb0363505dbb5afc18aa",
+    "rawSourceXmlSha256": "c38ccdf96a104806d965aeffc244b6daf807c92f1d10466168bd69d63d406620",
+    "sourceTreeSha256": "312f80665c6e619fb8b3ad9e7dbfd8b24045e93ba3923845c78d760c206fd7b3",
+    "retainedLeafSequenceSha256": "d7625377bedef341be52648bf18d4667f2f52515408632443f552627f11ba2e7",
+    "retainedTextSha256": "faf61d0838a7b5e883176f81840847490276467cce1d1ce1a6c389416732adb2",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch172-private-de-gii-waffghzaowiv-20261126215501-c38ccdf96a10/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 11
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-waffghzaowiv-20261126215501-c38ccdf96a10.html",
+    "httpStatus": 200,
+    "entitySha256": "26e9279248a448d4d643d195750e4991bec7c40d5658c55f66f59daedbd680a4",
+    "originEquivalentSha256": "a5e465aaf6ed2116e4c557ecabb0820fde99b60090c18e7714716442380e4ad2",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T06:43:11.308030+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

@@ -1,0 +1,471 @@
+{
+  "document": {
+    "id": "de-gii-luftr-ndv-2001-20120625151401-ddc4bb719bed",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-02",
+    "documentLanguage": "de",
+    "title": "Verordnung zur Änderung luftrechtlicher Vorschriften über den\nTransport gefährlicher Güter und die Zulassung von Luftsportgeräten\nund Flugmodellen",
+    "inventoryTitle": "Verordnung zur Änderung luftrechtlicher Vorschriften über den Transport gefährlicher Güter und die Zulassung von Luftsportgeräten und Flugmodellen",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR122100001",
+    "sourceSlug": "luftr_ndv_2001",
+    "revisionIdentifier": "BJNR122100001_20120625151401_ddc4bb719bed",
+    "sourcePage": "https://www.gesetze-im-internet.de/luftr_ndv_2001/",
+    "sourceData": "https://www.gesetze-im-internet.de/luftr_ndv_2001/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "ddc4bb719bed27c93f16b287a940e39c556d73cad77c0f6f245df639bd6dd01a",
+    "archiveSha256": "c30a5a077459da48c378bb50265506a0e875b4de5d73924d7159420ec1c99ca0",
+    "retrievedAt": "2026-12-13T17:14:27.609393+00:00",
+    "scopeAsOf": "2026-12-13T17:14:27.609393+00:00",
+    "originalExecutionDate": "2001-06-13",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20120625151401",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625151401; retrieved 2026-12-13T17:14:27.609393+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "ddc4bb719bed27c93f16b287a940e39c556d73cad77c0f6f245df639bd6dd01a",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version annotations, figures, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T17:19:44.882623+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T17:19:45.730672+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/luftr_ndv_2001/",
+        "sourceNode": 13,
+        "subtreeSha256": "e61499b69861a605322346cd65a8d71ace6ca1995aa8af6617343703385b771e"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/4/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/luftr_ndv_2001/",
+        "sourceNode": 30,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/6/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/luftr_ndv_2001/",
+        "sourceNode": 42,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "db8e14691f2008b4e1a05c15661b66130e7cb00016a2ef3e05c693f3df976a27",
+    "characters": 1543,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "82cb4d693d4278c36344ab5c57d2bf8d354ae7b77bf2cee768c61db7eff5b737",
+      "sourceLeafSequenceSha256": "aabb258c4cc870fdc98d3044db437bc5ec4a0f0e6f04904a26629966fea92f2d",
+      "retainedLeafSequenceSha256": "6ee8406531ddccecf09eee5c17bb033ff5984b3914a777d71dee739dc88a9669",
+      "sourceTreeSha256": "1217f9477af8c1ca621b510f9371daab321c2d1e695abcc95a0d99f2029f244a",
+      "textSha256": "db8e14691f2008b4e1a05c15661b66130e7cb00016a2ef3e05c693f3df976a27",
+      "characters": 1543,
+      "sourceLeafCount": 27,
+      "retainedLeafCount": 26,
+      "sourceNodeCount": 51,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 5,
+        "text": 4,
+        "Content": 5,
+        "P": 7,
+        "fussnoten": 3,
+        "enbez": 4,
+        "titel": 2
+      }
+    },
+    "localPath": "world-laws/de-gii-luftr-ndv-2001-20120625151401-ddc4bb719bed.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-luftr-ndv-2001-20120625151401-ddc4bb719bed.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 26,
+      "retainedNodes": 46,
+      "outermostOmissions": 3,
+      "sourceLeaves": 27,
+      "sourceNodes": 51
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "luftr_ndv_2001",
+      "title": "Verordnung zur Änderung luftrechtlicher Vorschriften über den\nTransport gefährlicher Güter und die Zulassung von Luftsportgeräten\nund Flugmodellen",
+      "sourceSha256": "ddc4bb719bed27c93f16b287a940e39c556d73cad77c0f6f245df639bd6dd01a",
+      "kind": "ordinance",
+      "method": "Own official form/promulgation and actual operative issuing/incorporation/publication evidence where needed; factual-only source headings expressly separated.",
+      "evidence": [
+        {
+          "sourceSlug": "luftr_ndv_2001",
+          "sourceSha256": "ddc4bb719bed27c93f16b287a940e39c556d73cad77c0f6f245df639bd6dd01a",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Verordnung zur Änderung luftrechtlicher Vorschriften über den\nTransport gefährlicher Güter und die Zulassung von Luftsportgeräten\nund Flugmodellen",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "2001, 1221"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual official promulgation reviewed. A cited instrument is not its own form. Exact retained body independently projected; absence of source wording must be an explicit excerpt."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "2001, 1221"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version annotations, figures, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1199,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 1013,
+    "retainedStatutoryBodySha256": "5286c6db317a1671c5917fd035afe32643693c348eef15f8a9fe0cba137ba375",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-luftr-ndv-2001-20120625151401-ddc4bb719bed.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "417c59ff7a6fc7c728f0239a88d236b80537b232",
+  "sourceHtmlSha256": "825df80756521e38c9be231d9e0f9bc937e4170d7313627264e3fea54cc03087",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung zur Änderung luftrechtlicher Vorschriften über den&#10;Transport gefährlicher Güter und die Zulassung von Luftsportgeräten&#10;und Flugmodellen</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20120625151401; retrieved 2026-12-13T17:14:27.609393+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/luftr_ndv_2001/\">Official source</a></dd><dt>Edition</dt><dd>BJNR122100001_20120625151401_ddc4bb719bed</dd><dt>XML build date</dt><dd>20120625151401</dd><dt>Retrieved</dt><dd>2026-12-13T17:14:27.609393+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2001-06-13</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>ddc4bb719bed27c93f16b287a940e39c556d73cad77c0f6f245df639bd6dd01a</dd><dt>Retained text SHA-256</dt><dd>db8e14691f2008b4e1a05c15661b66130e7cb00016a2ef3e05c693f3df976a27</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">LuftRÄndV 2001</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2001-06-13</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2001, 1221</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Änderung luftrechtlicher Vorschriften über den&#10;Transport gefährlicher Güter und die Zulassung von Luftsportgeräten&#10;und Flugmodellen</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/luftr_ndv_2001/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001BJNE000100305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001BJNE000100305&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">LuftRÄndV 2001</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund der §§ 31c und 32 Abs. 1 Satz 1 Nr. 7, 9a und Satz 2 sowie Abs. 4 Satz 1 Nr. 1 des Luftverkehrsgesetzes in der Fassung der Bekanntmachung vom 27. März 1999 (BGBl. I S. 550), in Verbindung mit Artikel 56 des Zuständigkeitsanpassungs-Gesetzes vom 18. März 1975 (BGBl. I S. 705) und dem Organisationserlass vom 27. Oktober 1998 (BGBl. I S. 3288), verordnet das Bundesministerium für Verkehr, Bau- und Wohnungswesen:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001BJNE000200305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001BJNE000200305&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">LuftRÄndV 2001</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">(XXXX) Art 1 bis 3</span></div><div data-dn=\"titel:28\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"13\">(weggefallen)</span></div></div><div data-dn=\"textdaten:29\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"30\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/luftr_ndv_2001/\">Official source</a></aside></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001BJNE000300305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001BJNE000300305&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"15\">LuftRÄndV 2001</span></div><div data-dn=\"enbez:34\" data-da=\"{}\"><span data-dl=\"16\">Art 4</span></div><div data-dn=\"titel:35\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"17\">Inkrafttreten, Übergangsbestimmung</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"18\">(1) Diese Verordnung tritt ... am 1. Juli 2001 in Kraft.</span></div><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"19\">(2)</span></div><div data-dn=\"P:41\" data-da=\"{}\"><span data-dl=\"20\">(3) Für Hängegleiter, Gleitsegel und Sprungfallschirme, bei denen die Stückprüfung nach § 10 Abs. 3, 4 und 7 der Verordnung zur Prüfung von Luftfahrtgerät in der vor dem 1. Juli 2001 geltenden Fassung bescheinigt ist, gelten die Muster- und Stückprüfung nach § 10a der Verordnung zur Prüfung von Luftfahrtgerät als erbracht, wenn der Hersteller die für die Nachprüfung und Mängelbehebung erforderlichen Anweisungen dem Halter zur Verfügung stellt. Können die erforderlichen Anweisungen des Herstellers dem Halter nicht zur Verfügung gestellt werden, dürfen diese Luftfahrtgeräte nur weiter betrieben werden, wenn sie nach den vor dem 1. Juli 2001 geltenden Regelungen nachgeprüft werden.</span></div></div><span data-dl=\"21\">  </span></div><aside class=\"de-omission\" data-omitted-node=\"42\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/luftr_ndv_2001/\">Official source</a></aside></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:43\" data-da=\"{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001BJNE000400305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001BJNE000400305&quot;}</small><div data-dn=\"metadaten:44\" data-da=\"{}\"><div data-dn=\"jurabk:45\" data-da=\"{}\"><span data-dl=\"23\">LuftRÄndV 2001</span></div><div data-dn=\"enbez:46\" data-da=\"{}\"><span data-dl=\"24\">Schlussformel</span></div></div><div data-dn=\"textdaten:47\" data-da=\"{}\"><div data-dn=\"text:48\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:49\" data-da=\"{}\"><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"25\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"26\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">LuftRÄndV 2001</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2001-06-13</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2001, 1221</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Änderung luftrechtlicher Vorschriften über den&#10;Transport gefährlicher Güter und die Zulassung von Luftsportgeräten&#10;und Flugmodellen</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/luftr_ndv_2001/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001BJNE000100305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001BJNE000100305&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">LuftRÄndV 2001</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund der §§ 31c und 32 Abs. 1 Satz 1 Nr. 7, 9a und Satz 2 sowie Abs. 4 Satz 1 Nr. 1 des Luftverkehrsgesetzes in der Fassung der Bekanntmachung vom 27. März 1999 (BGBl. I S. 550), in Verbindung mit Artikel 56 des Zuständigkeitsanpassungs-Gesetzes vom 18. März 1975 (BGBl. I S. 705) und dem Organisationserlass vom 27. Oktober 1998 (BGBl. I S. 3288), verordnet das Bundesministerium für Verkehr, Bau- und Wohnungswesen:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001BJNE000200305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001BJNE000200305&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">LuftRÄndV 2001</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">(XXXX) Art 1 bis 3</span></div><div data-dn=\"titel:28\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"13\">(weggefallen)</span></div></div><div data-dn=\"textdaten:29\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"30\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/luftr_ndv_2001/\">Official source</a></aside></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001BJNE000300305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001BJNE000300305&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"15\">LuftRÄndV 2001</span></div><div data-dn=\"enbez:34\" data-da=\"{}\"><span data-dl=\"16\">Art 4</span></div><div data-dn=\"titel:35\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"17\">Inkrafttreten, Übergangsbestimmung</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"18\">(1) Diese Verordnung tritt ... am 1. Juli 2001 in Kraft.</span></div><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"19\">(2)</span></div><div data-dn=\"P:41\" data-da=\"{}\"><span data-dl=\"20\">(3) Für Hängegleiter, Gleitsegel und Sprungfallschirme, bei denen die Stückprüfung nach § 10 Abs. 3, 4 und 7 der Verordnung zur Prüfung von Luftfahrtgerät in der vor dem 1. Juli 2001 geltenden Fassung bescheinigt ist, gelten die Muster- und Stückprüfung nach § 10a der Verordnung zur Prüfung von Luftfahrtgerät als erbracht, wenn der Hersteller die für die Nachprüfung und Mängelbehebung erforderlichen Anweisungen dem Halter zur Verfügung stellt. Können die erforderlichen Anweisungen des Herstellers dem Halter nicht zur Verfügung gestellt werden, dürfen diese Luftfahrtgeräte nur weiter betrieben werden, wenn sie nach den vor dem 1. Juli 2001 geltenden Regelungen nachgeprüft werden.</span></div></div><span data-dl=\"21\">  </span></div><aside class=\"de-omission\" data-omitted-node=\"42\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/luftr_ndv_2001/\">Official source</a></aside></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:43\" data-da=\"{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001BJNE000400305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001BJNE000400305&quot;}</small><div data-dn=\"metadaten:44\" data-da=\"{}\"><div data-dn=\"jurabk:45\" data-da=\"{}\"><span data-dl=\"23\">LuftRÄndV 2001</span></div><div data-dn=\"enbez:46\" data-da=\"{}\"><span data-dl=\"24\">Schlussformel</span></div></div><div data-dn=\"textdaten:47\" data-da=\"{}\"><div data-dn=\"text:48\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:49\" data-da=\"{}\"><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"25\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"26\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">LuftRÄndV 2001</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2001-06-13</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2001, 1221</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Änderung luftrechtlicher Vorschriften über den&#10;Transport gefährlicher Güter und die Zulassung von Luftsportgeräten&#10;und Flugmodellen</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/luftr_ndv_2001/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001BJNE000100305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001BJNE000100305&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">LuftRÄndV 2001</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund der §§ 31c und 32 Abs. 1 Satz 1 Nr. 7, 9a und Satz 2 sowie Abs. 4 Satz 1 Nr. 1 des Luftverkehrsgesetzes in der Fassung der Bekanntmachung vom 27. März 1999 (BGBl. I S. 550), in Verbindung mit Artikel 56 des Zuständigkeitsanpassungs-Gesetzes vom 18. März 1975 (BGBl. I S. 705) und dem Organisationserlass vom 27. Oktober 1998 (BGBl. I S. 3288), verordnet das Bundesministerium für Verkehr, Bau- und Wohnungswesen:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001BJNE000200305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001BJNE000200305&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">LuftRÄndV 2001</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">(XXXX) Art 1 bis 3</span></div><div data-dn=\"titel:28\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"13\">(weggefallen)</span></div></div><div data-dn=\"textdaten:29\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"30\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/luftr_ndv_2001/\">Official source</a></aside></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001BJNE000300305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001BJNE000300305&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"15\">LuftRÄndV 2001</span></div><div data-dn=\"enbez:34\" data-da=\"{}\"><span data-dl=\"16\">Art 4</span></div><div data-dn=\"titel:35\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"17\">Inkrafttreten, Übergangsbestimmung</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"18\">(1) Diese Verordnung tritt ... am 1. Juli 2001 in Kraft.</span></div><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"19\">(2)</span></div><div data-dn=\"P:41\" data-da=\"{}\"><span data-dl=\"20\">(3) Für Hängegleiter, Gleitsegel und Sprungfallschirme, bei denen die Stückprüfung nach § 10 Abs. 3, 4 und 7 der Verordnung zur Prüfung von Luftfahrtgerät in der vor dem 1. Juli 2001 geltenden Fassung bescheinigt ist, gelten die Muster- und Stückprüfung nach § 10a der Verordnung zur Prüfung von Luftfahrtgerät als erbracht, wenn der Hersteller die für die Nachprüfung und Mängelbehebung erforderlichen Anweisungen dem Halter zur Verfügung stellt. Können die erforderlichen Anweisungen des Herstellers dem Halter nicht zur Verfügung gestellt werden, dürfen diese Luftfahrtgeräte nur weiter betrieben werden, wenn sie nach den vor dem 1. Juli 2001 geltenden Regelungen nachgeprüft werden.</span></div></div><span data-dl=\"21\">  </span></div><aside class=\"de-omission\" data-omitted-node=\"42\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/luftr_ndv_2001/\">Official source</a></aside></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:43\" data-da=\"{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001BJNE000400305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625151401&quot;,&quot;doknr&quot;:&quot;BJNR122100001BJNE000400305&quot;}</small><div data-dn=\"metadaten:44\" data-da=\"{}\"><div data-dn=\"jurabk:45\" data-da=\"{}\"><span data-dl=\"23\">LuftRÄndV 2001</span></div><div data-dn=\"enbez:46\" data-da=\"{}\"><span data-dl=\"24\">Schlussformel</span></div></div><div data-dn=\"textdaten:47\" data-da=\"{}\"><div data-dn=\"text:48\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:49\" data-da=\"{}\"><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"25\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"26\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "LuftRÄndV 2001",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "2001-06-13",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "2001, 1221",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Verordnung zur Änderung luftrechtlicher Vorschriften über den\nTransport gefährlicher Güter und die Zulassung von Luftsportgeräten\nund Flugmodellen",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 7,
+      "text": "LuftRÄndV 2001",
+      "sourceParentNode": "jurabk:18",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 8,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:19",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "Auf Grund der §§ 31c und 32 Abs. 1 Satz 1 Nr. 7, 9a und Satz 2 sowie Abs. 4 Satz 1 Nr. 1 des Luftverkehrsgesetzes in der Fassung der Bekanntmachung vom 27. März 1999 (BGBl. I S. 550), in Verbindung mit Artikel 56 des Zuständigkeitsanpassungs-Gesetzes vom 18. März 1975 (BGBl. I S. 705) und dem Organisationserlass vom 27. Oktober 1998 (BGBl. I S. 3288), verordnet das Bundesministerium für Verkehr, Bau- und Wohnungswesen:",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 11,
+      "text": "LuftRÄndV 2001",
+      "sourceParentNode": "jurabk:26",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 12,
+      "text": "(XXXX) Art 1 bis 3",
+      "sourceParentNode": "enbez:27",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "(weggefallen)",
+      "sourceParentNode": "titel:28",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 15,
+      "text": "LuftRÄndV 2001",
+      "sourceParentNode": "jurabk:33",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 16,
+      "text": "Art 4",
+      "sourceParentNode": "enbez:34",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "Inkrafttreten, Übergangsbestimmung",
+      "sourceParentNode": "titel:35",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "(1) Diese Verordnung tritt ... am 1. Juli 2001 in Kraft.",
+      "sourceParentNode": "P:39",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "(2)",
+      "sourceParentNode": "P:40",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "(3) Für Hängegleiter, Gleitsegel und Sprungfallschirme, bei denen die Stückprüfung nach § 10 Abs. 3, 4 und 7 der Verordnung zur Prüfung von Luftfahrtgerät in der vor dem 1. Juli 2001 geltenden Fassung bescheinigt ist, gelten die Muster- und Stückprüfung nach § 10a der Verordnung zur Prüfung von Luftfahrtgerät als erbracht, wenn der Hersteller die für die Nachprüfung und Mängelbehebung erforderlichen Anweisungen dem Halter zur Verfügung stellt. Können die erforderlichen Anweisungen des Herstellers dem Halter nicht zur Verfügung gestellt werden, dürfen diese Luftfahrtgeräte nur weiter betrieben werden, wenn sie nach den vor dem 1. Juli 2001 geltenden Regelungen nachgeprüft werden.",
+      "sourceParentNode": "P:41",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "  ",
+      "sourceParentNode": "text:37",
+      "sourceParentTag": "text",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 22,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 23,
+      "text": "LuftRÄndV 2001",
+      "sourceParentNode": "jurabk:45",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 24,
+      "text": "Schlussformel",
+      "sourceParentNode": "enbez:46",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "Der Bundesrat hat zugestimmt.",
+      "sourceParentNode": "P:50",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "ddc4bb719bed27c93f16b287a940e39c556d73cad77c0f6f245df639bd6dd01a",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version annotations, figures, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T17:19:44.882623+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T17:19:45.730672+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-luftr-ndv-2001-20120625151401-ddc4bb719bed.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "82cb4d693d4278c36344ab5c57d2bf8d354ae7b77bf2cee768c61db7eff5b737",
+    "rawSourceXmlSha256": "ddc4bb719bed27c93f16b287a940e39c556d73cad77c0f6f245df639bd6dd01a",
+    "sourceTreeSha256": "1217f9477af8c1ca621b510f9371daab321c2d1e695abcc95a0d99f2029f244a",
+    "retainedLeafSequenceSha256": "6ee8406531ddccecf09eee5c17bb033ff5984b3914a777d71dee739dc88a9669",
+    "retainedTextSha256": "db8e14691f2008b4e1a05c15661b66130e7cb00016a2ef3e05c693f3df976a27",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch172-private-de-gii-luftr-ndv-2001-20120625151401-ddc4bb719bed/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 12
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-luftr-ndv-2001-20120625151401-ddc4bb719bed.html",
+    "httpStatus": 200,
+    "entitySha256": "c60006e590ecd7299134d7d50291d0a00e546ca4a60ea6b4e0b04ce571e8606d",
+    "originEquivalentSha256": "825df80756521e38c9be231d9e0f9bc937e4170d7313627264e3fea54cc03087",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T06:42:50.175924+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}
