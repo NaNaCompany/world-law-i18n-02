@@ -1,0 +1,469 @@
+{
+  "document": {
+    "id": "de-gii-luftraabkdg-20260506174908-a34d5a12d84d",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-02",
+    "documentLanguage": "de",
+    "title": "Gesetz zur Durchführung des Ersten Abkommens zur Vereinheitlichung des Luftprivatrechts",
+    "inventoryTitle": "Gesetz zur Durchführung des Ersten Abkommens zur Vereinheitlichung des Luftprivatrechts",
+    "kind": "act",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR010790933",
+    "sourceSlug": "luftraabkdg",
+    "revisionIdentifier": "BJNR010790933_20260506174908_a34d5a12d84d",
+    "sourcePage": "https://www.gesetze-im-internet.de/luftraabkdg/",
+    "sourceData": "https://www.gesetze-im-internet.de/luftraabkdg/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "a34d5a12d84d9ac13b73be755faa3b5a4210e11aac0bc92879d638158929de3f",
+    "archiveSha256": "f751d1b9969cd155c2d27b5c675957ebb7adfe1538f3acc2cd834eee31f00d1e",
+    "retrievedAt": "2026-12-13T17:14:26.785663+00:00",
+    "scopeAsOf": "2026-12-13T17:14:26.785663+00:00",
+    "originalExecutionDate": "1933-12-15",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506174908",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506174908; retrieved 2026-12-13T17:14:26.785663+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "a34d5a12d84d9ac13b73be755faa3b5a4210e11aac0bc92879d638158929de3f",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version annotations, figures, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T17:19:44.882623+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T17:19:45.730672+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-version-note",
+        "position": "/dokumente/children/0/children/0/children/4",
+        "scope": "Entire official standangabe subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: standangabe omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/luftraabkdg/",
+        "sourceNode": 9,
+        "subtreeSha256": "a96a8ce336539096002d76f0df9e961584b45b88bef882bd42f3dc9cad419c1b"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/luftraabkdg/",
+        "sourceNode": 16,
+        "subtreeSha256": "a27718b170b3ba02eaf5d779c32ca23225ece8239453981d571cddafa77b2f66"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/2/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/luftraabkdg/",
+        "sourceNode": 29,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/4/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/luftraabkdg/",
+        "sourceNode": 39,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/6/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/luftraabkdg/",
+        "sourceNode": 50,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "d1376f5fe15aea955f3e1ff00052b1b5a84d6af6d0bce7c87459d6b929f105e4",
+    "characters": 1595,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "40131483bfba9eaacbc4301927d4fbe3e691f2af0b568027a2da243f0e587281",
+      "sourceLeafSequenceSha256": "5d1e7db806c9fe1ea10ec0f84a526a675448c8ba924c1b331b6d4876d03ee6f5",
+      "retainedLeafSequenceSha256": "d7c8dbd3baf7060d20293b081d0a1c26a7a1c4d1e3b58f90225c1e8686cbb3b2",
+      "sourceTreeSha256": "7648618bf236a9fe22649e8e320b573f9bcf7dcf8f81203a3c17bcd8eb87b824",
+      "textSha256": "d1376f5fe15aea955f3e1ff00052b1b5a84d6af6d0bce7c87459d6b929f105e4",
+      "characters": 1595,
+      "sourceLeafCount": 28,
+      "retainedLeafCount": 23,
+      "sourceNodeCount": 51,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 4,
+        "metadaten": 4,
+        "jurabk": 4,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "standangabe": 1,
+        "standtyp": 1,
+        "standkommentar": 1,
+        "textdaten": 4,
+        "text": 4,
+        "Content": 5,
+        "P": 7,
+        "fussnoten": 4,
+        "BR": 2,
+        "enbez": 3,
+        "I": 1
+      }
+    },
+    "localPath": "world-laws/de-gii-luftraabkdg-20260506174908-a34d5a12d84d.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-luftraabkdg-20260506174908-a34d5a12d84d.html",
+    "editionIntent": "new-law",
+    "norms": 4,
+    "projection": {
+      "retainedLeaves": 23,
+      "retainedNodes": 40,
+      "outermostOmissions": 5,
+      "sourceLeaves": 28,
+      "sourceNodes": 51
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "luftraabkdg",
+      "title": "Gesetz zur Durchführung des Ersten Abkommens zur Vereinheitlichung des Luftprivatrechts",
+      "sourceSha256": "a34d5a12d84d9ac13b73be755faa3b5a4210e11aac0bc92879d638158929de3f",
+      "kind": "act",
+      "method": "Own official form/promulgation and actual operative issuing/incorporation/publication evidence where needed; factual-only source headings expressly separated.",
+      "evidence": [
+        {
+          "sourceSlug": "luftraabkdg",
+          "sourceSha256": "a34d5a12d84d9ac13b73be755faa3b5a4210e11aac0bc92879d638158929de3f",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Gesetz zur Durchführung des Ersten Abkommens zur Vereinheitlichung des Luftprivatrechts",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "RGBl I",
+              "citation": "1933, 1079"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual official promulgation reviewed. A cited instrument is not its own form. Exact retained body independently projected; absence of source wording must be an explicit excerpt."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "RGBl I",
+          "citation": "1933, 1079"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version annotations, figures, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1414,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 1235,
+    "retainedStatutoryBodySha256": "e942c374c8d8619a43eea4c654e70737e767850ffe01b80125887ae29b5f47df",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-luftraabkdg-20260506174908-a34d5a12d84d.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "417c59ff7a6fc7c728f0239a88d236b80537b232",
+  "sourceHtmlSha256": "69271c3f8680da4eb81b1b2efd9e76f06e66e9ad5e5c136532e852b2ea9023d0",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">act</p><h1>Gesetz zur Durchführung des Ersten Abkommens zur Vereinheitlichung des Luftprivatrechts</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506174908; retrieved 2026-12-13T17:14:26.785663+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/luftraabkdg/\">Official source</a></dd><dt>Edition</dt><dd>BJNR010790933_20260506174908_a34d5a12d84d</dd><dt>XML build date</dt><dd>20260506174908</dd><dt>Retrieved</dt><dd>2026-12-13T17:14:26.785663+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1933-12-15</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>a34d5a12d84d9ac13b73be755faa3b5a4210e11aac0bc92879d638158929de3f</dd><dt>Retained text SHA-256</dt><dd>d1376f5fe15aea955f3e1ff00052b1b5a84d6af6d0bce7c87459d6b929f105e4</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">LuftRAAbkDG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1933-12-15</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">RGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1933, 1079</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zur Durchführung des Ersten Abkommens zur Vereinheitlichung des Luftprivatrechts</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/luftraabkdg/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><div data-dn=\"text:13\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:14\" data-da=\"{}\"><div data-dn=\"P:15\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"16\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/luftraabkdg/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:21\" data-da=\"{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933BJNE000100328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933BJNE000100328&quot;}</small><div data-dn=\"metadaten:22\" data-da=\"{}\"><div data-dn=\"jurabk:23\" data-da=\"{}\"><span data-dl=\"11\">LuftRAAbkDG</span></div><div data-dn=\"enbez:24\" data-da=\"{}\"><span data-dl=\"12\">Eingangsformel</span></div></div><div data-dn=\"textdaten:25\" data-da=\"{}\"><div data-dn=\"text:26\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:27\" data-da=\"{}\"><div data-dn=\"P:28\" data-da=\"{}\"><span data-dl=\"13\">Die Reichsregierung hat zur Durchführung des Ersten Abkommens zur Vereinheitlichung des Luftprivatrechts (Reichsgesetzbl. II S. 1039) das folgende Gesetz beschlossen, das hiermit verkündet wird:</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"29\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/luftraabkdg/\">Official source</a></aside></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:30\" data-da=\"{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933BJNE000201119&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933BJNE000201119&quot;}</small><div data-dn=\"metadaten:31\" data-da=\"{}\"><div data-dn=\"jurabk:32\" data-da=\"{}\"><span data-dl=\"15\">LuftRAAbkDG</span></div><div data-dn=\"enbez:33\" data-da=\"{}\"><span data-dl=\"16\">§ 1</span></div></div><div data-dn=\"textdaten:34\" data-da=\"{}\"><div data-dn=\"text:35\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:36\" data-da=\"{}\"><div data-dn=\"P:37\" data-da=\"{}\"><span data-dl=\"17\">(1) Bei Tötung, Körperverletzung oder Gesundheitsbeschädigung von Reisenden bestimmen sich der Kreis der Ersatzberechtigten, der Gegenstand der Ersatzpflicht und die Art der Ersatzleistung in den Fällen des Artikels 17 des Ersten Abkommens zur Vereinheitlichung des Luftprivatrechts nach den §§ 35, 36 und 38 des Luftverkehrsgesetzes, in den Fällen des Artikels 25 nach den Vorschriften des Bürgerlichen Gesetzbuchs.</span></div><div data-dn=\"P:38\" data-da=\"{}\"><span data-dl=\"18\">(2) Übersteigen im Falle der Ersatzleistung nach Artikel 17 des Abkommens die Entschädigungen, die mehreren wegen der Tötung, Körperverletzung oder Gesundheitsbeschädigung eines Reisenden zu leisten sind, insgesamt den in Artikel 22 des Abkommens festgesetzten Höchstbetrag, so verringern sich die einzelnen Entschädigungen in dem Verhältnis, wie ihr Gesamtbetrag zum Höchstbetrag steht.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"39\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/luftraabkdg/\">Official source</a></aside></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933BJNE000300328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933BJNE000300328&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"20\">LuftRAAbkDG</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"21\">§ 2</span></div></div><div data-dn=\"textdaten:44\" data-da=\"{}\"><div data-dn=\"text:45\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:46\" data-da=\"{}\"><div data-dn=\"P:47\" data-da=\"{}\"><span data-dl=\"22\">(1) An Stelle der in Artikel 22 des Abkommens in französischer Währung festgesetzten Höchstbeträge treten die entsprechenden Beträge in deutscher </span><span data-dn=\"I:48\" data-da=\"{}\"><span data-dl=\"23\">Reichs</span></span><span data-dl=\"24\">währung.</span></div><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"25\">(2) Der Bundesminister der Justiz wird ermächtigt, durch eine Rechtsverordnung, die der Zustimmung des Bundesrates nicht bedarf, den Umrechnungssatz für französische Franken entsprechend dem amtlich festgestellten Goldpreis in deutsche Mark vorzuschreiben.</span></div></div><span data-dl=\"26\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"50\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/luftraabkdg/\">Official source</a></aside></div></div><span data-dl=\"27\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">LuftRAAbkDG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1933-12-15</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">RGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1933, 1079</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zur Durchführung des Ersten Abkommens zur Vereinheitlichung des Luftprivatrechts</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/luftraabkdg/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><div data-dn=\"text:13\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:14\" data-da=\"{}\"><div data-dn=\"P:15\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"16\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/luftraabkdg/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:21\" data-da=\"{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933BJNE000100328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933BJNE000100328&quot;}</small><div data-dn=\"metadaten:22\" data-da=\"{}\"><div data-dn=\"jurabk:23\" data-da=\"{}\"><span data-dl=\"11\">LuftRAAbkDG</span></div><div data-dn=\"enbez:24\" data-da=\"{}\"><span data-dl=\"12\">Eingangsformel</span></div></div><div data-dn=\"textdaten:25\" data-da=\"{}\"><div data-dn=\"text:26\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:27\" data-da=\"{}\"><div data-dn=\"P:28\" data-da=\"{}\"><span data-dl=\"13\">Die Reichsregierung hat zur Durchführung des Ersten Abkommens zur Vereinheitlichung des Luftprivatrechts (Reichsgesetzbl. II S. 1039) das folgende Gesetz beschlossen, das hiermit verkündet wird:</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"29\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/luftraabkdg/\">Official source</a></aside></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:30\" data-da=\"{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933BJNE000201119&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933BJNE000201119&quot;}</small><div data-dn=\"metadaten:31\" data-da=\"{}\"><div data-dn=\"jurabk:32\" data-da=\"{}\"><span data-dl=\"15\">LuftRAAbkDG</span></div><div data-dn=\"enbez:33\" data-da=\"{}\"><span data-dl=\"16\">§ 1</span></div></div><div data-dn=\"textdaten:34\" data-da=\"{}\"><div data-dn=\"text:35\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:36\" data-da=\"{}\"><div data-dn=\"P:37\" data-da=\"{}\"><span data-dl=\"17\">(1) Bei Tötung, Körperverletzung oder Gesundheitsbeschädigung von Reisenden bestimmen sich der Kreis der Ersatzberechtigten, der Gegenstand der Ersatzpflicht und die Art der Ersatzleistung in den Fällen des Artikels 17 des Ersten Abkommens zur Vereinheitlichung des Luftprivatrechts nach den §§ 35, 36 und 38 des Luftverkehrsgesetzes, in den Fällen des Artikels 25 nach den Vorschriften des Bürgerlichen Gesetzbuchs.</span></div><div data-dn=\"P:38\" data-da=\"{}\"><span data-dl=\"18\">(2) Übersteigen im Falle der Ersatzleistung nach Artikel 17 des Abkommens die Entschädigungen, die mehreren wegen der Tötung, Körperverletzung oder Gesundheitsbeschädigung eines Reisenden zu leisten sind, insgesamt den in Artikel 22 des Abkommens festgesetzten Höchstbetrag, so verringern sich die einzelnen Entschädigungen in dem Verhältnis, wie ihr Gesamtbetrag zum Höchstbetrag steht.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"39\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/luftraabkdg/\">Official source</a></aside></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933BJNE000300328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933BJNE000300328&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"20\">LuftRAAbkDG</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"21\">§ 2</span></div></div><div data-dn=\"textdaten:44\" data-da=\"{}\"><div data-dn=\"text:45\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:46\" data-da=\"{}\"><div data-dn=\"P:47\" data-da=\"{}\"><span data-dl=\"22\">(1) An Stelle der in Artikel 22 des Abkommens in französischer Währung festgesetzten Höchstbeträge treten die entsprechenden Beträge in deutscher </span><span data-dn=\"I:48\" data-da=\"{}\"><span data-dl=\"23\">Reichs</span></span><span data-dl=\"24\">währung.</span></div><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"25\">(2) Der Bundesminister der Justiz wird ermächtigt, durch eine Rechtsverordnung, die der Zustimmung des Bundesrates nicht bedarf, den Umrechnungssatz für französische Franken entsprechend dem amtlich festgestellten Goldpreis in deutsche Mark vorzuschreiben.</span></div></div><span data-dl=\"26\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"50\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/luftraabkdg/\">Official source</a></aside></div></div><span data-dl=\"27\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">LuftRAAbkDG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1933-12-15</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">RGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1933, 1079</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zur Durchführung des Ersten Abkommens zur Vereinheitlichung des Luftprivatrechts</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/luftraabkdg/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><div data-dn=\"text:13\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:14\" data-da=\"{}\"><div data-dn=\"P:15\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"16\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/luftraabkdg/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:21\" data-da=\"{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933BJNE000100328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933BJNE000100328&quot;}</small><div data-dn=\"metadaten:22\" data-da=\"{}\"><div data-dn=\"jurabk:23\" data-da=\"{}\"><span data-dl=\"11\">LuftRAAbkDG</span></div><div data-dn=\"enbez:24\" data-da=\"{}\"><span data-dl=\"12\">Eingangsformel</span></div></div><div data-dn=\"textdaten:25\" data-da=\"{}\"><div data-dn=\"text:26\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:27\" data-da=\"{}\"><div data-dn=\"P:28\" data-da=\"{}\"><span data-dl=\"13\">Die Reichsregierung hat zur Durchführung des Ersten Abkommens zur Vereinheitlichung des Luftprivatrechts (Reichsgesetzbl. II S. 1039) das folgende Gesetz beschlossen, das hiermit verkündet wird:</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"29\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/luftraabkdg/\">Official source</a></aside></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:30\" data-da=\"{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933BJNE000201119&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933BJNE000201119&quot;}</small><div data-dn=\"metadaten:31\" data-da=\"{}\"><div data-dn=\"jurabk:32\" data-da=\"{}\"><span data-dl=\"15\">LuftRAAbkDG</span></div><div data-dn=\"enbez:33\" data-da=\"{}\"><span data-dl=\"16\">§ 1</span></div></div><div data-dn=\"textdaten:34\" data-da=\"{}\"><div data-dn=\"text:35\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:36\" data-da=\"{}\"><div data-dn=\"P:37\" data-da=\"{}\"><span data-dl=\"17\">(1) Bei Tötung, Körperverletzung oder Gesundheitsbeschädigung von Reisenden bestimmen sich der Kreis der Ersatzberechtigten, der Gegenstand der Ersatzpflicht und die Art der Ersatzleistung in den Fällen des Artikels 17 des Ersten Abkommens zur Vereinheitlichung des Luftprivatrechts nach den §§ 35, 36 und 38 des Luftverkehrsgesetzes, in den Fällen des Artikels 25 nach den Vorschriften des Bürgerlichen Gesetzbuchs.</span></div><div data-dn=\"P:38\" data-da=\"{}\"><span data-dl=\"18\">(2) Übersteigen im Falle der Ersatzleistung nach Artikel 17 des Abkommens die Entschädigungen, die mehreren wegen der Tötung, Körperverletzung oder Gesundheitsbeschädigung eines Reisenden zu leisten sind, insgesamt den in Artikel 22 des Abkommens festgesetzten Höchstbetrag, so verringern sich die einzelnen Entschädigungen in dem Verhältnis, wie ihr Gesamtbetrag zum Höchstbetrag steht.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"39\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/luftraabkdg/\">Official source</a></aside></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933BJNE000300328&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174908&quot;,&quot;doknr&quot;:&quot;BJNR010790933BJNE000300328&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"20\">LuftRAAbkDG</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"21\">§ 2</span></div></div><div data-dn=\"textdaten:44\" data-da=\"{}\"><div data-dn=\"text:45\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:46\" data-da=\"{}\"><div data-dn=\"P:47\" data-da=\"{}\"><span data-dl=\"22\">(1) An Stelle der in Artikel 22 des Abkommens in französischer Währung festgesetzten Höchstbeträge treten die entsprechenden Beträge in deutscher </span><span data-dn=\"I:48\" data-da=\"{}\"><span data-dl=\"23\">Reichs</span></span><span data-dl=\"24\">währung.</span></div><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"25\">(2) Der Bundesminister der Justiz wird ermächtigt, durch eine Rechtsverordnung, die der Zustimmung des Bundesrates nicht bedarf, den Umrechnungssatz für französische Franken entsprechend dem amtlich festgestellten Goldpreis in deutsche Mark vorzuschreiben.</span></div></div><span data-dl=\"26\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"50\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/luftraabkdg/\">Official source</a></aside></div></div><span data-dl=\"27\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "LuftRAAbkDG",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1933-12-15",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "RGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1933, 1079",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Gesetz zur Durchführung des Ersten Abkommens zur Vereinheitlichung des Luftprivatrechts",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 11,
+      "text": "LuftRAAbkDG",
+      "sourceParentNode": "jurabk:23",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 12,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:24",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "Die Reichsregierung hat zur Durchführung des Ersten Abkommens zur Vereinheitlichung des Luftprivatrechts (Reichsgesetzbl. II S. 1039) das folgende Gesetz beschlossen, das hiermit verkündet wird:",
+      "sourceParentNode": "P:28",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 15,
+      "text": "LuftRAAbkDG",
+      "sourceParentNode": "jurabk:32",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 16,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:33",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "(1) Bei Tötung, Körperverletzung oder Gesundheitsbeschädigung von Reisenden bestimmen sich der Kreis der Ersatzberechtigten, der Gegenstand der Ersatzpflicht und die Art der Ersatzleistung in den Fällen des Artikels 17 des Ersten Abkommens zur Vereinheitlichung des Luftprivatrechts nach den §§ 35, 36 und 38 des Luftverkehrsgesetzes, in den Fällen des Artikels 25 nach den Vorschriften des Bürgerlichen Gesetzbuchs.",
+      "sourceParentNode": "P:37",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "(2) Übersteigen im Falle der Ersatzleistung nach Artikel 17 des Abkommens die Entschädigungen, die mehreren wegen der Tötung, Körperverletzung oder Gesundheitsbeschädigung eines Reisenden zu leisten sind, insgesamt den in Artikel 22 des Abkommens festgesetzten Höchstbetrag, so verringern sich die einzelnen Entschädigungen in dem Verhältnis, wie ihr Gesamtbetrag zum Höchstbetrag steht.",
+      "sourceParentNode": "P:38",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 20,
+      "text": "LuftRAAbkDG",
+      "sourceParentNode": "jurabk:42",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 21,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:43",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "(1) An Stelle der in Artikel 22 des Abkommens in französischer Währung festgesetzten Höchstbeträge treten die entsprechenden Beträge in deutscher ",
+      "sourceParentNode": "P:47",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "Reichs",
+      "sourceParentNode": "I:48",
+      "sourceParentTag": "I",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "währung.",
+      "sourceParentNode": "P:47",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "(2) Der Bundesminister der Justiz wird ermächtigt, durch eine Rechtsverordnung, die der Zustimmung des Bundesrates nicht bedarf, den Umrechnungssatz für französische Franken entsprechend dem amtlich festgestellten Goldpreis in deutsche Mark vorzuschreiben.",
+      "sourceParentNode": "P:49",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": " ",
+      "sourceParentNode": "text:45",
+      "sourceParentTag": "text",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 27,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "a34d5a12d84d9ac13b73be755faa3b5a4210e11aac0bc92879d638158929de3f",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version annotations, figures, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T17:19:44.882623+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T17:19:45.730672+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-luftraabkdg-20260506174908-a34d5a12d84d.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "40131483bfba9eaacbc4301927d4fbe3e691f2af0b568027a2da243f0e587281",
+    "rawSourceXmlSha256": "a34d5a12d84d9ac13b73be755faa3b5a4210e11aac0bc92879d638158929de3f",
+    "sourceTreeSha256": "7648618bf236a9fe22649e8e320b573f9bcf7dcf8f81203a3c17bcd8eb87b824",
+    "retainedLeafSequenceSha256": "d7c8dbd3baf7060d20293b081d0a1c26a7a1c4d1e3b58f90225c1e8686cbb3b2",
+    "retainedTextSha256": "d1376f5fe15aea955f3e1ff00052b1b5a84d6af6d0bce7c87459d6b929f105e4",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch178-private-de-gii-luftraabkdg-20260506174908-a34d5a12d84d/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 11
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-luftraabkdg-20260506174908-a34d5a12d84d.html",
+    "httpStatus": 200,
+    "entitySha256": "cb0cd2b86c2c4c56c2c6c4d3a8dfbc560dfe2ed1740db54d6de7085b1812bb52",
+    "originEquivalentSha256": "69271c3f8680da4eb81b1b2efd9e76f06e66e9ad5e5c136532e852b2ea9023d0",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T16:47:51.016348+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

@@ -1,0 +1,489 @@
+{
+  "document": {
+    "id": "de-gii-versaillervtrabkbelgabest-20260506174920-fd013688ff09",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-03",
+    "documentLanguage": "de",
+    "title": "Ausführungsbestimmungen zum Gesetz betreffend das deutsch-belgische\nAbkommen zu Artikel 312 des Friedensvertrags vom 20. Juli 1921\n(Reichsgesetzbl. S. 1177)",
+    "inventoryTitle": "Ausführungsbestimmungen zum Gesetz betreffend das deutsch-belgische Abkommen zu Artikel 312 des Friedensvertrags vom 20. Juli 1921 (Reichsgesetzbl. S. 1177)",
+    "kind": "act",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR012880921",
+    "sourceSlug": "versaillervtrabkbelgabest",
+    "revisionIdentifier": "BJNR012880921_20260506174920_fd013688ff09",
+    "sourcePage": "https://www.gesetze-im-internet.de/versaillervtrabkbelgabest/",
+    "sourceData": "https://www.gesetze-im-internet.de/versaillervtrabkbelgabest/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "fd013688ff094a80d8b8f520c0db38907e01b19a398ce294f6d455948fdd7421",
+    "archiveSha256": "2fec8858aaaad2f2ff3a7008d7026eff1abf5fe309ce81757f16e00d5f542c7d",
+    "retrievedAt": "2026-12-13T21:10:59.707566+00:00",
+    "scopeAsOf": "2026-12-13T21:10:59.707566+00:00",
+    "originalExecutionDate": "1921-10-07",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506174920",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506174920; retrieved 2026-12-13T21:10:59.707566+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "fd013688ff094a80d8b8f520c0db38907e01b19a398ce294f6d455948fdd7421",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only own officially promulgated law,ordinance,governmental decree/decision/notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation; source execution/build/retrieval facts do not certify commencement or present force. Editorial annotations,external files,referenced private standards,figures,tables,formulas and individually reviewed compound pre layouts excluded with source-position notices.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T21:12:24.154604+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T21:12:25.004494+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/versaillervtrabkbelgabest/",
+        "sourceNode": 13,
+        "subtreeSha256": "76afad5c0b5ce33994c1e49feb30809013708e78326d7d0fe4e58571bee39b18"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/4/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/versaillervtrabkbelgabest/",
+        "sourceNode": 32,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/6/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/versaillervtrabkbelgabest/",
+        "sourceNode": 41,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/8/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/versaillervtrabkbelgabest/",
+        "sourceNode": 50,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/10/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/versaillervtrabkbelgabest/",
+        "sourceNode": 60,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "7885a129002017382e6fcb6f2cbb59ee013c8faf26a8b3f4a35db1aedced766e",
+    "characters": 1793,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "aa1761f03f51168f49763385a21db3f6e6c42bfa940a614ac4ece01ba2137f12",
+      "sourceLeafSequenceSha256": "30a282ce77d19e700126227e34a662629cebe9eed594b5db3e05434582292bee",
+      "retainedLeafSequenceSha256": "a4bf011e753bad142db49cc87d3bb9e8cc105138daee0bf44b88e5f9a40b9b62",
+      "sourceTreeSha256": "f5e7c8e6114b8f402d6ba154905415dbbacff33a6d5b50d04c488490525d6145",
+      "textSha256": "7885a129002017382e6fcb6f2cbb59ee013c8faf26a8b3f4a35db1aedced766e",
+      "characters": 1793,
+      "sourceLeafCount": 27,
+      "retainedLeafCount": 26,
+      "sourceNodeCount": 61,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 6,
+        "metadaten": 6,
+        "jurabk": 6,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 6,
+        "text": 6,
+        "Content": 7,
+        "P": 7,
+        "fussnoten": 5,
+        "enbez": 5,
+        "BR": 1
+      }
+    },
+    "localPath": "world-laws/de-gii-versaillervtrabkbelgabest-20260506174920-fd013688ff09.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-versaillervtrabkbelgabest-20260506174920-fd013688ff09.html",
+    "editionIntent": "new-law",
+    "norms": 6,
+    "projection": {
+      "retainedLeaves": 26,
+      "retainedNodes": 54,
+      "outermostOmissions": 5,
+      "sourceLeaves": 27,
+      "sourceNodes": 61
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "versaillervtrabkbelgabest",
+      "title": "Ausführungsbestimmungen zum Gesetz betreffend das deutsch-belgische\nAbkommen zu Artikel 312 des Friedensvertrags vom 20. Juli 1921\n(Reichsgesetzbl. S. 1177)",
+      "sourceSha256": "fd013688ff094a80d8b8f520c0db38907e01b19a398ce294f6d455948fdd7421",
+      "kind": "act",
+      "method": "Actual own official form/promulgation and source-bound operative issuing/adoption/application evidence for every exception.",
+      "evidence": [
+        {
+          "sourceSlug": "versaillervtrabkbelgabest",
+          "sourceSha256": "fd013688ff094a80d8b8f520c0db38907e01b19a398ce294f6d455948fdd7421",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Ausführungsbestimmungen zum Gesetz betreffend das deutsch-belgische\nAbkommen zu Artikel 312 des Friedensvertrags vom 20. Juli 1921\n(Reichsgesetzbl. S. 1177)",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "RGBl",
+              "citation": "1921, 1288"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual own promulgation,not a merely cited parent. Supplied bodies independently projected and missing bodies separately labelled."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "RGBl",
+          "citation": "1921, 1288"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only own officially promulgated law,ordinance,governmental decree/decision/notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation; source execution/build/retrieval facts do not certify commencement or present force. Editorial annotations,external files,referenced private standards,figures,tables,formulas and individually reviewed compound pre layouts excluded with source-position notices.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1417,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 1237,
+    "retainedStatutoryBodySha256": "101141a350649b3f1cabb65e435b8e161911af0e5b1822c73d18774f19e40605",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-versaillervtrabkbelgabest-20260506174920-fd013688ff09.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "bc3f064ad3476eba29597fd7449e49112af6f532",
+  "sourceHtmlSha256": "8e90a1341992c9bd6a1eb5779ec8505e2e3abe0c8522fe85400502fa93c33bf1",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">act</p><h1>Ausführungsbestimmungen zum Gesetz betreffend das deutsch-belgische&#10;Abkommen zu Artikel 312 des Friedensvertrags vom 20. Juli 1921&#10;(Reichsgesetzbl. S. 1177)</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506174920; retrieved 2026-12-13T21:10:59.707566+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/versaillervtrabkbelgabest/\">Official source</a></dd><dt>Edition</dt><dd>BJNR012880921_20260506174920_fd013688ff09</dd><dt>XML build date</dt><dd>20260506174920</dd><dt>Retrieved</dt><dd>2026-12-13T21:10:59.707566+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1921-10-07</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>fd013688ff094a80d8b8f520c0db38907e01b19a398ce294f6d455948fdd7421</dd><dt>Retained text SHA-256</dt><dd>7885a129002017382e6fcb6f2cbb59ee013c8faf26a8b3f4a35db1aedced766e</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">VersaillerVtrAbkBELGABest</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1921-10-07</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">RGBl</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1921, 1288</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Ausführungsbestimmungen zum Gesetz betreffend das deutsch-belgische&#10;Abkommen zu Artikel 312 des Friedensvertrags vom 20. Juli 1921&#10;(Reichsgesetzbl. S. 1177)</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/versaillervtrabkbelgabest/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000100314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000100314&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">VersaillerVtrAbkBELGABest</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des Artikels 2 des Gesetzes betreffend das deutsch-belgische Abkommen zu Artikel 312 des Friedensvertrags vom 20. Juli 1921 (Reichsgesetzbl. S. 1177) wird folgendes bestimmt:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000200314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000200314&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">VersaillerVtrAbkBELGABest</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">(XXXX) §§ 1 und 2</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"32\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/versaillervtrabkbelgabest/\">Official source</a></aside></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000300314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000300314&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"14\">VersaillerVtrAbkBELGABest</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"15\">§ 3</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"16\">Die Landesversicherungsanstalt Rheinprovinz ist zum Empfang der Rentenbeträge, die nach den Artikeln 11 bis 13 des Abkommens von belgischer Seite zu erstatten sind, berechtigt und in den Fällen des Artikels 12 zur Weiterzahlung der Renten verpflichtet, auch wenn ein anderer deutscher Träger der Invaliden- und Hinterbliebenenversicherung bis zum 31. Dezember 1919 zahlungspflichtig war. Soweit jedoch die Zahlungspflicht der Pensionskasse für die Arbeiter der preußisch-hessischen Eisenbahngemeinschaft oblag, tritt sie an die Stelle der Landesversicherungsanstalt Rheinprovinz.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"41\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/versaillervtrabkbelgabest/\">Official source</a></aside></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000400314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000400314&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"18\">VersaillerVtrAbkBELGABest</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"19\">§ 4</span></div></div><div data-dn=\"textdaten:46\" data-da=\"{}\"><div data-dn=\"text:47\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:48\" data-da=\"{}\"><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"20\">Die Höhe der nach Artikel 12 weiterzuzahlenden Renten bestimmt sich nach den bei Beginn des auf die Wohnsitzverlegung des Berechtigten folgenden Monats geltenden gesetzlichen Vorschriften.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"50\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/versaillervtrabkbelgabest/\">Official source</a></aside></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:51\" data-da=\"{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000500314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000500314&quot;}</small><div data-dn=\"metadaten:52\" data-da=\"{}\"><div data-dn=\"jurabk:53\" data-da=\"{}\"><span data-dl=\"22\">VersaillerVtrAbkBELGABest</span></div><div data-dn=\"enbez:54\" data-da=\"{}\"><span data-dl=\"23\">§ 5</span></div></div><div data-dn=\"textdaten:55\" data-da=\"{}\"><div data-dn=\"text:56\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:57\" data-da=\"{}\"><div data-dn=\"P:58\" data-da=\"{}\"><span data-dl=\"24\">Die Landesversicherungsanstalt Rheinprovinz ist zum Empfang einer nach Artikel 16 des Abkommens von belgischer Seite zu leistenden Vergütung berechtigt; ist eine solche deutscherseits zu zahlen, so fällt sie der genannten Versicherungsanstalt zur Last. </span><div data-dn=\"BR:59\" data-da=\"{}\"></div><span data-dl=\"25\">Bei der in Artikel 17 Abs. 3 des Abkommens vorgesehenen Abrechnung tritt die Pensionskasse für die Arbeiter der preußisch-hessischen Eisenbahngemeinschaft an die Stelle der Landesversicherungsanstalt Rheinprovinz.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"60\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/10/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/versaillervtrabkbelgabest/\">Official source</a></aside></div></div><span data-dl=\"26\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">VersaillerVtrAbkBELGABest</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1921-10-07</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">RGBl</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1921, 1288</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Ausführungsbestimmungen zum Gesetz betreffend das deutsch-belgische&#10;Abkommen zu Artikel 312 des Friedensvertrags vom 20. Juli 1921&#10;(Reichsgesetzbl. S. 1177)</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/versaillervtrabkbelgabest/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000100314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000100314&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">VersaillerVtrAbkBELGABest</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des Artikels 2 des Gesetzes betreffend das deutsch-belgische Abkommen zu Artikel 312 des Friedensvertrags vom 20. Juli 1921 (Reichsgesetzbl. S. 1177) wird folgendes bestimmt:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000200314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000200314&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">VersaillerVtrAbkBELGABest</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">(XXXX) §§ 1 und 2</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"32\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/versaillervtrabkbelgabest/\">Official source</a></aside></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000300314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000300314&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"14\">VersaillerVtrAbkBELGABest</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"15\">§ 3</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"16\">Die Landesversicherungsanstalt Rheinprovinz ist zum Empfang der Rentenbeträge, die nach den Artikeln 11 bis 13 des Abkommens von belgischer Seite zu erstatten sind, berechtigt und in den Fällen des Artikels 12 zur Weiterzahlung der Renten verpflichtet, auch wenn ein anderer deutscher Träger der Invaliden- und Hinterbliebenenversicherung bis zum 31. Dezember 1919 zahlungspflichtig war. Soweit jedoch die Zahlungspflicht der Pensionskasse für die Arbeiter der preußisch-hessischen Eisenbahngemeinschaft oblag, tritt sie an die Stelle der Landesversicherungsanstalt Rheinprovinz.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"41\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/versaillervtrabkbelgabest/\">Official source</a></aside></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000400314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000400314&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"18\">VersaillerVtrAbkBELGABest</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"19\">§ 4</span></div></div><div data-dn=\"textdaten:46\" data-da=\"{}\"><div data-dn=\"text:47\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:48\" data-da=\"{}\"><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"20\">Die Höhe der nach Artikel 12 weiterzuzahlenden Renten bestimmt sich nach den bei Beginn des auf die Wohnsitzverlegung des Berechtigten folgenden Monats geltenden gesetzlichen Vorschriften.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"50\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/versaillervtrabkbelgabest/\">Official source</a></aside></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:51\" data-da=\"{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000500314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000500314&quot;}</small><div data-dn=\"metadaten:52\" data-da=\"{}\"><div data-dn=\"jurabk:53\" data-da=\"{}\"><span data-dl=\"22\">VersaillerVtrAbkBELGABest</span></div><div data-dn=\"enbez:54\" data-da=\"{}\"><span data-dl=\"23\">§ 5</span></div></div><div data-dn=\"textdaten:55\" data-da=\"{}\"><div data-dn=\"text:56\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:57\" data-da=\"{}\"><div data-dn=\"P:58\" data-da=\"{}\"><span data-dl=\"24\">Die Landesversicherungsanstalt Rheinprovinz ist zum Empfang einer nach Artikel 16 des Abkommens von belgischer Seite zu leistenden Vergütung berechtigt; ist eine solche deutscherseits zu zahlen, so fällt sie der genannten Versicherungsanstalt zur Last. </span><div data-dn=\"BR:59\" data-da=\"{}\"></div><span data-dl=\"25\">Bei der in Artikel 17 Abs. 3 des Abkommens vorgesehenen Abrechnung tritt die Pensionskasse für die Arbeiter der preußisch-hessischen Eisenbahngemeinschaft an die Stelle der Landesversicherungsanstalt Rheinprovinz.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"60\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/10/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/versaillervtrabkbelgabest/\">Official source</a></aside></div></div><span data-dl=\"26\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">VersaillerVtrAbkBELGABest</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1921-10-07</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">RGBl</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1921, 1288</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Ausführungsbestimmungen zum Gesetz betreffend das deutsch-belgische&#10;Abkommen zu Artikel 312 des Friedensvertrags vom 20. Juli 1921&#10;(Reichsgesetzbl. S. 1177)</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/versaillervtrabkbelgabest/\">Official source</a></aside></div></div><span data-dl=\"6\">&#10;</span><div data-dn=\"norm:16\" data-da=\"{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000100314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000100314&quot;}</small><div data-dn=\"metadaten:17\" data-da=\"{}\"><div data-dn=\"jurabk:18\" data-da=\"{}\"><span data-dl=\"7\">VersaillerVtrAbkBELGABest</span></div><div data-dn=\"enbez:19\" data-da=\"{}\"><span data-dl=\"8\">Eingangsformel</span></div></div><div data-dn=\"textdaten:20\" data-da=\"{}\"><div data-dn=\"text:21\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:22\" data-da=\"{}\"><div data-dn=\"P:23\" data-da=\"{}\"><span data-dl=\"9\">Auf Grund des Artikels 2 des Gesetzes betreffend das deutsch-belgische Abkommen zu Artikel 312 des Friedensvertrags vom 20. Juli 1921 (Reichsgesetzbl. S. 1177) wird folgendes bestimmt:</span></div></div></div></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:24\" data-da=\"{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000200314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000200314&quot;}</small><div data-dn=\"metadaten:25\" data-da=\"{}\"><div data-dn=\"jurabk:26\" data-da=\"{}\"><span data-dl=\"11\">VersaillerVtrAbkBELGABest</span></div><div data-dn=\"enbez:27\" data-da=\"{}\"><span data-dl=\"12\">(XXXX) §§ 1 und 2</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"32\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/versaillervtrabkbelgabest/\">Official source</a></aside></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:33\" data-da=\"{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000300314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000300314&quot;}</small><div data-dn=\"metadaten:34\" data-da=\"{}\"><div data-dn=\"jurabk:35\" data-da=\"{}\"><span data-dl=\"14\">VersaillerVtrAbkBELGABest</span></div><div data-dn=\"enbez:36\" data-da=\"{}\"><span data-dl=\"15\">§ 3</span></div></div><div data-dn=\"textdaten:37\" data-da=\"{}\"><div data-dn=\"text:38\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:39\" data-da=\"{}\"><div data-dn=\"P:40\" data-da=\"{}\"><span data-dl=\"16\">Die Landesversicherungsanstalt Rheinprovinz ist zum Empfang der Rentenbeträge, die nach den Artikeln 11 bis 13 des Abkommens von belgischer Seite zu erstatten sind, berechtigt und in den Fällen des Artikels 12 zur Weiterzahlung der Renten verpflichtet, auch wenn ein anderer deutscher Träger der Invaliden- und Hinterbliebenenversicherung bis zum 31. Dezember 1919 zahlungspflichtig war. Soweit jedoch die Zahlungspflicht der Pensionskasse für die Arbeiter der preußisch-hessischen Eisenbahngemeinschaft oblag, tritt sie an die Stelle der Landesversicherungsanstalt Rheinprovinz.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"41\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/versaillervtrabkbelgabest/\">Official source</a></aside></div></div><span data-dl=\"17\">&#10;</span><div data-dn=\"norm:42\" data-da=\"{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000400314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000400314&quot;}</small><div data-dn=\"metadaten:43\" data-da=\"{}\"><div data-dn=\"jurabk:44\" data-da=\"{}\"><span data-dl=\"18\">VersaillerVtrAbkBELGABest</span></div><div data-dn=\"enbez:45\" data-da=\"{}\"><span data-dl=\"19\">§ 4</span></div></div><div data-dn=\"textdaten:46\" data-da=\"{}\"><div data-dn=\"text:47\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:48\" data-da=\"{}\"><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"20\">Die Höhe der nach Artikel 12 weiterzuzahlenden Renten bestimmt sich nach den bei Beginn des auf die Wohnsitzverlegung des Berechtigten folgenden Monats geltenden gesetzlichen Vorschriften.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"50\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/versaillervtrabkbelgabest/\">Official source</a></aside></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:51\" data-da=\"{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000500314&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506174920&quot;,&quot;doknr&quot;:&quot;BJNR012880921BJNE000500314&quot;}</small><div data-dn=\"metadaten:52\" data-da=\"{}\"><div data-dn=\"jurabk:53\" data-da=\"{}\"><span data-dl=\"22\">VersaillerVtrAbkBELGABest</span></div><div data-dn=\"enbez:54\" data-da=\"{}\"><span data-dl=\"23\">§ 5</span></div></div><div data-dn=\"textdaten:55\" data-da=\"{}\"><div data-dn=\"text:56\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:57\" data-da=\"{}\"><div data-dn=\"P:58\" data-da=\"{}\"><span data-dl=\"24\">Die Landesversicherungsanstalt Rheinprovinz ist zum Empfang einer nach Artikel 16 des Abkommens von belgischer Seite zu leistenden Vergütung berechtigt; ist eine solche deutscherseits zu zahlen, so fällt sie der genannten Versicherungsanstalt zur Last. </span><div data-dn=\"BR:59\" data-da=\"{}\"></div><span data-dl=\"25\">Bei der in Artikel 17 Abs. 3 des Abkommens vorgesehenen Abrechnung tritt die Pensionskasse für die Arbeiter der preußisch-hessischen Eisenbahngemeinschaft an die Stelle der Landesversicherungsanstalt Rheinprovinz.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"60\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/10/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/versaillervtrabkbelgabest/\">Official source</a></aside></div></div><span data-dl=\"26\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "VersaillerVtrAbkBELGABest",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1921-10-07",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "RGBl",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1921, 1288",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Ausführungsbestimmungen zum Gesetz betreffend das deutsch-belgische\nAbkommen zu Artikel 312 des Friedensvertrags vom 20. Juli 1921\n(Reichsgesetzbl. S. 1177)",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 7,
+      "text": "VersaillerVtrAbkBELGABest",
+      "sourceParentNode": "jurabk:18",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 8,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:19",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "Auf Grund des Artikels 2 des Gesetzes betreffend das deutsch-belgische Abkommen zu Artikel 312 des Friedensvertrags vom 20. Juli 1921 (Reichsgesetzbl. S. 1177) wird folgendes bestimmt:",
+      "sourceParentNode": "P:23",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 11,
+      "text": "VersaillerVtrAbkBELGABest",
+      "sourceParentNode": "jurabk:26",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 12,
+      "text": "(XXXX) §§ 1 und 2",
+      "sourceParentNode": "enbez:27",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 14,
+      "text": "VersaillerVtrAbkBELGABest",
+      "sourceParentNode": "jurabk:35",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 15,
+      "text": "§ 3",
+      "sourceParentNode": "enbez:36",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "Die Landesversicherungsanstalt Rheinprovinz ist zum Empfang der Rentenbeträge, die nach den Artikeln 11 bis 13 des Abkommens von belgischer Seite zu erstatten sind, berechtigt und in den Fällen des Artikels 12 zur Weiterzahlung der Renten verpflichtet, auch wenn ein anderer deutscher Träger der Invaliden- und Hinterbliebenenversicherung bis zum 31. Dezember 1919 zahlungspflichtig war. Soweit jedoch die Zahlungspflicht der Pensionskasse für die Arbeiter der preußisch-hessischen Eisenbahngemeinschaft oblag, tritt sie an die Stelle der Landesversicherungsanstalt Rheinprovinz.",
+      "sourceParentNode": "P:40",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 18,
+      "text": "VersaillerVtrAbkBELGABest",
+      "sourceParentNode": "jurabk:44",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 19,
+      "text": "§ 4",
+      "sourceParentNode": "enbez:45",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "Die Höhe der nach Artikel 12 weiterzuzahlenden Renten bestimmt sich nach den bei Beginn des auf die Wohnsitzverlegung des Berechtigten folgenden Monats geltenden gesetzlichen Vorschriften.",
+      "sourceParentNode": "P:49",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 22,
+      "text": "VersaillerVtrAbkBELGABest",
+      "sourceParentNode": "jurabk:53",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 23,
+      "text": "§ 5",
+      "sourceParentNode": "enbez:54",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "Die Landesversicherungsanstalt Rheinprovinz ist zum Empfang einer nach Artikel 16 des Abkommens von belgischer Seite zu leistenden Vergütung berechtigt; ist eine solche deutscherseits zu zahlen, so fällt sie der genannten Versicherungsanstalt zur Last. ",
+      "sourceParentNode": "P:58",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "Bei der in Artikel 17 Abs. 3 des Abkommens vorgesehenen Abrechnung tritt die Pensionskasse für die Arbeiter der preußisch-hessischen Eisenbahngemeinschaft an die Stelle der Landesversicherungsanstalt Rheinprovinz.",
+      "sourceParentNode": "P:58",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "fd013688ff094a80d8b8f520c0db38907e01b19a398ce294f6d455948fdd7421",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated law,ordinance,governmental decree/decision/notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation; source execution/build/retrieval facts do not certify commencement or present force. Editorial annotations,external files,referenced private standards,figures,tables,formulas and individually reviewed compound pre layouts excluded with source-position notices.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T21:12:24.154604+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T21:12:25.004494+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-versaillervtrabkbelgabest-20260506174920-fd013688ff09.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "aa1761f03f51168f49763385a21db3f6e6c42bfa940a614ac4ece01ba2137f12",
+    "rawSourceXmlSha256": "fd013688ff094a80d8b8f520c0db38907e01b19a398ce294f6d455948fdd7421",
+    "sourceTreeSha256": "f5e7c8e6114b8f402d6ba154905415dbbacff33a6d5b50d04c488490525d6145",
+    "retainedLeafSequenceSha256": "a4bf011e753bad142db49cc87d3bb9e8cc105138daee0bf44b88e5f9a40b9b62",
+    "retainedTextSha256": "7885a129002017382e6fcb6f2cbb59ee013c8faf26a8b3f4a35db1aedced766e",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch178-private-de-gii-versaillervtrabkbelgabest-20260506174920-fd013688ff09/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 11
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-versaillervtrabkbelgabest-20260506174920-fd013688ff09.html",
+    "httpStatus": 200,
+    "entitySha256": "846fd019c2caeac342ab78ffa68564627e8c7f0b5b0ced3b4c81a806edfb9308",
+    "originEquivalentSha256": "8e90a1341992c9bd6a1eb5779ec8505e2e3abe0c8522fe85400502fa93c33bf1",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T16:47:58.949206+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

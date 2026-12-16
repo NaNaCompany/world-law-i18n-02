@@ -1,0 +1,503 @@
+{
+  "document": {
+    "id": "de-gii-stvzoausnv-47-20260506175336-dc6dec0d13f3",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-03",
+    "documentLanguage": "de",
+    "title": "Siebenundvierzigste Verordnung über Ausnahmen von den Vorschriften der Straßenverkehrs-Zulassungs-Ordnung",
+    "inventoryTitle": "Siebenundvierzigste Verordnung über Ausnahmen von den Vorschriften der Straßenverkehrs-Zulassungs-Ordnung",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR109400994",
+    "sourceSlug": "stvzoausnv_47",
+    "revisionIdentifier": "BJNR109400994_20260506175336_dc6dec0d13f3",
+    "sourcePage": "https://www.gesetze-im-internet.de/stvzoausnv_47/",
+    "sourceData": "https://www.gesetze-im-internet.de/stvzoausnv_47/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "dc6dec0d13f3f12e938ca4d7e94a9b14043bd8833485eccc4f03eb36e2498f00",
+    "archiveSha256": "ffd596e37e473ab399cb3193b7508d594e78e83dc7a4878df344634935d72a0a",
+    "retrievedAt": "2026-12-13T21:08:51.315716+00:00",
+    "scopeAsOf": "2026-12-13T21:08:51.315716+00:00",
+    "originalExecutionDate": "1994-05-20",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175336",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175336; retrieved 2026-12-13T21:08:51.315716+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "dc6dec0d13f3f12e938ca4d7e94a9b14043bd8833485eccc4f03eb36e2498f00",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only own officially promulgated law,ordinance,governmental decree/decision/notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation; source execution/build/retrieval facts do not certify commencement or present force. Editorial annotations,external files,referenced private standards,figures,tables,formulas and individually reviewed compound pre layouts excluded with source-position notices.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T21:12:24.154604+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T21:12:25.004494+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-version-note",
+        "position": "/dokumente/children/0/children/0/children/5",
+        "scope": "Entire official standangabe subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: standangabe omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/stvzoausnv_47/",
+        "sourceNode": 10,
+        "subtreeSha256": "2f9830ebeed803a22d09b5dbd6e373b50219879db1ecf7e294c22ecce3536d87"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/stvzoausnv_47/",
+        "sourceNode": 14,
+        "subtreeSha256": "222502a3c2f0d1f3f2629df8b91be0e916f740f1daba91de7ea800afa9ce1af1"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/4/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/stvzoausnv_47/",
+        "sourceNode": 40,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/6/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/stvzoausnv_47/",
+        "sourceNode": 49,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "58a33df857ae58c5febf9e43a4a532448eff31a04b4771358f03e85e67809e6c",
+    "characters": 1745,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "9b13ca430c7bf511e9842e23ceefb4f1ba7919f6c2e0b7e689b53e94cb2eae6f",
+      "sourceLeafSequenceSha256": "cd89ec39405abc552fd94be79f34f48b0f771ed274b19ea4f10fc0e219597a19",
+      "retainedLeafSequenceSha256": "f0e8a2a94862fec93fada289b04b8beeb2b53a307452866fe4f92f7ea7c70683",
+      "sourceTreeSha256": "6e930d010bdd8f313aebc4b454ce93aee6f0d1006b0d5550d27ac1c15a4615b5",
+      "textSha256": "58a33df857ae58c5febf9e43a4a532448eff31a04b4771358f03e85e67809e6c",
+      "characters": 1745,
+      "sourceLeafCount": 31,
+      "retainedLeafCount": 28,
+      "sourceNodeCount": 58,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "kurzue": 1,
+        "langue": 1,
+        "standangabe": 1,
+        "standtyp": 1,
+        "standkommentar": 1,
+        "textdaten": 5,
+        "fussnoten": 3,
+        "Content": 5,
+        "P": 5,
+        "enbez": 4,
+        "text": 4,
+        "DL": 1,
+        "DT": 2,
+        "DD": 2,
+        "LA": 2
+      }
+    },
+    "localPath": "world-laws/de-gii-stvzoausnv-47-20260506175336-dc6dec0d13f3.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-stvzoausnv-47-20260506175336-dc6dec0d13f3.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 28,
+      "retainedNodes": 50,
+      "outermostOmissions": 4,
+      "sourceLeaves": 31,
+      "sourceNodes": 58
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "stvzoausnv_47",
+      "title": "Siebenundvierzigste Verordnung über Ausnahmen von den Vorschriften der Straßenverkehrs-Zulassungs-Ordnung",
+      "sourceSha256": "dc6dec0d13f3f12e938ca4d7e94a9b14043bd8833485eccc4f03eb36e2498f00",
+      "kind": "ordinance",
+      "method": "Actual own official form/promulgation and source-bound operative issuing/adoption/application evidence for every exception.",
+      "evidence": [
+        {
+          "sourceSlug": "stvzoausnv_47",
+          "sourceSha256": "dc6dec0d13f3f12e938ca4d7e94a9b14043bd8833485eccc4f03eb36e2498f00",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Siebenundvierzigste Verordnung über Ausnahmen von den Vorschriften der Straßenverkehrs-Zulassungs-Ordnung",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "1994, 1094"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual own promulgation,not a merely cited parent. Supplied bodies independently projected and missing bodies separately labelled."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "1994, 1094"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only own officially promulgated law,ordinance,governmental decree/decision/notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation; source execution/build/retrieval facts do not certify commencement or present force. Editorial annotations,external files,referenced private standards,figures,tables,formulas and individually reviewed compound pre layouts excluded with source-position notices.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1489,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 1253,
+    "retainedStatutoryBodySha256": "78a796cf30fade70fffa127a6fa933f8308160310cd57fe4689c3ad61651af99",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-stvzoausnv-47-20260506175336-dc6dec0d13f3.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 5,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "bc3f064ad3476eba29597fd7449e49112af6f532",
+  "sourceHtmlSha256": "d6bb5b39042436195f16d62fb27eb297a5c2e62405ddc4fcadab5558ff4aab0e",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Siebenundvierzigste Verordnung über Ausnahmen von den Vorschriften der Straßenverkehrs-Zulassungs-Ordnung</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175336; retrieved 2026-12-13T21:08:51.315716+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/stvzoausnv_47/\">Official source</a></dd><dt>Edition</dt><dd>BJNR109400994_20260506175336_dc6dec0d13f3</dd><dt>XML build date</dt><dd>20260506175336</dd><dt>Retrieved</dt><dd>2026-12-13T21:08:51.315716+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1994-05-20</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>dc6dec0d13f3f12e938ca4d7e94a9b14043bd8833485eccc4f03eb36e2498f00</dd><dt>Retained text SHA-256</dt><dd>58a33df857ae58c5febf9e43a4a532448eff31a04b4771358f03e85e67809e6c</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">StVZOAusnV 47</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1994-05-20</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1994, 1094</span></div></div><div data-dn=\"kurzue:8\" data-da=\"{}\"><span data-dl=\"4\">47. Ausnahmeverordnung zur StVZO</span></div><div data-dn=\"langue:9\" data-da=\"{}\"><span data-dl=\"5\">Siebenundvierzigste Verordnung über Ausnahmen von den Vorschriften der Straßenverkehrs-Zulassungs-Ordnung</span></div><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/5</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvzoausnv_47/\">Official source</a></aside></div><div data-dn=\"textdaten:13\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"14\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvzoausnv_47/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994BJNE000100307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994BJNE000100307&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"10\">StVZOAusnV 47</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"12\">Auf Grund </span><div data-dn=\"DL:25\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:26\" data-da=\"{}\"><span data-dl=\"13\">-</span></div><div data-dn=\"DD:27\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:28\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"14\">des § 6 Abs. 1 Nr. 3 Buchstabe a in Verbindung mit Abs. 3 des Straßenverkehrsgesetzes in der im Bundesgesetzblatt Teil III, Gliederungsnummer 9231-1, veröffentlichten bereinigten Fassung, die Eingangsworte in Absatz 1 Nr. 3 zuletzt geändert durch § 37 Abs. 2 des Gesetzes vom 24. August 1965 (BGBl. I S. 927) sowie Absatz 3 eingefügt durch § 70 Abs. 1 Nr. 3 des Gesetzes vom 15. März 1974 (BGBl. I S. 721) und geändert gemäß Artikel 22 Nr. 3 der Verordnung vom 26. November 1986 (BGBl. I S. 2089), verordnet das Bundesministerium für Verkehr,</span></div></div><div data-dn=\"DT:29\" data-da=\"{}\"><span data-dl=\"15\">-</span></div><div data-dn=\"DD:30\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:31\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"16\">des § 6 Abs. 1 Nr. 3 Buchstabe d, Nr. 5a und 7 und Abs. 2a des Straßenverkehrsgesetzes, Absatz 1 Nr. 3 Buchstabe d geändert durch Artikel 1 Nr. 5 des Gesetzes vom 6. April 1980 (BGBl. I S. 413), Absatz 1 Nr. 5a eingefügt durch § 70 Abs. 1 Nr. 1 des Gesetzes vom 15. März 1974 (BGBl. I S. 721) und Absatz 2a eingefügt gemäß Artikel 22 der Verordnung vom 26. November 1986 (BGBl. I S. 2089), verordnen das Bundesministerium für Verkehr und das Bundesministerium für Umwelt, Naturschutz und Reaktorsicherheit</span></div></div></div><span data-dl=\"17\">nach Anhörung der zuständigen obersten Landesbehörden:</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:32\" data-da=\"{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994BJNE000201308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994BJNE000201308&quot;}</small><div data-dn=\"metadaten:33\" data-da=\"{}\"><div data-dn=\"jurabk:34\" data-da=\"{}\"><span data-dl=\"19\">StVZOAusnV 47</span></div><div data-dn=\"enbez:35\" data-da=\"{}\"><span data-dl=\"20\">§ 1</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"21\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"40\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvzoausnv_47/\">Official source</a></aside></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994BJNE000302308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994BJNE000302308&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"23\">StVZOAusnV 47</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"24\">§ 2</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"25\">Abweichend von § 49 Abs. 2a Satz 1 der Straßenverkehrs-Zulassungs-Ordnung dürfen Auspuffanlagen, die mit der Betriebserlaubnis des Kraftrades (§§ 20, 21 der Straßenverkehrs-Zulassungs-Ordnung) genehmigt wurden, auch ohne EWG-Betriebserlaubniszeichen verwendet oder zur Verwendung feilgeboten und veräußert werden.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"49\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvzoausnv_47/\">Official source</a></aside></div></div><span data-dl=\"26\">&#10;</span><div data-dn=\"norm:50\" data-da=\"{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994BJNE000400307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994BJNE000400307&quot;}</small><div data-dn=\"metadaten:51\" data-da=\"{}\"><div data-dn=\"jurabk:52\" data-da=\"{}\"><span data-dl=\"27\">StVZOAusnV 47</span></div><div data-dn=\"enbez:53\" data-da=\"{}\"><span data-dl=\"28\">§ 3</span></div></div><div data-dn=\"textdaten:54\" data-da=\"{}\"><div data-dn=\"text:55\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:56\" data-da=\"{}\"><div data-dn=\"P:57\" data-da=\"{}\"><span data-dl=\"29\">Diese Verordnung tritt mit Wirkung vom 1. April 1994 in Kraft.</span></div></div></div></div></div><span data-dl=\"30\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">StVZOAusnV 47</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1994-05-20</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1994, 1094</span></div></div><div data-dn=\"kurzue:8\" data-da=\"{}\"><span data-dl=\"4\">47. Ausnahmeverordnung zur StVZO</span></div><div data-dn=\"langue:9\" data-da=\"{}\"><span data-dl=\"5\">Siebenundvierzigste Verordnung über Ausnahmen von den Vorschriften der Straßenverkehrs-Zulassungs-Ordnung</span></div><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/5</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvzoausnv_47/\">Official source</a></aside></div><div data-dn=\"textdaten:13\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"14\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvzoausnv_47/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994BJNE000100307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994BJNE000100307&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"10\">StVZOAusnV 47</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"12\">Auf Grund </span><div data-dn=\"DL:25\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:26\" data-da=\"{}\"><span data-dl=\"13\">-</span></div><div data-dn=\"DD:27\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:28\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"14\">des § 6 Abs. 1 Nr. 3 Buchstabe a in Verbindung mit Abs. 3 des Straßenverkehrsgesetzes in der im Bundesgesetzblatt Teil III, Gliederungsnummer 9231-1, veröffentlichten bereinigten Fassung, die Eingangsworte in Absatz 1 Nr. 3 zuletzt geändert durch § 37 Abs. 2 des Gesetzes vom 24. August 1965 (BGBl. I S. 927) sowie Absatz 3 eingefügt durch § 70 Abs. 1 Nr. 3 des Gesetzes vom 15. März 1974 (BGBl. I S. 721) und geändert gemäß Artikel 22 Nr. 3 der Verordnung vom 26. November 1986 (BGBl. I S. 2089), verordnet das Bundesministerium für Verkehr,</span></div></div><div data-dn=\"DT:29\" data-da=\"{}\"><span data-dl=\"15\">-</span></div><div data-dn=\"DD:30\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:31\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"16\">des § 6 Abs. 1 Nr. 3 Buchstabe d, Nr. 5a und 7 und Abs. 2a des Straßenverkehrsgesetzes, Absatz 1 Nr. 3 Buchstabe d geändert durch Artikel 1 Nr. 5 des Gesetzes vom 6. April 1980 (BGBl. I S. 413), Absatz 1 Nr. 5a eingefügt durch § 70 Abs. 1 Nr. 1 des Gesetzes vom 15. März 1974 (BGBl. I S. 721) und Absatz 2a eingefügt gemäß Artikel 22 der Verordnung vom 26. November 1986 (BGBl. I S. 2089), verordnen das Bundesministerium für Verkehr und das Bundesministerium für Umwelt, Naturschutz und Reaktorsicherheit</span></div></div></div><span data-dl=\"17\">nach Anhörung der zuständigen obersten Landesbehörden:</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:32\" data-da=\"{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994BJNE000201308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994BJNE000201308&quot;}</small><div data-dn=\"metadaten:33\" data-da=\"{}\"><div data-dn=\"jurabk:34\" data-da=\"{}\"><span data-dl=\"19\">StVZOAusnV 47</span></div><div data-dn=\"enbez:35\" data-da=\"{}\"><span data-dl=\"20\">§ 1</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"21\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"40\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvzoausnv_47/\">Official source</a></aside></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994BJNE000302308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994BJNE000302308&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"23\">StVZOAusnV 47</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"24\">§ 2</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"25\">Abweichend von § 49 Abs. 2a Satz 1 der Straßenverkehrs-Zulassungs-Ordnung dürfen Auspuffanlagen, die mit der Betriebserlaubnis des Kraftrades (§§ 20, 21 der Straßenverkehrs-Zulassungs-Ordnung) genehmigt wurden, auch ohne EWG-Betriebserlaubniszeichen verwendet oder zur Verwendung feilgeboten und veräußert werden.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"49\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvzoausnv_47/\">Official source</a></aside></div></div><span data-dl=\"26\">&#10;</span><div data-dn=\"norm:50\" data-da=\"{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994BJNE000400307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994BJNE000400307&quot;}</small><div data-dn=\"metadaten:51\" data-da=\"{}\"><div data-dn=\"jurabk:52\" data-da=\"{}\"><span data-dl=\"27\">StVZOAusnV 47</span></div><div data-dn=\"enbez:53\" data-da=\"{}\"><span data-dl=\"28\">§ 3</span></div></div><div data-dn=\"textdaten:54\" data-da=\"{}\"><div data-dn=\"text:55\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:56\" data-da=\"{}\"><div data-dn=\"P:57\" data-da=\"{}\"><span data-dl=\"29\">Diese Verordnung tritt mit Wirkung vom 1. April 1994 in Kraft.</span></div></div></div></div></div><span data-dl=\"30\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">StVZOAusnV 47</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1994-05-20</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1994, 1094</span></div></div><div data-dn=\"kurzue:8\" data-da=\"{}\"><span data-dl=\"4\">47. Ausnahmeverordnung zur StVZO</span></div><div data-dn=\"langue:9\" data-da=\"{}\"><span data-dl=\"5\">Siebenundvierzigste Verordnung über Ausnahmen von den Vorschriften der Straßenverkehrs-Zulassungs-Ordnung</span></div><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/5</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvzoausnv_47/\">Official source</a></aside></div><div data-dn=\"textdaten:13\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"14\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvzoausnv_47/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994BJNE000100307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994BJNE000100307&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"10\">StVZOAusnV 47</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"12\">Auf Grund </span><div data-dn=\"DL:25\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:26\" data-da=\"{}\"><span data-dl=\"13\">-</span></div><div data-dn=\"DD:27\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:28\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"14\">des § 6 Abs. 1 Nr. 3 Buchstabe a in Verbindung mit Abs. 3 des Straßenverkehrsgesetzes in der im Bundesgesetzblatt Teil III, Gliederungsnummer 9231-1, veröffentlichten bereinigten Fassung, die Eingangsworte in Absatz 1 Nr. 3 zuletzt geändert durch § 37 Abs. 2 des Gesetzes vom 24. August 1965 (BGBl. I S. 927) sowie Absatz 3 eingefügt durch § 70 Abs. 1 Nr. 3 des Gesetzes vom 15. März 1974 (BGBl. I S. 721) und geändert gemäß Artikel 22 Nr. 3 der Verordnung vom 26. November 1986 (BGBl. I S. 2089), verordnet das Bundesministerium für Verkehr,</span></div></div><div data-dn=\"DT:29\" data-da=\"{}\"><span data-dl=\"15\">-</span></div><div data-dn=\"DD:30\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:31\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"16\">des § 6 Abs. 1 Nr. 3 Buchstabe d, Nr. 5a und 7 und Abs. 2a des Straßenverkehrsgesetzes, Absatz 1 Nr. 3 Buchstabe d geändert durch Artikel 1 Nr. 5 des Gesetzes vom 6. April 1980 (BGBl. I S. 413), Absatz 1 Nr. 5a eingefügt durch § 70 Abs. 1 Nr. 1 des Gesetzes vom 15. März 1974 (BGBl. I S. 721) und Absatz 2a eingefügt gemäß Artikel 22 der Verordnung vom 26. November 1986 (BGBl. I S. 2089), verordnen das Bundesministerium für Verkehr und das Bundesministerium für Umwelt, Naturschutz und Reaktorsicherheit</span></div></div></div><span data-dl=\"17\">nach Anhörung der zuständigen obersten Landesbehörden:</span></div></div></div></div></div><span data-dl=\"18\">&#10;</span><div data-dn=\"norm:32\" data-da=\"{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994BJNE000201308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994BJNE000201308&quot;}</small><div data-dn=\"metadaten:33\" data-da=\"{}\"><div data-dn=\"jurabk:34\" data-da=\"{}\"><span data-dl=\"19\">StVZOAusnV 47</span></div><div data-dn=\"enbez:35\" data-da=\"{}\"><span data-dl=\"20\">§ 1</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"21\">-</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"40\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvzoausnv_47/\">Official source</a></aside></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:41\" data-da=\"{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994BJNE000302308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994BJNE000302308&quot;}</small><div data-dn=\"metadaten:42\" data-da=\"{}\"><div data-dn=\"jurabk:43\" data-da=\"{}\"><span data-dl=\"23\">StVZOAusnV 47</span></div><div data-dn=\"enbez:44\" data-da=\"{}\"><span data-dl=\"24\">§ 2</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"25\">Abweichend von § 49 Abs. 2a Satz 1 der Straßenverkehrs-Zulassungs-Ordnung dürfen Auspuffanlagen, die mit der Betriebserlaubnis des Kraftrades (§§ 20, 21 der Straßenverkehrs-Zulassungs-Ordnung) genehmigt wurden, auch ohne EWG-Betriebserlaubniszeichen verwendet oder zur Verwendung feilgeboten und veräußert werden.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"49\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stvzoausnv_47/\">Official source</a></aside></div></div><span data-dl=\"26\">&#10;</span><div data-dn=\"norm:50\" data-da=\"{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994BJNE000400307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175336&quot;,&quot;doknr&quot;:&quot;BJNR109400994BJNE000400307&quot;}</small><div data-dn=\"metadaten:51\" data-da=\"{}\"><div data-dn=\"jurabk:52\" data-da=\"{}\"><span data-dl=\"27\">StVZOAusnV 47</span></div><div data-dn=\"enbez:53\" data-da=\"{}\"><span data-dl=\"28\">§ 3</span></div></div><div data-dn=\"textdaten:54\" data-da=\"{}\"><div data-dn=\"text:55\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:56\" data-da=\"{}\"><div data-dn=\"P:57\" data-da=\"{}\"><span data-dl=\"29\">Diese Verordnung tritt mit Wirkung vom 1. April 1994 in Kraft.</span></div></div></div></div></div><span data-dl=\"30\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "StVZOAusnV 47",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1994-05-20",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1994, 1094",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "47. Ausnahmeverordnung zur StVZO",
+      "sourceParentNode": "kurzue:8",
+      "sourceParentTag": "kurzue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 5,
+      "text": "Siebenundvierzigste Verordnung über Ausnahmen von den Vorschriften der Straßenverkehrs-Zulassungs-Ordnung",
+      "sourceParentNode": "langue:9",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 10,
+      "text": "StVZOAusnV 47",
+      "sourceParentNode": "jurabk:19",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 11,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:20",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "Auf Grund ",
+      "sourceParentNode": "P:24",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "-",
+      "sourceParentNode": "DT:26",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "des § 6 Abs. 1 Nr. 3 Buchstabe a in Verbindung mit Abs. 3 des Straßenverkehrsgesetzes in der im Bundesgesetzblatt Teil III, Gliederungsnummer 9231-1, veröffentlichten bereinigten Fassung, die Eingangsworte in Absatz 1 Nr. 3 zuletzt geändert durch § 37 Abs. 2 des Gesetzes vom 24. August 1965 (BGBl. I S. 927) sowie Absatz 3 eingefügt durch § 70 Abs. 1 Nr. 3 des Gesetzes vom 15. März 1974 (BGBl. I S. 721) und geändert gemäß Artikel 22 Nr. 3 der Verordnung vom 26. November 1986 (BGBl. I S. 2089), verordnet das Bundesministerium für Verkehr,",
+      "sourceParentNode": "LA:28",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "-",
+      "sourceParentNode": "DT:29",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "des § 6 Abs. 1 Nr. 3 Buchstabe d, Nr. 5a und 7 und Abs. 2a des Straßenverkehrsgesetzes, Absatz 1 Nr. 3 Buchstabe d geändert durch Artikel 1 Nr. 5 des Gesetzes vom 6. April 1980 (BGBl. I S. 413), Absatz 1 Nr. 5a eingefügt durch § 70 Abs. 1 Nr. 1 des Gesetzes vom 15. März 1974 (BGBl. I S. 721) und Absatz 2a eingefügt gemäß Artikel 22 der Verordnung vom 26. November 1986 (BGBl. I S. 2089), verordnen das Bundesministerium für Verkehr und das Bundesministerium für Umwelt, Naturschutz und Reaktorsicherheit",
+      "sourceParentNode": "LA:31",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "nach Anhörung der zuständigen obersten Landesbehörden:",
+      "sourceParentNode": "P:24",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 19,
+      "text": "StVZOAusnV 47",
+      "sourceParentNode": "jurabk:34",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 20,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:35",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "-",
+      "sourceParentNode": "P:39",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 23,
+      "text": "StVZOAusnV 47",
+      "sourceParentNode": "jurabk:43",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 24,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:44",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "Abweichend von § 49 Abs. 2a Satz 1 der Straßenverkehrs-Zulassungs-Ordnung dürfen Auspuffanlagen, die mit der Betriebserlaubnis des Kraftrades (§§ 20, 21 der Straßenverkehrs-Zulassungs-Ordnung) genehmigt wurden, auch ohne EWG-Betriebserlaubniszeichen verwendet oder zur Verwendung feilgeboten und veräußert werden.",
+      "sourceParentNode": "P:48",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 27,
+      "text": "StVZOAusnV 47",
+      "sourceParentNode": "jurabk:52",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 28,
+      "text": "§ 3",
+      "sourceParentNode": "enbez:53",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 29,
+      "text": "Diese Verordnung tritt mit Wirkung vom 1. April 1994 in Kraft.",
+      "sourceParentNode": "P:57",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 30,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "dc6dec0d13f3f12e938ca4d7e94a9b14043bd8833485eccc4f03eb36e2498f00",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated law,ordinance,governmental decree/decision/notice wording and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation; source execution/build/retrieval facts do not certify commencement or present force. Editorial annotations,external files,referenced private standards,figures,tables,formulas and individually reviewed compound pre layouts excluded with source-position notices.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T21:12:24.154604+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T21:12:25.004494+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-stvzoausnv-47-20260506175336-dc6dec0d13f3.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "9b13ca430c7bf511e9842e23ceefb4f1ba7919f6c2e0b7e689b53e94cb2eae6f",
+    "rawSourceXmlSha256": "dc6dec0d13f3f12e938ca4d7e94a9b14043bd8833485eccc4f03eb36e2498f00",
+    "sourceTreeSha256": "6e930d010bdd8f313aebc4b454ce93aee6f0d1006b0d5550d27ac1c15a4615b5",
+    "retainedLeafSequenceSha256": "f0e8a2a94862fec93fada289b04b8beeb2b53a307452866fe4f92f7ea7c70683",
+    "retainedTextSha256": "58a33df857ae58c5febf9e43a4a532448eff31a04b4771358f03e85e67809e6c",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch178-private-de-gii-stvzoausnv-47-20260506175336-dc6dec0d13f3/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 15
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-stvzoausnv-47-20260506175336-dc6dec0d13f3.html",
+    "httpStatus": 200,
+    "entitySha256": "8ee91161cb53ffc695781eb9266a7cca72d02b37718d7f3c6c8812f3e4161d25",
+    "originEquivalentSha256": "d6bb5b39042436195f16d62fb27eb297a5c2e62405ddc4fcadab5558ff4aab0e",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T16:48:35.975681+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

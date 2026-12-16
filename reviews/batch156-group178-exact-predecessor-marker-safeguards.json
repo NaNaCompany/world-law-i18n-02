@@ -1,0 +1,40 @@
+{
+  "selectedPrivateModuleBoundToExistingNonlexicalInterfaceBranchOnlyForCompatibilityTest": true,
+  "productionNewScopeRegistrationStillPending": true,
+  "passed": true,
+  "verifiedAt": "2026-12-16T18:35:30.192977+00:00",
+  "scopeModuleSha256": "5701b592a13aceab7711bc1630b424d5d9dcd0829f6c3682f0a3632db1006e80",
+  "sourceCases": 24,
+  "actualTargetMappings": 192,
+  "positiveChecks": {
+    "existingOmissionLabelSetCoveredWithoutNewTagPermission": 192,
+    "onlyExactBoundNonlexicalPermissionChecks": 192,
+    "exactSourceClassificationCodeOccurrencesNotNewWording": 0,
+    "exactNumericDateRangeOnlyOccurrencesNotTranslatedWording": 8,
+    "publishedDispatcherExactRomanLabelOccurrences": 0,
+    "exactStructuralNumericRomanOrPlaceholderOccurrencesNotNewWording": 264,
+    "predecessorSourceNoExtraPermissionChecks": 5752,
+    "predecessorSourceNoHistoricalEllipsisPermissionChecks": 1438
+  },
+  "negativeChecks": {
+    "exact-bound-nonlexical-marker-corruption": 264,
+    "predecessor-or-pending-sibling-source-not-admitted-to-new-scope": 1438
+  },
+  "totalRejections": 1702,
+  "protectedPredecessorAndSiblingSourceIdsNotAdmitted": 1438,
+  "publicPredecessorSourceIdsNotAdmitted": 1414,
+  "pendingSiblingSourceIdsNotAdmitted": 24,
+  "predecessorSourceIdSetSha256": "5f336fb62fbf0bfff7b3e2546415ac10e201d6eb0dd7f0e21a09257c2809fa42",
+  "publishedInterfaceSourceCommit": "285781ee5dc31f0a288587e01ba1251a373520ad",
+  "publishedBuilderSha256": "e5e4398bf300d619bc0a5f082894b65dc2aec824e91358dd69883e1cf36e850f",
+  "publishedDispatcherSha256": "f5bea423be81419f746ba6a215b2cd5d34c93ebc30d7840c7479f0210d50f8da",
+  "publishedMarkerAssertionSha256": "84f215eeaf921f7435d7e5a3fdc9476d69cacd250e6b130cf461977d4f222e32",
+  "publishedRomanDispatcherFunctionSha256": "23a0ccd633cf75f8f585f5d3b1337bce9c5b20c2c3a9fa71d667c0b6007b5dbd",
+  "interfaceTestMeaning": "Evaluate only exact published builder marker assertion and exact dispatcher Roman-label function against private bound source/mapping data; do not execute builder or alter production scope.",
+  "allSourceAndMappingInputBytesUnchanged": true,
+  "newGenericCopyOrOmissionTagPermissions": 0,
+  "newSourceExclusions": 0,
+  "repositoryWrites": 0,
+  "sharedWrites": 0,
+  "newPublicCompletedTranslations": 0
+}

@@ -1,0 +1,489 @@
+{
+  "document": {
+    "id": "de-gii-eufinschstg-20260506175237-f8dde1c61f66",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Gesetz zur Stärkung des Schutzes der finanziellen Interessen der Europäischen Union",
+    "inventoryTitle": "Gesetz zur Stärkung des Schutzes der finanziellen Interessen der Europäischen Union",
+    "kind": "act",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR084410019",
+    "sourceSlug": "eufinschstg",
+    "revisionIdentifier": "BJNR084410019_20260506175237_f8dde1c61f66",
+    "sourcePage": "https://www.gesetze-im-internet.de/eufinschstg/",
+    "sourceData": "https://www.gesetze-im-internet.de/eufinschstg/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "f8dde1c61f66fc30823a629a2d4fa15e789121ce42f243d1103a828e4627cab8",
+    "archiveSha256": "ffb89bfa145fa59d4ed0b7965a1caadba9dd9fa5c39f27aa23701cad2604d99f",
+    "retrievedAt": "2026-12-13T14:26:39.145267+00:00",
+    "scopeAsOf": "2026-12-13T14:26:39.145267+00:00",
+    "originalExecutionDate": "2019-06-19",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175237",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175237; retrieved 2026-12-13T14:26:39.145267+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "f8dde1c61f66fc30823a629a2d4fa15e789121ce42f243d1103a828e4627cab8",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1); editorial notes, media, external files and private referenced standards excluded. The non-authentic portal snapshot does not certify present force or authenticity of a promulgated original.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T15:17:48.004780+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T15:17:48.857441+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/einigvtrvbg/BJNR212390990.html",
+          "sha256": "e4d182a76060df855fb456bce2e4c6af12a42ab1bef9f07aca51b17ae4ac8f94",
+          "retrievedAt": "2026-12-13T15:17:50.275675+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/festlsockelprok/----.html",
+          "sha256": "de96cbf02b0529497358dee26c8df7e8e6cdc04bcbea30e970a163198ee4dd63",
+          "retrievedAt": "2026-12-13T15:20:32.832175+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/eufinschstg/",
+        "sourceNode": 12,
+        "subtreeSha256": "3916c8af3685c0c32e4a0917fd16f9eb683a768027eac40bd50d37cbf340e9cb"
+      }
+    ],
+    "textSha256": "0c75798db7ab39306f0415f7175104ad1960205287ef03a3b290e11f1981ee6e",
+    "characters": 1864,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "a4feff9af813b7daf6822ef8ede15ddf112db6c3782bf2b6fbe501eeec67f701",
+      "sourceLeafSequenceSha256": "41bca6fa7600387958045de64a6a83a9b872a239399b63e6ebdb95c95a0aea6c",
+      "retainedLeafSequenceSha256": "3752251a3223a9a9e1b510073a12367746f981dcbce62ac024ae2ff1146e6976",
+      "sourceTreeSha256": "235eb9a6a8fc0ef6e3b29d580858cc2641574aad3f1323304d0811f8036c600a",
+      "textSha256": "0c75798db7ab39306f0415f7175104ad1960205287ef03a3b290e11f1981ee6e",
+      "characters": 1864,
+      "sourceLeafCount": 30,
+      "retainedLeafCount": 27,
+      "sourceNodeCount": 53,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 4,
+        "metadaten": 4,
+        "jurabk": 4,
+        "amtabk": 1,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "kurzue": 1,
+        "langue": 1,
+        "textdaten": 4,
+        "fussnoten": 1,
+        "Content": 4,
+        "P": 4,
+        "BR": 3,
+        "pre": 1,
+        "enbez": 3,
+        "titel": 3,
+        "text": 3,
+        "DL": 1,
+        "DT": 2,
+        "DD": 2,
+        "LA": 2
+      }
+    },
+    "localPath": "world-laws/de-gii-eufinschstg-20260506175237-f8dde1c61f66.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-eufinschstg-20260506175237-f8dde1c61f66.html",
+    "editionIntent": "new-law",
+    "norms": 4,
+    "projection": {
+      "retainedLeaves": 27,
+      "retainedNodes": 46,
+      "outermostOmissions": 1,
+      "sourceLeaves": 30,
+      "sourceNodes": 53
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "eufinschstg",
+      "title": "Gesetz zur Stärkung des Schutzes der finanziellen Interessen der Europäischen Union",
+      "sourceSha256": "f8dde1c61f66fc30823a629a2d4fa15e789121ce42f243d1103a828e4627cab8",
+      "kind": "act",
+      "method": "Actual official title, promulgation and source-bound operative/adopting evidence; not an API type enumeration.",
+      "evidence": [
+        {
+          "sourceSlug": "eufinschstg",
+          "sourceSha256": "f8dde1c61f66fc30823a629a2d4fa15e789121ce42f243d1103a828e4627cab8",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Gesetz zur Stärkung des Schutzes der finanziellen Interessen der Europäischen Union",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "2019, 844"
+            }
+          ],
+          "scope": "Own official title and promulgation citation, not a legal-form word occurring only in a cited instrument. Normative source body independently projected."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "2019, 844"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1); editorial notes, media, external files and private referenced standards excluded. The non-authentic portal snapshot does not certify present force or authenticity of a promulgated original.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1437,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 1246,
+    "retainedStatutoryBodySha256": "a058cb556b563c377f7c6356168a505d45e99984040e1b9f07733d83b1fb18a3",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-eufinschstg-20260506175237-f8dde1c61f66.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 6,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "faf96211d2b03d11e633f31cb628fa3a5b34d9c7",
+  "sourceHtmlSha256": "3afd6809d3cb81bc16bdb70ad2cce9676cdeeccf1fceaa5b0eca85a0051afb1a",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">act</p><h1>Gesetz zur Stärkung des Schutzes der finanziellen Interessen der Europäischen Union</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175237; retrieved 2026-12-13T14:26:39.145267+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/eufinschstg/\">Official source</a></dd><dt>Edition</dt><dd>BJNR084410019_20260506175237_f8dde1c61f66</dd><dt>XML build date</dt><dd>20260506175237</dd><dt>Retrieved</dt><dd>2026-12-13T14:26:39.145267+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2019-06-19</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>f8dde1c61f66fc30823a629a2d4fa15e789121ce42f243d1103a828e4627cab8</dd><dt>Retained text SHA-256</dt><dd>0c75798db7ab39306f0415f7175104ad1960205287ef03a3b290e11f1981ee6e</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">EUFinSchStG</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">EUFinSchStG</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2019-06-19</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2019, 844</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">EU-Finanzschutzstärkungsgesetz</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Gesetz zur Stärkung des Schutzes der finanziellen Interessen der Europäischen Union</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"12\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/eufinschstg/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:19\" data-da=\"{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019BJNE000100000&quot;}</small><div data-dn=\"metadaten:20\" data-da=\"{}\"><div data-dn=\"jurabk:21\" data-da=\"{}\"><span data-dl=\"11\">EUFinSchStG</span></div><div data-dn=\"enbez:22\" data-da=\"{}\"><span data-dl=\"12\">§ 1</span></div><div data-dn=\"titel:23\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"13\">Missbräuchliche Verwendung von Leistungen der Europäischen Union</span></div></div><div data-dn=\"textdaten:24\" data-da=\"{}\"><div data-dn=\"text:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:26\" data-da=\"{}\"><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"14\">Wer in der Absicht, sich oder einem Dritten einen rechtswidrigen Vermögensvorteil zu verschaffen, dem Vermögen der Europäischen Union dadurch einen Nachteil zufügt, dass er ihm aus öffentlichen Mitteln der Europäischen Union gewährte Leistungen, deren Verwendung durch Rechtsvorschrift oder Vertrag beschränkt ist, entgegen dieser Verwendungsbeschränkung verwendet, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft. Satz 1 gilt nicht für Subventionen im Sinne des § 264 Absatz 8 Nummer 2 des Strafgesetzbuches.</span></div></div></div></div></div><span data-dl=\"15\">&#10;</span><div data-dn=\"norm:28\" data-da=\"{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019BJNE000200000&quot;}</small><div data-dn=\"metadaten:29\" data-da=\"{}\"><div data-dn=\"jurabk:30\" data-da=\"{}\"><span data-dl=\"16\">EUFinSchStG</span></div><div data-dn=\"enbez:31\" data-da=\"{}\"><span data-dl=\"17\">§ 2</span></div><div data-dn=\"titel:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"18\">Rechtswidrige Verminderung von Einnahmen der Europäischen Union</span></div></div><div data-dn=\"textdaten:33\" data-da=\"{}\"><div data-dn=\"text:34\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:35\" data-da=\"{}\"><div data-dn=\"P:36\" data-da=\"{}\"><span data-dl=\"19\">Mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe wird bestraft, wer die Einnahmen der Europäischen Union dadurch rechtswidrig vermindert, dass er einen Irrtum erregt oder unterhält, indem er </span><div data-dn=\"DL:37\" data-da=\"{&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:38\" data-da=\"{}\"><span data-dl=\"20\">1.</span></div><div data-dn=\"DD:39\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:40\" data-da=\"{}\"><span data-dl=\"21\">einer für die Verwaltung von Einnahmen der Europäischen Union zuständigen Stelle über einnahmeerhebliche Tatsachen unrichtige oder unvollständige Angaben macht oder</span></div></div><div data-dn=\"DT:41\" data-da=\"{}\"><span data-dl=\"22\">2.</span></div><div data-dn=\"DD:42\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:43\" data-da=\"{}\"><span data-dl=\"23\">eine für die Verwaltung von Einnahmen der Europäischen Union zuständige Stelle pflichtwidrig über einnahmeerhebliche Tatsachen in Unkenntnis lässt.</span></div></div></div></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:44\" data-da=\"{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019BJNE000300000&quot;}</small><div data-dn=\"metadaten:45\" data-da=\"{}\"><div data-dn=\"jurabk:46\" data-da=\"{}\"><span data-dl=\"25\">EUFinSchStG</span></div><div data-dn=\"enbez:47\" data-da=\"{}\"><span data-dl=\"26\">§ 3</span></div><div data-dn=\"titel:48\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"27\">Bestechlichkeit und Bestechung mit Bezug zu den finanziellen Interessen der Europäischen Union</span></div></div><div data-dn=\"textdaten:49\" data-da=\"{}\"><div data-dn=\"text:50\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:51\" data-da=\"{}\"><div data-dn=\"P:52\" data-da=\"{}\"><span data-dl=\"28\">Für die Anwendung der §§ 332 und 334 des Strafgesetzbuches, jeweils auch in Verbindung mit den §§ 335 und 335a des Strafgesetzbuches, auf eine Tat, die sich auf eine künftige richterliche Handlung oder eine künftige Diensthandlung bezieht, steht einer Verletzung der dienstlichen oder richterlichen Pflichten eine Beschädigung oder Gefährdung des Vermögens der Europäischen Union gleich.</span></div></div></div></div></div><span data-dl=\"29\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">EUFinSchStG</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">EUFinSchStG</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2019-06-19</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2019, 844</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">EU-Finanzschutzstärkungsgesetz</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Gesetz zur Stärkung des Schutzes der finanziellen Interessen der Europäischen Union</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"12\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/eufinschstg/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:19\" data-da=\"{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019BJNE000100000&quot;}</small><div data-dn=\"metadaten:20\" data-da=\"{}\"><div data-dn=\"jurabk:21\" data-da=\"{}\"><span data-dl=\"11\">EUFinSchStG</span></div><div data-dn=\"enbez:22\" data-da=\"{}\"><span data-dl=\"12\">§ 1</span></div><div data-dn=\"titel:23\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"13\">Missbräuchliche Verwendung von Leistungen der Europäischen Union</span></div></div><div data-dn=\"textdaten:24\" data-da=\"{}\"><div data-dn=\"text:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:26\" data-da=\"{}\"><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"14\">Wer in der Absicht, sich oder einem Dritten einen rechtswidrigen Vermögensvorteil zu verschaffen, dem Vermögen der Europäischen Union dadurch einen Nachteil zufügt, dass er ihm aus öffentlichen Mitteln der Europäischen Union gewährte Leistungen, deren Verwendung durch Rechtsvorschrift oder Vertrag beschränkt ist, entgegen dieser Verwendungsbeschränkung verwendet, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft. Satz 1 gilt nicht für Subventionen im Sinne des § 264 Absatz 8 Nummer 2 des Strafgesetzbuches.</span></div></div></div></div></div><span data-dl=\"15\">&#10;</span><div data-dn=\"norm:28\" data-da=\"{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019BJNE000200000&quot;}</small><div data-dn=\"metadaten:29\" data-da=\"{}\"><div data-dn=\"jurabk:30\" data-da=\"{}\"><span data-dl=\"16\">EUFinSchStG</span></div><div data-dn=\"enbez:31\" data-da=\"{}\"><span data-dl=\"17\">§ 2</span></div><div data-dn=\"titel:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"18\">Rechtswidrige Verminderung von Einnahmen der Europäischen Union</span></div></div><div data-dn=\"textdaten:33\" data-da=\"{}\"><div data-dn=\"text:34\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:35\" data-da=\"{}\"><div data-dn=\"P:36\" data-da=\"{}\"><span data-dl=\"19\">Mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe wird bestraft, wer die Einnahmen der Europäischen Union dadurch rechtswidrig vermindert, dass er einen Irrtum erregt oder unterhält, indem er </span><div data-dn=\"DL:37\" data-da=\"{&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:38\" data-da=\"{}\"><span data-dl=\"20\">1.</span></div><div data-dn=\"DD:39\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:40\" data-da=\"{}\"><span data-dl=\"21\">einer für die Verwaltung von Einnahmen der Europäischen Union zuständigen Stelle über einnahmeerhebliche Tatsachen unrichtige oder unvollständige Angaben macht oder</span></div></div><div data-dn=\"DT:41\" data-da=\"{}\"><span data-dl=\"22\">2.</span></div><div data-dn=\"DD:42\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:43\" data-da=\"{}\"><span data-dl=\"23\">eine für die Verwaltung von Einnahmen der Europäischen Union zuständige Stelle pflichtwidrig über einnahmeerhebliche Tatsachen in Unkenntnis lässt.</span></div></div></div></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:44\" data-da=\"{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019BJNE000300000&quot;}</small><div data-dn=\"metadaten:45\" data-da=\"{}\"><div data-dn=\"jurabk:46\" data-da=\"{}\"><span data-dl=\"25\">EUFinSchStG</span></div><div data-dn=\"enbez:47\" data-da=\"{}\"><span data-dl=\"26\">§ 3</span></div><div data-dn=\"titel:48\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"27\">Bestechlichkeit und Bestechung mit Bezug zu den finanziellen Interessen der Europäischen Union</span></div></div><div data-dn=\"textdaten:49\" data-da=\"{}\"><div data-dn=\"text:50\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:51\" data-da=\"{}\"><div data-dn=\"P:52\" data-da=\"{}\"><span data-dl=\"28\">Für die Anwendung der §§ 332 und 334 des Strafgesetzbuches, jeweils auch in Verbindung mit den §§ 335 und 335a des Strafgesetzbuches, auf eine Tat, die sich auf eine künftige richterliche Handlung oder eine künftige Diensthandlung bezieht, steht einer Verletzung der dienstlichen oder richterlichen Pflichten eine Beschädigung oder Gefährdung des Vermögens der Europäischen Union gleich.</span></div></div></div></div></div><span data-dl=\"29\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">EUFinSchStG</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">EUFinSchStG</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2019-06-19</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2019, 844</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">EU-Finanzschutzstärkungsgesetz</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Gesetz zur Stärkung des Schutzes der finanziellen Interessen der Europäischen Union</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"12\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/eufinschstg/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:19\" data-da=\"{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019BJNE000100000&quot;}</small><div data-dn=\"metadaten:20\" data-da=\"{}\"><div data-dn=\"jurabk:21\" data-da=\"{}\"><span data-dl=\"11\">EUFinSchStG</span></div><div data-dn=\"enbez:22\" data-da=\"{}\"><span data-dl=\"12\">§ 1</span></div><div data-dn=\"titel:23\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"13\">Missbräuchliche Verwendung von Leistungen der Europäischen Union</span></div></div><div data-dn=\"textdaten:24\" data-da=\"{}\"><div data-dn=\"text:25\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:26\" data-da=\"{}\"><div data-dn=\"P:27\" data-da=\"{}\"><span data-dl=\"14\">Wer in der Absicht, sich oder einem Dritten einen rechtswidrigen Vermögensvorteil zu verschaffen, dem Vermögen der Europäischen Union dadurch einen Nachteil zufügt, dass er ihm aus öffentlichen Mitteln der Europäischen Union gewährte Leistungen, deren Verwendung durch Rechtsvorschrift oder Vertrag beschränkt ist, entgegen dieser Verwendungsbeschränkung verwendet, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft. Satz 1 gilt nicht für Subventionen im Sinne des § 264 Absatz 8 Nummer 2 des Strafgesetzbuches.</span></div></div></div></div></div><span data-dl=\"15\">&#10;</span><div data-dn=\"norm:28\" data-da=\"{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019BJNE000200000&quot;}</small><div data-dn=\"metadaten:29\" data-da=\"{}\"><div data-dn=\"jurabk:30\" data-da=\"{}\"><span data-dl=\"16\">EUFinSchStG</span></div><div data-dn=\"enbez:31\" data-da=\"{}\"><span data-dl=\"17\">§ 2</span></div><div data-dn=\"titel:32\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"18\">Rechtswidrige Verminderung von Einnahmen der Europäischen Union</span></div></div><div data-dn=\"textdaten:33\" data-da=\"{}\"><div data-dn=\"text:34\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:35\" data-da=\"{}\"><div data-dn=\"P:36\" data-da=\"{}\"><span data-dl=\"19\">Mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe wird bestraft, wer die Einnahmen der Europäischen Union dadurch rechtswidrig vermindert, dass er einen Irrtum erregt oder unterhält, indem er </span><div data-dn=\"DL:37\" data-da=\"{&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:38\" data-da=\"{}\"><span data-dl=\"20\">1.</span></div><div data-dn=\"DD:39\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:40\" data-da=\"{}\"><span data-dl=\"21\">einer für die Verwaltung von Einnahmen der Europäischen Union zuständigen Stelle über einnahmeerhebliche Tatsachen unrichtige oder unvollständige Angaben macht oder</span></div></div><div data-dn=\"DT:41\" data-da=\"{}\"><span data-dl=\"22\">2.</span></div><div data-dn=\"DD:42\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:43\" data-da=\"{}\"><span data-dl=\"23\">eine für die Verwaltung von Einnahmen der Europäischen Union zuständige Stelle pflichtwidrig über einnahmeerhebliche Tatsachen in Unkenntnis lässt.</span></div></div></div></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:44\" data-da=\"{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175237&quot;,&quot;doknr&quot;:&quot;BJNR084410019BJNE000300000&quot;}</small><div data-dn=\"metadaten:45\" data-da=\"{}\"><div data-dn=\"jurabk:46\" data-da=\"{}\"><span data-dl=\"25\">EUFinSchStG</span></div><div data-dn=\"enbez:47\" data-da=\"{}\"><span data-dl=\"26\">§ 3</span></div><div data-dn=\"titel:48\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"27\">Bestechlichkeit und Bestechung mit Bezug zu den finanziellen Interessen der Europäischen Union</span></div></div><div data-dn=\"textdaten:49\" data-da=\"{}\"><div data-dn=\"text:50\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:51\" data-da=\"{}\"><div data-dn=\"P:52\" data-da=\"{}\"><span data-dl=\"28\">Für die Anwendung der §§ 332 und 334 des Strafgesetzbuches, jeweils auch in Verbindung mit den §§ 335 und 335a des Strafgesetzbuches, auf eine Tat, die sich auf eine künftige richterliche Handlung oder eine künftige Diensthandlung bezieht, steht einer Verletzung der dienstlichen oder richterlichen Pflichten eine Beschädigung oder Gefährdung des Vermögens der Europäischen Union gleich.</span></div></div></div></div></div><span data-dl=\"29\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "EUFinSchStG",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "EUFinSchStG",
+      "sourceParentNode": "amtabk:4",
+      "sourceParentTag": "amtabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "2019-06-19",
+      "sourceParentNode": "ausfertigung-datum:5",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:7",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "2019, 844",
+      "sourceParentNode": "zitstelle:8",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 5,
+      "text": "EU-Finanzschutzstärkungsgesetz",
+      "sourceParentNode": "kurzue:9",
+      "sourceParentTag": "kurzue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "Gesetz zur Stärkung des Schutzes der finanziellen Interessen der Europäischen Union",
+      "sourceParentNode": "langue:10",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 11,
+      "text": "EUFinSchStG",
+      "sourceParentNode": "jurabk:21",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 12,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:22",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "Missbräuchliche Verwendung von Leistungen der Europäischen Union",
+      "sourceParentNode": "titel:23",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "Wer in der Absicht, sich oder einem Dritten einen rechtswidrigen Vermögensvorteil zu verschaffen, dem Vermögen der Europäischen Union dadurch einen Nachteil zufügt, dass er ihm aus öffentlichen Mitteln der Europäischen Union gewährte Leistungen, deren Verwendung durch Rechtsvorschrift oder Vertrag beschränkt ist, entgegen dieser Verwendungsbeschränkung verwendet, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft. Satz 1 gilt nicht für Subventionen im Sinne des § 264 Absatz 8 Nummer 2 des Strafgesetzbuches.",
+      "sourceParentNode": "P:27",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 16,
+      "text": "EUFinSchStG",
+      "sourceParentNode": "jurabk:30",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 17,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:31",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "Rechtswidrige Verminderung von Einnahmen der Europäischen Union",
+      "sourceParentNode": "titel:32",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "Mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe wird bestraft, wer die Einnahmen der Europäischen Union dadurch rechtswidrig vermindert, dass er einen Irrtum erregt oder unterhält, indem er ",
+      "sourceParentNode": "P:36",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "1.",
+      "sourceParentNode": "DT:38",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "einer für die Verwaltung von Einnahmen der Europäischen Union zuständigen Stelle über einnahmeerhebliche Tatsachen unrichtige oder unvollständige Angaben macht oder",
+      "sourceParentNode": "LA:40",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "2.",
+      "sourceParentNode": "DT:41",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "eine für die Verwaltung von Einnahmen der Europäischen Union zuständige Stelle pflichtwidrig über einnahmeerhebliche Tatsachen in Unkenntnis lässt.",
+      "sourceParentNode": "LA:43",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 25,
+      "text": "EUFinSchStG",
+      "sourceParentNode": "jurabk:46",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 26,
+      "text": "§ 3",
+      "sourceParentNode": "enbez:47",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "Bestechlichkeit und Bestechung mit Bezug zu den finanziellen Interessen der Europäischen Union",
+      "sourceParentNode": "titel:48",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 28,
+      "text": "Für die Anwendung der §§ 332 und 334 des Strafgesetzbuches, jeweils auch in Verbindung mit den §§ 335 und 335a des Strafgesetzbuches, auf eine Tat, die sich auf eine künftige richterliche Handlung oder eine künftige Diensthandlung bezieht, steht einer Verletzung der dienstlichen oder richterlichen Pflichten eine Beschädigung oder Gefährdung des Vermögens der Europäischen Union gleich.",
+      "sourceParentNode": "P:52",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 29,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "f8dde1c61f66fc30823a629a2d4fa15e789121ce42f243d1103a828e4627cab8",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1); editorial notes, media, external files and private referenced standards excluded. The non-authentic portal snapshot does not certify present force or authenticity of a promulgated original.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T15:17:48.004780+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T15:17:48.857441+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/einigvtrvbg/BJNR212390990.html",
+        "sha256": "e4d182a76060df855fb456bce2e4c6af12a42ab1bef9f07aca51b17ae4ac8f94",
+        "retrievedAt": "2026-12-13T15:17:50.275675+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/festlsockelprok/----.html",
+        "sha256": "de96cbf02b0529497358dee26c8df7e8e6cdc04bcbea30e970a163198ee4dd63",
+        "retrievedAt": "2026-12-13T15:20:32.832175+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-eufinschstg-20260506175237-f8dde1c61f66.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "a4feff9af813b7daf6822ef8ede15ddf112db6c3782bf2b6fbe501eeec67f701",
+    "rawSourceXmlSha256": "f8dde1c61f66fc30823a629a2d4fa15e789121ce42f243d1103a828e4627cab8",
+    "sourceTreeSha256": "235eb9a6a8fc0ef6e3b29d580858cc2641574aad3f1323304d0811f8036c600a",
+    "retainedLeafSequenceSha256": "3752251a3223a9a9e1b510073a12367746f981dcbce62ac024ae2ff1146e6976",
+    "retainedTextSha256": "0c75798db7ab39306f0415f7175104ad1960205287ef03a3b290e11f1981ee6e",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch178-private-de-gii-eufinschstg-20260506175237-f8dde1c61f66/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 15
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-eufinschstg-20260506175237-f8dde1c61f66.html",
+    "httpStatus": 200,
+    "entitySha256": "a6b523a63ff5536fb8b966d88bb01efc318cfd2a45882598120361499e545971",
+    "originEquivalentSha256": "3afd6809d3cb81bc16bdb70ad2cce9676cdeeccf1fceaa5b0eca85a0051afb1a",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T16:48:16.235155+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}
