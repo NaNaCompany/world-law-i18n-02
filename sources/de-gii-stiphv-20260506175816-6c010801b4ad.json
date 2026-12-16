@@ -1,0 +1,475 @@
+{
+  "document": {
+    "id": "de-gii-stiphv-20260506175816-6c010801b4ad",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-03",
+    "documentLanguage": "de",
+    "title": "Verordnung über die Erreichung der Höchstgrenze nach dem Stipendienprogramm-Gesetz",
+    "inventoryTitle": "Verordnung über die Erreichung der Höchstgrenze nach dem Stipendienprogramm-Gesetz",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR245010011",
+    "sourceSlug": "stiphv",
+    "revisionIdentifier": "BJNR245010011_20260506175816_6c010801b4ad",
+    "sourcePage": "https://www.gesetze-im-internet.de/stiphv/",
+    "sourceData": "https://www.gesetze-im-internet.de/stiphv/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "6c010801b4ad0b63c2eddd0276625bb30a9704e4e4a0d44d2d2375e1023881d9",
+    "archiveSha256": "2d467f88c69c6aca997151e771ba87d01691e06d31f2bd3ba9be21d9d1ec3f37",
+    "retrievedAt": "2026-12-13T19:50:52.419140+00:00",
+    "scopeAsOf": "2026-12-13T19:50:52.419140+00:00",
+    "originalExecutionDate": "2011-11-29",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175816",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175816; retrieved 2026-12-13T19:50:52.419140+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "6c010801b4ad0b63c2eddd0276625bb30a9704e4e4a0d44d2d2375e1023881d9",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only own officially promulgated legislative/ordinance/governmental order/decision/notice wording under UrhG section5(1) and factual identifiers. Official non-authentic portal XML snapshot; editorial prose, external documents, referenced private standards and all figures/tables/formulas excluded. Individual pre layouts source-bound separately. Execution/build/retrieval dates do not certify commencement or present force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T19:56:21.554921+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T19:56:22.398956+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-version-note",
+        "position": "/dokumente/children/0/children/0/children/6",
+        "scope": "Entire official standangabe subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: standangabe omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/stiphv/",
+        "sourceNode": 11,
+        "subtreeSha256": "650ed9f28f2d1ef034fce56e3cde98cebd428a4b528431b9af3d66f0c0564619"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/stiphv/",
+        "sourceNode": 15,
+        "subtreeSha256": "2ec7eb0c484d5a25e2b2a1fd027bdc10ca229953a055a264a99b5b225d20d894"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/2/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/stiphv/",
+        "sourceNode": 39,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/4/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/stiphv/",
+        "sourceNode": 51,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "15818904162d61ee81cf2338a6a346e0636da8a905e3cd6b022b720a25181c37",
+    "characters": 1570,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "d14c29506e008080c16d3c17fca431b63e2e1d03522102ee0102240a01659af1",
+      "sourceLeafSequenceSha256": "2075f014859a0d1c6b895b968667d0ab2a18ef68c77ba681f6a9658e6005eb9a",
+      "retainedLeafSequenceSha256": "d3428998af90cec0b46e6891eebfa50eed40659aa4a16d5bd2d41fac2a2c2822",
+      "sourceTreeSha256": "0772f48e370dd6c19fc23a6596603af401b8a3642a625eec708245c99e96d3fd",
+      "textSha256": "15818904162d61ee81cf2338a6a346e0636da8a905e3cd6b022b720a25181c37",
+      "characters": 1570,
+      "sourceLeafCount": 30,
+      "retainedLeafCount": 24,
+      "sourceNodeCount": 52,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 3,
+        "metadaten": 3,
+        "jurabk": 3,
+        "amtabk": 1,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "kurzue": 1,
+        "langue": 1,
+        "standangabe": 1,
+        "standtyp": 1,
+        "standkommentar": 1,
+        "textdaten": 3,
+        "fussnoten": 3,
+        "Content": 3,
+        "P": 5,
+        "BR": 4,
+        "pre": 1,
+        "enbez": 2,
+        "titel": 2,
+        "text": 2,
+        "DL": 1,
+        "DT": 2,
+        "DD": 2,
+        "LA": 2
+      }
+    },
+    "localPath": "world-laws/de-gii-stiphv-20260506175816-6c010801b4ad.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-stiphv-20260506175816-6c010801b4ad.html",
+    "editionIntent": "new-law",
+    "norms": 3,
+    "projection": {
+      "retainedLeaves": 24,
+      "retainedNodes": 39,
+      "outermostOmissions": 4,
+      "sourceLeaves": 30,
+      "sourceNodes": 52
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "stiphv",
+      "title": "Verordnung über die Erreichung der Höchstgrenze nach dem Stipendienprogramm-Gesetz",
+      "sourceSha256": "6c010801b4ad0b63c2eddd0276625bb30a9704e4e4a0d44d2d2375e1023881d9",
+      "kind": "ordinance",
+      "method": "Actual own form and official promulgation with source-bound operative evidence for every exception.",
+      "evidence": [
+        {
+          "sourceSlug": "stiphv",
+          "sourceSha256": "6c010801b4ad0b63c2eddd0276625bb30a9704e4e4a0d44d2d2375e1023881d9",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Verordnung über die Erreichung der Höchstgrenze nach dem Stipendienprogramm-Gesetz",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "2011, 2450"
+            }
+          ],
+          "scope": "Own exact official law/ordinance/notice title and actual own official promulgation; absent body independently labelled without reconstruction."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "2011, 2450"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only own officially promulgated legislative/ordinance/governmental order/decision/notice wording under UrhG section5(1) and factual identifiers. Official non-authentic portal XML snapshot; editorial prose, external documents, referenced private standards and all figures/tables/formulas excluded. Individual pre layouts source-bound separately. Execution/build/retrieval dates do not certify commencement or present force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1355,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 1176,
+    "retainedStatutoryBodySha256": "b479883de0ea3117f8afa2df87205cd65f52fcedc781a55538c498e87a676023",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-stiphv-20260506175816-6c010801b4ad.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 6,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "bc0a837f58ba03a2bdae9111a3abcee389f7fb33",
+  "sourceHtmlSha256": "61c77c3354e6921c5f9410df68558d2579650d7f21b535ef9d3a06fbfa7efa7a",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung über die Erreichung der Höchstgrenze nach dem Stipendienprogramm-Gesetz</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175816; retrieved 2026-12-13T19:50:52.419140+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/stiphv/\">Official source</a></dd><dt>Edition</dt><dd>BJNR245010011_20260506175816_6c010801b4ad</dd><dt>XML build date</dt><dd>20260506175816</dd><dt>Retrieved</dt><dd>2026-12-13T19:50:52.419140+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2011-11-29</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>6c010801b4ad0b63c2eddd0276625bb30a9704e4e4a0d44d2d2375e1023881d9</dd><dt>Retained text SHA-256</dt><dd>15818904162d61ee81cf2338a6a346e0636da8a905e3cd6b022b720a25181c37</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175816&quot;,&quot;doknr&quot;:&quot;BJNR245010011&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175816&quot;,&quot;doknr&quot;:&quot;BJNR245010011&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175816&quot;,&quot;doknr&quot;:&quot;BJNR245010011&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175816&quot;,&quot;doknr&quot;:&quot;BJNR245010011&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">StipHV</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">StipHV</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2011-11-29</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2011, 2450</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Stipendienprogramm-Höchstgrenzen-Verordnung</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung über die Erreichung der Höchstgrenze nach dem Stipendienprogramm-Gesetz</span></div><aside class=\"de-omission\" data-omitted-node=\"11\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/6</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stiphv/\">Official source</a></aside></div><div data-dn=\"textdaten:14\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"15\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stiphv/\">Official source</a></aside></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:23\" data-da=\"{&quot;builddate&quot;:&quot;20260506175816&quot;,&quot;doknr&quot;:&quot;BJNR245010011BJNE000101140&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175816&quot;,&quot;doknr&quot;:&quot;BJNR245010011BJNE000101140&quot;}</small><div data-dn=\"metadaten:24\" data-da=\"{}\"><div data-dn=\"jurabk:25\" data-da=\"{}\"><span data-dl=\"14\">StipHV</span></div><div data-dn=\"enbez:26\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div><div data-dn=\"titel:27\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"16\">Jährliche Höchstgrenze</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"17\">Die Höchstgrenze gemäß § 11 Absatz 4 des Stipendienprogramm-Gesetzes beträgt</span><div data-dn=\"DL:32\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:33\" data-da=\"{}\"><span data-dl=\"18\">1.</span></div><div data-dn=\"DD:34\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:35\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"19\">für das Jahr 2012 bis einschließlich 31. Juli 2013 1 Prozent der Studierenden einer Hochschule,</span></div></div><div data-dn=\"DT:36\" data-da=\"{}\"><span data-dl=\"20\">2.</span></div><div data-dn=\"DD:37\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:38\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"21\">ab dem 1. August 2013 1,5 Prozent der Studierenden einer Hochschule.</span></div></div></div></div></div></div><aside class=\"de-omission\" data-omitted-node=\"39\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stiphv/\">Official source</a></aside></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20260506175816&quot;,&quot;doknr&quot;:&quot;BJNR245010011BJNE000203305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175816&quot;,&quot;doknr&quot;:&quot;BJNR245010011BJNE000203305&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"23\">StipHV</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"24\">§ 2</span></div><div data-dn=\"titel:44\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"25\">Verfahren</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"26\">(1) Das Bundesministerium für Bildung und Forschung teilt den nach Landesrecht zuständigen Landesbehörden rechtzeitig die auf jede ihrer Hochschulen entfallende Zahl der Stipendien mit, die der jährlichen Höchstgrenze nach § 1 entspricht. Auf jede Hochschule entfällt mindestens ein Stipendium.</span></div><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"27\">(2) Hat eine Hochschule nicht genügend private Mittel eingeworben, um die jeweils gültige Höchstgrenze nach § 1 auszuschöpfen, so soll die zuständige Landesbehörde von Amts wegen das frei bleibende Stipendienkontingent innerhalb des Bundeslandes auf andere Hochschulen (Begünstigte) übertragen. Als Begünstigte nach Satz 1 kommen solche Hochschulen in Betracht, die mit den von ihnen eingeworbenen Mitteln mehr Stipendien vergeben können, als ihnen nach der jeweils geltenden Höchstgrenze zustehen. Die Landesbehörde strebt dabei eine Verteilung an, die im Verhältnis zu der Studierendenzahl der begünstigten Hochschulen steht.</span></div><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"28\">(3) Durch die Übertragung frei bleibender Stipendien darf an den begünstigten Hochschulen die Höchstgrenze des § 11 Absatz 4 Satz 1 des Stipendienprogramm-Gesetzes nicht überschritten werden.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"51\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stiphv/\">Official source</a></aside></div></div><span data-dl=\"29\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175816&quot;,&quot;doknr&quot;:&quot;BJNR245010011&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175816&quot;,&quot;doknr&quot;:&quot;BJNR245010011&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175816&quot;,&quot;doknr&quot;:&quot;BJNR245010011&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175816&quot;,&quot;doknr&quot;:&quot;BJNR245010011&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">StipHV</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">StipHV</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2011-11-29</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2011, 2450</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Stipendienprogramm-Höchstgrenzen-Verordnung</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung über die Erreichung der Höchstgrenze nach dem Stipendienprogramm-Gesetz</span></div><aside class=\"de-omission\" data-omitted-node=\"11\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/6</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stiphv/\">Official source</a></aside></div><div data-dn=\"textdaten:14\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"15\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stiphv/\">Official source</a></aside></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:23\" data-da=\"{&quot;builddate&quot;:&quot;20260506175816&quot;,&quot;doknr&quot;:&quot;BJNR245010011BJNE000101140&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175816&quot;,&quot;doknr&quot;:&quot;BJNR245010011BJNE000101140&quot;}</small><div data-dn=\"metadaten:24\" data-da=\"{}\"><div data-dn=\"jurabk:25\" data-da=\"{}\"><span data-dl=\"14\">StipHV</span></div><div data-dn=\"enbez:26\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div><div data-dn=\"titel:27\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"16\">Jährliche Höchstgrenze</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"17\">Die Höchstgrenze gemäß § 11 Absatz 4 des Stipendienprogramm-Gesetzes beträgt</span><div data-dn=\"DL:32\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:33\" data-da=\"{}\"><span data-dl=\"18\">1.</span></div><div data-dn=\"DD:34\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:35\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"19\">für das Jahr 2012 bis einschließlich 31. Juli 2013 1 Prozent der Studierenden einer Hochschule,</span></div></div><div data-dn=\"DT:36\" data-da=\"{}\"><span data-dl=\"20\">2.</span></div><div data-dn=\"DD:37\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:38\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"21\">ab dem 1. August 2013 1,5 Prozent der Studierenden einer Hochschule.</span></div></div></div></div></div></div><aside class=\"de-omission\" data-omitted-node=\"39\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stiphv/\">Official source</a></aside></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20260506175816&quot;,&quot;doknr&quot;:&quot;BJNR245010011BJNE000203305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175816&quot;,&quot;doknr&quot;:&quot;BJNR245010011BJNE000203305&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"23\">StipHV</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"24\">§ 2</span></div><div data-dn=\"titel:44\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"25\">Verfahren</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"26\">(1) Das Bundesministerium für Bildung und Forschung teilt den nach Landesrecht zuständigen Landesbehörden rechtzeitig die auf jede ihrer Hochschulen entfallende Zahl der Stipendien mit, die der jährlichen Höchstgrenze nach § 1 entspricht. Auf jede Hochschule entfällt mindestens ein Stipendium.</span></div><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"27\">(2) Hat eine Hochschule nicht genügend private Mittel eingeworben, um die jeweils gültige Höchstgrenze nach § 1 auszuschöpfen, so soll die zuständige Landesbehörde von Amts wegen das frei bleibende Stipendienkontingent innerhalb des Bundeslandes auf andere Hochschulen (Begünstigte) übertragen. Als Begünstigte nach Satz 1 kommen solche Hochschulen in Betracht, die mit den von ihnen eingeworbenen Mitteln mehr Stipendien vergeben können, als ihnen nach der jeweils geltenden Höchstgrenze zustehen. Die Landesbehörde strebt dabei eine Verteilung an, die im Verhältnis zu der Studierendenzahl der begünstigten Hochschulen steht.</span></div><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"28\">(3) Durch die Übertragung frei bleibender Stipendien darf an den begünstigten Hochschulen die Höchstgrenze des § 11 Absatz 4 Satz 1 des Stipendienprogramm-Gesetzes nicht überschritten werden.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"51\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stiphv/\">Official source</a></aside></div></div><span data-dl=\"29\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175816&quot;,&quot;doknr&quot;:&quot;BJNR245010011&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175816&quot;,&quot;doknr&quot;:&quot;BJNR245010011&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175816&quot;,&quot;doknr&quot;:&quot;BJNR245010011&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175816&quot;,&quot;doknr&quot;:&quot;BJNR245010011&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">StipHV</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">StipHV</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2011-11-29</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2011, 2450</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Stipendienprogramm-Höchstgrenzen-Verordnung</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung über die Erreichung der Höchstgrenze nach dem Stipendienprogramm-Gesetz</span></div><aside class=\"de-omission\" data-omitted-node=\"11\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/6</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stiphv/\">Official source</a></aside></div><div data-dn=\"textdaten:14\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"15\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stiphv/\">Official source</a></aside></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:23\" data-da=\"{&quot;builddate&quot;:&quot;20260506175816&quot;,&quot;doknr&quot;:&quot;BJNR245010011BJNE000101140&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175816&quot;,&quot;doknr&quot;:&quot;BJNR245010011BJNE000101140&quot;}</small><div data-dn=\"metadaten:24\" data-da=\"{}\"><div data-dn=\"jurabk:25\" data-da=\"{}\"><span data-dl=\"14\">StipHV</span></div><div data-dn=\"enbez:26\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div><div data-dn=\"titel:27\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"16\">Jährliche Höchstgrenze</span></div></div><div data-dn=\"textdaten:28\" data-da=\"{}\"><div data-dn=\"text:29\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:30\" data-da=\"{}\"><div data-dn=\"P:31\" data-da=\"{}\"><span data-dl=\"17\">Die Höchstgrenze gemäß § 11 Absatz 4 des Stipendienprogramm-Gesetzes beträgt</span><div data-dn=\"DL:32\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;,&quot;Type&quot;:&quot;arabic&quot;}</small><div data-dn=\"DT:33\" data-da=\"{}\"><span data-dl=\"18\">1.</span></div><div data-dn=\"DD:34\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:35\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"19\">für das Jahr 2012 bis einschließlich 31. Juli 2013 1 Prozent der Studierenden einer Hochschule,</span></div></div><div data-dn=\"DT:36\" data-da=\"{}\"><span data-dl=\"20\">2.</span></div><div data-dn=\"DD:37\" data-da=\"{&quot;Font&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Font&quot;:&quot;normal&quot;}</small><div data-dn=\"LA:38\" data-da=\"{&quot;Size&quot;:&quot;normal&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Size&quot;:&quot;normal&quot;}</small><span data-dl=\"21\">ab dem 1. August 2013 1,5 Prozent der Studierenden einer Hochschule.</span></div></div></div></div></div></div><aside class=\"de-omission\" data-omitted-node=\"39\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/2/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stiphv/\">Official source</a></aside></div></div><span data-dl=\"22\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20260506175816&quot;,&quot;doknr&quot;:&quot;BJNR245010011BJNE000203305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175816&quot;,&quot;doknr&quot;:&quot;BJNR245010011BJNE000203305&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"23\">StipHV</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"24\">§ 2</span></div><div data-dn=\"titel:44\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"25\">Verfahren</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"26\">(1) Das Bundesministerium für Bildung und Forschung teilt den nach Landesrecht zuständigen Landesbehörden rechtzeitig die auf jede ihrer Hochschulen entfallende Zahl der Stipendien mit, die der jährlichen Höchstgrenze nach § 1 entspricht. Auf jede Hochschule entfällt mindestens ein Stipendium.</span></div><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"27\">(2) Hat eine Hochschule nicht genügend private Mittel eingeworben, um die jeweils gültige Höchstgrenze nach § 1 auszuschöpfen, so soll die zuständige Landesbehörde von Amts wegen das frei bleibende Stipendienkontingent innerhalb des Bundeslandes auf andere Hochschulen (Begünstigte) übertragen. Als Begünstigte nach Satz 1 kommen solche Hochschulen in Betracht, die mit den von ihnen eingeworbenen Mitteln mehr Stipendien vergeben können, als ihnen nach der jeweils geltenden Höchstgrenze zustehen. Die Landesbehörde strebt dabei eine Verteilung an, die im Verhältnis zu der Studierendenzahl der begünstigten Hochschulen steht.</span></div><div data-dn=\"P:50\" data-da=\"{}\"><span data-dl=\"28\">(3) Durch die Übertragung frei bleibender Stipendien darf an den begünstigten Hochschulen die Höchstgrenze des § 11 Absatz 4 Satz 1 des Stipendienprogramm-Gesetzes nicht überschritten werden.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"51\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/stiphv/\">Official source</a></aside></div></div><span data-dl=\"29\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "StipHV",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "StipHV",
+      "sourceParentNode": "amtabk:4",
+      "sourceParentTag": "amtabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "2011-11-29",
+      "sourceParentNode": "ausfertigung-datum:5",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:7",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "2011, 2450",
+      "sourceParentNode": "zitstelle:8",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 5,
+      "text": "Stipendienprogramm-Höchstgrenzen-Verordnung",
+      "sourceParentNode": "kurzue:9",
+      "sourceParentTag": "kurzue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "Verordnung über die Erreichung der Höchstgrenze nach dem Stipendienprogramm-Gesetz",
+      "sourceParentNode": "langue:10",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 14,
+      "text": "StipHV",
+      "sourceParentNode": "jurabk:25",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 15,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:26",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "Jährliche Höchstgrenze",
+      "sourceParentNode": "titel:27",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "Die Höchstgrenze gemäß § 11 Absatz 4 des Stipendienprogramm-Gesetzes beträgt",
+      "sourceParentNode": "P:31",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "1.",
+      "sourceParentNode": "DT:33",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "für das Jahr 2012 bis einschließlich 31. Juli 2013 1 Prozent der Studierenden einer Hochschule,",
+      "sourceParentNode": "LA:35",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "2.",
+      "sourceParentNode": "DT:36",
+      "sourceParentTag": "DT",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "ab dem 1. August 2013 1,5 Prozent der Studierenden einer Hochschule.",
+      "sourceParentNode": "LA:38",
+      "sourceParentTag": "LA",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 23,
+      "text": "StipHV",
+      "sourceParentNode": "jurabk:42",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 24,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:43",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "Verfahren",
+      "sourceParentNode": "titel:44",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "(1) Das Bundesministerium für Bildung und Forschung teilt den nach Landesrecht zuständigen Landesbehörden rechtzeitig die auf jede ihrer Hochschulen entfallende Zahl der Stipendien mit, die der jährlichen Höchstgrenze nach § 1 entspricht. Auf jede Hochschule entfällt mindestens ein Stipendium.",
+      "sourceParentNode": "P:48",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "(2) Hat eine Hochschule nicht genügend private Mittel eingeworben, um die jeweils gültige Höchstgrenze nach § 1 auszuschöpfen, so soll die zuständige Landesbehörde von Amts wegen das frei bleibende Stipendienkontingent innerhalb des Bundeslandes auf andere Hochschulen (Begünstigte) übertragen. Als Begünstigte nach Satz 1 kommen solche Hochschulen in Betracht, die mit den von ihnen eingeworbenen Mitteln mehr Stipendien vergeben können, als ihnen nach der jeweils geltenden Höchstgrenze zustehen. Die Landesbehörde strebt dabei eine Verteilung an, die im Verhältnis zu der Studierendenzahl der begünstigten Hochschulen steht.",
+      "sourceParentNode": "P:49",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 28,
+      "text": "(3) Durch die Übertragung frei bleibender Stipendien darf an den begünstigten Hochschulen die Höchstgrenze des § 11 Absatz 4 Satz 1 des Stipendienprogramm-Gesetzes nicht überschritten werden.",
+      "sourceParentNode": "P:50",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 29,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "6c010801b4ad0b63c2eddd0276625bb30a9704e4e4a0d44d2d2375e1023881d9",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated legislative/ordinance/governmental order/decision/notice wording under UrhG section5(1) and factual identifiers. Official non-authentic portal XML snapshot; editorial prose, external documents, referenced private standards and all figures/tables/formulas excluded. Individual pre layouts source-bound separately. Execution/build/retrieval dates do not certify commencement or present force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T19:56:21.554921+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T19:56:22.398956+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-stiphv-20260506175816-6c010801b4ad.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "d14c29506e008080c16d3c17fca431b63e2e1d03522102ee0102240a01659af1",
+    "rawSourceXmlSha256": "6c010801b4ad0b63c2eddd0276625bb30a9704e4e4a0d44d2d2375e1023881d9",
+    "sourceTreeSha256": "0772f48e370dd6c19fc23a6596603af401b8a3642a625eec708245c99e96d3fd",
+    "retainedLeafSequenceSha256": "d3428998af90cec0b46e6891eebfa50eed40659aa4a16d5bd2d41fac2a2c2822",
+    "retainedTextSha256": "15818904162d61ee81cf2338a6a346e0636da8a905e3cd6b022b720a25181c37",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch176-private-de-gii-stiphv-20260506175816-6c010801b4ad/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 14
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-stiphv-20260506175816-6c010801b4ad.html",
+    "httpStatus": 200,
+    "entitySha256": "5e16dc9a020adae712816d74ef1f5e413ca11f3c5e3af46d809c7e905bb33b58",
+    "originEquivalentSha256": "61c77c3354e6921c5f9410df68558d2579650d7f21b535ef9d3a06fbfa7efa7a",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T13:33:25.567926+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

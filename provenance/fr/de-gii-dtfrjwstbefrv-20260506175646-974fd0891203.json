@@ -1,0 +1,173 @@
+{
+  "sourceId": "de-gii-dtfrjwstbefrv-20260506175646-974fd0891203",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "faf96211d2b03d11e633f31cb628fa3a5b34d9c7",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-dtfrjwstbefrv-20260506175646-974fd0891203.html",
+  "sourceHtmlSha256": "33af7e6230f29a125f9d57c523bd80272c82942989b08b1da2aab352c000e728",
+  "sourceSha256": "974fd0891203b8e929529d4c973e11a69cfbdbe6378c0e329e1afaf5e7011ebb",
+  "sourceTextSha256": "8444d97fd50456c3a592907b4324b5ae0b44ebe583442e765d9883e03b632267",
+  "sourceLanguage": "de",
+  "targetLanguage": "fr",
+  "revisionIdentifier": "BJNR204340983_20260506175646_974fd0891203",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175646; retrieved 2026-12-13T14:25:06.374455+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1983-06-21",
+  "sourceXmlBuildDate": "20260506175646",
+  "sourceRetrievalAt": "2026-12-13T14:25:06.374455+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "974fd0891203b8e929529d4c973e11a69cfbdbe6378c0e329e1afaf5e7011ebb",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1); editorial notes, media, external files and private referenced standards excluded. The non-authentic portal snapshot does not certify present force or authenticity of a promulgated original.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T15:17:48.004780+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T15:17:48.857441+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/einigvtrvbg/BJNR212390990.html",
+        "sha256": "e4d182a76060df855fb456bce2e4c6af12a42ab1bef9f07aca51b17ae4ac8f94",
+        "retrievedAt": "2026-12-13T15:17:50.275675+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/festlsockelprok/----.html",
+        "sha256": "de96cbf02b0529497358dee26c8df7e8e6cdc04bcbea30e970a163198ee4dd63",
+        "retrievedAt": "2026-12-13T15:20:32.832175+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-dtfrjwstbefrv-20260506175646-974fd0891203.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "e1528cb7fd1bbf0cae17e611276cdab2828bb6324747524d6d84a96024a3394e",
+  "sourceLeafCount": 25,
+  "translatedLeafCount": 25,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-16T15:01:32.695938+00:00",
+  "verifiedAt": "2026-12-16T15:17:37.165897+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 25,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 7,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 7,
+      "en": 7,
+      "ja": 7,
+      "zh": 7,
+      "es": 7,
+      "fr": 7,
+      "ru": 7,
+      "pt": 7
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "preservedAlreadyTargetLanguageFragmentCounts": {
+      "ko": 0,
+      "en": 0,
+      "ja": 0,
+      "zh": 0,
+      "es": 0,
+      "fr": 0,
+      "ru": 0,
+      "pt": 0
+    },
+    "sourceStructuralMarkersNotLexicalTranslation": 0,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "preservedStandaloneNumericAmountFragmentsNotLexicalTranslation": 0,
+    "preservedOfficialAbbreviationFragmentsNotLexicalTranslation": 0,
+    "translatedStructuralLabelsNotLexicalTranslation": 4,
+    "actualPrivateDraftVerificationAt": "2026-12-16T15:00:53.134642+00:00",
+    "actualFinalTextDraftWrittenAt": "2026-12-16T14:13:07.014576+00:00",
+    "actualIndividualSourceDraftVerifiedAt": "2026-12-16T14:13:11.664204+00:00",
+    "preservedExactSourceClassificationCodeCount": 0,
+    "preservedOfficialDesignationLiteralFragmentsNotNewWording": 0,
+    "reviewScope": "Complete retained text of24 independently captured immutable published German instruments in exactly eight non-German language families. Preserve original tree, numbering, all official citations, omitted media/notes/status positions, publication/execution/build/retrieval and explicit or conditional entry/cessation dates. Machine-unreviewed unofficial translation, no current-force or individual tax/aviation/privilege/scholarship eligibility certification. Scientific evaluation and historical deadlines preserved, absent amendment/treaty texts not reconstructed. Coin notices preserve total versus proof subset versus additional proof, maximum versus approximate mintage, alloy units and geometry; no artwork copied. Official GERMAN translations mentioned by source acts are source references, not official status of these eight LLM targets. BIZ Centre source abbreviation/name preserved with actual native gloss; exact source coin inscriptions likewise. Mixed XXXX Articles1to4 label translated as a whole, not falsely discarded as punctuation. Only collective clause case10 sourceleaves13/14 for Article3bis; per-leaf numeric references and source markup remain bound. No generic source-copy, footnote, namespace or date exception. Identical previous source-role-target fragments are not new unique-word claims. Each strict individual checker below remains binding.\n\nOwn2013FOODFLAVOURINGPENALprovisionsNOTICE,notadministrativefine/newcrimeinstructions/currentfoodingredientadvice. FIRST75(2)s3WITHs1authority: Communitylist75(2)s1FROM22APR2013 butPROVISIONS75(2)s2UNTILEND21OCT2014inclusive. SECOND75(6)WITH75(3)No3authority:Communitylist75(3)No3FROM22APR2013 andPROVISION75(3)No3FROM22OCT2014. DoNOTswapUNTIL/FROM/day21vs22 norclaimwhole1334/2008expires. Article10SENTENCE2notparagraph2;EU872/2012Commission1Oct2012,EC2232/96LISTintoANNEXIofEC1334/2008,REPEALoldEC1565/2000andDecision1999/217EC/L2672Oct2012p1. EUvsECnativeabbreviations refer same printedlegislativefamilies, Germanoriginalmetadataunchanged. FoodAgricultureCONSUMERPROTECTIONministry historicalname preserved. SourceXXXX/list1/2nonlexical; underlyingingredientlist/recipes/privatestandardsnotcopiedorlicensed.\n\nOwn2006SchleswigHolstein2EURcoinNOTICEunder1999CoinAct2/4/5.FederalStatesSERIESnotcurrentrelease. STATED30MILLIONmintageANDADDITIONAL375000PROOFforcollectorGermanEurocirculationsets,notproofsubset30million;bothquantitiesfiniteexact. FROM3FEB2006circulation/materialsandtechnicalparameterssame2EURcirculationcoin. UNCHANGEDINCUSEedgeEINIGKEITUNDRECHTUNDFREIHEIT exactliteralWITHnativegloss. HolstenGatenationalside/statebuildingrelation/mintmarkartistinitialsCENTRE. OUTERRINGEuropeanSTARS/2006/issuingcountryBUNDESREPUBLIKDEUTSCHLANDexactliteralWITHnativegloss. HeinzHoyerBERLINdesign. NonlexXXXX9/24nottranslatedwording. Noactualcoinimages/designartwork/privateworksreplicatedorlicensed.\n\nOwnHostStateOrdinance5/30NOV2019I1929/FEDERALGOVERNMENTwithBUNDESRATconsent. BIZInnovationHubEurosystemCentre exactSOURCEBIZ(notmodernisedBIS)withnativecontextgloss; EnglishpropernamealreadyEnglishintheGermanoriginal,notclaimednewlytranslatedwording. BankforInternationalSettlementsPRESENCEinGERMANYviaFRANKFURTcentre,notrelocationofwholebankHEADQUARTERS. BERN9DEC2022SIGNATUREnotcommencement. Agreementherebybroughtintoforce,HostStateActPART2CHAPTER2AND3privilegesIMMUNITIESexemptionsfacilitiesONLYagreementEXTENT,notunlimitedalloffices/privatecopyrightpermission. OrdinanceENTRYONTHEAGREEMENTENTRYdayunder30(2); ordinanceENDonSAMEAGREEMENTENDday,notfixedinventeddate/yearlater. BOTHentryANDenddatesMUSTgazetted;gazetteannouncementnotindependententrytrigger. Noactualtreatyannex/privatebankdata/operatorcontracts/workscopiedorlicensed.\n\nDistinctGoldCoin100EURGoslarRammelsberg2008/STATED320000/WolfgangThDoehmSTUTTGART vsLuebeck2007/STATED330000/BodoBroschatBERLIN. Both1OCTseparateyearrelease,notcurrentrelease or actualmarketvalue. EqualBerlinA/MunichD/StuttgartF/KarlsruheG/HamburgJmintallocations;STEMPELGLANZbrilliantUNCnotproofSPIEGELGLANZ. GOLD999.9PERTHOUSAND/28MM/15.55GRAMS/REEDEDnotSMOOTHedge. ValueEAGLE/twelveEUROPEANstars/EXACTBUNDESREPUBLIKDEUTSCHLANDwithnativegloss/year/mintmarks. GoslarBreiteGateTownHallMarketChurchRammelsbergFORMEReconomicbase vsLuebeckSEVENtowers/citizenhouses/HolstenGateintegratedensemble. Noactualcoinimages/privateartwork copiedorlicensed.\n\nOwnIAAF2009Berlin10EURnotice1890000TOTALINCLMAX200000PROOFsubsetNOTADDITIONAL/notminimum. FIVEstateMINTSBerlinMunichStuttgartKarlsruheHamburg,butEQUALallocationNOTstated/NOTinvented. Release9APR2009/silver925COPPER75PERTHOUSANDnotpercent/nickel/gold/32.5MM18G. BOTHFACESRAISEDprotectedSMOOTHraisedRIMvsSMOOTHEDGEINCUSEmotto. FEMALEJAVELINthrowerCENTRE/dynamicSTADIUMbackground/peripherallegend. ValueEAGLEcountryexactnativegloss2009twelveEUstars. ExactSPORTBEWEGTDIEWELTnativegloss/ADFGJmintmarks. BodoBroschatBerlin. Noactualcoinimages/privateartworkcopiedorlicensed.\n\nHistoricalREGULATORYordinaryallocationceilingsperHEIstudentnumbers(notstaff/money/perstudentbenefit):1PERCENT2012THROUGH31JUL2013INCLUSIVE;1.5PERCENTFROM1AUG2013. BMBFtimelyinformscompetentLandLAWauthorities,MINIMUMONEscholarshipPERINSTITUTION(notexactone/pereverystudent). InsufficientPRIVATEraisedfundstouseown1quota: competentLandasREGULARRULE(SOLL,notunconditionalMUSS/discretionaryMAY)EXOFFICIOtransferUNUSEDquotaWITHINSAMELAND. EligibleBENEFICIARIESownraisedfundsenableMOREthantheirregular1quota, notunableinstitutions/otherLands. AuthorityAIMSforstudent-numberPROPORTIONALdistributionnotcertifiedexactoutcome. TransferMUSTNOTexceedrecipientSTATUTORY11(4)s1ceiling,whoseunprintednumericalvalueNOTinvented; do notconflateordinary1regulatoryquotaandrecipientposttransferstatutorylimit. No actualprivatefundraising/scholarshipapplications/personaldatasets/currentindividualentitlement.\n\nOwnFrenchSTAFFforeignSERVICEALLOWANCEonlyINCOMETAXexempt,notallsalaries/allstaff/entityprofits. 1954ActArticle3asrecast1980Art4(1),FederalGovWITHBundesratconsent. HistoricalBerlinThirdTransitionAct14WITH1954Art4as1964recast. EFFECTFROM1JAN1981 explicit. ENDsameDAY1973June22AMENDINGagreementends; founding1963July5agreement identifiedwithin1973instrument,notdirectfoundingagreementterminationalone. ENDdateMUSTGazetted,noinventedactualend/currentforce. Noactualsalary/personnelrecords/underlyingagreements/privateworks copied.\n\nOwn1998APPROVALtwo1997Sep18BrusselsGermanysignedinstruments:SWEDENaccessionto1994Feb9HEAVYcommercialroadfeesConvention +SUPPLEMENT. SignatureNOTentry. ActART2entryProtocolART3(1)GERMANentryORART3(3)PROVISIONAL;SupplementActART2entrySupplementART2(1). ANNOUNCEMENTdistinctliteralSupplementART2(2),NOTsilentlycorrectedto2(1);Protocol3(1)entryAND3(3)provisionaldatesMUSTGazetted. RestActNEXTDAYpromulgation,notallconditional/allnextday. SourceART2HEADINGONLYpreserved;missingamendmentclausesNOTreconstructed. Numericlist10/12are1./2. Noactualroadmaps/feeplans/underlyinginternationalinstruments copied.\n\nOwn2021Feb8NOTICEreferences2020coinreleaseand50thanniversary,originalmetadata2021NOTchanged/2020bodydatesNOTmodernised. BrandtKNEELhumilityWarsawGhettoHeroesmemorial/50th7DEC2020,RELEASE8OCT2020,1943Ghettouprising. Circulation-onlymintage30Mnotproofcollectorquantity/noadditionalproofinvented. Technical/value/edgeMOTTOandstylisedFederalEAGLEsame2EURcirculationcoin. Innercoreexact50JahreKniefallvonWarschauWITHnativegloss(fiftyspelledinwordsavoidduplicatingoriginalArabic50)/2020/countryD/mintmarks. OUTERRINGTWELVEEuropeanstars. BodoBroschatBERLIN. Noactualcoinimages/privateartwork copiedorlicensed.\n\nOwn9thamendment1984Montreal10Mayprotocol1944Chicago7Decapproved,previous1974Oct16/1956II411/1983II763retained. SourceOFFICIALGERMANtranslationreferenceonly,NOTnew8targetsofficial. CIVILpilotMUSTobeyFOREIGNauthorityAIRSPACESOVEREIGNTYinstructionsArticle3bisEXACTnot3ter. CollectiveinlineSOURCE13/14sameP31 clause retainedsourceorder/hash;CJKconventiontitlemovedwithinONLYthisclauseforgrammar,notcontentomission. ADMINoffenceNOT/INCORRECT/LATEcompliance,discretionaryMAYfineUPTOwrittenTEN-THOUSANDDEUTSCHEMARK(notEUR/currentconversion),FederalAVIATIONOffice§36(1)No1authority. ActARTICLE2onlyentrywhen1984protocolGERMANentry;RESTNEXTDAYpromulgation;protocolGermanentryMUSTGazette,notinventeddate. Noflightdata/interceptioninstructions/privateworks copied.\n\nOwnGermanyLithuaniaDTA diplomaticNOTIFICATION ProtocolArt23No7letterbDOUBLELETTERbb. Agreement22July1997INCOMEANDCAPITALasCURRENTLYamendedreference. PersonGERMANYresidentArt4/EMPLOYMENTArt15only. IncomeINPRINCIPLELithuania-taxablebutACTUALLYCANNOTLithuania-taxdueto13Sep2024DEFENCEcooperationagreement. NOTGermanexemptionArt23(1)a;INSTEADtaxCREDITArt23(1)b. DoNOTflipnot/permitted/actualorstateallincometaxfree. FirstTAXESFORPERIODSFROM1JAN2026notagreement-signatureuniversalcommencement. Noactualtaxreturns/personnel/privatedefencerecords/underlyingagreements copied.\n\nOwnBZStFederalCENTRALTAXOFFICE(notBVA)§5(1)No12revenueallocableLaenderINCLUDINGmunicipalities. CompetenceforREMUNERATIONDEBTORincome(notpayee). IFNOTcorporateANDbusiness/residenceofficesDIFFER:BUSINESSdecisive. IFassessmentREQUEST§50(2)s2No5+creditable50aWITHHOLDINGbydebtorsDIFFERENTLaender,sharePAYMENTORREFUNDgoesLandwhoseauthorityWOULDHAVEassessmentcompetenceFiscalCode,counterfactualnotactualauthorityexercise. Ifcannotassign§1fallbackPROPORTIONALshares§1FORTHISdeterminationperiod,notallfedrevenue/equalshares. AFTEREVERYMONTHseparatetaxTYPESORcollectionMETHODS. Noactualtaxpayer/paymentrecords/privatedata copied.\n\nOwn approvalActsONLY: EUTELSATFOUNDINGConvention changes13FEB1997PARISAssemblyofParties/prior18MAY1995/1984II6821997II695/entryArticleXIX versus INTELSATchanges1SEP1995COPENHAGEN/prior31AUG1995/1973II2491997II537/entryArticleXVII. Do notmergecountries/treatyarticles/dates/underlyingentities. ECONOMYANDENERGYministry EMPOWEREDbyORDINANCE tosetTHREEconditionsreliability-capability-expertise ANDprocedure fordesignationSIGNATORIES(Signatare), notunconditionallibrarylicence/governmenttreatysignatureclaim. DesignationFORFEE; feematters/amount/EXPENSEREIMBURSEMENT byORDINANCE INAGREEMENTFINANCE nothearing/privatecontract. MinistryMAYpublishrecast withOFFICIALGERMANtranslation; officialGERMANstatus describes originalreferencedpublication, NEVERnewLLMtargetofficialstatus. ActNEXTDAYpromulgation distinctConventionamendmentsGERMANentrydateMUSTannouncedFederalLawGazette, no calendarentryinvented. No actualunderlyingConvention/operatorcontracts/satelliteartwork/communicationsdata reconstructed.\n\nOwn2015counterterrorTIMEEXTENSIONAct;absentArts1to4amendmenttextNOTreconstructed. MIXEDXXXXArt1bis4leaf9actuallytranslatednativeARTICLE-RANGEWITHliteralXXXX,notdiscardedwholeasnonlexical. GovMUSTEVALUATEbefore10JAN2021withONEORSEVERALSCIENTIFICexperts,notexactone/moderndeadline. FournamedauthorityActs/citationscomplete. IncludeFREQUENCYANDEFFECTSofFUNDAMENTALRIGHTSinterventionsandrelatetoFACT-DEMONSTRATEDterrorismcombatEFFECTIVENESS. SelectionMUSTsentence2standard;appointmentINAGREEMENTGermanBUNDESTAGnotBundesrathearing. TELECOMMUNICATIONSECRECYGG10restrictedPERART1notblanketabolished. GeneralentryNEXTDAYSUBJECTsentence2;ART3AND4separate1MAR2016entrynotallActdate. Nosurveillanceinstructions/privatecommunications/securityrecords copied.\n\nDistinct1999ECONOMYTECHNOLOGYorder: BVA FEDERALOFFICEOFADMINISTRATION(notFinanceOffice/Ministry/not2017President) delegatedALLcivil-serviceADMINACTissuance/refusalANDCLAIMallowance/rejection onlywhereOFFICEhadOWNPRIORcompetence. Source compactissuance/refusalact/claim rendered nativelegalgrammar withoutnewcategory/travel-onlylimit. OBJECTIONSLODGEDBYAGENCYHEADS(notagainstheads) decisionsRESERVEDspeaker. LitigationrepresentsECONOMYTECHNOLOGYMINISTRY ONLYwithinobjectioncompetence, employerNOTpersonalclaimant; SPECIALcasesESPECIALLYheadmatters employerrepresentationRESERVEDspeaker, notalllitigationreserved/onlyheadcases.1985citationsBBG172/27FebI479andBRRG126(3)No2/27FebI462 bothdatesexplicit;BBG174(3)andRomanIcrossrefretained. EffectFROM15MAR1999, PREENTRYobjectionsORPREENTRYactionsEXCLUDED;notallpendingincluded/currentdelegationcert. RomanI/II/IIIheadernonlexical. No actualpersonnel/courtfiles/privacydata.\n\nOwn2017LutherROSE50EURGOLDnoticehonouring500Reformationanniversary. Stated150000TOTALnotpermint/equalBerlinA-MunichD-StuttgartF-KarlsruheG-HamburgJallocations/STEMPELGLANZbrilliantUNCnotproof. FROM24MAY2017release/gold999.9PERTHOUSAND20MM7.78GRAMS/REEDEDedge. ArtistAdelheidFussGELTOWnotothercoinartist. RoseMartinLuthertheology/Reformationsignificance;CROSSHEARTFLOWERRINGallfourretained. ValueEAGLE/exactcountryinscriptionWITHnativegloss/year2017/twelveEuropeanSTARS/mint-citypairs. Noactualcoinimage/privateartwork copiedorlicensed.\n\nOwnHerrnhutSTAR25EUR2022SECONDChristmasseriesbegun2021/2021-2025ONEannual/release24NOV2022. APPROX1.1MtotalOFWHICHMAX100000PROOFsubsetNOTADDITIONAL/notminimum. BERLINStateMintAonly. FINESILVERAg999exactchemicaldesignationwithnativegloss/30MM22G/DISHSTRIKECONCAVEPICTUREsideNOTconvexVALUEside. MartinDASEKCZECHIA. HerrnhutROOFTURRETbellringfollowingdynamicstar/localoriginworldimpact. ValueEAGLEcountryexactnativegloss2022TWELVEEUstarsA. EdgesmoothUNSTRUCTUREDnotreeded. Appendixheadingtranslated/omittedfigureNOTreconstructed/noactualcoinimages/privateartworkcopiedorlicensed.\n\nTwoDistinct2026Notices2EUR: AdenauerFIRSTChancellor150birthday1876-1967/SECONDpoliticiansMOTTOseriesplannedANNUAL/MarianneDIETZBerlin/THREEQUARTERportrait/headnamelifedates vs BREMENFOURTHFederalStatesIIbegun2023/BodoBROSCHATBerlin/KlimahausBremerhavenOBLIQUEFROMBELOW/glassbridges-ellipticalexhibition-tower/GULLS/sciencecoast. BothINNERcore2026countryDmintmarksartistinitials/OUTERRINGTWELVEEUstars. Samecirculation2EURvalue/technical/edgeMOTTO+stylisedEAGLE;originalinscriptionsWITHnativegloss. NORELEASEDATEORMINTAGEintheoriginal:NOTINVENTED. Appendixheadingtranslated;omittedimageNOTreconstructed. ProperBremenloanwordinEN/ES/PTnotclaimednewuniquephrasing. Noprivateimages/designartwork copiedorlicensed.\n\nDistinctBlackWOODPECKER20EUR2021SIXTHANDFINALnativebirds2016-2021annual/MAX150000(equalfiveMintUNC)/gold999.9permille17.5MM3.89G/ree dededge/PICTUREFrantisekChocholaHAMBURGvsSERIESIDENTICALVALUEAdelheidFussGELTOW/release21JUN2021. DistinctLutherSITES100EUR2017APPROX160000NOTEXACTORCAP/equalfiveMintUNC/999.9permille28MM15.55G/release2OCT2017/BastianPrillwitzBERLIN/SIXUNESCOsitesEislebenFOREGROUNDLutherhouseCENTREwalkwaysinviteexploration/ree dededge. Bothvalueexactcountryinscriptionnativegloss/twelveEuropeanSTARS/year/mintmarks. Noactualcoinimages/privateartwork copiedorlicensed.\n\nOwnhistoricalRobertKOCH150BIRTHDAY10DEUTSCHEMARK(notEUR)notice.7.45MILLIONstated/HAMBURGMINT. Source1993yearinscriptionvs9FEB1994RELEASEexplicitNOTmodernised.625SILVER375COPPERPERTHOUSAND32.5MM15.5G. BOTHFACESRAISEDprotectedSMOOTHrimvsSMOOTHEDGEINCUSE. Portraitdecisiveworklifephase/ROBERTKOCH1843-1910originalsymbolsWITHnativeNAMEgloss. ValueEAGLE1993HamburgJ/countryAND10DEUTSCHEMARKsplitoriginalleaf16/17ordered;nativeTENspelledinwordstoavoidduplicatedsourceArabic10.1993ANDJpartofperipherallegend. ExactMITBEGRUENDERDERBAKTERIOLOGIEmeansCOFOUNDERnotsolefounder;doubleoakleafTWOacorns. HubertKlinkelWUERZBURG. Noactualcoinimages/privateartworkcopiedorlicensed."
+  },
+  "sourceOmissionCount": 1,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {},
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "6": "structural-whitespace",
+    "7": "source-identifier",
+    "10": "structural-whitespace",
+    "11": "source-identifier",
+    "14": "structural-whitespace",
+    "15": "source-identifier",
+    "18": "structural-whitespace",
+    "19": "source-identifier",
+    "24": "structural-whitespace",
+    "25": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 11,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "Omission de l’original",
+    "types": {
+      "fussnoten": "Notes éditoriales",
+      "kommentar": "Notes éditoriales",
+      "preformatted table": "Tableau ASCII ou formulaire encadré à plusieurs cellules"
+    },
+    "body": "La partie originale indiquée ici est omise dans son intégralité, y compris son texte. Le texte original adjacent hors de cette partie est conservé. Cet avis ne fait pas partie du texte législatif.",
+    "officialSourceLabel": "Original officiel"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-02/fr/de-gii-dtfrjwstbefrv-20260506175646-974fd0891203.html",
+  "html": "fr/de-gii-dtfrjwstbefrv-20260506175646-974fd0891203.html",
+  "sourceBoundNewShardNonlexicalLeaves": {},
+  "sourceBoundNewShardScopeChecks": {
+    "editionDateFields": 3,
+    "actualTranslatedLexicalLeafOccurrences": 7,
+    "sourceLeafNumericReferenceMultisets": 25,
+    "sourceBoundDetailedAuthorityDateQuantityAndReferenceChecks": 1,
+    "exactStructuralClassificationCodeOccurrences": 0,
+    "preservedOfficialDesignationLiteralOccurrencesNotNewWording": 0,
+    "sourceBoundOriginalDesignationSubstringWithActualNativeGlossChecks": 0,
+    "preservedGeographicalNameOccurrencesNotNewWording": 0,
+    "sourceBoundLegalMeaningChecks": 1,
+    "preservedTerritorialProperNamesNotNewlyTranslated": 0,
+    "sourceBoundNonlexicalPreservationOccurrences": 0
+  },
+  "actualTranslatedLexicalLeafCount": 7,
+  "htmlSha256": "466e299bab0fa06315a1b25e4e7d5f72e379711ff5a37c7716bb20ba2b8d9e98"
+}

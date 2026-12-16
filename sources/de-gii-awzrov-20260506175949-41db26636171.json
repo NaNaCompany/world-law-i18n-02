@@ -1,0 +1,438 @@
+{
+  "document": {
+    "id": "de-gii-awzrov-20260506175949-41db26636171",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Verordnung über die Raumordnung in der deutschen ausschließlichen Wirtschaftszone in der Nordsee und in der Ostsee",
+    "inventoryTitle": "Verordnung über die Raumordnung in der deutschen ausschließlichen Wirtschaftszone in der Nordsee und in der Ostsee",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR388600021",
+    "sourceSlug": "awzrov",
+    "revisionIdentifier": "BJNR388600021_20260506175949_41db26636171",
+    "sourcePage": "https://www.gesetze-im-internet.de/awzrov/",
+    "sourceData": "https://www.gesetze-im-internet.de/awzrov/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "41db266361710799730450d3039d1dc5bd295c1b742e76b5690bf3fd617e0228",
+    "archiveSha256": "f6eb04450cc9c9f911ebfb0afc77c76483f50faa0e60b1fe0c2abd0bc0683ee3",
+    "retrievedAt": "2026-12-13T12:20:37.913885+00:00",
+    "scopeAsOf": "2026-12-13T12:20:37.913885+00:00",
+    "originalExecutionDate": "2021-08-19",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175949",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175949; retrieved 2026-12-13T12:20:37.913885+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "41db266361710799730450d3039d1dc5bd295c1b742e76b5690bf3fd617e0228",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-version-note",
+        "position": "/dokumente/children/0/children/0/children/5",
+        "scope": "Entire official standangabe subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: standangabe omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/awzrov/",
+        "sourceNode": 10,
+        "subtreeSha256": "a8de22ac33c1922a1273f59140a71adfd410d0ee2f774a2cb7c930fedd2ef8e3"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/awzrov/",
+        "sourceNode": 14,
+        "subtreeSha256": "0b45b02e9180076c8ca49361b6e66cde40018db592ba4e05be32e97dbca5ce15"
+      },
+      {
+        "type": "note-reference",
+        "position": "/dokumente/children/4/children/1/children/0/children/0/children/0/children/1",
+        "scope": "Entire official FnR subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: FnR omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/awzrov/",
+        "sourceNode": 38,
+        "subtreeSha256": "eec72d06292efbb9d5532ae897ce9e40d8c133851384c0a2e9f751e72c4af3c3"
+      },
+      {
+        "type": "note-reference",
+        "position": "/dokumente/children/4/children/1/children/0/children/0/children/0/children/3",
+        "scope": "Entire official FnR subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: FnR omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/awzrov/",
+        "sourceNode": 40,
+        "subtreeSha256": "bb0d5a22fa8f7baeaee9f9babfac19fe662dd0a1b0a686ae1636b1cd28e2e7ef"
+      },
+      {
+        "type": "note-reference",
+        "position": "/dokumente/children/4/children/1/children/0/children/0/children/0/children/5",
+        "scope": "Entire official FnR subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: FnR omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/awzrov/",
+        "sourceNode": 42,
+        "subtreeSha256": "b12ef2000b4c92cd0ff10e8e867bc0c2a2b7e046a7842c2738eb6de003665c3b"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/4/children/1/children/0/children/1",
+        "scope": "Entire official Footnotes subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: Footnotes omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/awzrov/",
+        "sourceNode": 43,
+        "subtreeSha256": "706fbd1fb360ba45ea10aeff295832055b99a6d7be1901bb5417a14d89570ed3"
+      }
+    ],
+    "textSha256": "e21abb25377c91c7b9abc4694630eb8fbd0399331817ddcb7aa2fca1b8274bc1",
+    "characters": 1663,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "b69199170607a658147a3762b237669ce3a1b47023f49e1a1a03fe232a96a7a3",
+      "sourceLeafSequenceSha256": "67913d36501ee8cd267b4212357b71efb84c5e195f478f8555176c5cd080d59f",
+      "retainedLeafSequenceSha256": "4b8aba1b6642c61a3002e26b161c98c643a793faff4109205d04392a61ae2e95",
+      "sourceTreeSha256": "9107ae18fea481342c26f8efc8e5084eb1ff2dd8c3ab49e42502306b225cee45",
+      "textSha256": "e21abb25377c91c7b9abc4694630eb8fbd0399331817ddcb7aa2fca1b8274bc1",
+      "characters": 1663,
+      "sourceLeafCount": 38,
+      "retainedLeafCount": 23,
+      "sourceNodeCount": 66,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 4,
+        "metadaten": 4,
+        "jurabk": 4,
+        "amtabk": 1,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "standangabe": 1,
+        "standtyp": 1,
+        "standkommentar": 1,
+        "textdaten": 4,
+        "fussnoten": 1,
+        "Content": 4,
+        "P": 4,
+        "BR": 5,
+        "pre": 1,
+        "enbez": 3,
+        "text": 3,
+        "titel": 2,
+        "FnR": 3,
+        "SUP": 2,
+        "Footnotes": 1,
+        "Footnote": 3,
+        "NB": 1,
+        "DL": 1,
+        "DT": 2,
+        "DD": 2,
+        "LA": 2
+      }
+    },
+    "localPath": "world-laws/de-gii-awzrov-20260506175949-41db26636171.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-awzrov-20260506175949-41db26636171.html",
+    "editionIntent": "new-law",
+    "norms": 4,
+    "projection": {
+      "retainedLeaves": 23,
+      "retainedNodes": 39,
+      "outermostOmissions": 6,
+      "sourceLeaves": 38,
+      "sourceNodes": 66
+    },
+    "sourceLawTypeReview": {
+      "method": "Reviewed statutory/ordinance/official-notice title and official XML body; not an API legal-type enumeration",
+      "title": "Verordnung über die Raumordnung in der deutschen ausschließlichen Wirtschaftszone in der Nordsee und in der Ostsee",
+      "sourceSha256": "41db266361710799730450d3039d1dc5bd295c1b742e76b5690bf3fd617e0228"
+    },
+    "retainedStatutoryBodyCharacters": 1336,
+    "officialSourceExcerpt": false,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 1145,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-awzrov-20260506175949-41db26636171.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 5,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b",
+  "sourceHtmlSha256": "bc23efd9abdf1e729aa9d1f54e6996a47cda637e1be2542bea16eec660ad3597",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung über die Raumordnung in der deutschen ausschließlichen Wirtschaftszone in der Nordsee und in der Ostsee</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175949; retrieved 2026-12-13T12:20:37.913885+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/awzrov/\">Official source</a></dd><dt>Edition</dt><dd>BJNR388600021_20260506175949_41db26636171</dd><dt>XML build date</dt><dd>20260506175949</dd><dt>Retrieved</dt><dd>2026-12-13T12:20:37.913885+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2021-08-19</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>41db266361710799730450d3039d1dc5bd295c1b742e76b5690bf3fd617e0228</dd><dt>Retained text SHA-256</dt><dd>e21abb25377c91c7b9abc4694630eb8fbd0399331817ddcb7aa2fca1b8274bc1</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">AWZROV</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">AWZROV</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2021-08-19</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2021, 3886</span></div></div><div data-dn=\"langue:9\" data-da=\"{}\"><span data-dl=\"5\">Verordnung über die Raumordnung in der deutschen ausschließlichen Wirtschaftszone in der Nordsee und in der Ostsee</span></div><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/5</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/awzrov/\">Official source</a></aside></div><div data-dn=\"textdaten:13\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"14\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/awzrov/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:21\" data-da=\"{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021BJNE000100000&quot;}</small><div data-dn=\"metadaten:22\" data-da=\"{}\"><div data-dn=\"jurabk:23\" data-da=\"{}\"><span data-dl=\"11\">AWZROV</span></div><div data-dn=\"enbez:24\" data-da=\"{}\"><span data-dl=\"12\">Eingangsformel</span></div></div><div data-dn=\"textdaten:25\" data-da=\"{}\"><div data-dn=\"text:26\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:27\" data-da=\"{}\"><div data-dn=\"P:28\" data-da=\"{}\"><span data-dl=\"13\">Auf Grund des § 17 Absatz 1 Satz 1 des Raumordnungsgesetzes vom 22. Dezember 2008 (BGBl. I S. 2986), der zuletzt durch Artikel 159 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, verordnet das Bundesministerium des Innern, für Bau und Heimat im Einvernehmen mit dem Bundesministerium der Finanzen, dem Bundesministerium für Ernährung und Landwirtschaft, dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit, dem Bundesministerium für Wirtschaft und Energie, dem Bundesministerium für Verkehr und digitale Infrastruktur, dem Auswärtigen Amt, dem Bundesministerium für Bildung und Forschung und dem Bundesministerium der Verteidigung:</span></div></div></div></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:29\" data-da=\"{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021BJNE000200000&quot;}</small><div data-dn=\"metadaten:30\" data-da=\"{}\"><div data-dn=\"jurabk:31\" data-da=\"{}\"><span data-dl=\"15\">AWZROV</span></div><div data-dn=\"enbez:32\" data-da=\"{}\"><span data-dl=\"16\">§ 1</span></div><div data-dn=\"titel:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"17\">Raumordnungsplanung in der deutschen ausschließlichen Wirtschaftszone in der Nordsee und in der Ostsee</span></div></div><div data-dn=\"textdaten:34\" data-da=\"{}\"><div data-dn=\"text:35\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:36\" data-da=\"{}\"><div data-dn=\"P:37\" data-da=\"{}\"><span data-dl=\"18\">In der deutschen ausschließlichen Wirtschaftszone in der Nordsee und in der Ostsee werden Ziele und Grundsätze der Raumordnung gemäß der Anlage zu dieser Verordnung als Raumordnungsplan festgelegt.</span><aside class=\"de-omission\" data-omitted-node=\"38\"><strong>Portal omission — FnR</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/0/children/0/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/awzrov/\">Official source</a></aside><sup data-dn=\"SUP:39\" data-da=\"{}\"><span data-dl=\"19\">,</span></sup><aside class=\"de-omission\" data-omitted-node=\"40\"><strong>Portal omission — FnR</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/0/children/0/children/3</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/awzrov/\">Official source</a></aside><sup data-dn=\"SUP:41\" data-da=\"{}\"><span data-dl=\"20\">,</span></sup><aside class=\"de-omission\" data-omitted-node=\"42\"><strong>Portal omission — FnR</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/0/children/0/children/5</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/awzrov/\">Official source</a></aside></div></div><aside class=\"de-omission\" data-omitted-node=\"43\"><strong>Portal omission — Footnotes</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/awzrov/\">Official source</a></aside></div></div></div><span data-dl=\"32\">&#10;</span><div data-dn=\"norm:57\" data-da=\"{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021BJNE000300000&quot;}</small><div data-dn=\"metadaten:58\" data-da=\"{}\"><div data-dn=\"jurabk:59\" data-da=\"{}\"><span data-dl=\"33\">AWZROV</span></div><div data-dn=\"enbez:60\" data-da=\"{}\"><span data-dl=\"34\">§ 2</span></div><div data-dn=\"titel:61\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"35\">Inkrafttreten, Außerkrafttreten</span></div></div><div data-dn=\"textdaten:62\" data-da=\"{}\"><div data-dn=\"text:63\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:64\" data-da=\"{}\"><div data-dn=\"P:65\" data-da=\"{}\"><span data-dl=\"36\">Diese Verordnung tritt am 1. September 2021 in Kraft. Gleichzeitig treten die Verordnung über die Raumordnung in der deutschen ausschließlichen Wirtschaftszone in der Nordsee vom 21. September 2009 (BGBl. I S. 3107), die durch Artikel 5 der Verordnung vom 2. Juni 2016 (BGBl. I S. 1257) geändert worden ist, und die Verordnung über die Raumordnung in der deutschen ausschließlichen Wirtschaftszone in der Ostsee vom 10. Dezember 2009 (BGBl. I S. 3861) außer Kraft.</span></div></div></div></div></div><span data-dl=\"37\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">AWZROV</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">AWZROV</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2021-08-19</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2021, 3886</span></div></div><div data-dn=\"langue:9\" data-da=\"{}\"><span data-dl=\"5\">Verordnung über die Raumordnung in der deutschen ausschließlichen Wirtschaftszone in der Nordsee und in der Ostsee</span></div><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/5</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/awzrov/\">Official source</a></aside></div><div data-dn=\"textdaten:13\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"14\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/awzrov/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:21\" data-da=\"{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021BJNE000100000&quot;}</small><div data-dn=\"metadaten:22\" data-da=\"{}\"><div data-dn=\"jurabk:23\" data-da=\"{}\"><span data-dl=\"11\">AWZROV</span></div><div data-dn=\"enbez:24\" data-da=\"{}\"><span data-dl=\"12\">Eingangsformel</span></div></div><div data-dn=\"textdaten:25\" data-da=\"{}\"><div data-dn=\"text:26\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:27\" data-da=\"{}\"><div data-dn=\"P:28\" data-da=\"{}\"><span data-dl=\"13\">Auf Grund des § 17 Absatz 1 Satz 1 des Raumordnungsgesetzes vom 22. Dezember 2008 (BGBl. I S. 2986), der zuletzt durch Artikel 159 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, verordnet das Bundesministerium des Innern, für Bau und Heimat im Einvernehmen mit dem Bundesministerium der Finanzen, dem Bundesministerium für Ernährung und Landwirtschaft, dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit, dem Bundesministerium für Wirtschaft und Energie, dem Bundesministerium für Verkehr und digitale Infrastruktur, dem Auswärtigen Amt, dem Bundesministerium für Bildung und Forschung und dem Bundesministerium der Verteidigung:</span></div></div></div></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:29\" data-da=\"{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021BJNE000200000&quot;}</small><div data-dn=\"metadaten:30\" data-da=\"{}\"><div data-dn=\"jurabk:31\" data-da=\"{}\"><span data-dl=\"15\">AWZROV</span></div><div data-dn=\"enbez:32\" data-da=\"{}\"><span data-dl=\"16\">§ 1</span></div><div data-dn=\"titel:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"17\">Raumordnungsplanung in der deutschen ausschließlichen Wirtschaftszone in der Nordsee und in der Ostsee</span></div></div><div data-dn=\"textdaten:34\" data-da=\"{}\"><div data-dn=\"text:35\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:36\" data-da=\"{}\"><div data-dn=\"P:37\" data-da=\"{}\"><span data-dl=\"18\">In der deutschen ausschließlichen Wirtschaftszone in der Nordsee und in der Ostsee werden Ziele und Grundsätze der Raumordnung gemäß der Anlage zu dieser Verordnung als Raumordnungsplan festgelegt.</span><aside class=\"de-omission\" data-omitted-node=\"38\"><strong>Portal omission — FnR</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/0/children/0/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/awzrov/\">Official source</a></aside><sup data-dn=\"SUP:39\" data-da=\"{}\"><span data-dl=\"19\">,</span></sup><aside class=\"de-omission\" data-omitted-node=\"40\"><strong>Portal omission — FnR</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/0/children/0/children/3</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/awzrov/\">Official source</a></aside><sup data-dn=\"SUP:41\" data-da=\"{}\"><span data-dl=\"20\">,</span></sup><aside class=\"de-omission\" data-omitted-node=\"42\"><strong>Portal omission — FnR</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/0/children/0/children/5</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/awzrov/\">Official source</a></aside></div></div><aside class=\"de-omission\" data-omitted-node=\"43\"><strong>Portal omission — Footnotes</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/awzrov/\">Official source</a></aside></div></div></div><span data-dl=\"32\">&#10;</span><div data-dn=\"norm:57\" data-da=\"{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021BJNE000300000&quot;}</small><div data-dn=\"metadaten:58\" data-da=\"{}\"><div data-dn=\"jurabk:59\" data-da=\"{}\"><span data-dl=\"33\">AWZROV</span></div><div data-dn=\"enbez:60\" data-da=\"{}\"><span data-dl=\"34\">§ 2</span></div><div data-dn=\"titel:61\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"35\">Inkrafttreten, Außerkrafttreten</span></div></div><div data-dn=\"textdaten:62\" data-da=\"{}\"><div data-dn=\"text:63\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:64\" data-da=\"{}\"><div data-dn=\"P:65\" data-da=\"{}\"><span data-dl=\"36\">Diese Verordnung tritt am 1. September 2021 in Kraft. Gleichzeitig treten die Verordnung über die Raumordnung in der deutschen ausschließlichen Wirtschaftszone in der Nordsee vom 21. September 2009 (BGBl. I S. 3107), die durch Artikel 5 der Verordnung vom 2. Juni 2016 (BGBl. I S. 1257) geändert worden ist, und die Verordnung über die Raumordnung in der deutschen ausschließlichen Wirtschaftszone in der Ostsee vom 10. Dezember 2009 (BGBl. I S. 3861) außer Kraft.</span></div></div></div></div></div><span data-dl=\"37\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">AWZROV</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">AWZROV</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2021-08-19</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2021, 3886</span></div></div><div data-dn=\"langue:9\" data-da=\"{}\"><span data-dl=\"5\">Verordnung über die Raumordnung in der deutschen ausschließlichen Wirtschaftszone in der Nordsee und in der Ostsee</span></div><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/5</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/awzrov/\">Official source</a></aside></div><div data-dn=\"textdaten:13\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"14\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/awzrov/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:21\" data-da=\"{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021BJNE000100000&quot;}</small><div data-dn=\"metadaten:22\" data-da=\"{}\"><div data-dn=\"jurabk:23\" data-da=\"{}\"><span data-dl=\"11\">AWZROV</span></div><div data-dn=\"enbez:24\" data-da=\"{}\"><span data-dl=\"12\">Eingangsformel</span></div></div><div data-dn=\"textdaten:25\" data-da=\"{}\"><div data-dn=\"text:26\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:27\" data-da=\"{}\"><div data-dn=\"P:28\" data-da=\"{}\"><span data-dl=\"13\">Auf Grund des § 17 Absatz 1 Satz 1 des Raumordnungsgesetzes vom 22. Dezember 2008 (BGBl. I S. 2986), der zuletzt durch Artikel 159 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, verordnet das Bundesministerium des Innern, für Bau und Heimat im Einvernehmen mit dem Bundesministerium der Finanzen, dem Bundesministerium für Ernährung und Landwirtschaft, dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit, dem Bundesministerium für Wirtschaft und Energie, dem Bundesministerium für Verkehr und digitale Infrastruktur, dem Auswärtigen Amt, dem Bundesministerium für Bildung und Forschung und dem Bundesministerium der Verteidigung:</span></div></div></div></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:29\" data-da=\"{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021BJNE000200000&quot;}</small><div data-dn=\"metadaten:30\" data-da=\"{}\"><div data-dn=\"jurabk:31\" data-da=\"{}\"><span data-dl=\"15\">AWZROV</span></div><div data-dn=\"enbez:32\" data-da=\"{}\"><span data-dl=\"16\">§ 1</span></div><div data-dn=\"titel:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"17\">Raumordnungsplanung in der deutschen ausschließlichen Wirtschaftszone in der Nordsee und in der Ostsee</span></div></div><div data-dn=\"textdaten:34\" data-da=\"{}\"><div data-dn=\"text:35\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:36\" data-da=\"{}\"><div data-dn=\"P:37\" data-da=\"{}\"><span data-dl=\"18\">In der deutschen ausschließlichen Wirtschaftszone in der Nordsee und in der Ostsee werden Ziele und Grundsätze der Raumordnung gemäß der Anlage zu dieser Verordnung als Raumordnungsplan festgelegt.</span><aside class=\"de-omission\" data-omitted-node=\"38\"><strong>Portal omission — FnR</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/0/children/0/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/awzrov/\">Official source</a></aside><sup data-dn=\"SUP:39\" data-da=\"{}\"><span data-dl=\"19\">,</span></sup><aside class=\"de-omission\" data-omitted-node=\"40\"><strong>Portal omission — FnR</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/0/children/0/children/3</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/awzrov/\">Official source</a></aside><sup data-dn=\"SUP:41\" data-da=\"{}\"><span data-dl=\"20\">,</span></sup><aside class=\"de-omission\" data-omitted-node=\"42\"><strong>Portal omission — FnR</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/0/children/0/children/5</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/awzrov/\">Official source</a></aside></div></div><aside class=\"de-omission\" data-omitted-node=\"43\"><strong>Portal omission — Footnotes</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/awzrov/\">Official source</a></aside></div></div></div><span data-dl=\"32\">&#10;</span><div data-dn=\"norm:57\" data-da=\"{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175949&quot;,&quot;doknr&quot;:&quot;BJNR388600021BJNE000300000&quot;}</small><div data-dn=\"metadaten:58\" data-da=\"{}\"><div data-dn=\"jurabk:59\" data-da=\"{}\"><span data-dl=\"33\">AWZROV</span></div><div data-dn=\"enbez:60\" data-da=\"{}\"><span data-dl=\"34\">§ 2</span></div><div data-dn=\"titel:61\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"35\">Inkrafttreten, Außerkrafttreten</span></div></div><div data-dn=\"textdaten:62\" data-da=\"{}\"><div data-dn=\"text:63\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:64\" data-da=\"{}\"><div data-dn=\"P:65\" data-da=\"{}\"><span data-dl=\"36\">Diese Verordnung tritt am 1. September 2021 in Kraft. Gleichzeitig treten die Verordnung über die Raumordnung in der deutschen ausschließlichen Wirtschaftszone in der Nordsee vom 21. September 2009 (BGBl. I S. 3107), die durch Artikel 5 der Verordnung vom 2. Juni 2016 (BGBl. I S. 1257) geändert worden ist, und die Verordnung über die Raumordnung in der deutschen ausschließlichen Wirtschaftszone in der Ostsee vom 10. Dezember 2009 (BGBl. I S. 3861) außer Kraft.</span></div></div></div></div></div><span data-dl=\"37\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "AWZROV",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "AWZROV",
+      "sourceParentNode": "amtabk:4",
+      "sourceParentTag": "amtabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "2021-08-19",
+      "sourceParentNode": "ausfertigung-datum:5",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:7",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "2021, 3886",
+      "sourceParentNode": "zitstelle:8",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 5,
+      "text": "Verordnung über die Raumordnung in der deutschen ausschließlichen Wirtschaftszone in der Nordsee und in der Ostsee",
+      "sourceParentNode": "langue:9",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 11,
+      "text": "AWZROV",
+      "sourceParentNode": "jurabk:23",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 12,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:24",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "Auf Grund des § 17 Absatz 1 Satz 1 des Raumordnungsgesetzes vom 22. Dezember 2008 (BGBl. I S. 2986), der zuletzt durch Artikel 159 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, verordnet das Bundesministerium des Innern, für Bau und Heimat im Einvernehmen mit dem Bundesministerium der Finanzen, dem Bundesministerium für Ernährung und Landwirtschaft, dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit, dem Bundesministerium für Wirtschaft und Energie, dem Bundesministerium für Verkehr und digitale Infrastruktur, dem Auswärtigen Amt, dem Bundesministerium für Bildung und Forschung und dem Bundesministerium der Verteidigung:",
+      "sourceParentNode": "P:28",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 15,
+      "text": "AWZROV",
+      "sourceParentNode": "jurabk:31",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 16,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:32",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "Raumordnungsplanung in der deutschen ausschließlichen Wirtschaftszone in der Nordsee und in der Ostsee",
+      "sourceParentNode": "titel:33",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "In der deutschen ausschließlichen Wirtschaftszone in der Nordsee und in der Ostsee werden Ziele und Grundsätze der Raumordnung gemäß der Anlage zu dieser Verordnung als Raumordnungsplan festgelegt.",
+      "sourceParentNode": "P:37",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": ",",
+      "sourceParentNode": "SUP:39",
+      "sourceParentTag": "SUP",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": ",",
+      "sourceParentNode": "SUP:41",
+      "sourceParentTag": "SUP",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 32,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 33,
+      "text": "AWZROV",
+      "sourceParentNode": "jurabk:59",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 34,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:60",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 35,
+      "text": "Inkrafttreten, Außerkrafttreten",
+      "sourceParentNode": "titel:61",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 36,
+      "text": "Diese Verordnung tritt am 1. September 2021 in Kraft. Gleichzeitig treten die Verordnung über die Raumordnung in der deutschen ausschließlichen Wirtschaftszone in der Nordsee vom 21. September 2009 (BGBl. I S. 3107), die durch Artikel 5 der Verordnung vom 2. Juni 2016 (BGBl. I S. 1257) geändert worden ist, und die Verordnung über die Raumordnung in der deutschen ausschließlichen Wirtschaftszone in der Ostsee vom 10. Dezember 2009 (BGBl. I S. 3861) außer Kraft.",
+      "sourceParentNode": "P:65",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 37,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "41db266361710799730450d3039d1dc5bd295c1b742e76b5690bf3fd617e0228",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-awzrov-20260506175949-41db26636171.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "b69199170607a658147a3762b237669ce3a1b47023f49e1a1a03fe232a96a7a3",
+    "rawSourceXmlSha256": "41db266361710799730450d3039d1dc5bd295c1b742e76b5690bf3fd617e0228",
+    "sourceTreeSha256": "9107ae18fea481342c26f8efc8e5084eb1ff2dd8c3ab49e42502306b225cee45",
+    "retainedLeafSequenceSha256": "4b8aba1b6642c61a3002e26b161c98c643a793faff4109205d04392a61ae2e95",
+    "retainedTextSha256": "e21abb25377c91c7b9abc4694630eb8fbd0399331817ddcb7aa2fca1b8274bc1",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch175-private-de-gii-awzrov-20260506175949-41db26636171/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 11
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-awzrov-20260506175949-41db26636171.html",
+    "httpStatus": 200,
+    "entitySha256": "b5e516944b823a2e431ba18acf86945b6efb08fd06d217541b2e0bf63993c728",
+    "originEquivalentSha256": "bc23efd9abdf1e729aa9d1f54e6996a47cda637e1be2542bea16eec660ad3597",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T11:30:34.364712+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

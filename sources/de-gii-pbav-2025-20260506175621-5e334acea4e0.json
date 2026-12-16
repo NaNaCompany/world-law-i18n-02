@@ -1,0 +1,465 @@
+{
+  "document": {
+    "id": "de-gii-pbav-2025-20260506175621-5e334acea4e0",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-02",
+    "documentLanguage": "de",
+    "title": "Verordnung zur Anpassung des Beitragssatzes in der sozialen Pflegeversicherung 2025",
+    "inventoryTitle": "Verordnung zur Anpassung des Beitragssatzes in der sozialen Pflegeversicherung 2025",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR1BE0A0024",
+    "sourceSlug": "pbav_2025",
+    "revisionIdentifier": "BJNR1BE0A0024_20260506175621_5e334acea4e0",
+    "sourcePage": "https://www.gesetze-im-internet.de/pbav_2025/",
+    "sourceData": "https://www.gesetze-im-internet.de/pbav_2025/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "5e334acea4e079ac2d2172b97c5e7ad48ad29fe8292ac36dc6e1bcee9828d890",
+    "archiveSha256": "c8b18ebbe9882f996939dd8e9d6ab1ce7676c047d658d0c3ca3d6a7a742c9894",
+    "retrievedAt": "2026-12-13T18:23:22.175259+00:00",
+    "scopeAsOf": "2026-12-13T18:23:22.175259+00:00",
+    "originalExecutionDate": "2024-12-20",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175621",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175621; retrieved 2026-12-13T18:23:22.175259+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "5e334acea4e079ac2d2172b97c5e7ad48ad29fe8292ac36dc6e1bcee9828d890",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Exact officially promulgated law, ordinance, governmental decree/decision or notice wording and factual identifiers only under UrhG section5(1). Editorial/version annotations, all structured figures/tables/formulas, reviewed pre layouts, external files and referenced private standards excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T18:24:54.921870+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T18:24:55.764004+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/pbav_2025/",
+        "sourceNode": 12,
+        "subtreeSha256": "b43a2ea6fced62105beaaf4f40e24657e44b8956c89754b5b9606550da6e8709"
+      }
+    ],
+    "textSha256": "740ee84857af8e884ba195548f2e417f1cd166ec206aac7dcf680d1c49960c06",
+    "characters": 1656,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "3b9c197de4b751138ebe9991cb4397d3ca4375f22f33b23f52e7d1574953cf37",
+      "sourceLeafSequenceSha256": "ad17b01c97da5dc5e37b80d87d6b44f30f831a6d3138d8b5c84186cc763d3b54",
+      "retainedLeafSequenceSha256": "cf503b44d639e4da862aa055f830526fff2aa9120a7759e18118714320e503fd",
+      "sourceTreeSha256": "626ee132f73a890ee4a6863bba520d2ae16c566f87c4445f9296398f4518db38",
+      "textSha256": "740ee84857af8e884ba195548f2e417f1cd166ec206aac7dcf680d1c49960c06",
+      "characters": 1656,
+      "sourceLeafCount": 29,
+      "retainedLeafCount": 27,
+      "sourceNodeCount": 54,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "amtabk": 1,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "kurzue": 1,
+        "langue": 1,
+        "textdaten": 5,
+        "fussnoten": 1,
+        "Content": 5,
+        "P": 6,
+        "BR": 3,
+        "pre": 1,
+        "enbez": 4,
+        "text": 4,
+        "titel": 2
+      }
+    },
+    "localPath": "world-laws/de-gii-pbav-2025-20260506175621-5e334acea4e0.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-pbav-2025-20260506175621-5e334acea4e0.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 27,
+      "retainedNodes": 47,
+      "outermostOmissions": 1,
+      "sourceLeaves": 29,
+      "sourceNodes": 54
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "pbav_2025",
+      "title": "Verordnung zur Anpassung des Beitragssatzes in der sozialen Pflegeversicherung 2025",
+      "sourceSha256": "5e334acea4e079ac2d2172b97c5e7ad48ad29fe8292ac36dc6e1bcee9828d890",
+      "kind": "ordinance",
+      "method": "Own actual official form/promulgation and source-bound operative issuing/adoption/application evidence, with absent unknown forms restricted to factual bibliographic headings.",
+      "evidence": [
+        {
+          "sourceSlug": "pbav_2025",
+          "sourceSha256": "5e334acea4e079ac2d2172b97c5e7ad48ad29fe8292ac36dc6e1bcee9828d890",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Verordnung zur Anpassung des Beitragssatzes in der sozialen Pflegeversicherung 2025",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl. I",
+              "citation": "2024, Nr. 446"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual official promulgation, with actual supplied body independently projected and absent bodies separately labelled. No inference from merely cited instrument."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl. I",
+          "citation": "2024, Nr. 446"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Exact officially promulgated law, ordinance, governmental decree/decision or notice wording and factual identifiers only under UrhG section5(1). Editorial/version annotations, all structured figures/tables/formulas, reviewed pre layouts, external files and referenced private standards excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1346,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 1143,
+    "retainedStatutoryBodySha256": "ab3a20759affe460b5fe19865d52064ea948d4dcd314b07d99b2c8d22e8dcf30",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-pbav-2025-20260506175621-5e334acea4e0.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 6,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "4c0c8cc241ab31d12386f0fd852c2f922571cd06",
+  "sourceHtmlSha256": "533cd8214dff8521528de7e3bf040d31c9a9b047d3fc031cd362df596450cc2e",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung zur Anpassung des Beitragssatzes in der sozialen Pflegeversicherung 2025</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175621; retrieved 2026-12-13T18:23:22.175259+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/pbav_2025/\">Official source</a></dd><dt>Edition</dt><dd>BJNR1BE0A0024_20260506175621_5e334acea4e0</dd><dt>XML build date</dt><dd>20260506175621</dd><dt>Retrieved</dt><dd>2026-12-13T18:23:22.175259+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2024-12-20</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>5e334acea4e079ac2d2172b97c5e7ad48ad29fe8292ac36dc6e1bcee9828d890</dd><dt>Retained text SHA-256</dt><dd>740ee84857af8e884ba195548f2e417f1cd166ec206aac7dcf680d1c49960c06</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">PBAV 2025</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">PBAV 2025</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2024-12-20</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl. I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2024, Nr. 446</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Pflege-Beitragssatz-Anpassungsverordnung 2025</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung zur Anpassung des Beitragssatzes in der sozialen Pflegeversicherung 2025</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"12\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/pbav_2025/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:19\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024BJNE000100000&quot;}</small><div data-dn=\"metadaten:20\" data-da=\"{}\"><div data-dn=\"jurabk:21\" data-da=\"{}\"><span data-dl=\"10\">PBAV 2025</span></div><div data-dn=\"enbez:22\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:23\" data-da=\"{}\"><div data-dn=\"text:24\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:25\" data-da=\"{}\"><div data-dn=\"P:26\" data-da=\"{}\"><span data-dl=\"12\">Auf Grund des § 55 Absatz 1 Satz 2 in Verbindung mit Absatz 1a des Elften Buches Sozialgesetzbuch – Soziale Pflegeversicherung –, der durch Artikel 1 Nummer 20 des Gesetzes vom 19. Juni 2023 (BGBl. 2023 I Nr. 155) eingefügt worden ist, verordnet die Bundesregierung unter Wahrung der Rechte des Bundestags gemäß § 55 Absatz 1a Satz 2 und 3 des Elften Buches Sozialgesetzbuch:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:27\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024BJNE000200000&quot;}</small><div data-dn=\"metadaten:28\" data-da=\"{}\"><div data-dn=\"jurabk:29\" data-da=\"{}\"><span data-dl=\"14\">PBAV 2025</span></div><div data-dn=\"enbez:30\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div><div data-dn=\"titel:31\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"16\">Beitragssatz für die soziale Pflegeversicherung</span></div></div><div data-dn=\"textdaten:32\" data-da=\"{}\"><div data-dn=\"text:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:34\" data-da=\"{}\"><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"17\">(1) Der Beitragssatz nach § 55 Absatz 1 Satz 1 des Elften Buches Sozialgesetzbuch wird zum 1. Januar 2025 auf 3,6 Prozent der beitragspflichtigen Einnahmen der Mitglieder festgesetzt.</span></div><div data-dn=\"P:36\" data-da=\"{}\"><span data-dl=\"18\">(2) Die Anhebung des bundeseinheitlichen Beitragssatzes nach Absatz 1 um 0,2 Prozentpunkte gegenüber dem am 31. Dezember 2024 geltenden Beitragssatz kann auf Renten der gesetzlichen Rentenversicherung und auf Versorgungsbezüge im Sinne des § 229 Absatz 1 Satz 1 Nummer 4 des Fünften Buches Sozialgesetzbuch für die Monate Januar bis Juni 2025 in der Weise abgegolten werden, dass der Beitrag im Monat Juli 2025 einmalig 4,8 Prozent der im Juli 2025 beitragspflichtigen Rente des Rentenbeziehers beziehungsweise der Rentenbezieherin beträgt; für die Beitragsabführung für die nach § 20 Absatz 1 Satz 2 Nummer 2 und 2a des Elften Buches Sozialgesetzbuch versicherungspflichtigen Personen gilt dies entsprechend.</span></div></div></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:37\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024BJNE000300000&quot;}</small><div data-dn=\"metadaten:38\" data-da=\"{}\"><div data-dn=\"jurabk:39\" data-da=\"{}\"><span data-dl=\"20\">PBAV 2025</span></div><div data-dn=\"enbez:40\" data-da=\"{}\"><span data-dl=\"21\">§ 2</span></div><div data-dn=\"titel:41\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"22\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:42\" data-da=\"{}\"><div data-dn=\"text:43\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:44\" data-da=\"{}\"><div data-dn=\"P:45\" data-da=\"{}\"><span data-dl=\"23\">Diese Verordnung tritt am 1. Januar 2025 in Kraft.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:46\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024BJNE000400000&quot;}</small><div data-dn=\"metadaten:47\" data-da=\"{}\"><div data-dn=\"jurabk:48\" data-da=\"{}\"><span data-dl=\"25\">PBAV 2025</span></div><div data-dn=\"enbez:49\" data-da=\"{}\"><span data-dl=\"26\">Schlussformel</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"27\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">PBAV 2025</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">PBAV 2025</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2024-12-20</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl. I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2024, Nr. 446</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Pflege-Beitragssatz-Anpassungsverordnung 2025</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung zur Anpassung des Beitragssatzes in der sozialen Pflegeversicherung 2025</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"12\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/pbav_2025/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:19\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024BJNE000100000&quot;}</small><div data-dn=\"metadaten:20\" data-da=\"{}\"><div data-dn=\"jurabk:21\" data-da=\"{}\"><span data-dl=\"10\">PBAV 2025</span></div><div data-dn=\"enbez:22\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:23\" data-da=\"{}\"><div data-dn=\"text:24\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:25\" data-da=\"{}\"><div data-dn=\"P:26\" data-da=\"{}\"><span data-dl=\"12\">Auf Grund des § 55 Absatz 1 Satz 2 in Verbindung mit Absatz 1a des Elften Buches Sozialgesetzbuch – Soziale Pflegeversicherung –, der durch Artikel 1 Nummer 20 des Gesetzes vom 19. Juni 2023 (BGBl. 2023 I Nr. 155) eingefügt worden ist, verordnet die Bundesregierung unter Wahrung der Rechte des Bundestags gemäß § 55 Absatz 1a Satz 2 und 3 des Elften Buches Sozialgesetzbuch:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:27\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024BJNE000200000&quot;}</small><div data-dn=\"metadaten:28\" data-da=\"{}\"><div data-dn=\"jurabk:29\" data-da=\"{}\"><span data-dl=\"14\">PBAV 2025</span></div><div data-dn=\"enbez:30\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div><div data-dn=\"titel:31\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"16\">Beitragssatz für die soziale Pflegeversicherung</span></div></div><div data-dn=\"textdaten:32\" data-da=\"{}\"><div data-dn=\"text:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:34\" data-da=\"{}\"><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"17\">(1) Der Beitragssatz nach § 55 Absatz 1 Satz 1 des Elften Buches Sozialgesetzbuch wird zum 1. Januar 2025 auf 3,6 Prozent der beitragspflichtigen Einnahmen der Mitglieder festgesetzt.</span></div><div data-dn=\"P:36\" data-da=\"{}\"><span data-dl=\"18\">(2) Die Anhebung des bundeseinheitlichen Beitragssatzes nach Absatz 1 um 0,2 Prozentpunkte gegenüber dem am 31. Dezember 2024 geltenden Beitragssatz kann auf Renten der gesetzlichen Rentenversicherung und auf Versorgungsbezüge im Sinne des § 229 Absatz 1 Satz 1 Nummer 4 des Fünften Buches Sozialgesetzbuch für die Monate Januar bis Juni 2025 in der Weise abgegolten werden, dass der Beitrag im Monat Juli 2025 einmalig 4,8 Prozent der im Juli 2025 beitragspflichtigen Rente des Rentenbeziehers beziehungsweise der Rentenbezieherin beträgt; für die Beitragsabführung für die nach § 20 Absatz 1 Satz 2 Nummer 2 und 2a des Elften Buches Sozialgesetzbuch versicherungspflichtigen Personen gilt dies entsprechend.</span></div></div></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:37\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024BJNE000300000&quot;}</small><div data-dn=\"metadaten:38\" data-da=\"{}\"><div data-dn=\"jurabk:39\" data-da=\"{}\"><span data-dl=\"20\">PBAV 2025</span></div><div data-dn=\"enbez:40\" data-da=\"{}\"><span data-dl=\"21\">§ 2</span></div><div data-dn=\"titel:41\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"22\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:42\" data-da=\"{}\"><div data-dn=\"text:43\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:44\" data-da=\"{}\"><div data-dn=\"P:45\" data-da=\"{}\"><span data-dl=\"23\">Diese Verordnung tritt am 1. Januar 2025 in Kraft.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:46\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024BJNE000400000&quot;}</small><div data-dn=\"metadaten:47\" data-da=\"{}\"><div data-dn=\"jurabk:48\" data-da=\"{}\"><span data-dl=\"25\">PBAV 2025</span></div><div data-dn=\"enbez:49\" data-da=\"{}\"><span data-dl=\"26\">Schlussformel</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"27\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">PBAV 2025</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">PBAV 2025</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2024-12-20</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl. I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2024, Nr. 446</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Pflege-Beitragssatz-Anpassungsverordnung 2025</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Verordnung zur Anpassung des Beitragssatzes in der sozialen Pflegeversicherung 2025</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"12\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/pbav_2025/\">Official source</a></aside></div></div><span data-dl=\"9\">&#10;</span><div data-dn=\"norm:19\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024BJNE000100000&quot;}</small><div data-dn=\"metadaten:20\" data-da=\"{}\"><div data-dn=\"jurabk:21\" data-da=\"{}\"><span data-dl=\"10\">PBAV 2025</span></div><div data-dn=\"enbez:22\" data-da=\"{}\"><span data-dl=\"11\">Eingangsformel</span></div></div><div data-dn=\"textdaten:23\" data-da=\"{}\"><div data-dn=\"text:24\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:25\" data-da=\"{}\"><div data-dn=\"P:26\" data-da=\"{}\"><span data-dl=\"12\">Auf Grund des § 55 Absatz 1 Satz 2 in Verbindung mit Absatz 1a des Elften Buches Sozialgesetzbuch – Soziale Pflegeversicherung –, der durch Artikel 1 Nummer 20 des Gesetzes vom 19. Juni 2023 (BGBl. 2023 I Nr. 155) eingefügt worden ist, verordnet die Bundesregierung unter Wahrung der Rechte des Bundestags gemäß § 55 Absatz 1a Satz 2 und 3 des Elften Buches Sozialgesetzbuch:</span></div></div></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:27\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024BJNE000200000&quot;}</small><div data-dn=\"metadaten:28\" data-da=\"{}\"><div data-dn=\"jurabk:29\" data-da=\"{}\"><span data-dl=\"14\">PBAV 2025</span></div><div data-dn=\"enbez:30\" data-da=\"{}\"><span data-dl=\"15\">§ 1</span></div><div data-dn=\"titel:31\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"16\">Beitragssatz für die soziale Pflegeversicherung</span></div></div><div data-dn=\"textdaten:32\" data-da=\"{}\"><div data-dn=\"text:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:34\" data-da=\"{}\"><div data-dn=\"P:35\" data-da=\"{}\"><span data-dl=\"17\">(1) Der Beitragssatz nach § 55 Absatz 1 Satz 1 des Elften Buches Sozialgesetzbuch wird zum 1. Januar 2025 auf 3,6 Prozent der beitragspflichtigen Einnahmen der Mitglieder festgesetzt.</span></div><div data-dn=\"P:36\" data-da=\"{}\"><span data-dl=\"18\">(2) Die Anhebung des bundeseinheitlichen Beitragssatzes nach Absatz 1 um 0,2 Prozentpunkte gegenüber dem am 31. Dezember 2024 geltenden Beitragssatz kann auf Renten der gesetzlichen Rentenversicherung und auf Versorgungsbezüge im Sinne des § 229 Absatz 1 Satz 1 Nummer 4 des Fünften Buches Sozialgesetzbuch für die Monate Januar bis Juni 2025 in der Weise abgegolten werden, dass der Beitrag im Monat Juli 2025 einmalig 4,8 Prozent der im Juli 2025 beitragspflichtigen Rente des Rentenbeziehers beziehungsweise der Rentenbezieherin beträgt; für die Beitragsabführung für die nach § 20 Absatz 1 Satz 2 Nummer 2 und 2a des Elften Buches Sozialgesetzbuch versicherungspflichtigen Personen gilt dies entsprechend.</span></div></div></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:37\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024BJNE000300000&quot;}</small><div data-dn=\"metadaten:38\" data-da=\"{}\"><div data-dn=\"jurabk:39\" data-da=\"{}\"><span data-dl=\"20\">PBAV 2025</span></div><div data-dn=\"enbez:40\" data-da=\"{}\"><span data-dl=\"21\">§ 2</span></div><div data-dn=\"titel:41\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"22\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:42\" data-da=\"{}\"><div data-dn=\"text:43\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:44\" data-da=\"{}\"><div data-dn=\"P:45\" data-da=\"{}\"><span data-dl=\"23\">Diese Verordnung tritt am 1. Januar 2025 in Kraft.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:46\" data-da=\"{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175621&quot;,&quot;doknr&quot;:&quot;BJNR1BE0A0024BJNE000400000&quot;}</small><div data-dn=\"metadaten:47\" data-da=\"{}\"><div data-dn=\"jurabk:48\" data-da=\"{}\"><span data-dl=\"25\">PBAV 2025</span></div><div data-dn=\"enbez:49\" data-da=\"{}\"><span data-dl=\"26\">Schlussformel</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"27\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"28\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "PBAV 2025",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "PBAV 2025",
+      "sourceParentNode": "amtabk:4",
+      "sourceParentTag": "amtabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "2024-12-20",
+      "sourceParentNode": "ausfertigung-datum:5",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "BGBl. I",
+      "sourceParentNode": "periodikum:7",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "2024, Nr. 446",
+      "sourceParentNode": "zitstelle:8",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 5,
+      "text": "Pflege-Beitragssatz-Anpassungsverordnung 2025",
+      "sourceParentNode": "kurzue:9",
+      "sourceParentTag": "kurzue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "Verordnung zur Anpassung des Beitragssatzes in der sozialen Pflegeversicherung 2025",
+      "sourceParentNode": "langue:10",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 9,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 10,
+      "text": "PBAV 2025",
+      "sourceParentNode": "jurabk:21",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 11,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:22",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "Auf Grund des § 55 Absatz 1 Satz 2 in Verbindung mit Absatz 1a des Elften Buches Sozialgesetzbuch – Soziale Pflegeversicherung –, der durch Artikel 1 Nummer 20 des Gesetzes vom 19. Juni 2023 (BGBl. 2023 I Nr. 155) eingefügt worden ist, verordnet die Bundesregierung unter Wahrung der Rechte des Bundestags gemäß § 55 Absatz 1a Satz 2 und 3 des Elften Buches Sozialgesetzbuch:",
+      "sourceParentNode": "P:26",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 14,
+      "text": "PBAV 2025",
+      "sourceParentNode": "jurabk:29",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 15,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:30",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "Beitragssatz für die soziale Pflegeversicherung",
+      "sourceParentNode": "titel:31",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "(1) Der Beitragssatz nach § 55 Absatz 1 Satz 1 des Elften Buches Sozialgesetzbuch wird zum 1. Januar 2025 auf 3,6 Prozent der beitragspflichtigen Einnahmen der Mitglieder festgesetzt.",
+      "sourceParentNode": "P:35",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "(2) Die Anhebung des bundeseinheitlichen Beitragssatzes nach Absatz 1 um 0,2 Prozentpunkte gegenüber dem am 31. Dezember 2024 geltenden Beitragssatz kann auf Renten der gesetzlichen Rentenversicherung und auf Versorgungsbezüge im Sinne des § 229 Absatz 1 Satz 1 Nummer 4 des Fünften Buches Sozialgesetzbuch für die Monate Januar bis Juni 2025 in der Weise abgegolten werden, dass der Beitrag im Monat Juli 2025 einmalig 4,8 Prozent der im Juli 2025 beitragspflichtigen Rente des Rentenbeziehers beziehungsweise der Rentenbezieherin beträgt; für die Beitragsabführung für die nach § 20 Absatz 1 Satz 2 Nummer 2 und 2a des Elften Buches Sozialgesetzbuch versicherungspflichtigen Personen gilt dies entsprechend.",
+      "sourceParentNode": "P:36",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 20,
+      "text": "PBAV 2025",
+      "sourceParentNode": "jurabk:39",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 21,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:40",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "Inkrafttreten",
+      "sourceParentNode": "titel:41",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "Diese Verordnung tritt am 1. Januar 2025 in Kraft.",
+      "sourceParentNode": "P:45",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 25,
+      "text": "PBAV 2025",
+      "sourceParentNode": "jurabk:48",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 26,
+      "text": "Schlussformel",
+      "sourceParentNode": "enbez:49",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "Der Bundesrat hat zugestimmt.",
+      "sourceParentNode": "P:53",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 28,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "5e334acea4e079ac2d2172b97c5e7ad48ad29fe8292ac36dc6e1bcee9828d890",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Exact officially promulgated law, ordinance, governmental decree/decision or notice wording and factual identifiers only under UrhG section5(1). Editorial/version annotations, all structured figures/tables/formulas, reviewed pre layouts, external files and referenced private standards excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T18:24:54.921870+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T18:24:55.764004+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-pbav-2025-20260506175621-5e334acea4e0.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "3b9c197de4b751138ebe9991cb4397d3ca4375f22f33b23f52e7d1574953cf37",
+    "rawSourceXmlSha256": "5e334acea4e079ac2d2172b97c5e7ad48ad29fe8292ac36dc6e1bcee9828d890",
+    "sourceTreeSha256": "626ee132f73a890ee4a6863bba520d2ae16c566f87c4445f9296398f4518db38",
+    "retainedLeafSequenceSha256": "cf503b44d639e4da862aa055f830526fff2aa9120a7759e18118714320e503fd",
+    "retainedTextSha256": "740ee84857af8e884ba195548f2e417f1cd166ec206aac7dcf680d1c49960c06",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch175-private-de-gii-pbav-2025-20260506175621-5e334acea4e0/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 13
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-pbav-2025-20260506175621-5e334acea4e0.html",
+    "httpStatus": 200,
+    "entitySha256": "9b49a72d411b2ab4c57d1d4fa6a001cdb666de780ddebf527d43684fa6844353",
+    "originEquivalentSha256": "533cd8214dff8521528de7e3bf040d31c9a9b047d3fc031cd362df596450cc2e",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T11:30:26.090585+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

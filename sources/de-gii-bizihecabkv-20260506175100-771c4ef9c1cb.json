@@ -1,0 +1,426 @@
+{
+  "document": {
+    "id": "de-gii-bizihecabkv-20260506175100-771c4ef9c1cb",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Verordnung zu dem Abkommen vom 9. Dezember 2022 zwischen der Regierung der Bundesrepublik Deutschland und der Bank für Internationalen Zahlungsausgleich über das BIZ Innovation Hub Eurosystem Centre in Frankfurt am Main",
+    "inventoryTitle": "Verordnung zu dem Abkommen vom 9. Dezember 2022 zwischen der Regierung der Bundesrepublik Deutschland und der Bank für Internationalen Zahlungsausgleich über das BIZ Innovation Hub Eurosystem Centre in Frankfurt am Main",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR0310O0023",
+    "sourceSlug": "bizihecabkv",
+    "revisionIdentifier": "BJNR0310O0023_20260506175100_771c4ef9c1cb",
+    "sourcePage": "https://www.gesetze-im-internet.de/bizihecabkv/",
+    "sourceData": "https://www.gesetze-im-internet.de/bizihecabkv/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "771c4ef9c1cb313a04e9bb0bf5a3a763e7bcd0b9df361b25d629281267c498e4",
+    "archiveSha256": "99292a778c9e2d7782361da23740395d87619392af9df86cfefcd5f22f9394d1",
+    "retrievedAt": "2026-12-13T13:06:11.859172+00:00",
+    "scopeAsOf": "2026-12-13T13:06:11.859172+00:00",
+    "originalExecutionDate": "2023-02-13",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175100",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175100; retrieved 2026-12-13T13:06:11.859172+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "771c4ef9c1cb313a04e9bb0bf5a3a763e7bcd0b9df361b25d629281267c498e4",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-version-note",
+        "position": "/dokumente/children/0/children/0/children/4",
+        "scope": "Entire official standangabe subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: standangabe omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/bizihecabkv/",
+        "sourceNode": 9,
+        "subtreeSha256": "f319783687ac3bd609b6a8cc60eb72306307bb35f3c7c08442d921fdf5af06e4"
+      },
+      {
+        "type": "editorial-version-note",
+        "position": "/dokumente/children/0/children/0/children/5",
+        "scope": "Entire official standangabe subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: standangabe omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/bizihecabkv/",
+        "sourceNode": 12,
+        "subtreeSha256": "b94ec46ae0cd1ee10016324d746274daa6d05e429adccfb8602bdb86fa52a12f"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/bizihecabkv/",
+        "sourceNode": 16,
+        "subtreeSha256": "555b927e9d8b93c0d9cb981607ecd023fa0e59d348e958e1fc07cc3984050dfe"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/6/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/bizihecabkv/",
+        "sourceNode": 50,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "702a588cd92039cece2894c3cf2161d4136705a93c77cc5edbb546e686827398",
+    "characters": 1709,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "4db5cd57617935c6b180e31802aced6e1e849216979f6d706c90965d1151d59f",
+      "sourceLeafSequenceSha256": "bd0f4bef46bc0780018c49aeaf808032745ad6112c390af6c04a9e6d568ddfd0",
+      "retainedLeafSequenceSha256": "f167690240e296459e09c6e44c956339ae9d1e88df194931deb24382000af9e6",
+      "sourceTreeSha256": "fc5a00828716d1bee1670c9d79710eb64ea01c67a13a3f4609da133a227b1f59",
+      "textSha256": "702a588cd92039cece2894c3cf2161d4136705a93c77cc5edbb546e686827398",
+      "characters": 1709,
+      "sourceLeafCount": 32,
+      "retainedLeafCount": 25,
+      "sourceNodeCount": 59,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "standangabe": 2,
+        "standtyp": 2,
+        "standkommentar": 2,
+        "textdaten": 5,
+        "fussnoten": 2,
+        "Content": 5,
+        "P": 8,
+        "BR": 3,
+        "pre": 1,
+        "enbez": 4,
+        "text": 4
+      }
+    },
+    "localPath": "world-laws/de-gii-bizihecabkv-20260506175100-771c4ef9c1cb.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bizihecabkv-20260506175100-771c4ef9c1cb.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 25,
+      "retainedNodes": 45,
+      "outermostOmissions": 4,
+      "sourceLeaves": 32,
+      "sourceNodes": 59
+    },
+    "sourceLawTypeReview": {
+      "method": "Reviewed statutory/ordinance/official-notice title and official XML body; not an API legal-type enumeration",
+      "title": "Verordnung zu dem Abkommen vom 9. Dezember 2022 zwischen der Regierung der Bundesrepublik Deutschland und der Bank für Internationalen Zahlungsausgleich über das BIZ Innovation Hub Eurosystem Centre in Frankfurt am Main",
+      "sourceSha256": "771c4ef9c1cb313a04e9bb0bf5a3a763e7bcd0b9df361b25d629281267c498e4"
+    },
+    "retainedStatutoryBodyCharacters": 1355,
+    "officialSourceExcerpt": false,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 1161,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "retainedStatutoryBodySha256": "f5a877fad027b7a41995894134126431e28141c740562205527519070f743867",
+    "html": "world-laws/de-gii-bizihecabkv-20260506175100-771c4ef9c1cb.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+  "sourceHtmlSha256": "e4e403bac616a4243761ed9258bbe88d1f2abee3586a00c4b3f29f7776f8f76d",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung zu dem Abkommen vom 9. Dezember 2022 zwischen der Regierung der Bundesrepublik Deutschland und der Bank für Internationalen Zahlungsausgleich über das BIZ Innovation Hub Eurosystem Centre in Frankfurt am Main</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175100; retrieved 2026-12-13T13:06:11.859172+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/bizihecabkv/\">Official source</a></dd><dt>Edition</dt><dd>BJNR0310O0023_20260506175100_771c4ef9c1cb</dd><dt>XML build date</dt><dd>20260506175100</dd><dt>Retrieved</dt><dd>2026-12-13T13:06:11.859172+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2023-02-13</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>771c4ef9c1cb313a04e9bb0bf5a3a763e7bcd0b9df361b25d629281267c498e4</dd><dt>Retained text SHA-256</dt><dd>702a588cd92039cece2894c3cf2161d4136705a93c77cc5edbb546e686827398</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BIZIHECAbkV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2023-02-13</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2023, Nr. 49 (Nr. 89)</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zu dem Abkommen vom 9. Dezember 2022 zwischen der Regierung der Bundesrepublik Deutschland und der Bank für Internationalen Zahlungsausgleich über das BIZ Innovation Hub Eurosystem Centre in Frankfurt am Main</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bizihecabkv/\">Official source</a></aside><aside class=\"de-omission\" data-omitted-node=\"12\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/5</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bizihecabkv/\">Official source</a></aside></div><div data-dn=\"textdaten:15\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"16\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bizihecabkv/\">Official source</a></aside></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:23\" data-da=\"{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023BJNE000100000&quot;}</small><div data-dn=\"metadaten:24\" data-da=\"{}\"><div data-dn=\"jurabk:25\" data-da=\"{}\"><span data-dl=\"13\">BIZIHECAbkV</span></div><div data-dn=\"enbez:26\" data-da=\"{}\"><span data-dl=\"14\">Eingangsformel</span></div></div><div data-dn=\"textdaten:27\" data-da=\"{}\"><div data-dn=\"text:28\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:29\" data-da=\"{}\"><div data-dn=\"P:30\" data-da=\"{}\"><span data-dl=\"15\">Auf Grund des § 5 des Gaststaatgesetzes vom 30. November 2019 (BGBl. I S. 1929) verordnet die Bundesregierung:</span></div></div></div></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023BJNE000200000&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"17\">BIZIHECAbkV</span></div><div data-dn=\"enbez:34\" data-da=\"{}\"><span data-dl=\"18\">Art 1</span></div></div><div data-dn=\"textdaten:35\" data-da=\"{}\"><div data-dn=\"text:36\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:37\" data-da=\"{}\"><div data-dn=\"P:38\" data-da=\"{}\"><span data-dl=\"19\">(1) Der Ansiedlung der Bank für Internationalen Zahlungsausgleich in der Bundesrepublik Deutschland durch Einrichtung des BIZ Innovation Hub Eurosystem Centre in Frankfurt am Main wird zugestimmt.</span></div><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"20\">(2) Das in Bern am 9. Dezember 2022 unterzeichnete Abkommen zwischen der Regierung der Bundesrepublik Deutschland und der Bank für Internationalen Zahlungsausgleich über das BIZ Innovation Hub Eurosystem Centre in Frankfurt am Main wird hiermit in Kraft gesetzt und die in Teil 2 Kapitel 2 und 3 des Gaststaatgesetzes vorgesehenen Vorrechte, Immunitäten, Befreiungen und Erleichterungen werden in dem aus dem Abkommen ersichtlichen Umfang gewährt. Das Abkommen wird nachstehend veröffentlicht.</span></div></div></div></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023BJNE000300000&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"22\">BIZIHECAbkV</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"23\">Art 2</span></div></div><div data-dn=\"textdaten:44\" data-da=\"{}\"><div data-dn=\"text:45\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:46\" data-da=\"{}\"><div data-dn=\"P:47\" data-da=\"{}\"><span data-dl=\"24\">(1) Diese Verordnung tritt an dem Tag in Kraft, an dem das in Bern am 9. Dezember 2022 unterzeichnete Abkommen zwischen der Regierung der Bundesrepublik Deutschland und der Bank für Internationalen Zahlungsausgleich über das BIZ Innovation Hub Eurosystem Centre in Frankfurt am Main nach seinem Artikel 30 Absatz 2 in Kraft tritt.</span></div><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"25\">(2) Diese Verordnung tritt an dem Tag außer Kraft, an dem das Abkommen außer Kraft tritt.</span></div><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"26\">(3) Der Tag des Inkrafttretens und der Tag des Außerkrafttretens sind im Bundesgesetzblatt bekannt zu geben.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"50\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bizihecabkv/\">Official source</a></aside></div></div><span data-dl=\"27\">&#10;</span><div data-dn=\"norm:51\" data-da=\"{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023BJNE000400000&quot;}</small><div data-dn=\"metadaten:52\" data-da=\"{}\"><div data-dn=\"jurabk:53\" data-da=\"{}\"><span data-dl=\"28\">BIZIHECAbkV</span></div><div data-dn=\"enbez:54\" data-da=\"{}\"><span data-dl=\"29\">Schlussformel</span></div></div><div data-dn=\"textdaten:55\" data-da=\"{}\"><div data-dn=\"text:56\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:57\" data-da=\"{}\"><div data-dn=\"P:58\" data-da=\"{}\"><span data-dl=\"30\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"31\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BIZIHECAbkV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2023-02-13</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2023, Nr. 49 (Nr. 89)</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zu dem Abkommen vom 9. Dezember 2022 zwischen der Regierung der Bundesrepublik Deutschland und der Bank für Internationalen Zahlungsausgleich über das BIZ Innovation Hub Eurosystem Centre in Frankfurt am Main</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bizihecabkv/\">Official source</a></aside><aside class=\"de-omission\" data-omitted-node=\"12\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/5</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bizihecabkv/\">Official source</a></aside></div><div data-dn=\"textdaten:15\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"16\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bizihecabkv/\">Official source</a></aside></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:23\" data-da=\"{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023BJNE000100000&quot;}</small><div data-dn=\"metadaten:24\" data-da=\"{}\"><div data-dn=\"jurabk:25\" data-da=\"{}\"><span data-dl=\"13\">BIZIHECAbkV</span></div><div data-dn=\"enbez:26\" data-da=\"{}\"><span data-dl=\"14\">Eingangsformel</span></div></div><div data-dn=\"textdaten:27\" data-da=\"{}\"><div data-dn=\"text:28\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:29\" data-da=\"{}\"><div data-dn=\"P:30\" data-da=\"{}\"><span data-dl=\"15\">Auf Grund des § 5 des Gaststaatgesetzes vom 30. November 2019 (BGBl. I S. 1929) verordnet die Bundesregierung:</span></div></div></div></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023BJNE000200000&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"17\">BIZIHECAbkV</span></div><div data-dn=\"enbez:34\" data-da=\"{}\"><span data-dl=\"18\">Art 1</span></div></div><div data-dn=\"textdaten:35\" data-da=\"{}\"><div data-dn=\"text:36\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:37\" data-da=\"{}\"><div data-dn=\"P:38\" data-da=\"{}\"><span data-dl=\"19\">(1) Der Ansiedlung der Bank für Internationalen Zahlungsausgleich in der Bundesrepublik Deutschland durch Einrichtung des BIZ Innovation Hub Eurosystem Centre in Frankfurt am Main wird zugestimmt.</span></div><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"20\">(2) Das in Bern am 9. Dezember 2022 unterzeichnete Abkommen zwischen der Regierung der Bundesrepublik Deutschland und der Bank für Internationalen Zahlungsausgleich über das BIZ Innovation Hub Eurosystem Centre in Frankfurt am Main wird hiermit in Kraft gesetzt und die in Teil 2 Kapitel 2 und 3 des Gaststaatgesetzes vorgesehenen Vorrechte, Immunitäten, Befreiungen und Erleichterungen werden in dem aus dem Abkommen ersichtlichen Umfang gewährt. Das Abkommen wird nachstehend veröffentlicht.</span></div></div></div></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023BJNE000300000&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"22\">BIZIHECAbkV</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"23\">Art 2</span></div></div><div data-dn=\"textdaten:44\" data-da=\"{}\"><div data-dn=\"text:45\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:46\" data-da=\"{}\"><div data-dn=\"P:47\" data-da=\"{}\"><span data-dl=\"24\">(1) Diese Verordnung tritt an dem Tag in Kraft, an dem das in Bern am 9. Dezember 2022 unterzeichnete Abkommen zwischen der Regierung der Bundesrepublik Deutschland und der Bank für Internationalen Zahlungsausgleich über das BIZ Innovation Hub Eurosystem Centre in Frankfurt am Main nach seinem Artikel 30 Absatz 2 in Kraft tritt.</span></div><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"25\">(2) Diese Verordnung tritt an dem Tag außer Kraft, an dem das Abkommen außer Kraft tritt.</span></div><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"26\">(3) Der Tag des Inkrafttretens und der Tag des Außerkrafttretens sind im Bundesgesetzblatt bekannt zu geben.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"50\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bizihecabkv/\">Official source</a></aside></div></div><span data-dl=\"27\">&#10;</span><div data-dn=\"norm:51\" data-da=\"{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023BJNE000400000&quot;}</small><div data-dn=\"metadaten:52\" data-da=\"{}\"><div data-dn=\"jurabk:53\" data-da=\"{}\"><span data-dl=\"28\">BIZIHECAbkV</span></div><div data-dn=\"enbez:54\" data-da=\"{}\"><span data-dl=\"29\">Schlussformel</span></div></div><div data-dn=\"textdaten:55\" data-da=\"{}\"><div data-dn=\"text:56\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:57\" data-da=\"{}\"><div data-dn=\"P:58\" data-da=\"{}\"><span data-dl=\"30\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"31\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BIZIHECAbkV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2023-02-13</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2023, Nr. 49 (Nr. 89)</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zu dem Abkommen vom 9. Dezember 2022 zwischen der Regierung der Bundesrepublik Deutschland und der Bank für Internationalen Zahlungsausgleich über das BIZ Innovation Hub Eurosystem Centre in Frankfurt am Main</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bizihecabkv/\">Official source</a></aside><aside class=\"de-omission\" data-omitted-node=\"12\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/5</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bizihecabkv/\">Official source</a></aside></div><div data-dn=\"textdaten:15\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"16\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bizihecabkv/\">Official source</a></aside></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:23\" data-da=\"{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023BJNE000100000&quot;}</small><div data-dn=\"metadaten:24\" data-da=\"{}\"><div data-dn=\"jurabk:25\" data-da=\"{}\"><span data-dl=\"13\">BIZIHECAbkV</span></div><div data-dn=\"enbez:26\" data-da=\"{}\"><span data-dl=\"14\">Eingangsformel</span></div></div><div data-dn=\"textdaten:27\" data-da=\"{}\"><div data-dn=\"text:28\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:29\" data-da=\"{}\"><div data-dn=\"P:30\" data-da=\"{}\"><span data-dl=\"15\">Auf Grund des § 5 des Gaststaatgesetzes vom 30. November 2019 (BGBl. I S. 1929) verordnet die Bundesregierung:</span></div></div></div></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023BJNE000200000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023BJNE000200000&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"17\">BIZIHECAbkV</span></div><div data-dn=\"enbez:34\" data-da=\"{}\"><span data-dl=\"18\">Art 1</span></div></div><div data-dn=\"textdaten:35\" data-da=\"{}\"><div data-dn=\"text:36\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:37\" data-da=\"{}\"><div data-dn=\"P:38\" data-da=\"{}\"><span data-dl=\"19\">(1) Der Ansiedlung der Bank für Internationalen Zahlungsausgleich in der Bundesrepublik Deutschland durch Einrichtung des BIZ Innovation Hub Eurosystem Centre in Frankfurt am Main wird zugestimmt.</span></div><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"20\">(2) Das in Bern am 9. Dezember 2022 unterzeichnete Abkommen zwischen der Regierung der Bundesrepublik Deutschland und der Bank für Internationalen Zahlungsausgleich über das BIZ Innovation Hub Eurosystem Centre in Frankfurt am Main wird hiermit in Kraft gesetzt und die in Teil 2 Kapitel 2 und 3 des Gaststaatgesetzes vorgesehenen Vorrechte, Immunitäten, Befreiungen und Erleichterungen werden in dem aus dem Abkommen ersichtlichen Umfang gewährt. Das Abkommen wird nachstehend veröffentlicht.</span></div></div></div></div></div><span data-dl=\"21\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023BJNE000300000&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"22\">BIZIHECAbkV</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"23\">Art 2</span></div></div><div data-dn=\"textdaten:44\" data-da=\"{}\"><div data-dn=\"text:45\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:46\" data-da=\"{}\"><div data-dn=\"P:47\" data-da=\"{}\"><span data-dl=\"24\">(1) Diese Verordnung tritt an dem Tag in Kraft, an dem das in Bern am 9. Dezember 2022 unterzeichnete Abkommen zwischen der Regierung der Bundesrepublik Deutschland und der Bank für Internationalen Zahlungsausgleich über das BIZ Innovation Hub Eurosystem Centre in Frankfurt am Main nach seinem Artikel 30 Absatz 2 in Kraft tritt.</span></div><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"25\">(2) Diese Verordnung tritt an dem Tag außer Kraft, an dem das Abkommen außer Kraft tritt.</span></div><div data-dn=\"P:49\" data-da=\"{}\"><span data-dl=\"26\">(3) Der Tag des Inkrafttretens und der Tag des Außerkrafttretens sind im Bundesgesetzblatt bekannt zu geben.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"50\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/6/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bizihecabkv/\">Official source</a></aside></div></div><span data-dl=\"27\">&#10;</span><div data-dn=\"norm:51\" data-da=\"{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023BJNE000400000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175100&quot;,&quot;doknr&quot;:&quot;BJNR0310O0023BJNE000400000&quot;}</small><div data-dn=\"metadaten:52\" data-da=\"{}\"><div data-dn=\"jurabk:53\" data-da=\"{}\"><span data-dl=\"28\">BIZIHECAbkV</span></div><div data-dn=\"enbez:54\" data-da=\"{}\"><span data-dl=\"29\">Schlussformel</span></div></div><div data-dn=\"textdaten:55\" data-da=\"{}\"><div data-dn=\"text:56\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:57\" data-da=\"{}\"><div data-dn=\"P:58\" data-da=\"{}\"><span data-dl=\"30\">Der Bundesrat hat zugestimmt.</span></div></div></div></div></div><span data-dl=\"31\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "BIZIHECAbkV",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "2023-02-13",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl II",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "2023, Nr. 49 (Nr. 89)",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Verordnung zu dem Abkommen vom 9. Dezember 2022 zwischen der Regierung der Bundesrepublik Deutschland und der Bank für Internationalen Zahlungsausgleich über das BIZ Innovation Hub Eurosystem Centre in Frankfurt am Main",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 13,
+      "text": "BIZIHECAbkV",
+      "sourceParentNode": "jurabk:25",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 14,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:26",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "Auf Grund des § 5 des Gaststaatgesetzes vom 30. November 2019 (BGBl. I S. 1929) verordnet die Bundesregierung:",
+      "sourceParentNode": "P:30",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 17,
+      "text": "BIZIHECAbkV",
+      "sourceParentNode": "jurabk:33",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 18,
+      "text": "Art 1",
+      "sourceParentNode": "enbez:34",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "(1) Der Ansiedlung der Bank für Internationalen Zahlungsausgleich in der Bundesrepublik Deutschland durch Einrichtung des BIZ Innovation Hub Eurosystem Centre in Frankfurt am Main wird zugestimmt.",
+      "sourceParentNode": "P:38",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "(2) Das in Bern am 9. Dezember 2022 unterzeichnete Abkommen zwischen der Regierung der Bundesrepublik Deutschland und der Bank für Internationalen Zahlungsausgleich über das BIZ Innovation Hub Eurosystem Centre in Frankfurt am Main wird hiermit in Kraft gesetzt und die in Teil 2 Kapitel 2 und 3 des Gaststaatgesetzes vorgesehenen Vorrechte, Immunitäten, Befreiungen und Erleichterungen werden in dem aus dem Abkommen ersichtlichen Umfang gewährt. Das Abkommen wird nachstehend veröffentlicht.",
+      "sourceParentNode": "P:39",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 21,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 22,
+      "text": "BIZIHECAbkV",
+      "sourceParentNode": "jurabk:42",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 23,
+      "text": "Art 2",
+      "sourceParentNode": "enbez:43",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "(1) Diese Verordnung tritt an dem Tag in Kraft, an dem das in Bern am 9. Dezember 2022 unterzeichnete Abkommen zwischen der Regierung der Bundesrepublik Deutschland und der Bank für Internationalen Zahlungsausgleich über das BIZ Innovation Hub Eurosystem Centre in Frankfurt am Main nach seinem Artikel 30 Absatz 2 in Kraft tritt.",
+      "sourceParentNode": "P:47",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "(2) Diese Verordnung tritt an dem Tag außer Kraft, an dem das Abkommen außer Kraft tritt.",
+      "sourceParentNode": "P:48",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 26,
+      "text": "(3) Der Tag des Inkrafttretens und der Tag des Außerkrafttretens sind im Bundesgesetzblatt bekannt zu geben.",
+      "sourceParentNode": "P:49",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 28,
+      "text": "BIZIHECAbkV",
+      "sourceParentNode": "jurabk:53",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 29,
+      "text": "Schlussformel",
+      "sourceParentNode": "enbez:54",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 30,
+      "text": "Der Bundesrat hat zugestimmt.",
+      "sourceParentNode": "P:58",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 31,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "771c4ef9c1cb313a04e9bb0bf5a3a763e7bcd0b9df361b25d629281267c498e4",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-bizihecabkv-20260506175100-771c4ef9c1cb.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "4db5cd57617935c6b180e31802aced6e1e849216979f6d706c90965d1151d59f",
+    "rawSourceXmlSha256": "771c4ef9c1cb313a04e9bb0bf5a3a763e7bcd0b9df361b25d629281267c498e4",
+    "sourceTreeSha256": "fc5a00828716d1bee1670c9d79710eb64ea01c67a13a3f4609da133a227b1f59",
+    "retainedLeafSequenceSha256": "f167690240e296459e09c6e44c956339ae9d1e88df194931deb24382000af9e6",
+    "retainedTextSha256": "702a588cd92039cece2894c3cf2161d4136705a93c77cc5edbb546e686827398",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch176-private-de-gii-bizihecabkv-20260506175100-771c4ef9c1cb/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 12
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-bizihecabkv-20260506175100-771c4ef9c1cb.html",
+    "httpStatus": 200,
+    "entitySha256": "e5b9eec17c8a8e0a34454dc7913be73199923b4b9a65138d4c0d887de9b79090",
+    "originEquivalentSha256": "e4e403bac616a4243761ed9258bbe88d1f2abee3586a00c4b3f29f7776f8f76d",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T13:33:07.612429+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

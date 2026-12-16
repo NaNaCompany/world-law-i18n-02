@@ -1,0 +1,445 @@
+{
+  "document": {
+    "id": "de-gii-rsvprophylaxev-20260930215539-d7731a8d7b5e",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de-02",
+    "documentLanguage": "de",
+    "title": "Verordnung zum Anspruch auf Maßnahmen der spezifischen Prophylaxe gegen Respiratorische Synzytial Viren",
+    "inventoryTitle": "Verordnung zum Anspruch auf Maßnahmen der spezifischen Prophylaxe gegen Respiratorische Synzytial Viren",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR1160A0024",
+    "sourceSlug": "rsvprophylaxev",
+    "revisionIdentifier": "BJNR1160A0024_20260930215539_d7731a8d7b5e",
+    "sourcePage": "https://www.gesetze-im-internet.de/rsvprophylaxev/",
+    "sourceData": "https://www.gesetze-im-internet.de/rsvprophylaxev/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "d7731a8d7b5ee3b00abe96c7bbbf5618c8fe2e1460cd9d4215327f4aff4c23a0",
+    "archiveSha256": "a9340e417f4e6c8635d96ac79546893fe344bbf5a7b46302f7fff912ac278198",
+    "retrievedAt": "2026-12-13T18:29:25.613219+00:00",
+    "scopeAsOf": "2026-12-13T18:29:25.613219+00:00",
+    "originalExecutionDate": "2024-09-10",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260930215539",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260930215539; retrieved 2026-12-13T18:29:25.613219+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "d7731a8d7b5ee3b00abe96c7bbbf5618c8fe2e1460cd9d4215327f4aff4c23a0",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Exact officially promulgated law, ordinance, governmental decree/decision or notice wording and factual identifiers only under UrhG section5(1). Editorial/version annotations, all structured figures/tables/formulas, reviewed pre layouts, external files and referenced private standards excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present force.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T18:24:54.921870+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T18:24:55.764004+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-version-note",
+        "position": "/dokumente/children/0/children/0/children/5",
+        "scope": "Entire official standangabe subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: standangabe omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/rsvprophylaxev/",
+        "sourceNode": 10,
+        "subtreeSha256": "b74a866bd96a9fce04738a6bde2300cab1a7e11fc086c3c9340700285a4b7d18"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/rsvprophylaxev/",
+        "sourceNode": 14,
+        "subtreeSha256": "f5f9af57831b484610a5ca26f6aeb33ec156c5099cbc436c96232a6db165b8e7"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/4/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/rsvprophylaxev/",
+        "sourceNode": 39,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "84141dc8029e06e232d10f5086d9b9f55b8beb9dd1d31b66b4c6a8d8db09d8d6",
+    "characters": 1617,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "fdfe5fdb969822b0f525a6cfebc25d1a8ab2d3be0d1b771d6e2fc13853dc0155",
+      "sourceLeafSequenceSha256": "9cc19e853454188ab16fb6c754261973d14226848e1d8b06d5ed81ad4c870fb7",
+      "retainedLeafSequenceSha256": "8242218866b99b9bdf26e8d13b7a636f5a7d7fe515759d7099b529ad9ddd89d1",
+      "sourceTreeSha256": "1f8beda2b41811460368e28eb1fe5d03b69bad0cce5035ddb290bcf78751805b",
+      "textSha256": "84141dc8029e06e232d10f5086d9b9f55b8beb9dd1d31b66b4c6a8d8db09d8d6",
+      "characters": 1617,
+      "sourceLeafCount": 26,
+      "retainedLeafCount": 22,
+      "sourceNodeCount": 49,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 4,
+        "metadaten": 4,
+        "jurabk": 4,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "kurzue": 1,
+        "langue": 1,
+        "standangabe": 1,
+        "standtyp": 1,
+        "standkommentar": 1,
+        "textdaten": 4,
+        "fussnoten": 2,
+        "Content": 4,
+        "P": 5,
+        "BR": 3,
+        "pre": 1,
+        "enbez": 3,
+        "text": 3,
+        "titel": 2
+      }
+    },
+    "localPath": "world-laws/de-gii-rsvprophylaxev-20260930215539-d7731a8d7b5e.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-rsvprophylaxev-20260930215539-d7731a8d7b5e.html",
+    "editionIntent": "new-law",
+    "norms": 4,
+    "projection": {
+      "retainedLeaves": 22,
+      "retainedNodes": 38,
+      "outermostOmissions": 3,
+      "sourceLeaves": 26,
+      "sourceNodes": 49
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "rsvprophylaxev",
+      "title": "Verordnung zum Anspruch auf Maßnahmen der spezifischen Prophylaxe gegen Respiratorische Synzytial Viren",
+      "sourceSha256": "d7731a8d7b5ee3b00abe96c7bbbf5618c8fe2e1460cd9d4215327f4aff4c23a0",
+      "kind": "ordinance",
+      "method": "Own actual official form/promulgation and source-bound operative issuing/adoption/application evidence, with absent unknown forms restricted to factual bibliographic headings.",
+      "evidence": [
+        {
+          "sourceSlug": "rsvprophylaxev",
+          "sourceSha256": "d7731a8d7b5ee3b00abe96c7bbbf5618c8fe2e1460cd9d4215327f4aff4c23a0",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Verordnung zum Anspruch auf Maßnahmen der spezifischen Prophylaxe gegen Respiratorische Synzytial Viren",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "2024, Nr. 278"
+            }
+          ],
+          "scope": "Own official law/ordinance/notice title and actual official promulgation, with actual supplied body independently projected and absent bodies separately labelled. No inference from merely cited instrument."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "2024, Nr. 278"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Exact officially promulgated law, ordinance, governmental decree/decision or notice wording and factual identifiers only under UrhG section5(1). Editorial/version annotations, all structured figures/tables/formulas, reviewed pre layouts, external files and referenced private standards excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present force.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1320,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 1129,
+    "retainedStatutoryBodySha256": "46a2248dd48a737af3b960bc9ea884cab0ce856a185f9733703a9baa1e16ee2a",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-rsvprophylaxev-20260930215539-d7731a8d7b5e.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 5,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "4c0c8cc241ab31d12386f0fd852c2f922571cd06",
+  "sourceHtmlSha256": "af75f3c986996af1a6293b5dbf66dd7d239371bb59d3efd2d00ae28b2b378763",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung zum Anspruch auf Maßnahmen der spezifischen Prophylaxe gegen Respiratorische Synzytial Viren</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260930215539; retrieved 2026-12-13T18:29:25.613219+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/rsvprophylaxev/\">Official source</a></dd><dt>Edition</dt><dd>BJNR1160A0024_20260930215539_d7731a8d7b5e</dd><dt>XML build date</dt><dd>20260930215539</dd><dt>Retrieved</dt><dd>2026-12-13T18:29:25.613219+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2024-09-10</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>d7731a8d7b5ee3b00abe96c7bbbf5618c8fe2e1460cd9d4215327f4aff4c23a0</dd><dt>Retained text SHA-256</dt><dd>84141dc8029e06e232d10f5086d9b9f55b8beb9dd1d31b66b4c6a8d8db09d8d6</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">RSVProphylaxeV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2024-09-10</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2024, Nr. 278</span></div></div><div data-dn=\"kurzue:8\" data-da=\"{}\"><span data-dl=\"4\">RSV-Prophylaxeverordnung</span></div><div data-dn=\"langue:9\" data-da=\"{}\"><span data-dl=\"5\">Verordnung zum Anspruch auf Maßnahmen der spezifischen Prophylaxe gegen Respiratorische Synzytial Viren</span></div><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/5</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rsvprophylaxev/\">Official source</a></aside></div><div data-dn=\"textdaten:13\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"14\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rsvprophylaxev/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:21\" data-da=\"{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024BJNE000100000&quot;}</small><div data-dn=\"metadaten:22\" data-da=\"{}\"><div data-dn=\"jurabk:23\" data-da=\"{}\"><span data-dl=\"11\">RSVProphylaxeV</span></div><div data-dn=\"enbez:24\" data-da=\"{}\"><span data-dl=\"12\">Eingangsformel</span></div></div><div data-dn=\"textdaten:25\" data-da=\"{}\"><div data-dn=\"text:26\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:27\" data-da=\"{}\"><div data-dn=\"P:28\" data-da=\"{}\"><span data-dl=\"13\">Auf Grund des § 20i Absatz 3 Satz 1 des Fünften Buches Sozialgesetzbuch, der durch Artikel 4 Nummer 4 Buchstabe b des Gesetzes vom 19. Mai 2020 (BGBl. I S. 1018) neu gefasst worden ist, verordnet das Bundesministerium für Gesundheit nach Anhörung der Ständigen Impfkommission und des Spitzenverbandes Bund der Krankenkassen:</span></div></div></div></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:29\" data-da=\"{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024BJNE000201126&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024BJNE000201126&quot;}</small><div data-dn=\"metadaten:30\" data-da=\"{}\"><div data-dn=\"jurabk:31\" data-da=\"{}\"><span data-dl=\"15\">RSVProphylaxeV</span></div><div data-dn=\"enbez:32\" data-da=\"{}\"><span data-dl=\"16\">§ 1</span></div><div data-dn=\"titel:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"17\">Prophylaxe gegen Respiratorische Synzytial Viren</span></div></div><div data-dn=\"textdaten:34\" data-da=\"{}\"><div data-dn=\"text:35\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:36\" data-da=\"{}\"><div data-dn=\"P:37\" data-da=\"{}\"><span data-dl=\"18\">(1) Versicherte, die das erste Lebensjahr noch nicht vollendet haben, haben Anspruch auf eine einmalige Versorgung mit Arzneimitteln, die den monoklonalen Antikörper Nirsevimab oder den monoklonalen Antikörper Clesrovimab enthalten, zur Prophylaxe gegen Respiratorische Synzytial Viren.</span></div><div data-dn=\"P:38\" data-da=\"{}\"><span data-dl=\"19\">(2) Der Anspruch nach Absatz 1 umfasst nur die Versorgung mit Arzneimitteln, die durch die zuständige Bundesoberbehörde zugelassen sind oder für die von der Europäischen Union eine Genehmigung für das Inverkehrbringen nach Artikel 3 Absatz 1 oder Absatz 2 der Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung der Verfahren der Union für die Genehmigung und Überwachung von Humanarzneimitteln und zur Errichtung einer Europäischen Arzneimittel-Agentur (ABl. L 136 vom 30.4.2004, S. 1), die zuletzt durch die Verordnung (EU) 2019/5 (ABl. L 4 vom 7.1.2019, S. 24) geändert worden ist, erteilt wurde.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"39\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rsvprophylaxev/\">Official source</a></aside></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024BJNE000300000&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"21\">RSVProphylaxeV</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"22\">§ 2</span></div><div data-dn=\"titel:44\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"23\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"24\">Diese Verordnung tritt am Tag nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"25\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">RSVProphylaxeV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2024-09-10</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2024, Nr. 278</span></div></div><div data-dn=\"kurzue:8\" data-da=\"{}\"><span data-dl=\"4\">RSV-Prophylaxeverordnung</span></div><div data-dn=\"langue:9\" data-da=\"{}\"><span data-dl=\"5\">Verordnung zum Anspruch auf Maßnahmen der spezifischen Prophylaxe gegen Respiratorische Synzytial Viren</span></div><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/5</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rsvprophylaxev/\">Official source</a></aside></div><div data-dn=\"textdaten:13\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"14\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rsvprophylaxev/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:21\" data-da=\"{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024BJNE000100000&quot;}</small><div data-dn=\"metadaten:22\" data-da=\"{}\"><div data-dn=\"jurabk:23\" data-da=\"{}\"><span data-dl=\"11\">RSVProphylaxeV</span></div><div data-dn=\"enbez:24\" data-da=\"{}\"><span data-dl=\"12\">Eingangsformel</span></div></div><div data-dn=\"textdaten:25\" data-da=\"{}\"><div data-dn=\"text:26\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:27\" data-da=\"{}\"><div data-dn=\"P:28\" data-da=\"{}\"><span data-dl=\"13\">Auf Grund des § 20i Absatz 3 Satz 1 des Fünften Buches Sozialgesetzbuch, der durch Artikel 4 Nummer 4 Buchstabe b des Gesetzes vom 19. Mai 2020 (BGBl. I S. 1018) neu gefasst worden ist, verordnet das Bundesministerium für Gesundheit nach Anhörung der Ständigen Impfkommission und des Spitzenverbandes Bund der Krankenkassen:</span></div></div></div></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:29\" data-da=\"{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024BJNE000201126&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024BJNE000201126&quot;}</small><div data-dn=\"metadaten:30\" data-da=\"{}\"><div data-dn=\"jurabk:31\" data-da=\"{}\"><span data-dl=\"15\">RSVProphylaxeV</span></div><div data-dn=\"enbez:32\" data-da=\"{}\"><span data-dl=\"16\">§ 1</span></div><div data-dn=\"titel:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"17\">Prophylaxe gegen Respiratorische Synzytial Viren</span></div></div><div data-dn=\"textdaten:34\" data-da=\"{}\"><div data-dn=\"text:35\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:36\" data-da=\"{}\"><div data-dn=\"P:37\" data-da=\"{}\"><span data-dl=\"18\">(1) Versicherte, die das erste Lebensjahr noch nicht vollendet haben, haben Anspruch auf eine einmalige Versorgung mit Arzneimitteln, die den monoklonalen Antikörper Nirsevimab oder den monoklonalen Antikörper Clesrovimab enthalten, zur Prophylaxe gegen Respiratorische Synzytial Viren.</span></div><div data-dn=\"P:38\" data-da=\"{}\"><span data-dl=\"19\">(2) Der Anspruch nach Absatz 1 umfasst nur die Versorgung mit Arzneimitteln, die durch die zuständige Bundesoberbehörde zugelassen sind oder für die von der Europäischen Union eine Genehmigung für das Inverkehrbringen nach Artikel 3 Absatz 1 oder Absatz 2 der Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung der Verfahren der Union für die Genehmigung und Überwachung von Humanarzneimitteln und zur Errichtung einer Europäischen Arzneimittel-Agentur (ABl. L 136 vom 30.4.2004, S. 1), die zuletzt durch die Verordnung (EU) 2019/5 (ABl. L 4 vom 7.1.2019, S. 24) geändert worden ist, erteilt wurde.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"39\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rsvprophylaxev/\">Official source</a></aside></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024BJNE000300000&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"21\">RSVProphylaxeV</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"22\">§ 2</span></div><div data-dn=\"titel:44\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"23\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"24\">Diese Verordnung tritt am Tag nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"25\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">RSVProphylaxeV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">2024-09-10</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">2024, Nr. 278</span></div></div><div data-dn=\"kurzue:8\" data-da=\"{}\"><span data-dl=\"4\">RSV-Prophylaxeverordnung</span></div><div data-dn=\"langue:9\" data-da=\"{}\"><span data-dl=\"5\">Verordnung zum Anspruch auf Maßnahmen der spezifischen Prophylaxe gegen Respiratorische Synzytial Viren</span></div><aside class=\"de-omission\" data-omitted-node=\"10\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/5</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rsvprophylaxev/\">Official source</a></aside></div><div data-dn=\"textdaten:13\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"14\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rsvprophylaxev/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:21\" data-da=\"{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024BJNE000100000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024BJNE000100000&quot;}</small><div data-dn=\"metadaten:22\" data-da=\"{}\"><div data-dn=\"jurabk:23\" data-da=\"{}\"><span data-dl=\"11\">RSVProphylaxeV</span></div><div data-dn=\"enbez:24\" data-da=\"{}\"><span data-dl=\"12\">Eingangsformel</span></div></div><div data-dn=\"textdaten:25\" data-da=\"{}\"><div data-dn=\"text:26\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:27\" data-da=\"{}\"><div data-dn=\"P:28\" data-da=\"{}\"><span data-dl=\"13\">Auf Grund des § 20i Absatz 3 Satz 1 des Fünften Buches Sozialgesetzbuch, der durch Artikel 4 Nummer 4 Buchstabe b des Gesetzes vom 19. Mai 2020 (BGBl. I S. 1018) neu gefasst worden ist, verordnet das Bundesministerium für Gesundheit nach Anhörung der Ständigen Impfkommission und des Spitzenverbandes Bund der Krankenkassen:</span></div></div></div></div></div><span data-dl=\"14\">&#10;</span><div data-dn=\"norm:29\" data-da=\"{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024BJNE000201126&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024BJNE000201126&quot;}</small><div data-dn=\"metadaten:30\" data-da=\"{}\"><div data-dn=\"jurabk:31\" data-da=\"{}\"><span data-dl=\"15\">RSVProphylaxeV</span></div><div data-dn=\"enbez:32\" data-da=\"{}\"><span data-dl=\"16\">§ 1</span></div><div data-dn=\"titel:33\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"17\">Prophylaxe gegen Respiratorische Synzytial Viren</span></div></div><div data-dn=\"textdaten:34\" data-da=\"{}\"><div data-dn=\"text:35\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:36\" data-da=\"{}\"><div data-dn=\"P:37\" data-da=\"{}\"><span data-dl=\"18\">(1) Versicherte, die das erste Lebensjahr noch nicht vollendet haben, haben Anspruch auf eine einmalige Versorgung mit Arzneimitteln, die den monoklonalen Antikörper Nirsevimab oder den monoklonalen Antikörper Clesrovimab enthalten, zur Prophylaxe gegen Respiratorische Synzytial Viren.</span></div><div data-dn=\"P:38\" data-da=\"{}\"><span data-dl=\"19\">(2) Der Anspruch nach Absatz 1 umfasst nur die Versorgung mit Arzneimitteln, die durch die zuständige Bundesoberbehörde zugelassen sind oder für die von der Europäischen Union eine Genehmigung für das Inverkehrbringen nach Artikel 3 Absatz 1 oder Absatz 2 der Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung der Verfahren der Union für die Genehmigung und Überwachung von Humanarzneimitteln und zur Errichtung einer Europäischen Arzneimittel-Agentur (ABl. L 136 vom 30.4.2004, S. 1), die zuletzt durch die Verordnung (EU) 2019/5 (ABl. L 4 vom 7.1.2019, S. 24) geändert worden ist, erteilt wurde.</span></div></div></div><aside class=\"de-omission\" data-omitted-node=\"39\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/rsvprophylaxev/\">Official source</a></aside></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:40\" data-da=\"{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024BJNE000300000&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260930215539&quot;,&quot;doknr&quot;:&quot;BJNR1160A0024BJNE000300000&quot;}</small><div data-dn=\"metadaten:41\" data-da=\"{}\"><div data-dn=\"jurabk:42\" data-da=\"{}\"><span data-dl=\"21\">RSVProphylaxeV</span></div><div data-dn=\"enbez:43\" data-da=\"{}\"><span data-dl=\"22\">§ 2</span></div><div data-dn=\"titel:44\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><span data-dl=\"23\">Inkrafttreten</span></div></div><div data-dn=\"textdaten:45\" data-da=\"{}\"><div data-dn=\"text:46\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:47\" data-da=\"{}\"><div data-dn=\"P:48\" data-da=\"{}\"><span data-dl=\"24\">Diese Verordnung tritt am Tag nach der Verkündung in Kraft.</span></div></div></div></div></div><span data-dl=\"25\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "RSVProphylaxeV",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "2024-09-10",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "2024, Nr. 278",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "RSV-Prophylaxeverordnung",
+      "sourceParentNode": "kurzue:8",
+      "sourceParentTag": "kurzue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 5,
+      "text": "Verordnung zum Anspruch auf Maßnahmen der spezifischen Prophylaxe gegen Respiratorische Synzytial Viren",
+      "sourceParentNode": "langue:9",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 11,
+      "text": "RSVProphylaxeV",
+      "sourceParentNode": "jurabk:23",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 12,
+      "text": "Eingangsformel",
+      "sourceParentNode": "enbez:24",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "Auf Grund des § 20i Absatz 3 Satz 1 des Fünften Buches Sozialgesetzbuch, der durch Artikel 4 Nummer 4 Buchstabe b des Gesetzes vom 19. Mai 2020 (BGBl. I S. 1018) neu gefasst worden ist, verordnet das Bundesministerium für Gesundheit nach Anhörung der Ständigen Impfkommission und des Spitzenverbandes Bund der Krankenkassen:",
+      "sourceParentNode": "P:28",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 15,
+      "text": "RSVProphylaxeV",
+      "sourceParentNode": "jurabk:31",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 16,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:32",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "Prophylaxe gegen Respiratorische Synzytial Viren",
+      "sourceParentNode": "titel:33",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "(1) Versicherte, die das erste Lebensjahr noch nicht vollendet haben, haben Anspruch auf eine einmalige Versorgung mit Arzneimitteln, die den monoklonalen Antikörper Nirsevimab oder den monoklonalen Antikörper Clesrovimab enthalten, zur Prophylaxe gegen Respiratorische Synzytial Viren.",
+      "sourceParentNode": "P:37",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "(2) Der Anspruch nach Absatz 1 umfasst nur die Versorgung mit Arzneimitteln, die durch die zuständige Bundesoberbehörde zugelassen sind oder für die von der Europäischen Union eine Genehmigung für das Inverkehrbringen nach Artikel 3 Absatz 1 oder Absatz 2 der Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung der Verfahren der Union für die Genehmigung und Überwachung von Humanarzneimitteln und zur Errichtung einer Europäischen Arzneimittel-Agentur (ABl. L 136 vom 30.4.2004, S. 1), die zuletzt durch die Verordnung (EU) 2019/5 (ABl. L 4 vom 7.1.2019, S. 24) geändert worden ist, erteilt wurde.",
+      "sourceParentNode": "P:38",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 21,
+      "text": "RSVProphylaxeV",
+      "sourceParentNode": "jurabk:42",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 22,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:43",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "Inkrafttreten",
+      "sourceParentNode": "titel:44",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "Diese Verordnung tritt am Tag nach der Verkündung in Kraft.",
+      "sourceParentNode": "P:48",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 25,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "d7731a8d7b5ee3b00abe96c7bbbf5618c8fe2e1460cd9d4215327f4aff4c23a0",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Exact officially promulgated law, ordinance, governmental decree/decision or notice wording and factual identifiers only under UrhG section5(1). Editorial/version annotations, all structured figures/tables/formulas, reviewed pre layouts, external files and referenced private standards excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T18:24:54.921870+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T18:24:55.764004+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-rsvprophylaxev-20260930215539-d7731a8d7b5e.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "fdfe5fdb969822b0f525a6cfebc25d1a8ab2d3be0d1b771d6e2fc13853dc0155",
+    "rawSourceXmlSha256": "d7731a8d7b5ee3b00abe96c7bbbf5618c8fe2e1460cd9d4215327f4aff4c23a0",
+    "sourceTreeSha256": "1f8beda2b41811460368e28eb1fe5d03b69bad0cce5035ddb290bcf78751805b",
+    "retainedLeafSequenceSha256": "8242218866b99b9bdf26e8d13b7a636f5a7d7fe515759d7099b529ad9ddd89d1",
+    "retainedTextSha256": "84141dc8029e06e232d10f5086d9b9f55b8beb9dd1d31b66b4c6a8d8db09d8d6",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch175-private-de-gii-rsvprophylaxev-20260930215539-d7731a8d7b5e/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 11
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-rsvprophylaxev-20260930215539-d7731a8d7b5e.html",
+    "httpStatus": 200,
+    "entitySha256": "8ec8af28c32b061ae580950f9b9745c1e514174762144cde335c2ffa78fd46b1",
+    "originEquivalentSha256": "af75f3c986996af1a6293b5dbf66dd7d239371bb59d3efd2d00ae28b2b378763",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T11:29:44.872144+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}
