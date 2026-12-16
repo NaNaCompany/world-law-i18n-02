@@ -1,0 +1,187 @@
+{
+  "sourceId": "de-gii-bsg-2002-20120625150918-d6a9fd93990d",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "b9974edccd706e093effda0f9c98e960c4ee6b4e",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bsg-2002-20120625150918-d6a9fd93990d.html",
+  "sourceHtmlSha256": "b34286ac5db6ba33b89939b19cd1265dda97f30e3fe8dc80b32f59413d90c098",
+  "sourceSha256": "d6a9fd93990d03af67f927a02844bd3e739628bd991ddef9f8ae09d65084df55",
+  "sourceTextSha256": "3778924a7a4ccc9af8c74b34f23fd7cbb3631ffa1463d6bdcd78e4560407068a",
+  "sourceLanguage": "de",
+  "targetLanguage": "pt",
+  "revisionIdentifier": "BJNR401010001_20120625150918_d6a9fd93990d",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625150918; retrieved 2026-12-13T13:47:40.228984+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "2001-12-20",
+  "sourceXmlBuildDate": "20120625150918",
+  "sourceRetrievalAt": "2026-12-13T13:47:40.228984+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "d6a9fd93990d03af67f927a02844bd3e739628bd991ddef9f8ae09d65084df55",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_40.html",
+        "sha256": "1338063a7a75ce4fd8487c84e927ab0c4c2ace7ce7a595eb3df371cf7f1c2afd",
+        "retrievedAt": "2026-12-13T13:53:08.463842+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_52.html",
+        "sha256": "60730ae4768676c8978acc64c198469aecac62d823c3e85c6bcf54265844c972",
+        "retrievedAt": "2026-12-13T13:53:09.305328+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/bverfgg/__1.html",
+        "sha256": "56cbecd5e926acd93a033a70a2e1e391326da4e7395164a4e910e995b5560e0e",
+        "retrievedAt": "2026-12-13T13:53:10.159789+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/btgo_2025/",
+        "sha256": "9f7539aae0664ef886d5135dfae2c45b70a9b215b2384941f20bb82005a3757e",
+        "retrievedAt": "2026-12-13T13:53:11.031384+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T13:53:11.890388+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T13:53:12.747040+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-bsg-2002-20120625150918-d6a9fd93990d.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "5f9c9406e50487000dd970f8f4fd80b10d7d926495ea4571005efbf62b4c67c1",
+  "sourceLeafCount": 28,
+  "translatedLeafCount": 28,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-16T20:51:52.524917+00:00",
+  "verifiedAt": "2026-12-16T23:01:32.122466+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 28,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 8,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 8,
+      "en": 8,
+      "ja": 8,
+      "zh": 8,
+      "es": 8,
+      "fr": 8,
+      "ru": 8,
+      "pt": 8
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "preservedAlreadyTargetLanguageFragmentCounts": {
+      "ko": 0,
+      "en": 0,
+      "ja": 0,
+      "zh": 0,
+      "es": 0,
+      "fr": 0,
+      "ru": 0,
+      "pt": 0
+    },
+    "sourceStructuralMarkersNotLexicalTranslation": 0,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "preservedStandaloneNumericAmountFragmentsNotLexicalTranslation": 0,
+    "preservedOfficialAbbreviationFragmentsNotLexicalTranslation": 0,
+    "translatedStructuralLabelsNotLexicalTranslation": 6,
+    "actualPrivateDraftVerificationAt": "2026-12-16T20:51:51.823094+00:00",
+    "actualFinalTextDraftWrittenAt": "2026-12-16T19:54:02.982824+00:00",
+    "actualIndividualSourceDraftVerifiedAt": "2026-12-16T19:54:43.297113+00:00",
+    "preservedExactSourceClassificationCodeCount": 0,
+    "preservedNumericDateRangeOnlyFragmentsNotLexicalTranslation": 0,
+    "preservedOfficialDesignationLiteralFragmentsNotNewWording": 0,
+    "reviewScope": "Complete retained text of24 independently captured immutable published German instruments in exactly eight non-German language families. Preserve every source node/attribute/numbering, numeric and Roman references, source omission positions, historical execution/publication/build/retrieval dates, relative entry/cessation and mandatory/permission/exception meanings. Machine-unreviewed unofficial LLM translation; no current-force, bank creditor advice, personnel/payment entitlement, tax or extradition case certification. Own ordinances/acts/notices only, not unprovided underlying agreements, annex tables, images, actual private records or coin artwork. German postal career exam equivalence with distinct hearing/agreement/consent; care fund costs and request-only quarterly advances; historic Berlin1999 seat/allocation; industrial-bank separate-cover priority/interest/equalrank/other-assets; DAU implementation-limited federal prosecution; ETW statutory-activity/assets eight-tax list; border territory pairs with Dutch-law enabling clause, temporary clearance and same-agreement cessation; extradition Germans exclusion, judicial speciality waiver irrevocability and prior warning; pension2002 provisional missing factor table not reconstructed, correct multiply/reverse-divide and deemed-event timing; two ministerial delegations distinguish2005pay/Federation versus2004accident/Ministry and exclude prior objections/actions; customs leadership-only Cologne transfer in consultation with states. Coin exact/provisional/approximate/maximum total/subset, units, grade-only Ag500 and all original inscriptions/native gloss retain source contexts. Exactly one original inscription continuation with adjacent native gloss and one pure official publication reference are preserved source-bound nonlexical facts, not unchanged prose. Eight finite source punctuation/quoted-list markers and six bound multi-leaf clauses have exact node/tag/text and whole source/mapping hashes. No general source-copy, namespace, marker, omitted-content or legal-authority exception.\n\nOwn2002pensionrates notcurrentrates. Workers+salaried19.1vsminers25.4;childrearingfederal11.614.934.173EUR. Paragraph1factorTABLEomitted at source,neverreconstructvalues. Points→contributionsmultiplypaymenttimefactor;reverseconversionmultiplyappropriatefactorORdividereverse-directionfactor;presentvalues/covercapital/reservesfactoratDEEMEDinsured-eventtime. Allremainingparagraphs retained."
+  },
+  "sourceOmissionCount": 2,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {},
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "4": "source-identifier",
+    "10": "structural-whitespace",
+    "11": "source-identifier",
+    "15": "structural-whitespace",
+    "16": "source-identifier",
+    "115": "structural-whitespace",
+    "119": "structural-whitespace",
+    "120": "structural-whitespace",
+    "121": "source-identifier",
+    "125": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 14,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "Omissão do original",
+    "types": {
+      "fussnoten": "Notas editoriais",
+      "kommentar": "Notas editoriais",
+      "preformatted table": "Tabela ASCII ou formulário em caixa com várias células",
+      "table": "Tabela"
+    },
+    "body": "A parte original aqui identificada é omitida na íntegra, incluindo o seu texto. O texto original adjacente fora dessa parte é conservado. Este aviso não faz parte do texto normativo.",
+    "officialSourceLabel": "Original oficial"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-02/pt/de-gii-bsg-2002-20120625150918-d6a9fd93990d.html",
+  "html": "pt/de-gii-bsg-2002-20120625150918-d6a9fd93990d.html",
+  "sourceBoundNewShardNonlexicalLeaves": {},
+  "sourceBoundNewShardScopeChecks": {
+    "editionDateFields": 3,
+    "actualTranslatedLexicalLeafOccurrences": 8,
+    "sourceLeafNumericReferenceMultisets": 28,
+    "sourceBoundDetailedAuthorityDateQuantityAndReferenceChecks": 1,
+    "exactStructuralClassificationCodeOccurrences": 0,
+    "sourceBoundNumericDateRangeOccurrences": 0,
+    "preservedOfficialDesignationLiteralOccurrencesNotNewWording": 0,
+    "sourceBoundOriginalDesignationSubstringWithActualNativeGlossChecks": 0,
+    "sourceBoundTypedScalarRows": 3,
+    "preservedGeographicalNameOccurrencesNotNewWording": 0,
+    "sourceBoundLegalMeaningChecks": 1,
+    "preservedTerritorialProperNamesNotNewlyTranslated": 0,
+    "sourceBoundNonlexicalPreservationOccurrences": 0
+  },
+  "actualTranslatedLexicalLeafCount": 8,
+  "htmlSha256": "c402f789845dd02c6f87e1051f15cbcda4877ffad8da93f351cdc1736459e731"
+}

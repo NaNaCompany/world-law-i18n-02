@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-16T20:53:05.748219+00:00",
+  "scopeModuleSha256": "26b36a9e35a14c8e3e22b4596a705f69b1745403666f5730c858c31e8a3459bb",
+  "sourceCases": 24,
+  "actualTargetMappings": 192,
+  "positiveChecks": {
+    "existingOmissionLabelSetCoveredWithoutNewTagPermission": 192,
+    "onlyExactBoundNonlexicalPermissionChecks": 192,
+    "exactInscriptionContinuationOrPublicationReferenceOccurrencesNotTranslatedWording": 16,
+    "exactPublishedDispatcherInterfaceChecks": 192,
+    "exactStructuralMarkerOccurrencesNotNewWording": 248,
+    "predecessorSourceNoExtraPermissionChecks": 5848
+  },
+  "negativeChecks": {
+    "exact-bound-structural-marker-corruption": 248,
+    "every-published-predecessor-source-not-admitted-to-private-scope": 1462
+  },
+  "totalRejections": 1710,
+  "publicPredecessorSourceIdsNotAdmitted": 1462,
+  "pendingSiblingSourceIdsNotAdmitted": 0,
+  "predecessorSourceIdSetSha256": "c1e09c34f240634d4d5e18ac120a0c24280ba7ff998b2baa09cfdae71a108f5f",
+  "publishedInterfaceSourceCommit": "bd0232ad1ba61456c11c6dffb8bf5f4cc4153ac2",
+  "publishedBuilderSha256": "e5e4398bf300d619bc0a5f082894b65dc2aec824e91358dd69883e1cf36e850f",
+  "publishedDispatcherSha256": "25ddc8abe2da291f191dfb05f7ebb901f3d4ed5b65523e89cb11713b933e96bc",
+  "publishedMarkerAssertionSha256": "84f215eeaf921f7435d7e5a3fdc9476d69cacd250e6b130cf461977d4f222e32",
+  "publishedRomanDispatcherFunctionSha256": "f503f4346be2f481bc51cd15f8b76a3b2f8d02d6b7281ca6e4eec4056d19d2d6",
+  "interfaceTestMeaning": "Evaluate exact published marker assertion and dispatcher function against private new scope data using an existing branch alias only; no builder execution or production registration change. Exactly bound quoted-list opening, inscription punctuation, circle and official reference remain finite exceptions.",
+  "productionNewScopeRegistrationStillPending": true,
+  "allSourceAndMappingInputBytesUnchanged": true,
+  "newGenericCopyOrOmissionTagPermissions": 0,
+  "repositoryWrites": 0,
+  "sharedWrites": 0,
+  "activeWrites": 0,
+  "newPublicCompletedTranslations": 0
+}

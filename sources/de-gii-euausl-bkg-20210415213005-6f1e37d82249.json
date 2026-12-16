@@ -1,0 +1,457 @@
+{
+  "document": {
+    "id": "de-gii-euausl-bkg-20210415213005-6f1e37d82249",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Gesetz zu dem Übereinkommen vom 27. September 1996 über die Auslieferung zwischen den Mitgliedstaaten der Europäischen Union",
+    "inventoryTitle": "Gesetz zu dem Übereinkommen vom 27. September 1996 über die Auslieferung zwischen den Mitgliedstaaten der Europäischen Union",
+    "kind": "act",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR225320998",
+    "sourceSlug": "euausl_bkg",
+    "revisionIdentifier": "BJNR225320998_20210415213005_6f1e37d82249",
+    "sourcePage": "https://www.gesetze-im-internet.de/euausl_bkg/",
+    "sourceData": "https://www.gesetze-im-internet.de/euausl_bkg/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "6f1e37d822496ffc65fbaf114cc2250284761c1c8de4dbe7a66636ed08026e3f",
+    "archiveSha256": "9711ce59f3e1b0efe66fb9b7cc754cf3cd3a2017c39d1bdbb978e047496ca7db",
+    "retrievedAt": "2026-12-13T14:26:36.546810+00:00",
+    "scopeAsOf": "2026-12-13T14:26:36.546810+00:00",
+    "originalExecutionDate": "1998-09-07",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20210415213005",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20210415213005; retrieved 2026-12-13T14:26:36.546810+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "6f1e37d822496ffc65fbaf114cc2250284761c1c8de4dbe7a66636ed08026e3f",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1); editorial notes, media, external files and private referenced standards excluded. The non-authentic portal snapshot does not certify present force or authenticity of a promulgated original.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T15:17:48.004780+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T15:17:48.857441+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/einigvtrvbg/BJNR212390990.html",
+          "sha256": "e4d182a76060df855fb456bce2e4c6af12a42ab1bef9f07aca51b17ae4ac8f94",
+          "retrievedAt": "2026-12-13T15:17:50.275675+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/festlsockelprok/----.html",
+          "sha256": "de96cbf02b0529497358dee26c8df7e8e6cdc04bcbea30e970a163198ee4dd63",
+          "retrievedAt": "2026-12-13T15:20:32.832175+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/euausl_bkg/",
+        "sourceNode": 13,
+        "subtreeSha256": "02c5b0097a980b0e88a706edd4edf30b71f5c469b6bc5699002aff7170c1fb1c"
+      }
+    ],
+    "textSha256": "8cda8f33e6a2e88e615bda07d6dc5072f64335e172582535705ed598dc472eda",
+    "characters": 1713,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "9e4808dff8315df1123c8347e1f40907e7afcfa6385a90ff155d8e3066177662",
+      "sourceLeafSequenceSha256": "e05987761bab78db8e638c552365b584e3e97b48a280511bbc2198adbbc0906f",
+      "retainedLeafSequenceSha256": "f071f1f03c507c3aed32627d7fe1b301f80e8459754b42e126f88ba76b7297e4",
+      "sourceTreeSha256": "66d46ee5e13047d00d550f319544287bf4e195012cdebd5c220fc6e9c875da3a",
+      "textSha256": "8cda8f33e6a2e88e615bda07d6dc5072f64335e172582535705ed598dc472eda",
+      "characters": 1713,
+      "sourceLeafCount": 26,
+      "retainedLeafCount": 24,
+      "sourceNodeCount": 44,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 4,
+        "metadaten": 4,
+        "jurabk": 4,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "textdaten": 4,
+        "text": 4,
+        "Content": 5,
+        "P": 8,
+        "fussnoten": 1,
+        "BR": 1,
+        "enbez": 3
+      }
+    },
+    "localPath": "world-laws/de-gii-euausl-bkg-20210415213005-6f1e37d82249.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-euausl-bkg-20210415213005-6f1e37d82249.html",
+    "editionIntent": "new-law",
+    "norms": 4,
+    "projection": {
+      "retainedLeaves": 24,
+      "retainedNodes": 40,
+      "outermostOmissions": 1,
+      "sourceLeaves": 26,
+      "sourceNodes": 44
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "euausl_bkg",
+      "title": "Gesetz zu dem Übereinkommen vom 27. September 1996 über die Auslieferung zwischen den Mitgliedstaaten der Europäischen Union",
+      "sourceSha256": "6f1e37d822496ffc65fbaf114cc2250284761c1c8de4dbe7a66636ed08026e3f",
+      "kind": "act",
+      "method": "Actual official title, promulgation and source-bound operative/adopting evidence; not an API type enumeration.",
+      "evidence": [
+        {
+          "sourceSlug": "euausl_bkg",
+          "sourceSha256": "6f1e37d822496ffc65fbaf114cc2250284761c1c8de4dbe7a66636ed08026e3f",
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Gesetz zu dem Übereinkommen vom 27. September 1996 über die Auslieferung zwischen den Mitgliedstaaten der Europäischen Union",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl II",
+              "citation": "1998, 2253"
+            }
+          ],
+          "scope": "Own official title and promulgation citation, not a legal-form word occurring only in a cited instrument. Normative source body independently projected."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl II",
+          "citation": "1998, 2253"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1); editorial notes, media, external files and private referenced standards excluded. The non-authentic portal snapshot does not certify present force or authenticity of a promulgated original.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1503,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 1290,
+    "retainedStatutoryBodySha256": "9bf9272e0262408b6c395b4677a06882dc43ff145ea4b28edf5c67954dc1d23c",
+    "officialSourceExcerpt": false,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "html": "world-laws/de-gii-euausl-bkg-20210415213005-6f1e37d82249.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "faf96211d2b03d11e633f31cb628fa3a5b34d9c7",
+  "sourceHtmlSha256": "665af385854f988e51377056aaf6789887e7a931c90ca31cf05637faf60f30ed",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">act</p><h1>Gesetz zu dem Übereinkommen vom 27. September 1996 über die Auslieferung zwischen den Mitgliedstaaten der Europäischen Union</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20210415213005; retrieved 2026-12-13T14:26:36.546810+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/euausl_bkg/\">Official source</a></dd><dt>Edition</dt><dd>BJNR225320998_20210415213005_6f1e37d82249</dd><dt>XML build date</dt><dd>20210415213005</dd><dt>Retrieved</dt><dd>2026-12-13T14:26:36.546810+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1998-09-07</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>6f1e37d822496ffc65fbaf114cc2250284761c1c8de4dbe7a66636ed08026e3f</dd><dt>Retained text SHA-256</dt><dd>8cda8f33e6a2e88e615bda07d6dc5072f64335e172582535705ed598dc472eda</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">EUAuslÜbkG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1998-09-07</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1998, 2253</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu dem Übereinkommen vom 27. September 1996 über die Auslieferung zwischen den Mitgliedstaaten der Europäischen Union</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/euausl_bkg/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998BJNE000100311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998BJNE000100311&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"8\">EUAuslÜbkG</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"9\">Art 1</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"10\">(1) Dem in Dublin am 27. September 1996 von der Bundesrepublik Deutschland unterzeichneten Übereinkommen aufgrund von Artikel K.3 des Vertrags über die Europäische Union über die Auslieferung zwischen den Mitgliedstaaten der Europäischen Union einschließlich seines Anhangs wird zugestimmt. Das Übereinkommen wird nachstehend veröffentlicht.</span></div><div data-dn=\"P:25\" data-da=\"{}\"><span data-dl=\"11\">(2) Die Zustimmung erfolgt mit der Maßgabe, daß die Auslieferung Deutscher gemäß Artikel 7 Abs. 2 und 3 des Übereinkommens ausgeschlossen wird. Die Bundesregierung kann bei der Hinterlegung der Ratifikationsurkunde eine Erklärung nach Artikel 18 Abs. 4 des Übereinkommens abgeben.</span></div></div><span data-dl=\"12\"> </span></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:26\" data-da=\"{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998BJNE000200311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998BJNE000200311&quot;}</small><div data-dn=\"metadaten:27\" data-da=\"{}\"><div data-dn=\"jurabk:28\" data-da=\"{}\"><span data-dl=\"14\">EUAuslÜbkG</span></div><div data-dn=\"enbez:29\" data-da=\"{}\"><span data-dl=\"15\">Art 2</span></div></div><div data-dn=\"textdaten:30\" data-da=\"{}\"><div data-dn=\"text:31\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:32\" data-da=\"{}\"><div data-dn=\"P:33\" data-da=\"{}\"><span data-dl=\"16\">(1) Die Erklärung der ausgelieferten Person über den Verzicht auf die Einhaltung des Grundsatzes der Spezialität (Artikel 10 Abs. 1 Buchstabe d des Übereinkommens) wird zu richterlichem Protokoll abgegeben. Zuständig ist der Richter bei dem Amtsgericht, in dessen Bezirk sich die ausgelieferte Person befindet. Zuständig nach Erhebung der öffentlichen Klage ist das mit der Sache befaßte Gericht.</span></div><div data-dn=\"P:34\" data-da=\"{}\"><span data-dl=\"17\">(2) Die Erklärung kann nicht widerrufen werden. Die ausgelieferte Person ist vor der Abgabe der Erklärung über deren Rechtsfolgen zu belehren.</span></div></div><span data-dl=\"18\"> </span></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:35\" data-da=\"{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998BJNE000300311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998BJNE000300311&quot;}</small><div data-dn=\"metadaten:36\" data-da=\"{}\"><div data-dn=\"jurabk:37\" data-da=\"{}\"><span data-dl=\"20\">EUAuslÜbkG</span></div><div data-dn=\"enbez:38\" data-da=\"{}\"><span data-dl=\"21\">Art 3</span></div></div><div data-dn=\"textdaten:39\" data-da=\"{}\"><div data-dn=\"text:40\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:41\" data-da=\"{}\"><div data-dn=\"P:42\" data-da=\"{}\"><span data-dl=\"22\">(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:43\" data-da=\"{}\"><span data-dl=\"23\">(2) Der Tag, an dem das Übereinkommen nach seinem Artikel 18 Abs. 3 für die Bundesrepublik Deutschland in Kraft tritt, ist im Bundesgesetzblatt bekanntzugeben. Das gleiche gilt für den Tag, von dem an das Übereinkommen nach seinem Artikel 18 Abs. 4 vorzeitige Anwendung findet.</span></div></div><span data-dl=\"24\"> </span></div></div></div><span data-dl=\"25\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">EUAuslÜbkG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1998-09-07</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1998, 2253</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu dem Übereinkommen vom 27. September 1996 über die Auslieferung zwischen den Mitgliedstaaten der Europäischen Union</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/euausl_bkg/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998BJNE000100311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998BJNE000100311&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"8\">EUAuslÜbkG</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"9\">Art 1</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"10\">(1) Dem in Dublin am 27. September 1996 von der Bundesrepublik Deutschland unterzeichneten Übereinkommen aufgrund von Artikel K.3 des Vertrags über die Europäische Union über die Auslieferung zwischen den Mitgliedstaaten der Europäischen Union einschließlich seines Anhangs wird zugestimmt. Das Übereinkommen wird nachstehend veröffentlicht.</span></div><div data-dn=\"P:25\" data-da=\"{}\"><span data-dl=\"11\">(2) Die Zustimmung erfolgt mit der Maßgabe, daß die Auslieferung Deutscher gemäß Artikel 7 Abs. 2 und 3 des Übereinkommens ausgeschlossen wird. Die Bundesregierung kann bei der Hinterlegung der Ratifikationsurkunde eine Erklärung nach Artikel 18 Abs. 4 des Übereinkommens abgeben.</span></div></div><span data-dl=\"12\"> </span></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:26\" data-da=\"{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998BJNE000200311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998BJNE000200311&quot;}</small><div data-dn=\"metadaten:27\" data-da=\"{}\"><div data-dn=\"jurabk:28\" data-da=\"{}\"><span data-dl=\"14\">EUAuslÜbkG</span></div><div data-dn=\"enbez:29\" data-da=\"{}\"><span data-dl=\"15\">Art 2</span></div></div><div data-dn=\"textdaten:30\" data-da=\"{}\"><div data-dn=\"text:31\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:32\" data-da=\"{}\"><div data-dn=\"P:33\" data-da=\"{}\"><span data-dl=\"16\">(1) Die Erklärung der ausgelieferten Person über den Verzicht auf die Einhaltung des Grundsatzes der Spezialität (Artikel 10 Abs. 1 Buchstabe d des Übereinkommens) wird zu richterlichem Protokoll abgegeben. Zuständig ist der Richter bei dem Amtsgericht, in dessen Bezirk sich die ausgelieferte Person befindet. Zuständig nach Erhebung der öffentlichen Klage ist das mit der Sache befaßte Gericht.</span></div><div data-dn=\"P:34\" data-da=\"{}\"><span data-dl=\"17\">(2) Die Erklärung kann nicht widerrufen werden. Die ausgelieferte Person ist vor der Abgabe der Erklärung über deren Rechtsfolgen zu belehren.</span></div></div><span data-dl=\"18\"> </span></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:35\" data-da=\"{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998BJNE000300311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998BJNE000300311&quot;}</small><div data-dn=\"metadaten:36\" data-da=\"{}\"><div data-dn=\"jurabk:37\" data-da=\"{}\"><span data-dl=\"20\">EUAuslÜbkG</span></div><div data-dn=\"enbez:38\" data-da=\"{}\"><span data-dl=\"21\">Art 3</span></div></div><div data-dn=\"textdaten:39\" data-da=\"{}\"><div data-dn=\"text:40\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:41\" data-da=\"{}\"><div data-dn=\"P:42\" data-da=\"{}\"><span data-dl=\"22\">(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:43\" data-da=\"{}\"><span data-dl=\"23\">(2) Der Tag, an dem das Übereinkommen nach seinem Artikel 18 Abs. 3 für die Bundesrepublik Deutschland in Kraft tritt, ist im Bundesgesetzblatt bekanntzugeben. Das gleiche gilt für den Tag, von dem an das Übereinkommen nach seinem Artikel 18 Abs. 4 vorzeitige Anwendung findet.</span></div></div><span data-dl=\"24\"> </span></div></div></div><span data-dl=\"25\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">EUAuslÜbkG</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1998-09-07</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl II</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1998, 2253</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Gesetz zu dem Übereinkommen vom 27. September 1996 über die Auslieferung zwischen den Mitgliedstaaten der Europäischen Union</span></div></div><div data-dn=\"textdaten:9\" data-da=\"{}\"><div data-dn=\"text:10\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:11\" data-da=\"{}\"><div data-dn=\"P:12\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/euausl_bkg/\">Official source</a></aside></div></div><span data-dl=\"7\">&#10;</span><div data-dn=\"norm:17\" data-da=\"{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998BJNE000100311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998BJNE000100311&quot;}</small><div data-dn=\"metadaten:18\" data-da=\"{}\"><div data-dn=\"jurabk:19\" data-da=\"{}\"><span data-dl=\"8\">EUAuslÜbkG</span></div><div data-dn=\"enbez:20\" data-da=\"{}\"><span data-dl=\"9\">Art 1</span></div></div><div data-dn=\"textdaten:21\" data-da=\"{}\"><div data-dn=\"text:22\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:23\" data-da=\"{}\"><div data-dn=\"P:24\" data-da=\"{}\"><span data-dl=\"10\">(1) Dem in Dublin am 27. September 1996 von der Bundesrepublik Deutschland unterzeichneten Übereinkommen aufgrund von Artikel K.3 des Vertrags über die Europäische Union über die Auslieferung zwischen den Mitgliedstaaten der Europäischen Union einschließlich seines Anhangs wird zugestimmt. Das Übereinkommen wird nachstehend veröffentlicht.</span></div><div data-dn=\"P:25\" data-da=\"{}\"><span data-dl=\"11\">(2) Die Zustimmung erfolgt mit der Maßgabe, daß die Auslieferung Deutscher gemäß Artikel 7 Abs. 2 und 3 des Übereinkommens ausgeschlossen wird. Die Bundesregierung kann bei der Hinterlegung der Ratifikationsurkunde eine Erklärung nach Artikel 18 Abs. 4 des Übereinkommens abgeben.</span></div></div><span data-dl=\"12\"> </span></div></div></div><span data-dl=\"13\">&#10;</span><div data-dn=\"norm:26\" data-da=\"{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998BJNE000200311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998BJNE000200311&quot;}</small><div data-dn=\"metadaten:27\" data-da=\"{}\"><div data-dn=\"jurabk:28\" data-da=\"{}\"><span data-dl=\"14\">EUAuslÜbkG</span></div><div data-dn=\"enbez:29\" data-da=\"{}\"><span data-dl=\"15\">Art 2</span></div></div><div data-dn=\"textdaten:30\" data-da=\"{}\"><div data-dn=\"text:31\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:32\" data-da=\"{}\"><div data-dn=\"P:33\" data-da=\"{}\"><span data-dl=\"16\">(1) Die Erklärung der ausgelieferten Person über den Verzicht auf die Einhaltung des Grundsatzes der Spezialität (Artikel 10 Abs. 1 Buchstabe d des Übereinkommens) wird zu richterlichem Protokoll abgegeben. Zuständig ist der Richter bei dem Amtsgericht, in dessen Bezirk sich die ausgelieferte Person befindet. Zuständig nach Erhebung der öffentlichen Klage ist das mit der Sache befaßte Gericht.</span></div><div data-dn=\"P:34\" data-da=\"{}\"><span data-dl=\"17\">(2) Die Erklärung kann nicht widerrufen werden. Die ausgelieferte Person ist vor der Abgabe der Erklärung über deren Rechtsfolgen zu belehren.</span></div></div><span data-dl=\"18\"> </span></div></div></div><span data-dl=\"19\">&#10;</span><div data-dn=\"norm:35\" data-da=\"{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998BJNE000300311&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20210415213005&quot;,&quot;doknr&quot;:&quot;BJNR225320998BJNE000300311&quot;}</small><div data-dn=\"metadaten:36\" data-da=\"{}\"><div data-dn=\"jurabk:37\" data-da=\"{}\"><span data-dl=\"20\">EUAuslÜbkG</span></div><div data-dn=\"enbez:38\" data-da=\"{}\"><span data-dl=\"21\">Art 3</span></div></div><div data-dn=\"textdaten:39\" data-da=\"{}\"><div data-dn=\"text:40\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:41\" data-da=\"{}\"><div data-dn=\"P:42\" data-da=\"{}\"><span data-dl=\"22\">(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.</span></div><div data-dn=\"P:43\" data-da=\"{}\"><span data-dl=\"23\">(2) Der Tag, an dem das Übereinkommen nach seinem Artikel 18 Abs. 3 für die Bundesrepublik Deutschland in Kraft tritt, ist im Bundesgesetzblatt bekanntzugeben. Das gleiche gilt für den Tag, von dem an das Übereinkommen nach seinem Artikel 18 Abs. 4 vorzeitige Anwendung findet.</span></div></div><span data-dl=\"24\"> </span></div></div></div><span data-dl=\"25\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "EUAuslÜbkG",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1998-09-07",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl II",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1998, 2253",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Gesetz zu dem Übereinkommen vom 27. September 1996 über die Auslieferung zwischen den Mitgliedstaaten der Europäischen Union",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 7,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 8,
+      "text": "EUAuslÜbkG",
+      "sourceParentNode": "jurabk:19",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 9,
+      "text": "Art 1",
+      "sourceParentNode": "enbez:20",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "(1) Dem in Dublin am 27. September 1996 von der Bundesrepublik Deutschland unterzeichneten Übereinkommen aufgrund von Artikel K.3 des Vertrags über die Europäische Union über die Auslieferung zwischen den Mitgliedstaaten der Europäischen Union einschließlich seines Anhangs wird zugestimmt. Das Übereinkommen wird nachstehend veröffentlicht.",
+      "sourceParentNode": "P:24",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 11,
+      "text": "(2) Die Zustimmung erfolgt mit der Maßgabe, daß die Auslieferung Deutscher gemäß Artikel 7 Abs. 2 und 3 des Übereinkommens ausgeschlossen wird. Die Bundesregierung kann bei der Hinterlegung der Ratifikationsurkunde eine Erklärung nach Artikel 18 Abs. 4 des Übereinkommens abgeben.",
+      "sourceParentNode": "P:25",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": " ",
+      "sourceParentNode": "text:22",
+      "sourceParentTag": "text",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 13,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 14,
+      "text": "EUAuslÜbkG",
+      "sourceParentNode": "jurabk:28",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 15,
+      "text": "Art 2",
+      "sourceParentNode": "enbez:29",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "(1) Die Erklärung der ausgelieferten Person über den Verzicht auf die Einhaltung des Grundsatzes der Spezialität (Artikel 10 Abs. 1 Buchstabe d des Übereinkommens) wird zu richterlichem Protokoll abgegeben. Zuständig ist der Richter bei dem Amtsgericht, in dessen Bezirk sich die ausgelieferte Person befindet. Zuständig nach Erhebung der öffentlichen Klage ist das mit der Sache befaßte Gericht.",
+      "sourceParentNode": "P:33",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 17,
+      "text": "(2) Die Erklärung kann nicht widerrufen werden. Die ausgelieferte Person ist vor der Abgabe der Erklärung über deren Rechtsfolgen zu belehren.",
+      "sourceParentNode": "P:34",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": " ",
+      "sourceParentNode": "text:31",
+      "sourceParentTag": "text",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 19,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 20,
+      "text": "EUAuslÜbkG",
+      "sourceParentNode": "jurabk:37",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 21,
+      "text": "Art 3",
+      "sourceParentNode": "enbez:38",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 22,
+      "text": "(1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.",
+      "sourceParentNode": "P:42",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "(2) Der Tag, an dem das Übereinkommen nach seinem Artikel 18 Abs. 3 für die Bundesrepublik Deutschland in Kraft tritt, ist im Bundesgesetzblatt bekanntzugeben. Das gleiche gilt für den Tag, von dem an das Übereinkommen nach seinem Artikel 18 Abs. 4 vorzeitige Anwendung findet.",
+      "sourceParentNode": "P:43",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": " ",
+      "sourceParentNode": "text:40",
+      "sourceParentTag": "text",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 25,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "6f1e37d822496ffc65fbaf114cc2250284761c1c8de4dbe7a66636ed08026e3f",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1); editorial notes, media, external files and private referenced standards excluded. The non-authentic portal snapshot does not certify present force or authenticity of a promulgated original.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T15:17:48.004780+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T15:17:48.857441+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/einigvtrvbg/BJNR212390990.html",
+        "sha256": "e4d182a76060df855fb456bce2e4c6af12a42ab1bef9f07aca51b17ae4ac8f94",
+        "retrievedAt": "2026-12-13T15:17:50.275675+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/festlsockelprok/----.html",
+        "sha256": "de96cbf02b0529497358dee26c8df7e8e6cdc04bcbea30e970a163198ee4dd63",
+        "retrievedAt": "2026-12-13T15:20:32.832175+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-euausl-bkg-20210415213005-6f1e37d82249.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "9e4808dff8315df1123c8347e1f40907e7afcfa6385a90ff155d8e3066177662",
+    "rawSourceXmlSha256": "6f1e37d822496ffc65fbaf114cc2250284761c1c8de4dbe7a66636ed08026e3f",
+    "sourceTreeSha256": "66d46ee5e13047d00d550f319544287bf4e195012cdebd5c220fc6e9c875da3a",
+    "retainedLeafSequenceSha256": "f071f1f03c507c3aed32627d7fe1b301f80e8459754b42e126f88ba76b7297e4",
+    "retainedTextSha256": "8cda8f33e6a2e88e615bda07d6dc5072f64335e172582535705ed598dc472eda",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch179-private-de-gii-euausl-bkg-20210415213005-6f1e37d82249/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 10
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-euausl-bkg-20210415213005-6f1e37d82249.html",
+    "httpStatus": 200,
+    "entitySha256": "bbfa4b9a9057413e8ca013313ae3043b723b6c87d9c3df212c849d1c7f4057bd",
+    "originEquivalentSha256": "665af385854f988e51377056aaf6789887e7a931c90ca31cf05637faf60f30ed",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T19:24:09.567372+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

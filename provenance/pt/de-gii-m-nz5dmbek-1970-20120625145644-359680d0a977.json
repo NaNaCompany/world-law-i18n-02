@@ -1,0 +1,166 @@
+{
+  "sourceId": "de-gii-m-nz5dmbek-1970-20120625145644-359680d0a977",
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "bf725a810ee9653674461b31edce763728c63e5c",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-m-nz5dmbek-1970-20120625145644-359680d0a977.html",
+  "sourceHtmlSha256": "83e50229736bad7bf651b38cb9188a7109fa9a9986d1d9543216d9ac2efd204c",
+  "sourceSha256": "359680d0a977b06b1e071a953cf91b00b0c58e0c80cdf6f54be4897be5aaa1c0",
+  "sourceTextSha256": "ca15f4cb7207f7ebc4514af763b8b7fdfd69544d87235b7fc889fe954b80c5a1",
+  "sourceLanguage": "de",
+  "targetLanguage": "pt",
+  "revisionIdentifier": "BJNR008040970_20120625145644_359680d0a977",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625145644; retrieved 2026-12-13T17:45:55.211765+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1970-06-24",
+  "sourceXmlBuildDate": "20120625145644",
+  "sourceRetrievalAt": "2026-12-13T17:45:55.211765+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "359680d0a977b06b1e071a953cf91b00b0c58e0c80cdf6f54be4897be5aaa1c0",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only exact officially promulgated normative wording, official governmental decree/decision/notice text and factual identifiers under UrhG section5(1). Source editorial/version annotations, figures/tables/formulas/external files and merely referenced private standards are excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present legal force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T17:46:56.782629+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T17:46:57.615622+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-m-nz5dmbek-1970-20120625145644-359680d0a977.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "7b2abfd715a24a9d27b6edf68e9aa43cbb344d24072d4dc42fb13ba34c1001a5",
+  "sourceLeafCount": 26,
+  "translatedLeafCount": 26,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-16T22:33:57.148127+00:00",
+  "verifiedAt": "2026-12-16T23:01:32.122466+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 26,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 11,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 11,
+      "en": 11,
+      "ja": 11,
+      "zh": 11,
+      "es": 11,
+      "fr": 11,
+      "ru": 11,
+      "pt": 11
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "preservedAlreadyTargetLanguageFragmentCounts": {
+      "ko": 0,
+      "en": 0,
+      "ja": 0,
+      "zh": 0,
+      "es": 0,
+      "fr": 0,
+      "ru": 0,
+      "pt": 0
+    },
+    "sourceStructuralMarkersNotLexicalTranslation": 2,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "preservedStandaloneNumericAmountFragmentsNotLexicalTranslation": 0,
+    "preservedOfficialAbbreviationFragmentsNotLexicalTranslation": 0,
+    "translatedStructuralLabelsNotLexicalTranslation": 2,
+    "actualPrivateDraftVerificationAt": "2026-12-16T22:27:58.226273+00:00",
+    "actualFinalTextDraftWrittenAt": "2026-12-16T22:18:44.336860+00:00",
+    "actualIndividualSourceDraftVerifiedAt": "2026-12-16T22:21:12.269139+00:00",
+    "preservedExactSourceClassificationCodeCount": 0,
+    "preservedNumericDateRangeOnlyFragmentsNotLexicalTranslation": 0,
+    "preservedOfficialDesignationLiteralFragmentsNotNewWording": 0,
+    "reviewScope": "Complete retained text of24 independently captured immutable published German instruments in exactly eight non-German language families. Every source node/attribute/numbering, Arabic and Roman reference, source omission position and historical execution/publication/build/retrieval date is preserved. Machine-unreviewed unofficial LLM translation, no current-force, medical batch safety, conviction relief, tax liability, financial or coin-delivery certification. Own blood-batch ordinance preserves two months after receipt, mandatory competent decision and conditional EU-or-EEA release, nonfactorIX/prothrombin exceptions and two existing-circulation exclusions. Italian-institute ordinance preserves consent, actual notes, Berlin and same-day entry/cessation with mandatory Gazette dates. Historical Nazi unjust-judgment Act preserves request/extent/predominant grounds, exclusions, unappealable court decision, family death condition, exact four-Land/prior-decision scopes and separate Berlin clause, not a modern replacement Act. Bolivia consent Act preserves retroactive extent, mandatory reassessment, expired limitation permission only through fourth following calendar year, combined-country burden protection, own next-day commencement and actual treaty/protocol/notes Gazette dates. Twenty coin notices preserve exact/approximate/maximum/planned quantities, included versus additional proof, equal mint allocation and ordinary versus proof quality, original 1/8 ounce, Ag999 label without inferred unit, alloy percentages distinct from whole-coin composition and pure nickel core, every positional/artist/inscription distinction, source-split wording and native gloss. Original unavailable characters, coin images, annex/table/annotation omissions and missing inscriptions are never reconstructed; referenced works/maps/artwork remain uncopied. Finite source-bound section-number labels, pure historical year sequences, one split quantity, punctuation, two split original inscription fragments with adjacent actual full native gloss, and one pure UN resolution identifier are not new translated words. Exact source ID/commit/hash/node/tag/statutory-flag/text and full mapping binding applies. No general source-copy, namespace, marker, omission or legal-authority exception.\n\nOwnMercator375deathanniversaryalreadyMINTED1969coin/circulation8July1970/birth5Mar1512death2Dec1594/625Ag375Cu29mm11.2g/StuttgartFBELOWTAILwith5/split1969BELOWspreadTALONSbesideTAIL/DorisWaschkBalzHamburg/LatinNAVIGATORSgloss/endornament/unavailableimage. OwnZollverein1501984EXACT8.35M/MunichD/22May1984/OPENbarriermailcoach/explicitSPLIT19-and84beside5/mintLOWERLEFT/29mm10g/PREDOMINANTCuNi75%25%PURENickelCORE/ReinhartHeinsdorffFriedbergOttmaring/horizontalLOZENGE/unavailableimage. SourceomittedcircumlegendsandZolledgewordsNOTreconstructed;paragraphnumberingpreserved."
+  },
+  "sourceOmissionCount": 1,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {
+    "7": "(XXXX)",
+    "22": "(XXXX)"
+  },
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "5": "structural-whitespace",
+    "6": "source-identifier",
+    "16": "structural-whitespace",
+    "17": "source-identifier",
+    "20": "structural-whitespace",
+    "21": "source-identifier",
+    "26": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 15,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "Omissão do original",
+    "types": {
+      "fussnoten": "Notas editoriais",
+      "kommentar": "Notas editoriais",
+      "preformatted table": "Tabela ASCII ou formulário em caixa com várias células"
+    },
+    "body": "A parte original aqui identificada é omitida na íntegra, incluindo o seu texto. O texto original adjacente fora dessa parte é conservado. Este aviso não faz parte do texto normativo.",
+    "officialSourceLabel": "Original oficial"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-02/pt/de-gii-m-nz5dmbek-1970-20120625145644-359680d0a977.html",
+  "html": "pt/de-gii-m-nz5dmbek-1970-20120625145644-359680d0a977.html",
+  "sourceBoundNewShardNonlexicalLeaves": {},
+  "sourceBoundNewShardScopeChecks": {
+    "editionDateFields": 3,
+    "actualTranslatedLexicalLeafOccurrences": 11,
+    "sourceLeafNumericReferenceMultisets": 26,
+    "sourceBoundDetailedAuthorityDateQuantityAndReferenceChecks": 1,
+    "exactStructuralClassificationCodeOccurrences": 0,
+    "sourceBoundNumericDateRangeOccurrences": 0,
+    "preservedOfficialDesignationLiteralOccurrencesNotNewWording": 0,
+    "sourceBoundOriginalDesignationSubstringWithActualNativeGlossChecks": 3,
+    "sourceBoundTypedScalarRows": 5,
+    "preservedGeographicalNameOccurrencesNotNewWording": 0,
+    "sourceBoundLegalMeaningChecks": 1,
+    "preservedTerritorialProperNamesNotNewlyTranslated": 0,
+    "sourceBoundNonlexicalPreservationOccurrences": 0
+  },
+  "actualTranslatedLexicalLeafCount": 11,
+  "htmlSha256": "178b5c769121c36f3e6155fd9216e79110bbcfb9e62c9fa73063327922818d26"
+}

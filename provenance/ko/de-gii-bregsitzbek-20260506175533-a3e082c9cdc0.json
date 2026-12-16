@@ -1,0 +1,185 @@
+{
+  "sourceId": "de-gii-bregsitzbek-20260506175533-a3e082c9cdc0",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "b9974edccd706e093effda0f9c98e960c4ee6b4e",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bregsitzbek-20260506175533-a3e082c9cdc0.html",
+  "sourceHtmlSha256": "3ec856ead08b549f174f1ca8639ebced491efe30056f39538af7adba77ba8dfd",
+  "sourceSha256": "a3e082c9cdc0aadbdd0060b74ac35403723464a091c525bf2d153282ab1f50c6",
+  "sourceTextSha256": "a05c6a6960a4618dab9976147a1d20e537a154bcfb412836caf7598cb46bd288",
+  "sourceLanguage": "de",
+  "targetLanguage": "ko",
+  "revisionIdentifier": "BJNR172500999_20260506175533_a3e082c9cdc0",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175533; retrieved 2026-12-13T13:47:32.728177+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1999-07-22",
+  "sourceXmlBuildDate": "20260506175533",
+  "sourceRetrievalAt": "2026-12-13T13:47:32.728177+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "a3e082c9cdc0aadbdd0060b74ac35403723464a091c525bf2d153282ab1f50c6",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_40.html",
+        "sha256": "1338063a7a75ce4fd8487c84e927ab0c4c2ace7ce7a595eb3df371cf7f1c2afd",
+        "retrievedAt": "2026-12-13T13:53:08.463842+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_52.html",
+        "sha256": "60730ae4768676c8978acc64c198469aecac62d823c3e85c6bcf54265844c972",
+        "retrievedAt": "2026-12-13T13:53:09.305328+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/bverfgg/__1.html",
+        "sha256": "56cbecd5e926acd93a033a70a2e1e391326da4e7395164a4e910e995b5560e0e",
+        "retrievedAt": "2026-12-13T13:53:10.159789+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/btgo_2025/",
+        "sha256": "9f7539aae0664ef886d5135dfae2c45b70a9b215b2384941f20bb82005a3757e",
+        "retrievedAt": "2026-12-13T13:53:11.031384+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T13:53:11.890388+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T13:53:12.747040+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-bregsitzbek-20260506175533-a3e082c9cdc0.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "733fcde8f83293a1bd7a63e8cc36596fa79b6a1bf402139adf6f99f50c36c121",
+  "sourceLeafCount": 20,
+  "translatedLeafCount": 20,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-16T20:51:52.381445+00:00",
+  "verifiedAt": "2026-12-16T23:01:32.122466+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 20,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 8,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 8,
+      "en": 8,
+      "ja": 8,
+      "zh": 8,
+      "es": 8,
+      "fr": 8,
+      "ru": 8,
+      "pt": 8
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "preservedAlreadyTargetLanguageFragmentCounts": {
+      "ko": 0,
+      "en": 0,
+      "ja": 0,
+      "zh": 0,
+      "es": 0,
+      "fr": 0,
+      "ru": 0,
+      "pt": 0
+    },
+    "sourceStructuralMarkersNotLexicalTranslation": 5,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "preservedStandaloneNumericAmountFragmentsNotLexicalTranslation": 0,
+    "preservedOfficialAbbreviationFragmentsNotLexicalTranslation": 0,
+    "translatedStructuralLabelsNotLexicalTranslation": 0,
+    "actualPrivateDraftVerificationAt": "2026-12-16T20:51:51.823094+00:00",
+    "actualFinalTextDraftWrittenAt": "2026-12-16T19:40:12.985043+00:00",
+    "actualIndividualSourceDraftVerifiedAt": "2026-12-16T19:40:31.398023+00:00",
+    "preservedExactSourceClassificationCodeCount": 0,
+    "preservedNumericDateRangeOnlyFragmentsNotLexicalTranslation": 0,
+    "preservedOfficialDesignationLiteralFragmentsNotNewWording": 0,
+    "reviewScope": "Complete retained text of24 independently captured immutable published German instruments in exactly eight non-German language families. Preserve every source node/attribute/numbering, numeric and Roman references, source omission positions, historical execution/publication/build/retrieval dates, relative entry/cessation and mandatory/permission/exception meanings. Machine-unreviewed unofficial LLM translation; no current-force, bank creditor advice, personnel/payment entitlement, tax or extradition case certification. Own ordinances/acts/notices only, not unprovided underlying agreements, annex tables, images, actual private records or coin artwork. German postal career exam equivalence with distinct hearing/agreement/consent; care fund costs and request-only quarterly advances; historic Berlin1999 seat/allocation; industrial-bank separate-cover priority/interest/equalrank/other-assets; DAU implementation-limited federal prosecution; ETW statutory-activity/assets eight-tax list; border territory pairs with Dutch-law enabling clause, temporary clearance and same-agreement cessation; extradition Germans exclusion, judicial speciality waiver irrevocability and prior warning; pension2002 provisional missing factor table not reconstructed, correct multiply/reverse-divide and deemed-event timing; two ministerial delegations distinguish2005pay/Federation versus2004accident/Ministry and exclude prior objections/actions; customs leadership-only Cologne transfer in consultation with states. Coin exact/provisional/approximate/maximum total/subset, units, grade-only Ag500 and all original inscriptions/native gloss retain source contexts. Exactly one original inscription continuation with adjacent native gloss and one pure official publication reference are preserved source-bound nonlexical facts, not unchanged prose. Eight finite source punctuation/quoted-list markers and six bound multi-leaf clauses have exact node/tag/text and whole source/mapping hashes. No general source-copy, namespace, marker, omitted-content or legal-authority exception.\n\nHistorical1999governmentseatdecision: coordinatedimplementationwithBundestag,operative1Sep1999,1991/1992ministryallocationlegallydeterminesauthorityseat;respectivecompetentministrypublication+commissionerMUSTinvolve. NotallministriesmovedtoBerlin/no present-dayseatcertification. Numberedquotationtokens preservedsourcebound."
+  },
+  "sourceOmissionCount": 1,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {
+    "8": "(XXXX)",
+    "13": "2.",
+    "15": "3.",
+    "17": "4.",
+    "10": "\"1."
+  },
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "6": "structural-whitespace",
+    "7": "source-identifier",
+    "20": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 13,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "원문 생략",
+    "types": {
+      "fussnoten": "편집 주석",
+      "kommentar": "편집 주석",
+      "preformatted table": "ASCII 표·상자형 다중 셀 서식"
+    },
+    "body": "이 위치에 명시된 원문 부분 전체와 그 안의 텍스트를 생략했습니다. 범위 밖의 인접 원문은 유지했습니다. 이 안내는 법령 본문이 아닙니다.",
+    "officialSourceLabel": "공식 원문"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-02/ko/de-gii-bregsitzbek-20260506175533-a3e082c9cdc0.html",
+  "html": "ko/de-gii-bregsitzbek-20260506175533-a3e082c9cdc0.html",
+  "sourceBoundNewShardNonlexicalLeaves": {},
+  "sourceBoundNewShardScopeChecks": {
+    "editionDateFields": 3,
+    "actualTranslatedLexicalLeafOccurrences": 8,
+    "sourceLeafNumericReferenceMultisets": 20,
+    "sourceBoundDetailedAuthorityDateQuantityAndReferenceChecks": 1,
+    "exactStructuralClassificationCodeOccurrences": 0,
+    "sourceBoundNumericDateRangeOccurrences": 0,
+    "preservedOfficialDesignationLiteralOccurrencesNotNewWording": 0,
+    "sourceBoundOriginalDesignationSubstringWithActualNativeGlossChecks": 0,
+    "sourceBoundTypedScalarRows": 0,
+    "preservedGeographicalNameOccurrencesNotNewWording": 0,
+    "sourceBoundLegalMeaningChecks": 1,
+    "preservedTerritorialProperNamesNotNewlyTranslated": 0,
+    "sourceBoundNonlexicalPreservationOccurrences": 0
+  },
+  "actualTranslatedLexicalLeafCount": 8,
+  "htmlSha256": "9c84acb1a4fb54354b411da9134e993d87160c436874c422b1be24089b17fb7c"
+}

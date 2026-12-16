@@ -1,0 +1,168 @@
+{
+  "sourceId": "de-gii-m-nz2eurobek-2012-20131202132457-763f38a7620a",
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "bf725a810ee9653674461b31edce763728c63e5c",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-m-nz2eurobek-2012-20131202132457-763f38a7620a.html",
+  "sourceHtmlSha256": "27a20998e5e5ade91ab8bdd47541c05f0796ce2b2c11ee4cd91ac767cc56820a",
+  "sourceSha256": "763f38a7620ae255d5380ff81866379bee0242ac963e33cc1492d7bc75a18221",
+  "sourceTextSha256": "8a415f28381facbac6a5d04f6de47b1ef61d9b5d5e399c04117b30ff1643695b",
+  "sourceLanguage": "de",
+  "targetLanguage": "fr",
+  "revisionIdentifier": "BJNR003600012_20131202132457_763f38a7620a",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20131202132457; retrieved 2026-12-13T17:45:31.957771+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "2011-12-21",
+  "sourceXmlBuildDate": "20131202132457",
+  "sourceRetrievalAt": "2026-12-13T17:45:31.957771+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "763f38a7620ae255d5380ff81866379bee0242ac963e33cc1492d7bc75a18221",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only exact officially promulgated normative wording, official governmental decree/decision/notice text and factual identifiers under UrhG section5(1). Source editorial/version annotations, figures/tables/formulas/external files and merely referenced private standards are excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present legal force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T17:46:56.782629+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T17:46:57.615622+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-m-nz2eurobek-2012-20131202132457-763f38a7620a.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "60007efd2abbfd942bb2f492249ed579294a0fff75603ead9462f6a6d7fa0999",
+  "sourceLeafCount": 23,
+  "translatedLeafCount": 23,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-16T22:33:57.246432+00:00",
+  "verifiedAt": "2026-12-16T23:01:32.122466+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 23,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 9,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 9,
+      "en": 9,
+      "ja": 9,
+      "zh": 9,
+      "es": 9,
+      "fr": 9,
+      "ru": 9,
+      "pt": 9
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "preservedAlreadyTargetLanguageFragmentCounts": {
+      "ko": 0,
+      "en": 0,
+      "ja": 0,
+      "zh": 0,
+      "es": 0,
+      "fr": 0,
+      "ru": 0,
+      "pt": 0
+    },
+    "sourceStructuralMarkersNotLexicalTranslation": 2,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "preservedStandaloneNumericAmountFragmentsNotLexicalTranslation": 0,
+    "preservedOfficialAbbreviationFragmentsNotLexicalTranslation": 0,
+    "translatedStructuralLabelsNotLexicalTranslation": 1,
+    "actualPrivateDraftVerificationAt": "2026-12-16T22:27:58.226273+00:00",
+    "actualFinalTextDraftWrittenAt": "2026-12-16T21:37:36.909708+00:00",
+    "actualIndividualSourceDraftVerifiedAt": "2026-12-16T21:37:37.533129+00:00",
+    "preservedExactSourceClassificationCodeCount": 0,
+    "preservedNumericDateRangeOnlyFragmentsNotLexicalTranslation": 0,
+    "preservedOfficialDesignationLiteralFragmentsNotNewWording": 0,
+    "reviewScope": "Complete retained text of24 independently captured immutable published German instruments in exactly eight non-German language families. Every source node/attribute/numbering, Arabic and Roman reference, source omission position and historical execution/publication/build/retrieval date is preserved. Machine-unreviewed unofficial LLM translation, no current-force, medical batch safety, conviction relief, tax liability, financial or coin-delivery certification. Own blood-batch ordinance preserves two months after receipt, mandatory competent decision and conditional EU-or-EEA release, nonfactorIX/prothrombin exceptions and two existing-circulation exclusions. Italian-institute ordinance preserves consent, actual notes, Berlin and same-day entry/cessation with mandatory Gazette dates. Historical Nazi unjust-judgment Act preserves request/extent/predominant grounds, exclusions, unappealable court decision, family death condition, exact four-Land/prior-decision scopes and separate Berlin clause, not a modern replacement Act. Bolivia consent Act preserves retroactive extent, mandatory reassessment, expired limitation permission only through fourth following calendar year, combined-country burden protection, own next-day commencement and actual treaty/protocol/notes Gazette dates. Twenty coin notices preserve exact/approximate/maximum/planned quantities, included versus additional proof, equal mint allocation and ordinary versus proof quality, original 1/8 ounce, Ag999 label without inferred unit, alloy percentages distinct from whole-coin composition and pure nickel core, every positional/artist/inscription distinction, source-split wording and native gloss. Original unavailable characters, coin images, annex/table/annotation omissions and missing inscriptions are never reconstructed; referenced works/maps/artwork remain uncopied. Finite source-bound section-number labels, pure historical year sequences, one split quantity, punctuation, two split original inscription fragments with adjacent actual full native gloss, and one pure UN resolution identifier are not new translated words. Exact source ID/commit/hash/node/tag/statutory-flag/text and full mapping binding applies. No general source-copy, namespace, marker, omission or legal-authority exception.\n\nOwn2012EuroCashnotice:CommissioninitiativeALLEurozonemembersSAMEdesign10thanniversaryJan2012,split10-11-12retainedsyntax. Circulation2Jan2012;onlynationalissuername/spelling/mintmarksdiverge. EUcitizensInternetvoteWINNERamongFIVEproposals/HelmutAndexlingerAUSTRIA/worldimportance. FIVEGermanmintsPLANNED/30McirculationINTENDED,ADDITIONALapprox.75MproofFORcollectorsNOTincluded30M. TechnicalparametersbyreferenceONLY,nofabricatedmaterial/mass."
+  },
+  "sourceOmissionCount": 3,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {
+    "9": "(XXXX)",
+    "23": "(XXXX)"
+  },
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "7": "structural-whitespace",
+    "8": "source-identifier",
+    "17": "structural-whitespace",
+    "18": "source-identifier",
+    "21": "structural-whitespace",
+    "22": "source-identifier",
+    "25": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 12,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "Omission de l’original",
+    "types": {
+      "fussnoten": "Notes éditoriales",
+      "kommentar": "Notes éditoriales",
+      "preformatted table": "Tableau ASCII ou formulaire encadré à plusieurs cellules",
+      "table": "Tableau",
+      "noindex": "Bloc original exclu de l’indexation"
+    },
+    "body": "La partie originale indiquée ici est omise dans son intégralité, y compris son texte. Le texte original adjacent hors de cette partie est conservé. Cet avis ne fait pas partie du texte législatif.",
+    "officialSourceLabel": "Original officiel"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-02/fr/de-gii-m-nz2eurobek-2012-20131202132457-763f38a7620a.html",
+  "html": "fr/de-gii-m-nz2eurobek-2012-20131202132457-763f38a7620a.html",
+  "sourceBoundNewShardNonlexicalLeaves": {},
+  "sourceBoundNewShardScopeChecks": {
+    "editionDateFields": 3,
+    "actualTranslatedLexicalLeafOccurrences": 9,
+    "sourceLeafNumericReferenceMultisets": 23,
+    "sourceBoundDetailedAuthorityDateQuantityAndReferenceChecks": 1,
+    "exactStructuralClassificationCodeOccurrences": 0,
+    "sourceBoundNumericDateRangeOccurrences": 0,
+    "preservedOfficialDesignationLiteralOccurrencesNotNewWording": 0,
+    "sourceBoundOriginalDesignationSubstringWithActualNativeGlossChecks": 0,
+    "sourceBoundTypedScalarRows": 3,
+    "preservedGeographicalNameOccurrencesNotNewWording": 0,
+    "sourceBoundLegalMeaningChecks": 1,
+    "preservedTerritorialProperNamesNotNewlyTranslated": 0,
+    "sourceBoundNonlexicalPreservationOccurrences": 0
+  },
+  "actualTranslatedLexicalLeafCount": 9,
+  "htmlSha256": "cc4fc7b06b829acd4a02260bab4ed2dc17718cba222574f83ddeb87b4faba920"
+}

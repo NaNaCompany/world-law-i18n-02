@@ -1,0 +1,526 @@
+{
+  "document": {
+    "id": "de-gii-bsg-2002-20120625150918-d6a9fd93990d",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Gesetz zur Bestimmung der Beitragssätze, der Beitragszahlung des\nBundes für Kindererziehungszeiten und zur Bestimmung der Umrechnungsfaktoren\nfür den Versorgungsausgleich in der gesetzlichen Rentenversicherung\nfür 2002",
+    "inventoryTitle": "Gesetz zur Bestimmung der Beitragssätze, der Beitragszahlung des Bundes für Kindererziehungszeiten und zur Bestimmung der Umrechnungsfaktoren für den Versorgungsausgleich in der gesetzlichen Rentenversicherung für 2002",
+    "kind": "act",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR401010001",
+    "sourceSlug": "bsg_2002",
+    "revisionIdentifier": "BJNR401010001_20120625150918_d6a9fd93990d",
+    "sourcePage": "https://www.gesetze-im-internet.de/bsg_2002/",
+    "sourceData": "https://www.gesetze-im-internet.de/bsg_2002/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "d6a9fd93990d03af67f927a02844bd3e739628bd991ddef9f8ae09d65084df55",
+    "archiveSha256": "6bffdb6d44ea4fd8b62a59ac69c62126c4f62dfeb6d2b795f029359951808167",
+    "retrievedAt": "2026-12-13T13:47:40.228984+00:00",
+    "scopeAsOf": "2026-12-13T13:47:40.228984+00:00",
+    "originalExecutionDate": "2001-12-20",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20120625150918",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625150918; retrieved 2026-12-13T13:47:40.228984+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "d6a9fd93990d03af67f927a02844bd3e739628bd991ddef9f8ae09d65084df55",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gg/art_40.html",
+          "sha256": "1338063a7a75ce4fd8487c84e927ab0c4c2ace7ce7a595eb3df371cf7f1c2afd",
+          "retrievedAt": "2026-12-13T13:53:08.463842+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gg/art_52.html",
+          "sha256": "60730ae4768676c8978acc64c198469aecac62d823c3e85c6bcf54265844c972",
+          "retrievedAt": "2026-12-13T13:53:09.305328+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/bverfgg/__1.html",
+          "sha256": "56cbecd5e926acd93a033a70a2e1e391326da4e7395164a4e910e995b5560e0e",
+          "retrievedAt": "2026-12-13T13:53:10.159789+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/btgo_2025/",
+          "sha256": "9f7539aae0664ef886d5135dfae2c45b70a9b215b2384941f20bb82005a3757e",
+          "retrievedAt": "2026-12-13T13:53:11.031384+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T13:53:11.890388+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T13:53:12.747040+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/bsg_2002/",
+        "sourceNode": 15,
+        "subtreeSha256": "b356be611e37ce74361f0305257106bb6a3c2ed166f8a42b2039e2dccf85d5d0"
+      },
+      {
+        "type": "table",
+        "position": "/dokumente/children/4/children/1/children/0/children/0/children/0/children/2",
+        "scope": "Entire official table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: table omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/bsg_2002/",
+        "sourceNode": 41,
+        "subtreeSha256": "178d393c273043b8e167603168996f027cb0cb4e744d9e7d8f1eba9c00d1b283"
+      }
+    ],
+    "textSha256": "3778924a7a4ccc9af8c74b34f23fd7cbb3631ffa1463d6bdcd78e4560407068a",
+    "characters": 1956,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "d821e91f7219a8cacdf39863c0a9ddb581a05242341a983625864c2451d22fe8",
+      "sourceLeafSequenceSha256": "4a47123ae8d8035d5fb866ad3363d5c6369f52043a753ad7f0b33d5d3cbdfbdf",
+      "retainedLeafSequenceSha256": "2e8469132f9985458041df9dba22d4b9b9b1e3ccd5fe06164a06e4950131275d",
+      "sourceTreeSha256": "05119969d3a79ad4aca60993f63e4d5a7d75ba1fdc95dfb7e63e313297210541",
+      "textSha256": "3778924a7a4ccc9af8c74b34f23fd7cbb3631ffa1463d6bdcd78e4560407068a",
+      "characters": 1956,
+      "sourceLeafCount": 126,
+      "retainedLeafCount": 28,
+      "sourceNodeCount": 103,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 4,
+        "metadaten": 4,
+        "jurabk": 4,
+        "amtabk": 1,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "kurzue": 1,
+        "langue": 1,
+        "textdaten": 4,
+        "text": 4,
+        "Content": 5,
+        "P": 8,
+        "fussnoten": 1,
+        "BR": 4,
+        "pre": 1,
+        "enbez": 3,
+        "titel": 3,
+        "table": 1,
+        "tgroup": 1,
+        "colspec": 4,
+        "tbody": 1,
+        "row": 11,
+        "entry": 32
+      }
+    },
+    "localPath": "world-laws/de-gii-bsg-2002-20120625150918-d6a9fd93990d.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bsg-2002-20120625150918-d6a9fd93990d.html",
+    "editionIntent": "new-law",
+    "norms": 4,
+    "projection": {
+      "retainedLeaves": 28,
+      "retainedNodes": 46,
+      "outermostOmissions": 2,
+      "sourceLeaves": 126,
+      "sourceNodes": 103
+    },
+    "sourceLawTypeReview": {
+      "sourceSlug": "bsg_2002",
+      "title": "Gesetz zur Bestimmung der Beitragssätze, der Beitragszahlung des\nBundes für Kindererziehungszeiten und zur Bestimmung der Umrechnungsfaktoren\nfür den Versorgungsausgleich in der gesetzlichen Rentenversicherung\nfür 2002",
+      "sourceSha256": "d6a9fd93990d03af67f927a02844bd3e739628bd991ddef9f8ae09d65084df55",
+      "kind": "act",
+      "method": "Reviewed actual instrument title, official promulgation citation, operative/adopting wording and constitutional/statutory authority where needed; not an API legal-type enumeration. Bibliographic-only exceptions cannot be promoted to normative full text.",
+      "evidence": [
+        {
+          "metadataLocation": "norm[0]/metadaten/langue",
+          "exactTitle": "Gesetz zur Bestimmung der Beitragssätze, der Beitragszahlung des\nBundes für Kindererziehungszeiten und zur Bestimmung der Umrechnungsfaktoren\nfür den Versorgungsausgleich in der gesetzlichen Rentenversicherung\nfür 2002",
+          "officialPublications": [
+            {
+              "type": "amtlich",
+              "periodical": "BGBl I",
+              "citation": "2001, 4010"
+            }
+          ],
+          "scope": "Official instrument form from its own title; cited legal forms do not replace the leading instrument form. Original XML body is independently projected separately."
+        }
+      ],
+      "officialPromulgationReferences": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "2001, 4010"
+        }
+      ],
+      "parentSourceRelationship": null,
+      "reusePolicy": "UrhG-5-1",
+      "reuseBasis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+      "factualHeadingNotice": null,
+      "currentLegalForceCertified": false
+    },
+    "retainedStatutoryBodyCharacters": 1487,
+    "officialSourceExcerpt": false,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 1294,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "retainedStatutoryBodySha256": "3fe4a4797a83a160afbb94011c06c57f2d69712f77099509a6e7cdbfb6414dcf",
+    "html": "world-laws/de-gii-bsg-2002-20120625150918-d6a9fd93990d.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 6,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "b9974edccd706e093effda0f9c98e960c4ee6b4e",
+  "sourceHtmlSha256": "b34286ac5db6ba33b89939b19cd1265dda97f30e3fe8dc80b32f59413d90c098",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">act</p><h1>Gesetz zur Bestimmung der Beitragssätze, der Beitragszahlung des&#10;Bundes für Kindererziehungszeiten und zur Bestimmung der Umrechnungsfaktoren&#10;für den Versorgungsausgleich in der gesetzlichen Rentenversicherung&#10;für 2002</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20120625150918; retrieved 2026-12-13T13:47:40.228984+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/bsg_2002/\">Official source</a></dd><dt>Edition</dt><dd>BJNR401010001_20120625150918_d6a9fd93990d</dd><dt>XML build date</dt><dd>20120625150918</dd><dt>Retrieved</dt><dd>2026-12-13T13:47:40.228984+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>2001-12-20</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>d6a9fd93990d03af67f927a02844bd3e739628bd991ddef9f8ae09d65084df55</dd><dt>Retained text SHA-256</dt><dd>3778924a7a4ccc9af8c74b34f23fd7cbb3631ffa1463d6bdcd78e4560407068a</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BSG 2002</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">BSG 2002</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2001-12-20</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2001, 4010</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Beitragssatzgesetz 2002</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Gesetz zur Bestimmung der Beitragssätze, der Beitragszahlung des&#10;Bundes für Kindererziehungszeiten und zur Bestimmung der Umrechnungsfaktoren&#10;für den Versorgungsausgleich in der gesetzlichen Rentenversicherung&#10;für 2002</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><div data-dn=\"text:12\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:13\" data-da=\"{}\"><div data-dn=\"P:14\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"15\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bsg_2002/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:22\" data-da=\"{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001BJNE000100305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001BJNE000100305&quot;}</small><div data-dn=\"metadaten:23\" data-da=\"{}\"><div data-dn=\"jurabk:24\" data-da=\"{}\"><span data-dl=\"11\">BSG 2002</span></div><div data-dn=\"enbez:25\" data-da=\"{}\"><span data-dl=\"12\">§ 1</span></div><div data-dn=\"titel:26\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"13\">Beitragssätze in der Rentenversicherung</span></div></div><div data-dn=\"textdaten:27\" data-da=\"{}\"><div data-dn=\"text:28\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:29\" data-da=\"{}\"><div data-dn=\"P:30\" data-da=\"{}\"><span data-dl=\"14\">Der Beitragssatz für das Jahr 2002 beträgt in der Rentenversicherung der Arbeiter und der Angestellten 19,1 Prozent und in der knappschaftlichen Rentenversicherung 25,4 Prozent.</span></div></div></div></div></div><span data-dl=\"15\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001BJNE000200305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001BJNE000200305&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"16\">BSG 2002</span></div><div data-dn=\"enbez:34\" data-da=\"{}\"><span data-dl=\"17\">§ 2</span></div><div data-dn=\"titel:35\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"18\">Umrechnungsfaktoren für den Versorgungsausgleich&#10;in der Rentenversicherung</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"19\">(1) Die auf Grund des vorläufigen Durchschnittsentgelts und der Beitragssätze für das Jahr 2002 berechneten Faktoren betragen im Jahr 2002 </span><div data-dn=\"BR:40\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"41\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/0/children/0/children/2</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bsg_2002/\">Official source</a></aside><span data-dl=\"115\"> </span></div><div data-dn=\"P:91\" data-da=\"{}\"><span data-dl=\"116\">(2) Entgeltpunkte werden in Beiträge umgerechnet, indem sie mit dem im Zeitpunkt der Beitragsentrichtung maßgebenden Umrechnungsfaktor vervielfältigt werden.</span></div><div data-dn=\"P:92\" data-da=\"{}\"><span data-dl=\"117\">(3) Beiträge werden in Entgeltpunkte umgerechnet, indem sie mit dem im Zeitpunkt der Beitragsentrichtung maßgebenden Umrechnungsfaktor vervielfältigt werden. Die Umrechnung kann auch durch eine Division der Beiträge durch den Wert des Faktors erfolgen, der für die Umrechnung von Entgeltpunkten in Beiträge maßgebend wäre.</span></div><div data-dn=\"P:93\" data-da=\"{}\"><span data-dl=\"118\">(4) Barwerte, Deckungskapitalien und vergleichbare Deckungsrücklagen werden in Entgeltpunkte umgerechnet, indem sie mit dem Umrechnungsfaktor vervielfältigt werden, der für den Zeitpunkt maßgebend ist, in dem der Versicherungsfall als eingetreten gilt. Die Umrechnung kann auch durch eine Division der Barwerte, Deckungskapitalien und vergleichbaren Deckungsrücklagen durch den Wert des Faktors erfolgen, der für die Umrechnung von Entgeltpunkten in Beiträge maßgebend wäre.</span></div></div><span data-dl=\"119\">   </span></div></div></div><span data-dl=\"120\">&#10;</span><div data-dn=\"norm:94\" data-da=\"{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001BJNE000300305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001BJNE000300305&quot;}</small><div data-dn=\"metadaten:95\" data-da=\"{}\"><div data-dn=\"jurabk:96\" data-da=\"{}\"><span data-dl=\"121\">BSG 2002</span></div><div data-dn=\"enbez:97\" data-da=\"{}\"><span data-dl=\"122\">§ 3</span></div><div data-dn=\"titel:98\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"123\">Zahlungen für Kindererziehungszeiten</span></div></div><div data-dn=\"textdaten:99\" data-da=\"{}\"><div data-dn=\"text:100\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:101\" data-da=\"{}\"><div data-dn=\"P:102\" data-da=\"{}\"><span data-dl=\"124\">Zur pauschalen Abgeltung für die Beitragszahlung für Kindererziehungszeiten zahlt der Bund an die Rentenversicherung der Arbeiter und der Angestellten für das Jahr 2002 einen Betrag in Höhe von 11.614.934.173 Euro.</span></div></div></div></div></div><span data-dl=\"125\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BSG 2002</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">BSG 2002</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2001-12-20</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2001, 4010</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Beitragssatzgesetz 2002</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Gesetz zur Bestimmung der Beitragssätze, der Beitragszahlung des&#10;Bundes für Kindererziehungszeiten und zur Bestimmung der Umrechnungsfaktoren&#10;für den Versorgungsausgleich in der gesetzlichen Rentenversicherung&#10;für 2002</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><div data-dn=\"text:12\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:13\" data-da=\"{}\"><div data-dn=\"P:14\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"15\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bsg_2002/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:22\" data-da=\"{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001BJNE000100305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001BJNE000100305&quot;}</small><div data-dn=\"metadaten:23\" data-da=\"{}\"><div data-dn=\"jurabk:24\" data-da=\"{}\"><span data-dl=\"11\">BSG 2002</span></div><div data-dn=\"enbez:25\" data-da=\"{}\"><span data-dl=\"12\">§ 1</span></div><div data-dn=\"titel:26\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"13\">Beitragssätze in der Rentenversicherung</span></div></div><div data-dn=\"textdaten:27\" data-da=\"{}\"><div data-dn=\"text:28\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:29\" data-da=\"{}\"><div data-dn=\"P:30\" data-da=\"{}\"><span data-dl=\"14\">Der Beitragssatz für das Jahr 2002 beträgt in der Rentenversicherung der Arbeiter und der Angestellten 19,1 Prozent und in der knappschaftlichen Rentenversicherung 25,4 Prozent.</span></div></div></div></div></div><span data-dl=\"15\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001BJNE000200305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001BJNE000200305&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"16\">BSG 2002</span></div><div data-dn=\"enbez:34\" data-da=\"{}\"><span data-dl=\"17\">§ 2</span></div><div data-dn=\"titel:35\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"18\">Umrechnungsfaktoren für den Versorgungsausgleich&#10;in der Rentenversicherung</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"19\">(1) Die auf Grund des vorläufigen Durchschnittsentgelts und der Beitragssätze für das Jahr 2002 berechneten Faktoren betragen im Jahr 2002 </span><div data-dn=\"BR:40\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"41\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/0/children/0/children/2</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bsg_2002/\">Official source</a></aside><span data-dl=\"115\"> </span></div><div data-dn=\"P:91\" data-da=\"{}\"><span data-dl=\"116\">(2) Entgeltpunkte werden in Beiträge umgerechnet, indem sie mit dem im Zeitpunkt der Beitragsentrichtung maßgebenden Umrechnungsfaktor vervielfältigt werden.</span></div><div data-dn=\"P:92\" data-da=\"{}\"><span data-dl=\"117\">(3) Beiträge werden in Entgeltpunkte umgerechnet, indem sie mit dem im Zeitpunkt der Beitragsentrichtung maßgebenden Umrechnungsfaktor vervielfältigt werden. Die Umrechnung kann auch durch eine Division der Beiträge durch den Wert des Faktors erfolgen, der für die Umrechnung von Entgeltpunkten in Beiträge maßgebend wäre.</span></div><div data-dn=\"P:93\" data-da=\"{}\"><span data-dl=\"118\">(4) Barwerte, Deckungskapitalien und vergleichbare Deckungsrücklagen werden in Entgeltpunkte umgerechnet, indem sie mit dem Umrechnungsfaktor vervielfältigt werden, der für den Zeitpunkt maßgebend ist, in dem der Versicherungsfall als eingetreten gilt. Die Umrechnung kann auch durch eine Division der Barwerte, Deckungskapitalien und vergleichbaren Deckungsrücklagen durch den Wert des Faktors erfolgen, der für die Umrechnung von Entgeltpunkten in Beiträge maßgebend wäre.</span></div></div><span data-dl=\"119\">   </span></div></div></div><span data-dl=\"120\">&#10;</span><div data-dn=\"norm:94\" data-da=\"{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001BJNE000300305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001BJNE000300305&quot;}</small><div data-dn=\"metadaten:95\" data-da=\"{}\"><div data-dn=\"jurabk:96\" data-da=\"{}\"><span data-dl=\"121\">BSG 2002</span></div><div data-dn=\"enbez:97\" data-da=\"{}\"><span data-dl=\"122\">§ 3</span></div><div data-dn=\"titel:98\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"123\">Zahlungen für Kindererziehungszeiten</span></div></div><div data-dn=\"textdaten:99\" data-da=\"{}\"><div data-dn=\"text:100\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:101\" data-da=\"{}\"><div data-dn=\"P:102\" data-da=\"{}\"><span data-dl=\"124\">Zur pauschalen Abgeltung für die Beitragszahlung für Kindererziehungszeiten zahlt der Bund an die Rentenversicherung der Arbeiter und der Angestellten für das Jahr 2002 einen Betrag in Höhe von 11.614.934.173 Euro.</span></div></div></div></div></div><span data-dl=\"125\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BSG 2002</span></div><div data-dn=\"amtabk:4\" data-da=\"{}\"><span data-dl=\"1\">BSG 2002</span></div><div data-dn=\"ausfertigung-datum:5\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"2\">2001-12-20</span></div><div data-dn=\"fundstelle:6\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:7\" data-da=\"{}\"><span data-dl=\"3\">BGBl I</span></div><div data-dn=\"zitstelle:8\" data-da=\"{}\"><span data-dl=\"4\">2001, 4010</span></div></div><div data-dn=\"kurzue:9\" data-da=\"{}\"><span data-dl=\"5\">Beitragssatzgesetz 2002</span></div><div data-dn=\"langue:10\" data-da=\"{}\"><span data-dl=\"6\">Gesetz zur Bestimmung der Beitragssätze, der Beitragszahlung des&#10;Bundes für Kindererziehungszeiten und zur Bestimmung der Umrechnungsfaktoren&#10;für den Versorgungsausgleich in der gesetzlichen Rentenversicherung&#10;für 2002</span></div></div><div data-dn=\"textdaten:11\" data-da=\"{}\"><div data-dn=\"text:12\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:13\" data-da=\"{}\"><div data-dn=\"P:14\" data-da=\"{}\"></div></div></div><aside class=\"de-omission\" data-omitted-node=\"15\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bsg_2002/\">Official source</a></aside></div></div><span data-dl=\"10\">&#10;</span><div data-dn=\"norm:22\" data-da=\"{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001BJNE000100305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001BJNE000100305&quot;}</small><div data-dn=\"metadaten:23\" data-da=\"{}\"><div data-dn=\"jurabk:24\" data-da=\"{}\"><span data-dl=\"11\">BSG 2002</span></div><div data-dn=\"enbez:25\" data-da=\"{}\"><span data-dl=\"12\">§ 1</span></div><div data-dn=\"titel:26\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"13\">Beitragssätze in der Rentenversicherung</span></div></div><div data-dn=\"textdaten:27\" data-da=\"{}\"><div data-dn=\"text:28\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:29\" data-da=\"{}\"><div data-dn=\"P:30\" data-da=\"{}\"><span data-dl=\"14\">Der Beitragssatz für das Jahr 2002 beträgt in der Rentenversicherung der Arbeiter und der Angestellten 19,1 Prozent und in der knappschaftlichen Rentenversicherung 25,4 Prozent.</span></div></div></div></div></div><span data-dl=\"15\">&#10;</span><div data-dn=\"norm:31\" data-da=\"{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001BJNE000200305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001BJNE000200305&quot;}</small><div data-dn=\"metadaten:32\" data-da=\"{}\"><div data-dn=\"jurabk:33\" data-da=\"{}\"><span data-dl=\"16\">BSG 2002</span></div><div data-dn=\"enbez:34\" data-da=\"{}\"><span data-dl=\"17\">§ 2</span></div><div data-dn=\"titel:35\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"18\">Umrechnungsfaktoren für den Versorgungsausgleich&#10;in der Rentenversicherung</span></div></div><div data-dn=\"textdaten:36\" data-da=\"{}\"><div data-dn=\"text:37\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:38\" data-da=\"{}\"><div data-dn=\"P:39\" data-da=\"{}\"><span data-dl=\"19\">(1) Die auf Grund des vorläufigen Durchschnittsentgelts und der Beitragssätze für das Jahr 2002 berechneten Faktoren betragen im Jahr 2002 </span><div data-dn=\"BR:40\" data-da=\"{}\"></div><aside class=\"de-omission\" data-omitted-node=\"41\"><strong>Portal omission — table</strong><span class=\"de-source-path\">/dokumente/children/4/children/1/children/0/children/0/children/0/children/2</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/bsg_2002/\">Official source</a></aside><span data-dl=\"115\"> </span></div><div data-dn=\"P:91\" data-da=\"{}\"><span data-dl=\"116\">(2) Entgeltpunkte werden in Beiträge umgerechnet, indem sie mit dem im Zeitpunkt der Beitragsentrichtung maßgebenden Umrechnungsfaktor vervielfältigt werden.</span></div><div data-dn=\"P:92\" data-da=\"{}\"><span data-dl=\"117\">(3) Beiträge werden in Entgeltpunkte umgerechnet, indem sie mit dem im Zeitpunkt der Beitragsentrichtung maßgebenden Umrechnungsfaktor vervielfältigt werden. Die Umrechnung kann auch durch eine Division der Beiträge durch den Wert des Faktors erfolgen, der für die Umrechnung von Entgeltpunkten in Beiträge maßgebend wäre.</span></div><div data-dn=\"P:93\" data-da=\"{}\"><span data-dl=\"118\">(4) Barwerte, Deckungskapitalien und vergleichbare Deckungsrücklagen werden in Entgeltpunkte umgerechnet, indem sie mit dem Umrechnungsfaktor vervielfältigt werden, der für den Zeitpunkt maßgebend ist, in dem der Versicherungsfall als eingetreten gilt. Die Umrechnung kann auch durch eine Division der Barwerte, Deckungskapitalien und vergleichbaren Deckungsrücklagen durch den Wert des Faktors erfolgen, der für die Umrechnung von Entgeltpunkten in Beiträge maßgebend wäre.</span></div></div><span data-dl=\"119\">   </span></div></div></div><span data-dl=\"120\">&#10;</span><div data-dn=\"norm:94\" data-da=\"{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001BJNE000300305&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20120625150918&quot;,&quot;doknr&quot;:&quot;BJNR401010001BJNE000300305&quot;}</small><div data-dn=\"metadaten:95\" data-da=\"{}\"><div data-dn=\"jurabk:96\" data-da=\"{}\"><span data-dl=\"121\">BSG 2002</span></div><div data-dn=\"enbez:97\" data-da=\"{}\"><span data-dl=\"122\">§ 3</span></div><div data-dn=\"titel:98\" data-da=\"{&quot;format&quot;:&quot;parat&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;parat&quot;}</small><span data-dl=\"123\">Zahlungen für Kindererziehungszeiten</span></div></div><div data-dn=\"textdaten:99\" data-da=\"{}\"><div data-dn=\"text:100\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:101\" data-da=\"{}\"><div data-dn=\"P:102\" data-da=\"{}\"><span data-dl=\"124\">Zur pauschalen Abgeltung für die Beitragszahlung für Kindererziehungszeiten zahlt der Bund an die Rentenversicherung der Arbeiter und der Angestellten für das Jahr 2002 einen Betrag in Höhe von 11.614.934.173 Euro.</span></div></div></div></div></div><span data-dl=\"125\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "BSG 2002",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "BSG 2002",
+      "sourceParentNode": "amtabk:4",
+      "sourceParentTag": "amtabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "2001-12-20",
+      "sourceParentNode": "ausfertigung-datum:5",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:7",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "2001, 4010",
+      "sourceParentNode": "zitstelle:8",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 5,
+      "text": "Beitragssatzgesetz 2002",
+      "sourceParentNode": "kurzue:9",
+      "sourceParentTag": "kurzue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 6,
+      "text": "Gesetz zur Bestimmung der Beitragssätze, der Beitragszahlung des\nBundes für Kindererziehungszeiten und zur Bestimmung der Umrechnungsfaktoren\nfür den Versorgungsausgleich in der gesetzlichen Rentenversicherung\nfür 2002",
+      "sourceParentNode": "langue:10",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 10,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 11,
+      "text": "BSG 2002",
+      "sourceParentNode": "jurabk:24",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 12,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:25",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 13,
+      "text": "Beitragssätze in der Rentenversicherung",
+      "sourceParentNode": "titel:26",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 14,
+      "text": "Der Beitragssatz für das Jahr 2002 beträgt in der Rentenversicherung der Arbeiter und der Angestellten 19,1 Prozent und in der knappschaftlichen Rentenversicherung 25,4 Prozent.",
+      "sourceParentNode": "P:30",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 16,
+      "text": "BSG 2002",
+      "sourceParentNode": "jurabk:33",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 17,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:34",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 18,
+      "text": "Umrechnungsfaktoren für den Versorgungsausgleich\nin der Rentenversicherung",
+      "sourceParentNode": "titel:35",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "(1) Die auf Grund des vorläufigen Durchschnittsentgelts und der Beitragssätze für das Jahr 2002 berechneten Faktoren betragen im Jahr 2002 ",
+      "sourceParentNode": "P:39",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 115,
+      "text": " ",
+      "sourceParentNode": "P:39",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 116,
+      "text": "(2) Entgeltpunkte werden in Beiträge umgerechnet, indem sie mit dem im Zeitpunkt der Beitragsentrichtung maßgebenden Umrechnungsfaktor vervielfältigt werden.",
+      "sourceParentNode": "P:91",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 117,
+      "text": "(3) Beiträge werden in Entgeltpunkte umgerechnet, indem sie mit dem im Zeitpunkt der Beitragsentrichtung maßgebenden Umrechnungsfaktor vervielfältigt werden. Die Umrechnung kann auch durch eine Division der Beiträge durch den Wert des Faktors erfolgen, der für die Umrechnung von Entgeltpunkten in Beiträge maßgebend wäre.",
+      "sourceParentNode": "P:92",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 118,
+      "text": "(4) Barwerte, Deckungskapitalien und vergleichbare Deckungsrücklagen werden in Entgeltpunkte umgerechnet, indem sie mit dem Umrechnungsfaktor vervielfältigt werden, der für den Zeitpunkt maßgebend ist, in dem der Versicherungsfall als eingetreten gilt. Die Umrechnung kann auch durch eine Division der Barwerte, Deckungskapitalien und vergleichbaren Deckungsrücklagen durch den Wert des Faktors erfolgen, der für die Umrechnung von Entgeltpunkten in Beiträge maßgebend wäre.",
+      "sourceParentNode": "P:93",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 119,
+      "text": "   ",
+      "sourceParentNode": "text:37",
+      "sourceParentTag": "text",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 120,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 121,
+      "text": "BSG 2002",
+      "sourceParentNode": "jurabk:96",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 122,
+      "text": "§ 3",
+      "sourceParentNode": "enbez:97",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 123,
+      "text": "Zahlungen für Kindererziehungszeiten",
+      "sourceParentNode": "titel:98",
+      "sourceParentTag": "titel",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 124,
+      "text": "Zur pauschalen Abgeltung für die Beitragszahlung für Kindererziehungszeiten zahlt der Bund an die Rentenversicherung der Arbeiter und der Angestellten für das Jahr 2002 einen Betrag in Höhe von 11.614.934.173 Euro.",
+      "sourceParentNode": "P:102",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 125,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "d6a9fd93990d03af67f927a02844bd3e739628bd991ddef9f8ae09d65084df55",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_40.html",
+        "sha256": "1338063a7a75ce4fd8487c84e927ab0c4c2ace7ce7a595eb3df371cf7f1c2afd",
+        "retrievedAt": "2026-12-13T13:53:08.463842+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_52.html",
+        "sha256": "60730ae4768676c8978acc64c198469aecac62d823c3e85c6bcf54265844c972",
+        "retrievedAt": "2026-12-13T13:53:09.305328+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/bverfgg/__1.html",
+        "sha256": "56cbecd5e926acd93a033a70a2e1e391326da4e7395164a4e910e995b5560e0e",
+        "retrievedAt": "2026-12-13T13:53:10.159789+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/btgo_2025/",
+        "sha256": "9f7539aae0664ef886d5135dfae2c45b70a9b215b2384941f20bb82005a3757e",
+        "retrievedAt": "2026-12-13T13:53:11.031384+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T13:53:11.890388+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T13:53:12.747040+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-bsg-2002-20120625150918-d6a9fd93990d.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "d821e91f7219a8cacdf39863c0a9ddb581a05242341a983625864c2451d22fe8",
+    "rawSourceXmlSha256": "d6a9fd93990d03af67f927a02844bd3e739628bd991ddef9f8ae09d65084df55",
+    "sourceTreeSha256": "05119969d3a79ad4aca60993f63e4d5a7d75ba1fdc95dfb7e63e313297210541",
+    "retainedLeafSequenceSha256": "2e8469132f9985458041df9dba22d4b9b9b1e3ccd5fe06164a06e4950131275d",
+    "retainedTextSha256": "3778924a7a4ccc9af8c74b34f23fd7cbb3631ffa1463d6bdcd78e4560407068a",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch179-attempt3-private-de-gii-bsg-2002-20120625150918-d6a9fd93990d/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 14
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-bsg-2002-20120625150918-d6a9fd93990d.html",
+    "httpStatus": 200,
+    "entitySha256": "c6a725d63119991393a4437918249e97f8a7a0a25382c4834a1b104683cad03a",
+    "originEquivalentSha256": "b34286ac5db6ba33b89939b19cd1265dda97f30e3fe8dc80b32f59413d90c098",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T19:27:21.353372+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}

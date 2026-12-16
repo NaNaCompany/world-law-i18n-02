@@ -1,0 +1,409 @@
+{
+  "document": {
+    "id": "de-gii-blutzv-20260506175516-a86d082ce8dd",
+    "country": "DE",
+    "countryNameKo": "독일",
+    "repository": "world-law-de",
+    "documentLanguage": "de",
+    "title": "Verordnung zur Ausdehnung der Vorschriften über die staatliche Chargenprüfung auf Blutzubereitungen",
+    "inventoryTitle": "Verordnung zur Ausdehnung der Vorschriften über die staatliche Chargenprüfung auf Blutzubereitungen",
+    "kind": "ordinance",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "lawIdentifier": "BJNR161410994",
+    "sourceSlug": "blutzv",
+    "revisionIdentifier": "BJNR161410994_20260506175516_a86d082ce8dd",
+    "sourcePage": "https://www.gesetze-im-internet.de/blutzv/",
+    "sourceData": "https://www.gesetze-im-internet.de/blutzv/xml.zip",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz, Gesetze im Internet",
+    "sourceSha256": "a86d082ce8dd4be73a622adadda0cbf91d10a93bfb079306227b5d778e2e4a3e",
+    "archiveSha256": "1f9344dfeee147bd1fe3eb1faa1a678ac7ef99f699dcb2b5fed091c30004ec29",
+    "retrievedAt": "2026-12-13T13:06:34.232428+00:00",
+    "scopeAsOf": "2026-12-13T13:06:34.232428+00:00",
+    "originalExecutionDate": "1994-07-15",
+    "originalExecutionDateMeaning": "Ausfertigung date from source metadata; not an independently resolved commencement date.",
+    "effectiveDate": null,
+    "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+    "sourceBuildDate": "20260506175516",
+    "editionScope": "official-portal-consolidated-snapshot-at-retrieval",
+    "historicalEditionStatus": "not-independently-resolved",
+    "authoritativePromulgatedOriginal": false,
+    "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175516; retrieved 2026-12-13T13:06:34.232428+00:00. Statutory wording reproduced in part; no certification of present force.",
+    "rights": "Official laws, ordinances, decrees and official notices: UrhG §5(1). Private referenced standards are not freed by §5(3).",
+    "rightsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceReuseReview": {
+      "policy": "UrhG-5-1",
+      "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "sourceSha256": "a86d082ce8dd4be73a622adadda0cbf91d10a93bfb079306227b5d778e2e4a3e",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+      "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+      "referenceEvidence": [
+        {
+          "url": "https://www.gesetze-im-internet.de/hinweise.html",
+          "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+          "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+          "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+          "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/impressum.html",
+          "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+          "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+        }
+      ]
+    },
+    "reuseConditions": [
+      "Source: Gesetze im Internet, BMJV / BfJ. NaNa Law Library transformed the supplied XML into an unofficial text-only partial reproduction.",
+      "Preserve source, edition, actual retrieval time and transformation/omission notices. No government endorsement.",
+      "Non-authentic consolidation; consult the official promulgation and full source, including omitted content."
+    ],
+    "omissions": [
+      {
+        "type": "editorial-version-note",
+        "position": "/dokumente/children/0/children/0/children/4",
+        "scope": "Entire official standangabe subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: standangabe omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/blutzv/",
+        "sourceNode": 9,
+        "subtreeSha256": "2b06e815004966eb577ba7f92ae08111fd774542aba2ae25a68eb0ce988432df"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/0/children/1/children/0",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/blutzv/",
+        "sourceNode": 13,
+        "subtreeSha256": "f2773d3a65bbe0459e7797ca834bebe70fce321a0a4a4e8fe6bb09fdb27f4b1a"
+      },
+      {
+        "type": "editorial-note",
+        "position": "/dokumente/children/8/children/1/children/1",
+        "scope": "Entire official fussnoten subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+        "notice": "Portal omission, not statutory wording: fussnoten omitted at this source position.",
+        "officialUrl": "https://www.gesetze-im-internet.de/blutzv/",
+        "sourceNode": 55,
+        "subtreeSha256": "c086ce5f461c38fe87e865befca6bbe03b667a4fae5aa490556c4a9e85b11bdc"
+      }
+    ],
+    "textSha256": "4801964e5b8d07cf33b5b0a42dea4261c5690c669eaec45aacffd650008f3d00",
+    "characters": 1654,
+    "structuredRendering": {
+      "renderer": "de-xml-text-structure-v1",
+      "htmlSha256": "b9618e600ab447534e9529cf66c148b31d0fe7db5dda94b020f517d6d03c904b",
+      "sourceLeafSequenceSha256": "979b5d12650583d8c9b4d8c25426830f8b3b5d284f62dbbfd973850a349356fb",
+      "retainedLeafSequenceSha256": "6559cce46639f6dbe17d87cf94f6e015ffb88bef0d6577a8451f75263bde4f46",
+      "sourceTreeSha256": "6f8638dae6599fe324e74449879691ac136488d4c393248fa00acef44d661947",
+      "textSha256": "4801964e5b8d07cf33b5b0a42dea4261c5690c669eaec45aacffd650008f3d00",
+      "characters": 1654,
+      "sourceLeafCount": 31,
+      "retainedLeafCount": 24,
+      "sourceNodeCount": 56,
+      "structureCounts": {
+        "dokumente": 1,
+        "norm": 5,
+        "metadaten": 5,
+        "jurabk": 5,
+        "ausfertigung-datum": 1,
+        "fundstelle": 1,
+        "periodikum": 1,
+        "zitstelle": 1,
+        "langue": 1,
+        "standangabe": 1,
+        "standtyp": 1,
+        "standkommentar": 1,
+        "textdaten": 5,
+        "fussnoten": 2,
+        "Content": 5,
+        "P": 6,
+        "BR": 5,
+        "pre": 1,
+        "enbez": 4,
+        "text": 4
+      }
+    },
+    "localPath": "world-laws/de-gii-blutzv-20260506175516-a86d082ce8dd.html",
+    "canonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-blutzv-20260506175516-a86d082ce8dd.html",
+    "editionIntent": "new-law",
+    "norms": 5,
+    "projection": {
+      "retainedLeaves": 24,
+      "retainedNodes": 43,
+      "outermostOmissions": 3,
+      "sourceLeaves": 31,
+      "sourceNodes": 56
+    },
+    "sourceLawTypeReview": {
+      "method": "Reviewed statutory/ordinance/official-notice title and official XML body; not an API legal-type enumeration",
+      "title": "Verordnung zur Ausdehnung der Vorschriften über die staatliche Chargenprüfung auf Blutzubereitungen",
+      "sourceSha256": "a86d082ce8dd4be73a622adadda0cbf91d10a93bfb079306227b5d778e2e4a3e"
+    },
+    "retainedStatutoryBodyCharacters": 1482,
+    "officialSourceExcerpt": false,
+    "retainedStatutoryBodyNonWhitespaceCharacters": 1298,
+    "sourceOnlyHeadingOrDeletionMarkers": false,
+    "retainedStatutoryBodySha256": "a9a6eac543a933c1e47d1b352bd3fb017467ac86d259a50dada412fb110c6cac",
+    "html": "world-laws/de-gii-blutzv-20260506175516-a86d082ce8dd.html",
+    "sourceAdapter": "de-xml-text-structure-v1",
+    "titleLeafIndex": 4,
+    "promulgationDate": null,
+    "amendmentPromulgationDate": null
+  },
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+  "sourceHtmlSha256": "1e6547339ee6c18c3952d7d0d40b08334f78db57296a4a4112f2948edfdf7fe7",
+  "originalPublishedArticleHtml": "<article lang=\"de\" class=\"law-document\"><p class=\"kind\">ordinance</p><h1>Verordnung zur Ausdehnung der Vorschriften über die staatliche Chargenprüfung auf Blutzubereitungen</h1><p class=\"scope\">Non-authentic consolidated portal snapshot; XML build 20260506175516; retrieved 2026-12-13T13:06:34.232428+00:00. Statutory wording reproduced in part; no certification of present force.</p><dl><dt>Source</dt><dd><a href=\"https://www.gesetze-im-internet.de/blutzv/\">Official source</a></dd><dt>Edition</dt><dd>BJNR161410994_20260506175516_a86d082ce8dd</dd><dt>XML build date</dt><dd>20260506175516</dd><dt>Retrieved</dt><dd>2026-12-13T13:06:34.232428+00:00</dd><dt>Ausfertigung (execution, not commencement)</dt><dd>1994-07-15</dd><dt>Commencement</dt><dd>Not independently resolved</dd><dt>Edition status</dt><dd>Official-portal non-authentic consolidation; current/historical legal force not independently certified</dd><dt>Source XML SHA-256</dt><dd>a86d082ce8dd4be73a622adadda0cbf91d10a93bfb079306227b5d778e2e4a3e</dd><dt>Retained text SHA-256</dt><dd>4801964e5b8d07cf33b5b0a42dea4261c5690c669eaec45aacffd650008f3d00</dd></dl><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BlutZV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1994-07-15</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1994, 1614</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Ausdehnung der Vorschriften über die staatliche Chargenprüfung auf Blutzubereitungen</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/blutzv/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/blutzv/\">Official source</a></aside></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:22\" data-da=\"{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994BJNE000100307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994BJNE000100307&quot;}</small><div data-dn=\"metadaten:23\" data-da=\"{}\"><div data-dn=\"jurabk:24\" data-da=\"{}\"><span data-dl=\"13\">BlutZV</span></div><div data-dn=\"enbez:25\" data-da=\"{}\"><span data-dl=\"14\">§ 1</span></div></div><div data-dn=\"textdaten:26\" data-da=\"{}\"><div data-dn=\"text:27\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:28\" data-da=\"{}\"><div data-dn=\"P:29\" data-da=\"{}\"><span data-dl=\"15\">Die Vorschriften über die staatliche Chargenprüfung werden auf Blutzubereitungen ausgedehnt, die aus Mischungen von humanem Blutplasma hergestellt werden und die Blutbestandteile als arzneilich wirksame Bestandteile enthalten.</span></div></div></div></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:30\" data-da=\"{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994BJNE000200307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994BJNE000200307&quot;}</small><div data-dn=\"metadaten:31\" data-da=\"{}\"><div data-dn=\"jurabk:32\" data-da=\"{}\"><span data-dl=\"17\">BlutZV</span></div><div data-dn=\"enbez:33\" data-da=\"{}\"><span data-dl=\"18\">§ 2</span></div></div><div data-dn=\"textdaten:34\" data-da=\"{}\"><div data-dn=\"text:35\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:36\" data-da=\"{}\"><div data-dn=\"P:37\" data-da=\"{}\"><span data-dl=\"19\">Die zuständige Bundesoberbehörde hat eine Entscheidung über die Freigabe der Charge innerhalb einer Frist von zwei Monaten nach Eingang der zu prüfenden Chargenprobe zu treffen. § 27 Abs. 2 des Arzneimittelgesetzes findet entsprechende Anwendung.</span></div></div></div></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:38\" data-da=\"{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994BJNE000300307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994BJNE000300307&quot;}</small><div data-dn=\"metadaten:39\" data-da=\"{}\"><div data-dn=\"jurabk:40\" data-da=\"{}\"><span data-dl=\"21\">BlutZV</span></div><div data-dn=\"enbez:41\" data-da=\"{}\"><span data-dl=\"22\">§ 3</span></div></div><div data-dn=\"textdaten:42\" data-da=\"{}\"><div data-dn=\"text:43\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:44\" data-da=\"{}\"><div data-dn=\"P:45\" data-da=\"{}\"><span data-dl=\"23\">Die zuständige Bundesoberbehörde hat die Charge auch dann freizugeben, wenn die zuständige Behörde eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum nach einer experimentellen Untersuchung festgestellt hat, daß die Charge nach Herstellungs- und Kontrollmethoden, die dem jeweiligen Stand der wissenschaftlichen Erkenntnisse entsprechen, hergestellt und geprüft worden ist und daß sie die erforderliche Qualität, Wirksamkeit und Unbedenklichkeit aufweist.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:46\" data-da=\"{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994BJNE000401308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994BJNE000401308&quot;}</small><div data-dn=\"metadaten:47\" data-da=\"{}\"><div data-dn=\"jurabk:48\" data-da=\"{}\"><span data-dl=\"25\">BlutZV</span></div><div data-dn=\"enbez:49\" data-da=\"{}\"><span data-dl=\"26\">§ 4</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"27\">(1) Für die Blutzubereitungen nach dieser Verordnung, die nicht Blutgerinnungsfaktor IX oder Prothrombinkomplex-Präparate sind, findet die Verordnung ab dem 1. Januar 1996 Anwendung. Auf Chargen dieser Blutzubereitungen, die sich am 1. Januar 1996 bereits im Verkehr befinden, findet die Verordnung keine Anwendung.</span></div><div data-dn=\"P:54\" data-da=\"{}\"><span data-dl=\"28\">(2) Die Verordnung findet keine Anwendung auf solche Chargen, die sich zum Zeitpunkt des Inkrafttretens dieser Verordnung bereits im Verkehr befinden.</span></div></div><span data-dl=\"29\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"55\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/blutzv/\">Official source</a></aside></div></div><span data-dl=\"30\">&#10;</span></div></div></article>",
+  "originalArticleHtml": "<article lang=\"de\" class=\"law-document\"><div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BlutZV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1994-07-15</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1994, 1614</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Ausdehnung der Vorschriften über die staatliche Chargenprüfung auf Blutzubereitungen</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/blutzv/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/blutzv/\">Official source</a></aside></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:22\" data-da=\"{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994BJNE000100307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994BJNE000100307&quot;}</small><div data-dn=\"metadaten:23\" data-da=\"{}\"><div data-dn=\"jurabk:24\" data-da=\"{}\"><span data-dl=\"13\">BlutZV</span></div><div data-dn=\"enbez:25\" data-da=\"{}\"><span data-dl=\"14\">§ 1</span></div></div><div data-dn=\"textdaten:26\" data-da=\"{}\"><div data-dn=\"text:27\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:28\" data-da=\"{}\"><div data-dn=\"P:29\" data-da=\"{}\"><span data-dl=\"15\">Die Vorschriften über die staatliche Chargenprüfung werden auf Blutzubereitungen ausgedehnt, die aus Mischungen von humanem Blutplasma hergestellt werden und die Blutbestandteile als arzneilich wirksame Bestandteile enthalten.</span></div></div></div></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:30\" data-da=\"{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994BJNE000200307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994BJNE000200307&quot;}</small><div data-dn=\"metadaten:31\" data-da=\"{}\"><div data-dn=\"jurabk:32\" data-da=\"{}\"><span data-dl=\"17\">BlutZV</span></div><div data-dn=\"enbez:33\" data-da=\"{}\"><span data-dl=\"18\">§ 2</span></div></div><div data-dn=\"textdaten:34\" data-da=\"{}\"><div data-dn=\"text:35\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:36\" data-da=\"{}\"><div data-dn=\"P:37\" data-da=\"{}\"><span data-dl=\"19\">Die zuständige Bundesoberbehörde hat eine Entscheidung über die Freigabe der Charge innerhalb einer Frist von zwei Monaten nach Eingang der zu prüfenden Chargenprobe zu treffen. § 27 Abs. 2 des Arzneimittelgesetzes findet entsprechende Anwendung.</span></div></div></div></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:38\" data-da=\"{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994BJNE000300307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994BJNE000300307&quot;}</small><div data-dn=\"metadaten:39\" data-da=\"{}\"><div data-dn=\"jurabk:40\" data-da=\"{}\"><span data-dl=\"21\">BlutZV</span></div><div data-dn=\"enbez:41\" data-da=\"{}\"><span data-dl=\"22\">§ 3</span></div></div><div data-dn=\"textdaten:42\" data-da=\"{}\"><div data-dn=\"text:43\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:44\" data-da=\"{}\"><div data-dn=\"P:45\" data-da=\"{}\"><span data-dl=\"23\">Die zuständige Bundesoberbehörde hat die Charge auch dann freizugeben, wenn die zuständige Behörde eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum nach einer experimentellen Untersuchung festgestellt hat, daß die Charge nach Herstellungs- und Kontrollmethoden, die dem jeweiligen Stand der wissenschaftlichen Erkenntnisse entsprechen, hergestellt und geprüft worden ist und daß sie die erforderliche Qualität, Wirksamkeit und Unbedenklichkeit aufweist.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:46\" data-da=\"{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994BJNE000401308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994BJNE000401308&quot;}</small><div data-dn=\"metadaten:47\" data-da=\"{}\"><div data-dn=\"jurabk:48\" data-da=\"{}\"><span data-dl=\"25\">BlutZV</span></div><div data-dn=\"enbez:49\" data-da=\"{}\"><span data-dl=\"26\">§ 4</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"27\">(1) Für die Blutzubereitungen nach dieser Verordnung, die nicht Blutgerinnungsfaktor IX oder Prothrombinkomplex-Präparate sind, findet die Verordnung ab dem 1. Januar 1996 Anwendung. Auf Chargen dieser Blutzubereitungen, die sich am 1. Januar 1996 bereits im Verkehr befinden, findet die Verordnung keine Anwendung.</span></div><div data-dn=\"P:54\" data-da=\"{}\"><span data-dl=\"28\">(2) Die Verordnung findet keine Anwendung auf solche Chargen, die sich zum Zeitpunkt des Inkrafttretens dieser Verordnung bereits im Verkehr befinden.</span></div></div><span data-dl=\"29\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"55\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/blutzv/\">Official source</a></aside></div></div><span data-dl=\"30\">&#10;</span></div></div></article>",
+  "originalSourceProjectionHtml": "<div class=\"de-structured-source\" data-de-renderer=\"de-xml-text-structure-v1\"><div data-dn=\"dokumente:0\" data-da=\"{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994&quot;}</small><div data-dn=\"norm:1\" data-da=\"{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994&quot;}</small><div data-dn=\"metadaten:2\" data-da=\"{}\"><div data-dn=\"jurabk:3\" data-da=\"{}\"><span data-dl=\"0\">BlutZV</span></div><div data-dn=\"ausfertigung-datum:4\" data-da=\"{&quot;manuell&quot;:&quot;ja&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;manuell&quot;:&quot;ja&quot;}</small><span data-dl=\"1\">1994-07-15</span></div><div data-dn=\"fundstelle:5\" data-da=\"{&quot;typ&quot;:&quot;amtlich&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;typ&quot;:&quot;amtlich&quot;}</small><div data-dn=\"periodikum:6\" data-da=\"{}\"><span data-dl=\"2\">BGBl I</span></div><div data-dn=\"zitstelle:7\" data-da=\"{}\"><span data-dl=\"3\">1994, 1614</span></div></div><div data-dn=\"langue:8\" data-da=\"{}\"><span data-dl=\"4\">Verordnung zur Ausdehnung der Vorschriften über die staatliche Chargenprüfung auf Blutzubereitungen</span></div><aside class=\"de-omission\" data-omitted-node=\"9\"><strong>Portal omission — standangabe</strong><span class=\"de-source-path\">/dokumente/children/0/children/0/children/4</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/blutzv/\">Official source</a></aside></div><div data-dn=\"textdaten:12\" data-da=\"{}\"><aside class=\"de-omission\" data-omitted-node=\"13\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/0/children/1/children/0</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/blutzv/\">Official source</a></aside></div></div><span data-dl=\"12\">&#10;</span><div data-dn=\"norm:22\" data-da=\"{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994BJNE000100307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994BJNE000100307&quot;}</small><div data-dn=\"metadaten:23\" data-da=\"{}\"><div data-dn=\"jurabk:24\" data-da=\"{}\"><span data-dl=\"13\">BlutZV</span></div><div data-dn=\"enbez:25\" data-da=\"{}\"><span data-dl=\"14\">§ 1</span></div></div><div data-dn=\"textdaten:26\" data-da=\"{}\"><div data-dn=\"text:27\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:28\" data-da=\"{}\"><div data-dn=\"P:29\" data-da=\"{}\"><span data-dl=\"15\">Die Vorschriften über die staatliche Chargenprüfung werden auf Blutzubereitungen ausgedehnt, die aus Mischungen von humanem Blutplasma hergestellt werden und die Blutbestandteile als arzneilich wirksame Bestandteile enthalten.</span></div></div></div></div></div><span data-dl=\"16\">&#10;</span><div data-dn=\"norm:30\" data-da=\"{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994BJNE000200307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994BJNE000200307&quot;}</small><div data-dn=\"metadaten:31\" data-da=\"{}\"><div data-dn=\"jurabk:32\" data-da=\"{}\"><span data-dl=\"17\">BlutZV</span></div><div data-dn=\"enbez:33\" data-da=\"{}\"><span data-dl=\"18\">§ 2</span></div></div><div data-dn=\"textdaten:34\" data-da=\"{}\"><div data-dn=\"text:35\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:36\" data-da=\"{}\"><div data-dn=\"P:37\" data-da=\"{}\"><span data-dl=\"19\">Die zuständige Bundesoberbehörde hat eine Entscheidung über die Freigabe der Charge innerhalb einer Frist von zwei Monaten nach Eingang der zu prüfenden Chargenprobe zu treffen. § 27 Abs. 2 des Arzneimittelgesetzes findet entsprechende Anwendung.</span></div></div></div></div></div><span data-dl=\"20\">&#10;</span><div data-dn=\"norm:38\" data-da=\"{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994BJNE000300307&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994BJNE000300307&quot;}</small><div data-dn=\"metadaten:39\" data-da=\"{}\"><div data-dn=\"jurabk:40\" data-da=\"{}\"><span data-dl=\"21\">BlutZV</span></div><div data-dn=\"enbez:41\" data-da=\"{}\"><span data-dl=\"22\">§ 3</span></div></div><div data-dn=\"textdaten:42\" data-da=\"{}\"><div data-dn=\"text:43\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:44\" data-da=\"{}\"><div data-dn=\"P:45\" data-da=\"{}\"><span data-dl=\"23\">Die zuständige Bundesoberbehörde hat die Charge auch dann freizugeben, wenn die zuständige Behörde eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum nach einer experimentellen Untersuchung festgestellt hat, daß die Charge nach Herstellungs- und Kontrollmethoden, die dem jeweiligen Stand der wissenschaftlichen Erkenntnisse entsprechen, hergestellt und geprüft worden ist und daß sie die erforderliche Qualität, Wirksamkeit und Unbedenklichkeit aufweist.</span></div></div></div></div></div><span data-dl=\"24\">&#10;</span><div data-dn=\"norm:46\" data-da=\"{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994BJNE000401308&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;builddate&quot;:&quot;20260506175516&quot;,&quot;doknr&quot;:&quot;BJNR161410994BJNE000401308&quot;}</small><div data-dn=\"metadaten:47\" data-da=\"{}\"><div data-dn=\"jurabk:48\" data-da=\"{}\"><span data-dl=\"25\">BlutZV</span></div><div data-dn=\"enbez:49\" data-da=\"{}\"><span data-dl=\"26\">§ 4</span></div></div><div data-dn=\"textdaten:50\" data-da=\"{}\"><div data-dn=\"text:51\" data-da=\"{&quot;format&quot;:&quot;XML&quot;}\"><small class=\"de-source-annotation\"><span class=\"de-annotation-label\">Source attributes (not statutory wording): </span>{&quot;format&quot;:&quot;XML&quot;}</small><div data-dn=\"Content:52\" data-da=\"{}\"><div data-dn=\"P:53\" data-da=\"{}\"><span data-dl=\"27\">(1) Für die Blutzubereitungen nach dieser Verordnung, die nicht Blutgerinnungsfaktor IX oder Prothrombinkomplex-Präparate sind, findet die Verordnung ab dem 1. Januar 1996 Anwendung. Auf Chargen dieser Blutzubereitungen, die sich am 1. Januar 1996 bereits im Verkehr befinden, findet die Verordnung keine Anwendung.</span></div><div data-dn=\"P:54\" data-da=\"{}\"><span data-dl=\"28\">(2) Die Verordnung findet keine Anwendung auf solche Chargen, die sich zum Zeitpunkt des Inkrafttretens dieser Verordnung bereits im Verkehr befinden.</span></div></div><span data-dl=\"29\"> </span></div><aside class=\"de-omission\" data-omitted-node=\"55\"><strong>Portal omission — fussnoten</strong><span class=\"de-source-path\">/dokumente/children/8/children/1/children/1</span><span>Table, figure, formula, external file or source editorial annotation omitted. This notice is not statutory text. </span><a href=\"https://www.gesetze-im-internet.de/blutzv/\">Official source</a></aside></div></div><span data-dl=\"30\">&#10;</span></div></div>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "BlutZV",
+      "sourceParentNode": "jurabk:3",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 1,
+      "text": "1994-07-15",
+      "sourceParentNode": "ausfertigung-datum:4",
+      "sourceParentTag": "ausfertigung-datum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 2,
+      "text": "BGBl I",
+      "sourceParentNode": "periodikum:6",
+      "sourceParentTag": "periodikum",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 3,
+      "text": "1994, 1614",
+      "sourceParentNode": "zitstelle:7",
+      "sourceParentTag": "zitstelle",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 4,
+      "text": "Verordnung zur Ausdehnung der Vorschriften über die staatliche Chargenprüfung auf Blutzubereitungen",
+      "sourceParentNode": "langue:8",
+      "sourceParentTag": "langue",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 12,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 13,
+      "text": "BlutZV",
+      "sourceParentNode": "jurabk:24",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 14,
+      "text": "§ 1",
+      "sourceParentNode": "enbez:25",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 15,
+      "text": "Die Vorschriften über die staatliche Chargenprüfung werden auf Blutzubereitungen ausgedehnt, die aus Mischungen von humanem Blutplasma hergestellt werden und die Blutbestandteile als arzneilich wirksame Bestandteile enthalten.",
+      "sourceParentNode": "P:29",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 16,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 17,
+      "text": "BlutZV",
+      "sourceParentNode": "jurabk:32",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 18,
+      "text": "§ 2",
+      "sourceParentNode": "enbez:33",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 19,
+      "text": "Die zuständige Bundesoberbehörde hat eine Entscheidung über die Freigabe der Charge innerhalb einer Frist von zwei Monaten nach Eingang der zu prüfenden Chargenprobe zu treffen. § 27 Abs. 2 des Arzneimittelgesetzes findet entsprechende Anwendung.",
+      "sourceParentNode": "P:37",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 20,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 21,
+      "text": "BlutZV",
+      "sourceParentNode": "jurabk:40",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 22,
+      "text": "§ 3",
+      "sourceParentNode": "enbez:41",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 23,
+      "text": "Die zuständige Bundesoberbehörde hat die Charge auch dann freizugeben, wenn die zuständige Behörde eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum nach einer experimentellen Untersuchung festgestellt hat, daß die Charge nach Herstellungs- und Kontrollmethoden, die dem jeweiligen Stand der wissenschaftlichen Erkenntnisse entsprechen, hergestellt und geprüft worden ist und daß sie die erforderliche Qualität, Wirksamkeit und Unbedenklichkeit aufweist.",
+      "sourceParentNode": "P:45",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 24,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 25,
+      "text": "BlutZV",
+      "sourceParentNode": "jurabk:48",
+      "sourceParentTag": "jurabk",
+      "sourceInStatutoryContent": false,
+      "role": "source-identifier"
+    },
+    {
+      "id": 26,
+      "text": "§ 4",
+      "sourceParentNode": "enbez:49",
+      "sourceParentTag": "enbez",
+      "sourceInStatutoryContent": false,
+      "role": "translatable-text"
+    },
+    {
+      "id": 27,
+      "text": "(1) Für die Blutzubereitungen nach dieser Verordnung, die nicht Blutgerinnungsfaktor IX oder Prothrombinkomplex-Präparate sind, findet die Verordnung ab dem 1. Januar 1996 Anwendung. Auf Chargen dieser Blutzubereitungen, die sich am 1. Januar 1996 bereits im Verkehr befinden, findet die Verordnung keine Anwendung.",
+      "sourceParentNode": "P:53",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 28,
+      "text": "(2) Die Verordnung findet keine Anwendung auf solche Chargen, die sich zum Zeitpunkt des Inkrafttretens dieser Verordnung bereits im Verkehr befinden.",
+      "sourceParentNode": "P:54",
+      "sourceParentTag": "P",
+      "sourceInStatutoryContent": true,
+      "role": "translatable-text"
+    },
+    {
+      "id": 29,
+      "text": " ",
+      "sourceParentNode": "text:51",
+      "sourceParentTag": "text",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    },
+    {
+      "id": 30,
+      "text": "\n",
+      "sourceParentNode": "dokumente:0",
+      "sourceParentTag": "dokumente",
+      "sourceInStatutoryContent": false,
+      "role": "structural-whitespace"
+    }
+  ],
+  "translationSourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "a86d082ce8dd4be73a622adadda0cbf91d10a93bfb079306227b5d778e2e4a3e",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-blutzv-20260506175516-a86d082ce8dd.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "adapterVerification": {
+    "allRetainedLeavesCovered": true,
+    "substantiveBodyPresent": true,
+    "sourceProjectionSha256": "b9618e600ab447534e9529cf66c148b31d0fe7db5dda94b020f517d6d03c904b",
+    "rawSourceXmlSha256": "a86d082ce8dd4be73a622adadda0cbf91d10a93bfb079306227b5d778e2e4a3e",
+    "sourceTreeSha256": "6f8638dae6599fe324e74449879691ac136488d4c393248fa00acef44d661947",
+    "retainedLeafSequenceSha256": "6559cce46639f6dbe17d87cf94f6e015ffb88bef0d6577a8451f75263bde4f46",
+    "retainedTextSha256": "4801964e5b8d07cf33b5b0a42dea4261c5690c669eaec45aacffd650008f3d00",
+    "sourceNodesParentsAttributesAndOmissionPartitionVerified": true,
+    "privateXmlEvidence": ".tools/world-law-i18n-batch180-private-de-gii-blutzv-20260506175516-a86d082ce8dd/source.xml",
+    "rawXmlPublished": false,
+    "translatableSourceLeaves": 10
+  },
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-blutzv-20260506175516-a86d082ce8dd.html",
+    "httpStatus": 200,
+    "entitySha256": "f716e6eadc9603f539fcf2ba91913f8a406f1d17fafc783a07e2575703cfa242",
+    "originEquivalentSha256": "1e6547339ee6c18c3952d7d0d40b08334f78db57296a4a4112f2948edfdf7fe7",
+    "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+    "verifiedAt": "2026-12-16T20:58:23.870438+00:00",
+    "edgeTransformCounts": {
+      "publisherBeaconsRemoved": 1,
+      "emailProtectionsRestored": 0,
+      "emailDecodersRemoved": 0,
+      "restoredEmailIdentitySha256": []
+    }
+  }
+}
